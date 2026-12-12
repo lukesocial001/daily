@@ -55,7 +55,7 @@
     const hasEnglish = mirrored || catalog.topics.some(topic =>
       topic.issues.some(issue => issue.date === date && issue.slot === slot && issue.en));
     const dir = entry + (state.lang === 'en' && hasEnglish ? '/en/' : '/');
-    return mirrored ? 'briefs/' + dir + 'index.html' : 'https://daily.ave.ai/' + dir;
+    return mirrored ? 'briefs/' + dir + 'index.html' : 'https://daily.aveai.trade/' + dir;
   }
   function money(value) {
     if (!Number.isFinite(value)) return label('未披露', 'Unavailable');
