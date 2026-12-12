@@ -1,0 +1,129 @@
+﻿【Ave 行情快报 · 11/20 早报】
+
+大盘行情｜北京时间 10:00 · 币安现货，滚动 24 小时
+BTC  61,597.24 USDT  -1.90%
+ETH  1,736.34 USDT  -2.28%
+BNB  573.17 USDT  -1.49%
+SOL  72.13 USDT  -1.80%
+
+币卡取同时间段的 DEX Screener 所列交易池快照，金额为美元。
+
+一、河马 Fiona 去世，同名币开新主池
+
+04:52，辛辛那提动物园确认，曾因早产获救而走红的河马 Fiona 在吞下一顶针织帽后去世。Fiona 和大猩猩 Harambe 来自同一家动物园，社区随后也把两个名字放到一起传播。
+
+园方在 X 发出公告约 37 秒后，Solana 上同名 FIONA 的 PumpSwap 主池开出。这个合约的早期交易曲线 11 月 18 日就已上线。到今晨行情快照，新主池成交约 668.78 万美元。
+
+辛辛那提动物园公告  https://x.com/CincinnatiZoo/status/2123519903286341723
+社区贴出 FIONA 完整合约  https://x.com/meme_opportunit/status/2123583053708583186
+
+FIONA｜SOL
+市值 174.33 万美元｜主池成立以来 668.78 万美元｜池流动性 11.54 万美元
+CA  B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump
+Ave  https://ave.ai/token/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump-solana
+交易池  https://dexscreener.com/solana/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB
+链上增发和冻结权限均为空。
+
+二、KFC 官号短暂换上你好猫
+
+昨晚「你好猫」社区还在给网友画头像。01:48，Pump.fun 生态账号贴出的截图显示，KFC 官号换上戴着炸鸡桶帽的你好猫，并发帖问网友新头像怎么样。
+
+02:44，KFC 发帖称「约定就是约定」，并表示恢复日常。你好猫账号随后引用回应。社区贴出的 mihao 还是昨晚的 Solana 合约，同一主池滚动 24 小时成交约 721.18 万美元。
+
+Pump.fun 生态账号留存的截图  https://x.com/PumpfunEco/status/2123473537990295685
+KFC 表示恢复日常  https://x.com/kfc/status/2123487658748047843
+你好猫账号引用回应  https://x.com/iAmNihaoCat/status/2123487944753451283
+社区贴出昨晚同一 mihao 合约  https://x.com/I4NFTS/status/2123503989975368025
+
+mihao｜SOL
+市值 717.61 万美元｜主池24h成交 721.18 万美元｜池流动性 32.63 万美元
+CA  4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump
+Ave  https://ave.ai/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump-solana
+交易池  https://dexscreener.com/solana/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz
+链上增发和冻结权限均为空。
+
+三、猫装马力欧登上链上交易池
+
+00:30，Roaring Kitty 发了一张无配文的图，马力欧穿着黄色猫装，站在金框红底画面中。数秒后 Solana 上的 CATMARIO 主池建立，该代币的链上元数据链接到这张图。
+
+主池以追踪 GameStop 股价的 GMEx 报价，开池以来成交约 426.70 万美元，池流动性约 2.98 万美元。近一小时成交 2.35 万美元。同合约也有较小的 SOL 报价池。
+
+Roaring Kitty 原图  https://x.com/TheRoaringKitty/status/2123453877211246666
+CATMARIO 精确币页  https://solana.pump.fun/coin/Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump
+GMEx 发行方产品说明  https://assets.backed.fi/products/gamestop-xstock
+
+CATMARIO｜SOL
+市值 9.06 万美元｜主池成立以来 426.70 万美元｜池流动性 2.98 万美元
+CA  Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump
+Ave  https://ave.ai/token/Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump-solana
+交易池  https://dexscreener.com/solana/E1Vu4cTTaPn56hrzdS2UjK1dXVCi5awmM13J2ZY6ksvY
+链上增发和冻结权限均为空。
+
+四、《GTA VI》演员认领 Mandy
+
+《GTA VI》上线后，Lexie Shoaibi 在 Instagram 表示，她为 Mandy 配音，也做了动作捕捉。Rockstar 演职员表同样在 Mandy 一栏列了她的名字。
+
+Solana 上的 MANDY 社区项目采用了这个游戏角色，并在自己的网站公开完整合约，自称非官方 meme 币。PumpSwap 主池 04:40 建立，开池以来成交约 59.28 万美元。
+
+Rockstar 演职员表  https://www.rockstargames.com/VI/credits
+Lexie Shoaibi 本人视频  https://www.instagram.com/lexieshoaibi/reel/Df7j-caMesq/
+演员视频的公开转载  https://x.com/GTAVI_Countdown/status/2123473441680707737
+MANDY 社区项目自述与完整合约  https://www.mandycoin.cc/
+
+MANDY｜SOL
+市值 129.76 万美元｜主池成立以来 59.28 万美元｜池流动性 8.19 万美元
+CA  GQngHP8P6s45MxWnU7JsocfV2HjPQdJZmCEAYKpBpump
+Ave  https://ave.ai/token/GQngHP8P6s45MxWnU7JsocfV2HjPQdJZmCEAYKpBpump-solana
+交易池  https://dexscreener.com/solana/6vHxZ8NQUxfGiiXy7erhZLRJBAmLtgCsD7mZbaRdoUJy
+链上增发和冻结权限均为空。
+
+五、幸运羊社区征集线下口号
+
+BSC 上的「幸运羊」昨晚 18:52 建池。社区账号 22:54 发起口号征集，今晨 07:50 又问，有没有适合地推、沙龙和聚餐时喊的口号。该账号也发过完整合约。
+
+PancakeSwap 主池成立以来成交约 83.91 万美元，池流动性约 17.38 万美元。Flap 显示买卖各收 3% 的代币税。
+
+幸运羊昨晚发出征集  https://x.com/LuckySheep2027/status/2123429737792233928
+幸运羊今晨补充口号用途  https://x.com/LuckySheep2027/status/2123564651107770806
+同一项目账号贴出完整合约  https://x.com/LuckySheep2027/status/2123450970571260039
+Flap 发射页及合约税率  https://flap.sh/bnb/0x72eff1574f9042adaea5a9832a182735fcd97777
+
+幸运羊｜BSC
+市值 201.03 万美元｜主池成立以来 83.91 万美元｜池流动性 17.38 万美元
+CA  0x72eff1574f9042adaea5a9832a182735fcd97777
+Ave  https://ave.ai/token/0x72eff1574f9042adaea5a9832a182735fcd97777-bsc
+交易池  https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+Flap 和 GoPlus 均显示买卖税各 3%。
+
+BSC 观察｜中国制造同池回落
+
+昨晚 17:44 到今早 10:00，同一 PancakeSwap 池的币价从 0.00007549 美元降到 0.00001403 美元，回落约 81%。池流动性从约 2.50 万美元降到 1.06 万美元，最近 6 小时成交约 1.22 万美元。
+
+昨晚已刊简报和同池快照  https://daily.ave.ai/2026-11-19-pm/
+中国制造同一交易池  https://dexscreener.com/bsc/0x475890860eF964400Bd9C301F4a2a6631c878ba4
+
+中国制造｜BSC
+市值 1.40 万美元｜主池成立以来 68.23 万美元｜池流动性 1.06 万美元
+CA  0xc8ad89c77fc11be3b00176ace2895df9ed447777
+Ave  https://ave.ai/token/0xc8ad89c77fc11be3b00176ace2895df9ed447777-bsc
+交易池  https://dexscreener.com/bsc/0x475890860eF964400Bd9C301F4a2a6631c878ba4
+本卡沿用昨晚的 BSC 同一交易池。
+
+四链 DEX 成交｜11/19 UTC 日，较前日
+Solana  9.82 亿美元  -45.91%
+BSC  8.20 亿美元  -1.84%
+Base  12.24 亿美元  +23.19%
+Ethereum  16.60 亿美元  +14.64%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-20-am/
+
+🧭 Ave「当下主线」已上线
+👉 打开主线广场：https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

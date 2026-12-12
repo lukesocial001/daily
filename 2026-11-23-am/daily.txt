@@ -1,0 +1,152 @@
+﻿【Ave 行情快报 · 11/23 早报】
+
+大盘行情｜北京时间 10:02 · 币安现货，滚动 24 小时
+BTC  60,883.02 USDT  +1.19%
+ETH  1,711.15 USDT  +1.39%
+BNB  556.09 USDT  +1.12%
+SOL  70.46 USDT  +0.16%
+
+币种行情为北京时间 10:01—10:03 的发布快照。市值约值按注明来源，主池成交按所列统计周期。
+
+两枚同名 ZOL 先后开池
+
+06:11，有人在 X 将 Helius 代码里的 Zolana 解读成 Solana 改名，另帖公开第一枚 ZOL 的完整合约。Helius 官方仓库 06:34 新增的是 Privacy Rings 审计报告。
+
+两枚同名 ZOL 的 hSOL 报价池分别在 06:32 和 06:33 开出。第二枚的池资料引用另一条转述帖。07:05，cCAT 开出独立的 hSOL 报价池，07:08 Ansem 贴出这枚 cCAT 的完整合约。
+
+Helius 审计报告提交  https://github.com/helius-labs/privacy-rings/commit/d1bb39a1eb276765b40038229e9ac53b9a44a05d
+第一枚 ZOL 合约原帖  https://x.com/0xBreesy/status/2124627269494931458
+另一枚池资料引用的原帖  https://x.com/ArxCooks/status/2124629553880408447
+cCAT 完整合约原帖  https://x.com/ansem/status/2124641288100208749
+
+ZOL（06:32 池）｜SOL
+市值 2.87 万美元｜主池成立以来 192.72 万美元｜流动性 2.28 万美元
+CA  3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump
+Ave  https://ave.ai/token/3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump-solana
+交易池  https://www.geckoterminal.com/solana/pools/CX8km6AYJwvzfnjHwYVxc51V8LGvJc1kiXefiLK1UYXd
+数据来源  GeckoTerminal 成交与流动性，Jupiter 市值
+
+ZOL（06:33 池）｜SOL
+市值 15.74 万美元｜主池成立以来 169.77 万美元｜流动性 2.77 万美元
+CA  AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5
+Ave  https://ave.ai/token/AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5-solana
+交易池  https://dexscreener.com/solana/GoqdZQCt24c3WHLeuiz1dD1Lh38fzWLuZmdyxVk5i1a3
+数据来源  DEX Screener
+
+cCAT｜SOL
+市值 44.72 万美元｜主池成立以来 96.77 万美元｜流动性 6.07 万美元
+CA  6aiyJ9uwGYRE3tM6rk7oeqLwpdDcdtVgU7aW2mFFpump
+Ave  https://ave.ai/token/6aiyJ9uwGYRE3tM6rk7oeqLwpdDcdtVgU7aW2mFFpump-solana
+交易池  https://www.geckoterminal.com/solana/pools/39JthKyGRUWvpHcD5Q9ebtXnzd4QXsT7uiKgPGLzAcDF
+数据来源  GeckoTerminal 成交与流动性，Jupiter 市值
+
+BSC「大胆币」开出新池
+
+昨晚 21:42:57，玩家发帖称在《GTA VI》录像 1 分 14 秒处看到「大胆币」。21:43:05，BSC 的 wTTWOx 报价池开出，Flap 代币资料引用同一条玩家帖。
+
+开池以来成交 144.16 万美元，最近 6 小时成交 5.31 万美元。这枚币和上周 Solana DCTY 各有合约、各有报价池。
+
+玩家原帖  https://x.com/F1NDYOUUU/status/2124498875717448000
+Flap 精确合约页  https://flap.sh/bnb/0xaddab8a73b6cbc5272ebf37af159b666cdd37777
+
+大胆币｜BSC
+市值 暂缺｜主池成立以来 144.16 万美元｜流动性 2.61 万美元
+CA  0xaddab8a73b6cbc5272ebf37af159b666cdd37777
+Ave  https://ave.ai/token/0xaddab8a73b6cbc5272ebf37af159b666cdd37777-bsc
+交易池  https://www.geckoterminal.com/bsc/pools/0xd3bf00160c4884dc0243658e98da6558d955fc84
+数据来源  GeckoTerminal
+
+马斯克把 FSD 画面比作 GTA
+
+特斯拉周日凌晨宣布 FSD v15 开始推送，新增 Tesla Reality View。马斯克引用展示界面的帖子，评论「像 GTA」。
+
+FSDV15 的 SOL 主池今晨 05:45 开出，累计成交 166.04 万美元。09:01，代币项目账号自称已提交 CoinGecko 收录申请，帖内链接指向同一主池。
+
+特斯拉公告  https://x.com/Tesla/status/2124222447855743019
+马斯克原帖  https://x.com/elonmusk/status/2124238249686159590
+项目申请帖及精确池  https://x.com/FSDV15SOL/status/2124669740413321703
+
+FSDV15｜SOL
+市值 277.32 万美元｜主池成立以来 166.04 万美元｜流动性 12.16 万美元
+CA  3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump
+Ave  https://ave.ai/token/3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump-solana
+交易池  https://dexscreener.com/solana/DXVpx5PnefCiLVMucmUxrX2x7MgSDMTggmQgiRA2zV6W
+数据来源  DEX Screener
+
+「羊羊」隔夜确认上线
+
+BNCB 池昨晚 20:01 开出，项目账号 20:05 公布完整合约，今晨 02:45 再发帖确认上线。Flap 页显示买卖各收 3%，项目此前提到公益用途。该池开池以来成交 24.18 万美元，最近 6 小时成交 1.67 万美元。
+
+项目公开合约  https://x.com/ckj1105/status/2124474313915175362
+今晨确认上线  https://x.com/ckj1105/status/2124575105099710621
+Flap 精确合约页  https://flap.sh/bnb/0xe01a317003621d634b6e5fdfff451f8db4087777
+
+羊羊｜BSC
+市值 87.32 万美元｜主池成立以来 24.18 万美元｜流动性 8.70 万美元
+CA  0xe01a317003621d634b6e5fdfff451f8db4087777
+Ave  https://ave.ai/token/0xe01a317003621d634b6e5fdfff451f8db4087777-bsc
+交易池  https://dexscreener.com/bsc/0xA659C9431213A48f0f56661D979F92d46Be059BE
+数据来源  DEX Screener
+
+观察｜幸运羊新增收录
+
+幸运羊周末宣布获 CoinGecko 收录，币页可以核对完整 BSC 合约。WBNB 原池滚动 24 小时成交 9.12 万美元。
+
+项目原帖  https://x.com/LuckySheep2027/status/2124118870021800019
+CoinGecko 币页  https://www.coingecko.com/en/coins/burn-lucky-sheep
+
+幸运羊｜BSC
+市值 283.12 万美元｜主池24h成交 9.12 万美元｜流动性 20.42 万美元
+CA  0x72eff1574f9042adaea5a9832a182735fcd97777
+Ave  https://ave.ai/token/0x72eff1574f9042adaea5a9832a182735fcd97777-bsc
+交易池  https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+数据来源  DEX Screener
+观察
+
+观察｜以太坊同名 FIONA
+
+以太坊同名币昨日 14:29 开池，自述为社区悼念项目。开池以来成交 234.19 万美元，近 6 小时 89.24 万美元。上周 Solana FIONA 是另一枚合约。
+
+社区项目站  https://www.fionahippomeme.vip/
+项目公开的链与完整 CA  https://www.fionahippomeme.vip/js/config.js
+
+FIONA（以太坊）｜ETH
+市值 894.82 万美元｜主池成立以来 234.19 万美元｜流动性 24.62 万美元
+CA  0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5
+Ave  https://ave.ai/token/0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5-eth
+交易池  https://www.geckoterminal.com/eth/pools/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+数据来源  GeckoTerminal 成交与流动性，DEX Screener 市值
+观察
+
+观察｜Solana DCTY 同池续跌
+
+同一 Solana 现货池从周五 15:50 的 0.004008 美元跌至今早的 0.002317 美元，约跌 42%。滚动 24 小时成交从 2,342.64 万美元降至 116.72 万美元。
+
+上周五校订周报  https://daily.ave.ai/2026-11-20-weekly/
+
+DCTY｜SOL
+市值 219.17 万美元｜主池24h成交 116.72 万美元｜流动性 22.21 万美元
+CA  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
+Ave  https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana
+交易池  https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+数据来源  DEX Screener
+观察
+
+四链 DEX 成交｜11/22 UTC 日，较前日
+BSC  51.66 亿美元  +432.25%
+Solana  4.30 亿美元  -68.03%
+Ethereum  9.02 亿美元  -48.33%
+Base  9.66 亿美元  -24.95%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-23-am/
+
+🧭 Ave「当下主线」已上线
+👉 打开主线广场：https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

@@ -1,0 +1,129 @@
+﻿【Ave 行情快报 · 11/27 早报】
+
+隔夜最值得看的是 SpaceX 赠股有新原话，但两只 BSC 概念币走势相反。Flap 第六轮回购可逐笔核对，Solana 还有新开的甲斐犬池、Paircoin 配对提议和 SEAL 终端上线。
+
+大盘行情｜币安现货，近 24 小时
+BTC 61,286.29 USDT（+0.78%） · ETH 1,717.62 USDT（+0.99%） · BNB 560.32 USDT（+0.50%） · SOL 72.24 USDT（+1.55%）
+
+① 马斯克称以后每年再赠一股，同题两只 BSC 币分化
+
+北京时间今晨 05:24，马斯克在回复中说，今后每年再给美国儿童赠送一股 SpaceX 股票。这是他个人在 X 上的说法。硅谷特斯拉车主俱乐部随后引用这条回复，再把他称作圣诞老人。昨晚已开池的 Solana 圣诞梗 Elonmas 今早仍是同一 SOL 主池，开池累计成交 191.72 万美元，估值约 6.16 万美元。
+
+BSC 昨晚入选的 SpaceXCoin（DDE）同一 SPCXB 池从 0.0002618 美元升至 0.002250 美元，较晚报涨 759.43%，近 1 小时成交 42.55 万美元。链上储备显示，马斯克发帖时，该池的 SPCXB 计价已经比昨晚高约 187%，涨势早于新帖。另一只 SpaceXLife（FB8）的同一 SPCXB 池较晚报跌 36.29%，近 1 小时成交 1.55 万美元。两者各自对应独立合约。
+
+原帖及池｜马斯克 https://x.com/elonmusk/status/2126064597039997254
+车主俱乐部引用 https://x.com/teslaownersSV/status/2126069583455121871
+昨晚原报 https://daily.ave.ai/2026-11-26-pm/
+Elonmas 同池 https://dexscreener.com/solana/3hzez3ezzsdtzat12pqmzwii8ury9rknjqumsjqywyt7
+SpaceXCoin 同池 https://dexscreener.com/bsc/0x88011d9107c6a8118afb0a1e7ff4f376f988b846
+SpaceXLife 同池 https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+
+② Flap 第六轮回购落到 ANT，12 笔全部完成
+
+Flap 凌晨公布第六轮回购，指定 BSC 的 ANT，披露该轮投入 1 万美元。逐笔回执显示，12 笔都在同一个 ANT/ANTB 池完成，共投入约 150.52 ANTB，收到约 4,297.48 万枚 ANT。ANT 是回购标的，ANTB 是报价资产。对应主池近 24 小时成交 32.90 万美元，流动性约 5.28 万美元。
+
+来源｜Flap 公告与 12 笔清单 https://x.com/flap_eco/status/2125997917790240935
+链上第一笔 https://bscscan.com/tx/0xf2ca58e340767096459c2c9e01ea9480a2aa8481b9f6a4fa46120a9baf658536
+ANT/ANTB 主池 https://dexscreener.com/bsc/0x8d6aa5eb54e6fd52b7cbf1ceaffbcaa636d0cfc6
+
+③ 甲斐犬被画成浪人，KAI 新池近一小时成交过百万美元
+
+Solana 的 Kai Ken（KAI）项目以日本甲斐犬为主角，把虎斑犬画成浪人。项目今晨开出 SOL 池，账号随后贴出该池链接。对应主池开池累计成交 286.52 万美元，近 1 小时 172.60 万美元，池内流动性约 12.64 万美元。现有原件支持项目的犬梗来源及开池，暂无其他外部事件可解释这波成交。
+
+来源｜项目官网 https://kaikensol.fun
+发行页 https://pump.fun/coin/G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump
+项目确认主池的帖子 https://x.com/KaiKenMemeX/status/2126117444997816693
+KAI 主池 https://dexscreener.com/solana/fq86n5mg3xwdjzgsrbrkrytxd4ftdpvkypzx53rfhpfp
+
+④ Paircoin 想给后续 Inu 做报价资产，已配对列表仍空
+
+@pacothedev 昨晚发帖称，准备把之后发行的 Inu 币与 Paircoin（PAIR）配对。Pump.fun 的该币发行页显示，创作者奖励全部分给符合条件的持有人，页面当时列出的已配对代币为 0。SOL 主池自开池成交 261.19 万美元，最近 6 小时 18.33 万美元，池内流动性约 1.57 万美元。
+
+来源｜社区原帖 https://x.com/pacothedev/status/2125941964868649205
+发行页 https://pump.fun/coin/32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump
+PAIR 主池 https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym
+
+⑤ SEAL 放出 Solana 交易终端，发布链接带 ARMY 合约
+
+SEAL 项目昨晚发布 Solana 现货交易终端，原帖链接携带完整 ARMY 合约。产品页说明，终端使用私密余额，兑换本身仍在链上公开。ARMY 用的是早在 11 月 13 日开出的 SOL 主池，近 24 小时成交 66.83 万美元，池内流动性约 3.61 万美元。
+
+来源｜SEAL 公告 https://x.com/sealdotarmy/status/2125947399797698913
+终端入口 https://seal.army/ops/terminal/?t=ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh
+ARMY 主池 https://dexscreener.com/solana/9a3sxwt6czcxsjn2fajcszdnu7rbomm3fxqvfvou8qta
+
+交易卡核对｜所列主池
+
+Elonmas｜SOL
+市值 $61.60K｜主池成立以来 $1.92M｜流动性 $19.06K｜24h涨跌 暂缺
+CA  6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump
+Ave  https://ave.ai/token/6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump-solana
+主池  https://dexscreener.com/solana/3hzez3ezzsdtzat12pqmzwii8ury9rknjqumsjqywyt7
+池内流动性偏低
+昨晚同一 PumpSwap SOL 池
+
+SpaceXCoin｜BSC
+市值 $2.25M｜主池成立以来 $4.72M｜流动性 $152.34K｜24h涨跌 暂缺
+CA  0xdde27483de8c958e4d2657d64eb7551717457777
+Ave  https://ave.ai/token/0xdde27483de8c958e4d2657d64eb7551717457777-bsc
+主池  https://dexscreener.com/bsc/0x88011d9107c6a8118afb0a1e7ff4f376f988b846
+观察
+昨刊同一 SPCXB 池，马斯克发帖前已上涨
+
+SpaceXLife｜BSC
+市值 $49.06K｜主池成立以来 $1.63M｜流动性 $21.16K｜24h涨跌 暂缺
+CA  0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777
+Ave  https://ave.ai/token/0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777-bsc
+主池  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+观察
+昨刊 FB8 同一 SPCXB 池
+
+ANT｜BSC
+市值 $222.77K｜主池24h成交 $328.96K｜流动性 $52.83K｜24h涨跌 -54.23%
+CA  0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave  https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+主池  https://dexscreener.com/bsc/0x8d6aa5eb54e6fd52b7cbf1ceaffbcaa636d0cfc6
+GoPlus 检测信息不完整
+Flap 公告所列 ANT，ANTB 报价
+
+KAI｜SOL
+市值 $2.82M｜主池成立以来 $2.87M｜流动性 $126.44K｜24h涨跌 暂缺
+CA  G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump
+Ave  https://ave.ai/token/G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump-solana
+主池  https://dexscreener.com/solana/fq86n5mg3xwdjzgsrbrkrytxd4ftdpvkypzx53rfhpfp
+甲斐犬 KAI，新开的 SOL 主池
+
+Paircoin｜SOL
+市值 $40.65K｜主池成立以来 $2.61M｜流动性 $15.66K｜24h涨跌 暂缺
+CA  32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump
+Ave  https://ave.ai/token/32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump-solana
+主池  https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym
+GoPlus 检测信息不完整
+池内流动性偏低
+PumpSwap SOL 主池
+
+ARMY｜SOL
+市值 $131.90K｜主池24h成交 $668.30K｜流动性 $36.10K｜24h涨跌 +171.00%
+CA  ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh
+Ave  https://ave.ai/token/ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh-solana
+主池  https://dexscreener.com/solana/9a3sxwt6czcxsjn2fajcszdnu7rbomm3fxqvfvou8qta
+GoPlus 检测信息不完整
+SEAL 发布链接携带的 ARMY 合约
+
+四链 DEX 成交｜11/26 UTC 日，较前日
+BSC  5.20 亿美元  -33.90%
+Solana  4.33 亿美元  -71.33%
+Ethereum  10.20 亿美元  -26.87%
+Base  9.38 亿美元  -23.76%
+
+📲 本期网页版
+https://daily.ave.ai/2026-11-27-am/
+
+🧭 Ave「当下主线」
+https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

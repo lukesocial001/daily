@@ -1,0 +1,38 @@
+【Ave 早报 · 10-22】
+
+BTC $83,298.09 +0.60%  ETH $2,450.27 +0.05%  BNB $743.34 +0.31%  SOL $106.01 -0.20%
+链上温度（24h DEX 成交）：Solana $2.28B -6.53%  BSC $1.09B -4.70%  Base $963.99M -1.83%  Ethereum $1.27B -3.58%
+
+# 赛博货币梗走热
+X 上有用户称特朗普旗下 DJT 申报了赛博货币一词，「Cyber Bros」梗随之刷屏，Solana 社区连夜发币跟进。
+相关币 24h 合计成交 $10.41M
+CYBER（SOL）`CMo7GfUhSGXuEfnY7qAzv8hhsV2M2P8GpWqmWikhpump`
+CI（SOL）`7u4JmWrWG41kYkKpyqbuYJR4uZhE7oLCUMCGfNkNCFWq`
+
+# 特朗普新口号梗
+X 上有用户称特朗普将推出新口号「America Is Back」取代 MAGA，以太坊上的同名币 AIB 随之走高。
+相关币 24h 合计成交 $85.56K
+AIB（ETH）`0xb3a0f70c913aa04404bd177be9e20b47613830b6`
+
+# BSC 盘面回暖
+BNB 财库公司 BNC 换帅、下周一敲钟纳斯达克；GSTOCK 小涨，旺柴等海外大户带队的盘子也在涨，BSC 正在回暖。
+相关币 24h 合计成交 $3.00M
+GSTOCK（BSC）`0xcafdbce93477261db8250e42bdae6e66733f9e20`
+旺柴（BSC）`0x14f6a94909c407854390aa2d2462a3095d317777`
+
+# 币安中文起飞
+BSC 中文梗集体走强：年年一天内大幅拉升，币安广场暴富梗跟涨，龙头中国人能飞市值稳住。
+相关币 24h 合计成交 $1.10M
+年年（BSC）`0xf4d5765e448774ed9482870420da7c3c4c787777`
+重生之我在币安广场赚100亿（BSC）`0x9d6a67a8f2757bdb538ef43a2143e387eec67777`
+中国人能飞（BSC）`0x108876c3df3d893350e9b780563b3697aa3e7777`
+
+# 动物搞笑联盟
+Solana 动物梗接力走热：鳄鱼 Macca、猫咪 El Gato 先后放量，El Gato 晒出首块广告牌，动物梗图在 X 上持续扩散。
+相关币 24h 合计成交 $2.81M
+Macca（SOL）`AKotzk1dhcNangAJBtvNKtT9bhbSVZc2mMhRFgkFpump`
+El Gato（SOL）`55A3VxMBfzw6uSe64zms5iMPw9k6kx9WzzusbCU6pump`
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

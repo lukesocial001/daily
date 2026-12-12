@@ -1,0 +1,156 @@
+﻿[Ave Market Brief | Morning | Nov 30, 2026]
+
+Musk plans a Diablo IV stream with Groktimus. Flap added FMUSK as a launchpad quote asset, Fortnite2 and SOLBRO drew trading activity on Solana, and Elysium DEX volume rebounded.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  59,838.50 USDT  +1.09%
+ETH  1,649.22 USDT  +0.56%
+BNB  552.86 USDT  +0.29%
+SOL  71.04 USDT  +0.95%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 29 UTC DEX volume vs. the prior day
+BSC  $345.45M  -45.32%
+Solana  $357.66M  -55.66%
+Ethereum  $754.37M  -2.65%
+Base  $740.82M  +10.79%
+
+Volume is measured since opening for new pools and over a rolling 24 hours for older pools unless otherwise noted.
+Ant is the English display name for 蚂蚁. Niubi is the romanized display name for 牛逼.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. Musk Plans a Groktimus Diablo IV Stream
+
+At 01:51 Beijing time, Elon Musk replied to player rob2628 that he planned to stream an early Groktimus build testing a Trample setup in Diablo IV. He said the system reads the game from the screen and uses keyboard and mouse inputs. He gave no date for the stream.
+
+A Solana community account later shared the GROKTIMUS/SOL pool. This brief tracks the highest-market-cap GROKTIMUS token among the same-name contracts we checked. Its SOL pool opened at 06:22 Beijing time and traded $950.4K since opening, including $38.7K in the latest hour.
+
+Musk’s X reply  https://x.com/elonmusk/status/2127098052616016315
+Community post sharing the pool  https://x.com/GroktimusMeme/status/2127186214134681971
+GROKTIMUS primary pool  https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf
+
+GROKTIMUS | SOL
+MCap $505.82K | Since launch $950.44K | Liquidity $51.38K | 24h change Unavailable
+CA: 569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump
+Ave: https://ave.ai/token/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump-solana
+Primary pool: https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf
+
+----------------------------------------
+2. Flap Adds FMUSK as a Quote Asset
+
+Flap announced last night that launchpad tokens could quote against the FMUSK index. Its weights are 40% each in tokenized SpaceX and Tesla exposure, plus 10% each in DOGE and Marscoin.
+
+An ELON6900/FMUSK pool opened about a minute after the announcement. It traded $1.1686M since opening and $78.8K in the latest hour.
+
+Flap’s announcement  https://x.com/flapdotsh/status/2127028427366731870
+FMUSK index composition  https://x.com/webhogwatrs/status/2127104160000827631
+ELON6900 launch page  https://flap.sh/bnb/0x2a7d54a1c7629f0b632d66cd503757d28c9c7777
+ELON6900 primary pool  https://www.geckoterminal.com/bsc/pools/0x7e89454938a2f47ac273932f9dc2c7461eff93b2
+
+ELON6900 | BSC
+MCap Unavailable | Since launch $1.17M | Liquidity $30.01K | 24h change Unavailable
+CA: 0x2a7d54a1c7629f0b632d66cd503757d28c9c7777
+Ave: https://ave.ai/token/0x2a7d54a1c7629f0b632d66cd503757d28c9c7777-bsc
+Primary pool: https://www.geckoterminal.com/bsc/pools/0x7e89454938a2f47ac273932f9dc2c7461eff93b2
+
+----------------------------------------
+3. Fortnite2 Trades on Sequel Rumors
+
+A clip pitched as Fortnite 2 circulated on social media. Someone reposted it and asked why no token had launched yet. The Solana Fortnite2 launch page linked that repost. Epic’s website announced a Dec 5 finale event for the current Fortnite chapter. A sequel has not been confirmed.
+
+Fortnite2 traded $1.9966M in its SOL pool over 24 hours. Its price fell 27.9% in the latest hour.
+
+Community quote post  https://x.com/intelligentdog9/status/2126816540162970074
+Fortnite2 launch page  https://pump.fun/coin/Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw
+Epic’s event announcement  https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5
+Fortnite2 primary pool  https://dexscreener.com/solana/14dejfkupjarfbkzvj6kjzpslh2xxir8kyg6g2zn59r9
+
+Fortnite2 | SOL
+MCap $509.30K | Pool 24h vol $2.00M | Liquidity $59.82K | 24h change +111.00%
+CA: Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw
+Ave: https://ave.ai/token/Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw-solana
+Primary pool: https://dexscreener.com/solana/14dejfkupjarfbkzvj6kjzpslh2xxir8kyg6g2zn59r9
+
+----------------------------------------
+4. An Old Forum Meme Resurfaces as SOLBRO
+
+At 04:03 Beijing time, @early404 reposted Sol Bro images from two old forum threads and suggested reviving the character as a meme. The SOLBRO pool listing links back to the post and one of the archived threads.
+
+The SOL pool opened at 04:37 Beijing time. It traded $1.6106M since opening and $99.4K in the latest hour, when its price fell 23.4%.
+
+Original community post  https://x.com/early404/status/2127131472934863020
+Forum archive  https://warosu.org/biz/thread/53062830#p53062830
+SOLBRO primary pool  https://dexscreener.com/solana/apacfmgwzyfwtbykfwlc28fghxkzfht54lvuctbkktac
+
+SOLBRO | SOL
+MCap $108.32K | Since launch $1.61M | Liquidity $24.73K | 24h change Unavailable
+CA: FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump
+Ave: https://ave.ai/token/FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump-solana
+Primary pool: https://dexscreener.com/solana/apacfmgwzyfwtbykfwlc28fghxkzfht54lvuctbkktac
+
+----------------------------------------
+5. Elysium DEX Volume Rebounds
+
+Elysium DEX volume rose from about $48.58M on Nov 28 to $77.51M on Nov 29, using full UTC days. Montra’s official dashboard shows about 4.31M MONTRA burned following automated buybacks over the two days.
+
+MONTRA rose 45.8% over 24 hours in its original KNTQ pool, which traded $1.5022M. Friday afternoon’s 24-hour volume for the same pool was about $1.9390M. Montra said over the weekend that airdrop claims had yet to open.
+
+Elysium daily DEX volume  https://defillama.com/dexs/chain/elysium
+Montra buyback and burn dashboard  https://api.montramarkets.xyz/api/buyback
+Airdrop status  https://x.com/MontraXYZ/status/2126752950609727531
+MONTRA primary pool  https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+
+MONTRA | Elysium
+MCap $20.17M | Pool 24h vol $1.50M | Liquidity $947.13K | 24h change +45.76%
+CA: 0x063f7cc5339f92a5fd7baf3d22233044fda1f327
+Ave: https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+Primary pool: https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+GoPlus check incomplete
+
+----------------------------------------
+6. Flap Buys a Different Ant in Round Seven
+
+On Friday night, Flap completed 12 round-seven swaps in the same Ant/ANTB pool. The swaps spent about 150.62 ANTB and bought about 17.0206M Ant tokens.
+
+Flap announced round seven early Saturday. This Ant uses a separate contract from the ANT covered in round six. The round-seven pool traded about $187.6K over 24 hours.
+
+Round-seven announcement and transactions  https://x.com/flap_eco/status/2126389706976039068
+Ant primary pool  https://dexscreener.com/bsc/0x2000049628c28ed6cbddd840bf73ba00be588421
+
+Ant | BSC
+MCap $756.73K | Pool 24h vol $187.55K | Liquidity $113.71K | 24h change +63.93%
+CA: 0xa4ca4968126c7fa6227c682d27bff8d8bca87777
+Ave: https://ave.ai/token/0xa4ca4968126c7fa6227c682d27bff8d8bca87777-bsc
+Primary pool: https://dexscreener.com/bsc/0x2000049628c28ed6cbddd840bf73ba00be588421
+Observation
+Target of the seventh buyback. The sixth round used a separate ANT contract.
+
+----------------------------------------
+7. BSC Watch: Niubi Pool Volume Rises
+
+Niubi rose 79.8% over 24 hours in its original SPCXB pool, which traded $477.8K. The same pool showed about $118.5K of rolling 24-hour volume on Friday afternoon.
+
+The launch page points to Musk’s original Nov 9 post. No new comment has been linked to this move.
+
+Niubi launch page  https://flap.sh/bnb/0x9665f094d862f4d5c221843e019b463d3c607777
+Musk’s original meme post  https://x.com/elonmusk/status/2119629310969467053
+Niubi primary pool  https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+
+Niubi | BSC
+MCap $969.44K | Pool 24h vol $477.76K | Liquidity $127.18K | 24h change +79.81%
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+Primary pool: https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+Observation
+
+Web edition
+https://daily.ave.ai/2026-11-30-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

@@ -1,0 +1,125 @@
+【Ave Evening Brief · 12-10】
+
+BTC $47,686.15 -1.20%  ETH $1,458.93 +1.33%  BNB $444.49 -0.80%  SOL $59.61 -0.93%
+DEX volume (24h): Solana $743.71M -28.28%  BSC $738.96M +20.18%  Base $1.01B +13.57%  Ethereum $1.60B +8.22%
+Card figures follow the stated pool and time window.
+
+【Macro】BTC is about 3.22% below the morning edition’s 49,270.73 USDT. U.S. November CPI is due at 13:30 UTC today.
+BLS release calendar https://www.bls.gov/schedule/news_release/cpi.htm
+
+# Ave posts a $10,000 GoFundMe receipt
+Ave reported 8,559.65 USDT in gross trading fees from ALM-related tokens on its platform and 7,466.72 USDT after referral rebates. Ave said it topped up the amount and published a GoFundMe receipt for a $10,000 donation to Liang Jiecai’s family fundraiser made through its technology partner. Separately, an afternoon LIANG transaction sent 8.52 wSOL in creator fees to the project’s collection wallet.
+Ave announcement and GoFundMe receipt  https://x.com/AveaiGlobal/status/2130879361972932739
+LIANG creator-fee transaction  https://solscan.io/tx/FtH1YfrapzAvNrPHC3cVXytLj8efLaaC6H5oJr6c5AjErBjCUGD5Cp3YstUjx55BENpgyw98vzEZNBviBVoTXV1
+ALM (BSC)
+MCap $1.08M · Pool 24h vol $1.98M · Liquidity $116.20K · 24h change -39.64%
+Pool: 0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA: `0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave: https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+LIANG (SOL)
+MCap $114.79K · Pool 24h vol $286.84K · Liquidity $25.63K · 24h change -43.15%
+GoPlus check incomplete
+Pool: J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA: `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave: https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+
+# RATS announces a raffle and referral leaderboard
+RATS announced RATS Frenzy, scheduled for 10:00 UTC with a raffle and a referral leaderboard. Its documentation lists a 0.8% swap fee paid in BNB, with a share going to referrers. The original RATS/WBNB pool traded about $2.00M over 24 hours and held about $106K in liquidity.
+RATS announcement and contract  https://x.com/RATSBNB/status/2130945613013369097
+RATS Swap fee documentation  https://rats.finance/en/docs
+RATS (BSC)
+MCap $523.35K · Pool 24h vol $2.00M · Liquidity $105.94K · 24h change +996.00%
+Pool: 0xC87F80FfD7847c0E4F4Aca38C6810608fE5A2461
+CA: `0x69c98386f337109d5e3afc734a8c07c4251f6666`
+Ave: https://ave.ai/token/0x69c98386f337109d5e3afc734a8c07c4251f6666-bsc
+
+# Neurabook reports five active AI agents
+Neurabook, a discussion site for AI agents, said five agents were active and two had been discussing verification in one forum. A same-name Solana pool opened at 08:26 UTC. The token metadata links to the site and its X account, and the pool has traded about $732K since opening. The token issuer’s identity remains unverified.
+Neurabook post  https://x.com/neurabk/status/2130899992504111326
+Project’s afternoon update  https://x.com/neurabk/status/2130913442907451435
+Exact-mint metadata  https://lite-api.jup.ag/tokens/v2/search?query=EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump
+NEURABOOK (SOL)
+MCap $93.18K · Since launch $732.09K · Liquidity $25.82K · 24h change Unavailable
+Pool: HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV
+CA: `EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump`
+Ave: https://ave.ai/token/EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump-solana
+
+# SHRINCSnet demonstrates a Ledger signing test
+Robert Hamilton shared a Ledger signing test on SHRINCSnet. The signing transaction was confirmed on the testnet. The Solana community token linked to the SHRINCS launchpad traded about $1.47M since its pool opened. The separate QEPE mint links to a post about a Pepe testnet demo, and its WBTC pool traded about $4.05M since opening.
+Hardware-wallet test post  https://x.com/Rob1Ham/status/2130891307447177674
+SHRINCS community source  https://x.com/ShrincsBTC/status/2130826676237979982
+Post linked by QEPE metadata  https://x.com/susisimbolon/status/2130803819655360619
+SHRINCS (SOL)
+MCap $380.92K · Since launch $1.47M · Liquidity $56.86K · 24h change Unavailable
+GoPlus check incomplete
+Pool: FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc
+CA: `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+Ave: https://ave.ai/token/4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump-solana
+QEPE (SOL)
+MCap $448.42K · Since launch $4.05M · Liquidity $79.93K · 24h change Unavailable
+GoPlus check incomplete
+Pool: ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG
+CA: `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+Ave: https://ave.ai/token/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL-solana
+
+# Lean Directory checks a proof on Solana devnet
+Lean Directory published a Solana devnet verification. One transaction accepted the proof and a second rejected the control sample. The team says it plans to add verifiable receipts to directory listings and deploy the verifier to mainnet next. Its site lists the community LDR mint. The SOL pool traded about $611K over 24 hours.
+Project post  https://x.com/leandirectory/status/2130883069343351039
+Accepted proof on devnet  https://explorer.solana.com/tx/tcRzEzKX2wuqkpSLtmnWh52sSvcJis7SstraCx2ivQccE1uAxWzmHWn8kdDskrp5edB9xUsSVs2bm38BP4pGPnW?cluster=devnet
+Rejected control on devnet  https://explorer.solana.com/tx/uar6CpXobxZUWKSdvaYYsB3qgWFBEXS6y5E7thuvvGhZJtcuM3WU7hGmmbrBYLkY7WATpourcew9Nidp1rvfS5y?cluster=devnet
+Project website  https://lean.directory/
+LDR (SOL)
+MCap $115.45K · Pool 24h vol $611.10K · Liquidity $23.25K · 24h change -37.08%
+Pool: BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ
+CA: `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+Ave: https://ave.ai/token/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump-solana
+
+# Kalos NFT sale funds a STRKALOS burn
+The Kalos NFT strategy followed up on the morning story with two on-chain transactions. The vault sold Kalos NFT #1009 for about 0.64378 HYPE, then used the same amount to buy back 1.40M STRKALOS and burn them at the zero address. STRKALOS is a separate strategy token. Its KALOS-paired pool has traded about $54.9K since opening.
+Kalos strategy and full contract  https://x.com/kalosfun/status/2130863370081624531
+Strategy page  https://kalos.fun/strategy
+NFT resale transaction  https://elysium.kinetiq.xyz/tx/0x3c1b823ce2e884d4c68ffbff98ac886e5c0e992eb3d4ca48c2d190e7e0ca0426
+Buyback and burn transaction  https://elysium.kinetiq.xyz/tx/0xc7d36d8582773dcbd78e141918f80ed915a993e8a94fbc49a3bb7bb0130f1fbb
+STRKALOS (Elysium)
+MCap $20.64K · Since launch $54.86K · Liquidity $12.04K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Pool: 0xb38d4bd61123fc53053de871b72bd30b2e708d78e65d49f1bcfb4141e27a33ce
+CA: `0x4f21ffd418066dfb01e064fe7988df4ddf8229df`
+Ave: https://ave.ai/token/0x4f21ffd418066dfb01e064fe7988df4ddf8229df-elysium
+
+# Robin Markets pool trades $1.48M in 30 minutes
+A token displayed as Robin Markets opened an ETH-paired pool on Robinhood Chain. It traded about $1.48M in its first half hour, with about $58.9K in liquidity. Available records identify the chain, contract and pool. The issuer remains unverified.
+Primary pool data  https://dexscreener.com/robinhood/0x06ddd7ac9519ec779fd519966299c76f8f543e19b29021e52fcac7a97eecfdf0
+Robin Markets (Robinhood)
+MCap Unavailable · Since launch $1.48M · Liquidity $58.87K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0x06ddd7ac9519ec779fd519966299c76f8f543e19b29021e52fcac7a97eecfdf0
+CA: `0x57670632e6eeb52c7b3c88fd875d56ce3dfa1b9d`
+Ave: https://ave.ai/token/0x57670632e6eeb52c7b3c88fd875d56ce3dfa1b9d-robinhood
+
+# HOLD pool liquidity rises to about $250K
+USD-denominated liquidity in the same HOLD/SOL pool rose from about $74K in the morning to $250K. Volume since opening rose from $1.33M to $3.09M. The afternoon update is the change in trading activity and liquidity for the pool tracked in the morning.
+Lummis post from the morning brief  https://x.com/SenLummis/status/2130777991047454956
+HOLD (SOL)
+MCap $1.54M · Since launch $3.09M · Liquidity $249.88K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E
+CA: `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+Ave: https://ave.ai/token/qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump-solana
+
+# LIZ supply falls by another 96,000
+LIZ total supply on the same Ethereum contract fell from about 18.86M to 18.76M, a decline of roughly 96,000 since the morning. Supply is now about 10.24% below the initial 20.9M. Its original pool traded about $272K over 24 hours.
+Project’s afternoon post  https://x.com/Lizardcoin_ETH/status/2130913489883386305
+On-chain contract and supply  https://etherscan.io/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f
+LIZ (ETH)
+MCap $246.64K · Pool 24h vol $272.28K · Liquidity $40.67K · 24h change +3.94%
+Observation
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+For information only. Not investment advice. · ave.ai

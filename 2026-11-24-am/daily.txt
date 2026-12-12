@@ -1,0 +1,158 @@
+﻿【Ave 行情快报 · 11/24 早报】
+
+大盘行情｜北京时间 10:31 · 币安现货，滚动 24 小时
+BTC  60,637.49 USDT  -0.07%
+ETH  1,696.80 USDT  -0.42%
+BNB  554.08 USDT  +0.11%
+SOL  71.23 USDT  +1.45%
+
+黄仁勋正式复任，新 JACKET 最近一小时比老池活跃
+
+北京时间昨晚 21:58 前后，英伟达公告与 SEC 文件披露，董事会恢复黄仁勋的总裁、CEO 和董事职务，Colette Kress 继续担任执行副总裁兼 CFO。10:31，BSC 老 JACKET 的 NVDAB 报价池近 24 小时成交 468.90 万美元。凌晨 05:24 开出的 BSC 新 JACKET 用 USDT 报价，开池以来成交 261.05 万美元，最近一小时成交 51.86 万美元，对照老池为 9.20 万美元。Solana 的 JENSEN 是第三个独立合约，01:49 开池后成交 220.94 万美元。
+
+英伟达公告  https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+SEC 文件  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm
+Solana 项目原帖  https://x.com/JensenBackMeme/status/2124944815033069934
+BSC 新池引用的皮衣梗  https://x.com/EvanWeb3/status/2124869759065878671
+BSC 老池  https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+BSC 新池  https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+
+JACKET（旧盘）｜BSC
+市值 $2.11M｜主池24h成交 $4.69M｜流动性 $205.07K
+CA  0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave  https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+交易池  https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+旧合约，NVDAB 报价
+
+JENSEN｜SOL
+市值 $829.03K｜主池成立以来 $2.21M｜流动性 $68.14K
+CA  HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump
+Ave  https://ave.ai/token/HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump-solana
+交易池  https://dexscreener.com/solana/DqpqkbBQr3wMTy5rYjoq3NZrrZWbh7H9x2GJ7oSN9mHH
+Solana 新合约，SOL 报价
+
+JACKET（新盘）｜BSC
+市值 $534.58K｜主池成立以来 $2.61M｜流动性 $153.56K
+CA  0x1535daf85e77363c6a9101dd7bc3ccec1bf97777
+Ave  https://ave.ai/token/0x1535daf85e77363c6a9101dd7bc3ccec1bf97777-bsc
+交易池  https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+BSC 新合约，USDT 报价
+
+CLAUDIO 开盘成交逾 330 万美元，价格随后回落约 94%
+
+独立创作者 @anabology 的《BLISS》以虚构 AI 歌手 Claudia 为主角。Solana 社区把同人角色 Claudio 写成她的男友，项目页公布了完整合约，并声明与原作者和 Anthropic 无关联。08:14 开出的 SOL 池，截至 09:23 成交 190.81 万美元、流动性 8.09 万美元。10:31 复核时，同池累计成交升至 332.37 万美元，价格从 0.001143 降至 0.00006642 美元，期间跌约 94%，流动性也降至 1.91 万美元。
+
+项目官网及合约  https://claudiosol.com/
+《BLISS》原作  https://claudia.gallery/bliss/
+精确交易池  https://dexscreener.com/solana/EGBkjQvVd86nmygXWpkEtNyL3cnCkHV6vMGmv6fVZL35
+
+CLAUDIO｜SOL
+市值 $66.22K｜主池成立以来 $3.32M｜流动性 $19.11K
+CA  5St93zSNQvWxK22Cj5mJBXcjUNNB452h5uNmrttSpump
+Ave  https://ave.ai/token/5St93zSNQvWxK22Cj5mJBXcjUNNB452h5uNmrttSpump-solana
+交易池  https://dexscreener.com/solana/EGBkjQvVd86nmygXWpkEtNyL3cnCkHV6vMGmv6fVZL35
+池内流动性偏低
+PumpSwap SOL 池
+
+河马园区重开，FIONA 的早盘交易仍以 Solana 盘更活跃
+
+辛辛那提动物园宣布重新开放 Hippo Cove。06:01，Solana FIONA 社区账号再次贴出完整合约，随后转发了 NFL 发布的球员 Tee Higgins 身穿 Fiona 毛衣的视频。Donate.gg 的公开台账显示，这枚 Solana 合约对应 **56 笔、约 11.68 万美元**已结算记录，最后一笔为今晨 09:03。10:31 的同口径对照，Solana 原池近 6 小时成交 173.31 万美元，以太坊同名池为 64.49 万美元。
+
+动物园公告  https://cincinnatizoo.org/hippo-cove-reopens-today-at-the-cincinnati-zoo/
+Solana 社区合约帖  https://x.com/FionaHippoOG/status/2124986714771059068
+NFL 原帖  https://x.com/NFL/status/2124993898355282226
+Donate.gg 公益台账  https://www.donate.gg/charity-coins
+
+FIONA（Solana）｜SOL
+市值 $3.63M｜主池24h成交 $3.50M｜流动性 $204.31K
+CA  B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump
+Ave  https://ave.ai/token/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump-solana
+交易池  https://dexscreener.com/solana/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB
+Donate.gg 台账对应的 Solana 合约
+
+FIONA（以太坊）｜ETH
+市值 $9.25M｜主池24h成交 $2.01M｜流动性 $248.91K
+CA  0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5
+Ave  https://ave.ai/token/0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5-eth
+交易池  https://dexscreener.com/ethereum/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+观察
+GoPlus 检测信息不完整
+独立以太坊同名币
+
+BSC 两只「蚂蚁」各有动作，Flap 回购，Four.Meme 生态空投
+
+昨晚 20:10，Flap 回购执行钱包从 BSC 的 ANT/ANTB 池买回约 839.36 万枚 ANT。20:19，Flap 生态账号贴出第三笔回购。10:31，原池近 24 小时成交 100.27 万美元，价格跌 46.63%。另一枚 ANTB 报价的 BSC「蚂蚁」昨晚 21:39 把此前回购所得的约 232.13 万枚空投给 37 个地址，Four.Meme 生态账号于 23:41 公布。它是独立合约，10:35 读数近 24 小时成交 81.73 万美元。币安华语凌晨发布的同名 ANT TradFi 活动对应又一资产。
+
+Flap 原帖  https://x.com/flap_eco/status/2124840148471034215
+链上交易  https://bscscan.com/tx/0xe1513ca459ca5e3cf79f5153b3b80dca01524312ba3ccaf79be3e62cf9d80ae3
+Four.Meme 生态公告  https://x.com/four_meme_Fora/status/2124891063655837955
+空投回执  https://bscscan.com/tx/0xaf4141325ebd540915745e8265b035e99cee89b38f1066fd0c38ca705a1e9caa
+币安华语原帖  https://x.com/binancezh/status/2124904986073264144
+
+ANT（Flap）｜BSC
+市值 $657.18K｜主池24h成交 $1.00M｜流动性 $88.12K
+CA  0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave  https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+交易池  https://dexscreener.com/bsc/0x8d6aA5Eb54e6fD52B7cBf1CEaffbCAa636D0cfc6
+GoPlus 检测信息不完整
+ANTB 报价，Flap 公布的第三笔
+
+蚂蚁（Four.Meme）｜BSC
+市值 $736.89K｜主池24h成交 $817.32K｜流动性 $88.38K
+CA  0x523611ed006ef9b16f3315e36ea427fceb36ffff
+Ave  https://ave.ai/token/0x523611ed006ef9b16f3315e36ea427fceb36ffff-bsc
+交易池  https://dexscreener.com/bsc/0x243de50DDBf4762dD13e106790a3ceDC3886093E
+GoPlus 检测信息不完整
+Four.Meme 生态的独立同名 CA，ANTB 报价。
+
+THANKS 截稿前已记 11 笔转账，合计约 81 枚 wSOL
+
+感恩节社区币 THANKS 公布了完整合约。项目称将把该币的创作者手续费经 Donate.gg 用于美国送餐组织 Meals on Wheels America。项目台账 09:44 更新到 11 笔。独立核对链上回执，06:22 至 08:45，共有约 81.00 枚 wSOL 转入项目指定的同一收款账户。慈善组织最终收款仍待确认。THANKS 的 SOL 池 06:30 开出，10:31 成交 75.22 万美元，近一小时价格跌 45.14%。
+
+项目完整 CA  https://x.com/thankscoinpf/status/2124993069334602134
+项目台账  https://raw.githubusercontent.com/barnsrebirth1/thanksgiving/meter-data/meter.json
+第 11 笔链上交易  https://solscan.io/tx/2GRWmutHDSCExUb39G5P4Dss8arBnN1yLsVLm5ZKDRPL24GFHwNNfLmtvVjcZhyjkEMMLj69gqfTBrne54mJxpoQ
+
+THANKS｜SOL
+市值 $17.26K｜主池成立以来 $752.23K｜流动性 $8.88K
+CA  BECqBzwZmkzM7A3tWimc2qvm7ookzYi8XACHMZgipump
+Ave  https://ave.ai/token/BECqBzwZmkzM7A3tWimc2qvm7ookzYi8XACHMZgipump-solana
+交易池  https://dexscreener.com/solana/5K4J5SVv3PzVDgdNmbjnUbbmoe7Dimr4nxDNZA17tSkS
+池内流动性偏低
+PumpSwap SOL 池，慈善机构最终收款仍需回执
+
+Kabosu 主人转发访客视频，Solana 社区推出同名猫币 CHIBI
+
+昨晚 22:54，访客 @Fantoumi 发了一段此前到访日本千叶县佐仓市 Kabo Base 的视频，帖中用 Chibi Neko 称呼其中的猫。今早 07:56，Doge 原型犬 Kabosu 的主人引用视频致谢。Solana 同名社区币的 SOL 池 09:11 开出，09:26 已成交 43.23 万美元。10:31 复扫，同一池累计成交 117.81 万美元，近一小时价格跌 60.92%。按完整 CA 区分同名币。复核时，Pump 发行页链接了主人的转发，交易池资料链接了访客原帖。
+
+访客视频  https://x.com/Fantoumi/status/2124879213261988319
+Kabosu 主人原帖  https://x.com/kabosumama/status/2125015564670410998
+发行页  https://pump.fun/coin/4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump
+09:11 原池  https://dexscreener.com/solana/2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq
+
+CHIBI｜SOL
+市值 $67.61K｜主池成立以来 $1.18M｜流动性 $19.58K
+CA  4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump
+Ave  https://ave.ai/token/4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump-solana
+交易池  https://dexscreener.com/solana/2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq
+池内流动性偏低
+09:11 开出的 PumpSwap SOL 池。同名 CHIBI 按 CA 区分。
+
+四链 DEX 成交｜11/23 UTC 日，较前日
+BSC  12.85 亿美元  +60.09%
+Solana  8.60 亿美元  -11.85%
+Ethereum  17.58 亿美元  +93.51%
+Base  12.08 亿美元  +24.98%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-24-am/
+
+🧭 Ave「当下主线」已上线
+👉 打开主线广场：https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

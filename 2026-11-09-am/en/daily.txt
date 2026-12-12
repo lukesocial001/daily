@@ -1,0 +1,127 @@
+﻿[Ave Market Brief | Morning | Nov 9, 2026]
+
+Market Snapshot | 24h change
+BTC  $74,974.01  -1.25%
+ETH  $2,143.25  -4.23%
+BNB  $688.93  -1.11%
+SOL  $87.56  -1.97%
+
+On-chain Activity | DEX volume for Nov 8 UTC, vs. the previous UTC day
+Solana  $548.05M  -40.26%
+BSC  $794.36M  +32.38%
+Base  $755.40M  +42.24%
+Ethereum  $1.14B  +43.14%
+
+Main-pool volume: rolling 24h, or since launch for new pools.
+
+----------------------------------------
+1. Musk Meets Chinese Meme Culture
+
+At 11:13:03 (UTC+8) this morning, Elon Musk posted 'Chinese X is 牛逼', using Chinese slang for 'awesome'. The selected pool for the BSC namesake token Niubi (牛逼) was created at 11:13:19 (UTC+8). Among the established memes, GM (GREEN MORNING) centers on morning greetings and CZ images. SAFU draws on the classic 'Funds are safu' video, with the community sharing old clips and self-deprecating jokes again this morning. Chinese People Can Fly (中国人能飞), a Chinese slogan meme token, remains in the same watch group.
+
+Niubi (牛逼) | BSC
+MCap $2.72M | Liquidity $183.78K
+Since launch $4.53M
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+GM (GREEN MORNING) | BSC
+MCap $2.38M | Liquidity $230.25K
+Pool 24h vol $2.02M
+24h change -53.81%
+CA: 0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+SAFU | BSC
+MCap $774.16K | Liquidity $125.79K
+Pool 24h vol $263.15K
+24h change -22.23%
+CA: 0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave: https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+
+Chinese People Can Fly (中国人能飞) | BSC
+MCap $1.84M | Liquidity $199.53K
+Pool 24h vol $210.24K
+24h change +12.05%
+CA: 0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+----------------------------------------
+2. Jensen Rumors Fuel Nvidia Memes
+
+Stories about alleged infidelity involving Jensen Huang and an 'Nvidia spy' are circulating on X, prompting character and brand memes. Alice borrows a person's name from the coverage, with the token's full name given as The Nvidia Spy. NVIDIH uses adult double entendre in its name and altered green branding.
+
+NVIDIH | SOL
+MCap $688.34K | Liquidity $66.06K
+Since launch $839.29K
+CA: 3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump
+Ave: https://ave.ai/token/3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump-solana
+
+Alice | SOL
+MCap $128.81K | Liquidity $35.79K
+Pool 24h vol $817.70K
+24h change +175.00%
+CA: BdouwEr3mwXkT6S6EmHNCjn9oEtykRKCKiUSTRF9pump
+Ave: https://ave.ai/token/BdouwEr3mwXkT6S6EmHNCjn9oEtykRKCKiUSTRF9pump-solana
+
+----------------------------------------
+3. Voice AI Becomes a Chatterbox
+
+DESSA's character has never read a book, yet has plenty to say. The community builds on the 'voice in, voice out' theme that Jack previously reposted: a simple good morning produces family history, controversial opinions and podcast plans. A later joke turns cybersecurity training into talking at attackers until they give up. The related token is DESSA on Solana.
+
+DESSA | SOL
+MCap $44.39M | Liquidity $633.15K
+Pool 24h vol $4.37M
+24h change +76.83%
+CA: npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump
+Ave: https://ave.ai/token/npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump-solana
+
+----------------------------------------
+4. An AI Singer Takes Sponsorships
+
+Claudia is an AI singer character that creators use in videos; fans call her a Hatsune Miku for the AI era. This morning, the character's account said it had started taking sponsored posts and planned to use the proceeds to support Claudia contests, extending the video character into sponsorships and events. CLAUDIA on Solana is the namesake fan token; the sponsorship plan is the character account's own arrangement.
+
+CLAUDIA | SOL
+MCap $6.28M | Liquidity $369.45K
+Pool 24h vol $4.61M
+24h change +30.02%
+CA: 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM
+Ave: https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+
+----------------------------------------
+5. Agent Launches Build Community
+
+Agent minting projects and new launchpads are adding community programs. JAGENT uses an Agent ID to participate in minting and opened recruitment for 100 ambassador places this morning. AGC centers on agent-based token mining and plans, from its sixth round, to redirect the former marketing portion of its transaction tax to scheduled buybacks and burns. CORLA, which supports direct pool creation through Flap, is seeking active community tokens and says it will select some for buyback support.
+
+JAGENT | BSC
+MCap $2.06M | Liquidity $665.19K
+Pool 24h vol $507.94K
+24h change -23.22%
+CA: 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave: https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+
+AGC | BSC
+MCap $391.53K | Liquidity $181.69K
+Pool 24h vol $208.30K
+24h change -23.15%
+CA: 0x63dea5acdbe1f27c968907d08610a5f0a0284ba6
+Ave: https://ave.ai/token/0x63dea5acdbe1f27c968907d08610a5f0a0284ba6-bsc
+
+CORLA Community Token | BSC
+MCap $399.25K | Liquidity $176.88K
+Pool 24h vol $826.31K
+24h change -12.78%
+CA: 0xba300df4c929eb137e266d17d1fe6db058837777
+Ave: https://ave.ai/token/0xba300df4c929eb137e266d17d1fe6db058837777-bsc
+
+----------------------------------------
+
+Ave Tips | Trade on Ave
+Faster execution, richer data: one-click buys, anti-sandwich protection and meme-gem alerts. Hunt meme gems on Ave.
+
+Web edition | Open tokens on Ave and copy full CAs
+https://ave-daily.pages.dev/2026-11-09-am/en/
+
+Daily at 10 AM and 6 PM (UTC+8)
+Trade on Ave: ave.ai
+For information only. Not investment advice.

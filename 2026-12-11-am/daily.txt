@@ -1,0 +1,140 @@
+【Ave 早报 · 12-11】
+
+BTC $47,236.28 -4.66%  ETH $1,457.05 -2.24%  BNB $444.08 -1.55%  SOL $58.45 -4.07%
+链上温度（24h DEX 成交）：Solana $1.23B -7.02%  BSC $710.10M -3.91%  Base $1.03B +2.04%  Ethereum $1.72B +7.75%
+新池成交按成立以来统计，其余为滚动 24 小时。
+
+【宏观】美国 11 月 CPI 环比降 0.1%、同比涨 3.7%，核心 CPI 环比涨 0.2%、同比涨 2.9%。数据公布后，币安 BTC/USDT 隔夜最低报 46,693 USDT。
+美国劳工统计局 https://www.bls.gov/news.release/cpi.nr0.htm
+
+# TIME 写到 Dario 的马，社区发了 CALYPSO
+《时代》昨晚把 Anthropic 联合创始人 Dario Amodei 选为 2026 年度人物。报道里提到，他在意大利度假时会跟自己的马 Calypso 聊重大决定。随后 X 上有人摘出这段话，Robinhood Chain 今晨 08:42 开出 CALYPSO 池，代币资料同时链接了报道和转述帖。该池开出以来成交约 26.92 万美元，流动性约 7.91 万美元。
+TIME 年度人物原文  https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/
+X 上的引述  https://x.com/JasonBotterill/status/2131027850547642441
+CALYPSO（Robinhood）
+市值 暂缺 · 主池成立以来 $269.21K · 流动性 $79.12K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0xf8A24Ec6AC3dFb466f487Bb89151aA664802630b
+CA：`0x2ffbbff080b7b758009370a69337b05f72641cdc`
+Ave：https://ave.ai/token/0x2ffbbff080b7b758009370a69337b05f72641cdc-robinhood
+
+# BAKE 首期固定价预售筹满 50 BNB
+Bake.fun 昨晚开放固定价预售。平台记录显示，首个标的 BAKE 有 55 个地址参与，筹满 50 BNB。今早一笔链上交易用 0.10 WBNB 买入约 67.95 万枚 BAKE，并直接转入销毁地址。WBNB 主池开出以来成交约 74.69 万美元。
+预售公告  https://x.com/bakefun_xyz/status/2130982052359246019
+平台预售数据  https://api.bakefun.xyz/api/tokens
+回购和销毁回执  https://bscscan.com/tx/0x081b218b6584c4d6d7b86af6af863bd41e801b31e26ce1a05e7cef54d2dbd0e0
+BAKE（BSC）
+市值 $64.66K · 主池成立以来 $746.89K · 流动性 $54.63K · 24h涨跌 暂缺
+行情池：0xec99D3a6d02c380f869B3873b6c61C1637FED39a
+CA：`0x5aa85056d1b0732b879ec549db676d9435c0ffff`
+Ave：https://ave.ai/token/0x5aa85056d1b0732b879ec549db676d9435c0ffff-bsc
+
+# Gifted Stock 推出礼盒奖励币 BOX
+Gifted Stock 的工具可把代币化股票装进可分享的礼盒。项目今晨宣布 BOX 已在 Base 上线，将它用作奖励币。BOX 的 WETH 主池开出以来成交约 27.41 万美元，流动性约 4.77 万美元。
+Gifted Stock 公告  https://x.com/giftedstock/status/2131137349858029727
+Gifted Stock 官网  https://www.giftedstock.com/
+BOX（Base）
+市值 暂缺 · 主池成立以来 $274.08K · 流动性 $47.73K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# 戴眼镜的海绵宝宝被叫作「bob」
+凌晨 00:26，@lilbruhfish 发帖说，大家把戴眼镜的海绵宝宝叫成了「just bob」，并引用了梗图。两分钟后，Solana 开出 bob 主池，发行资料链接这条帖子。开出以来累计成交约 195.13 万美元，流动性约 2.60 万美元。
+梗源引用帖  https://x.com/lilbruhfish/status/2131062937846739245
+精确发行页  https://pump.fun/coin/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD
+bob（SOL）
+市值 $134.19K · 主池成立以来 $1.95M · 流动性 $26.02K · 24h涨跌 暂缺
+行情池：AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G
+CA：`A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+Ave：https://ave.ai/token/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD-solana
+
+# SHIBAI 开放份额铸造
+SHIBAI 宣布把份额铸造开放给持有 Agent ID 的钱包。项目的公开配置已显示铸造开启，并列出独立的铸造合约。昨晚开出的 SHIBAI/WBNB 主池累计成交约 45.55 万美元，流动性约 12.62 万美元。
+带合约的项目公告  https://x.com/SHIBAI_MEME/status/2131028985757024652
+Agent ID 规则  https://x.com/SHIBAI_MEME/status/2131032696315162895
+公开配置  https://shibagent.si/api/shib-4fcda10f4971/config
+SHIBAI（BSC）
+市值 $146.27K · 主池成立以来 $455.47K · 流动性 $126.18K · 24h涨跌 暂缺
+GoPlus 检出风险
+GoPlus · is_mintable
+行情池：0xDF41b0411028E8d29419aEF44d543cb9BD93A3e9
+CA：`0x4cc079b58a6977760953ae2dfe38fd74a2fe7777`
+Ave：https://ave.ai/token/0x4cc079b58a6977760953ae2dfe38fd74a2fe7777-bsc
+
+# 网友转述 CZ 获赠犬名，同名池成交约 71 万美元
+凌晨，@Sonny_crypto 贴出一封据称来自吉尔吉斯斯坦犬协会的回信，称 CZ 获赠的狗叫 Favorit-Alatoo Ay Kanysh。CZ 尚未确认这一叫法。原帖发出十几秒后，BSC 开出 AYKANYSH/KGST 同名池，累计成交约 70.99 万美元，流动性约 2.33 万美元。
+网友发布的回信截图  https://x.com/Sonny_crypto/status/2131084624285614104
+KGST 主池  https://www.geckoterminal.com/bsc/pools/0xc8bb0c2b7880a1c5ded2ae29d9ee53cebe847fef
+同名代币发行页  https://flap.sh/bnb/0xf1968bea106e7f7411994fe00e37de08af747777
+AYKANYSH（BSC）
+市值 暂缺 · 主池成立以来 $709.90K · 流动性 $23.34K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xc8bb0c2b7880a1c5ded2ae29d9ee53cebe847fef
+CA：`0xf1968bea106e7f7411994fe00e37de08af747777`
+Ave：https://ave.ai/token/0xf1968bea106e7f7411994fe00e37de08af747777-bsc
+
+# CZ 像素画写进测试网，BSC 社区接梗
+昨晚 19:49，@Ctyptodev 发帖展示 SHRINCSnet 第 984 区块中的 CZ 像素画。区块浏览器可查到这幅画用到的数据。BSC 上的 QCZ 发行页链接这条帖子和测试网区块，BTCB 主池开出以来成交约 16.65 万美元。
+像素画原帖  https://x.com/Ctyptodev/status/2130993260026089781
+测试网第 984 区块  https://mempool.shrincsnet.com/block/000000743564c82bacb4e7794743e8f579ddc2b76c40fb27a4458715a3664e91
+QCZ 发行资料  https://flap.sh/bnb/0x41c91663d850b799bcf64c2c86cf02b312e67777
+QCZ（BSC）
+市值 $22.71K · 主池成立以来 $166.45K · 流动性 $12.06K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0x570a9F3AEcBAd997Ad61eC313Bff7501fbA8581F
+CA：`0x41c91663d850b799bcf64c2c86cf02b312e67777`
+Ave：https://ave.ai/token/0x41c91663d850b799bcf64c2c86cf02b312e67777-bsc
+
+# Lean Directory 开放证明赏金内测申请
+Lean Directory 公布五项程序证明赏金，开放内测申请。团队称首批测试者获准后才启动，第一份通过校验的证明将获得固定数量 LDR。与昨晚相同的 LDR 主池近 24 小时成交约 24.99 万美元。
+赏金内测原帖  https://x.com/leandirectory/status/2131051025029321203
+项目官网与社区代币资料  https://lean.directory/
+LDR（SOL）
+市值 $112.19K · 主池24h成交 $249.92K · 流动性 $22.69K · 24h涨跌 -22.40%
+GoPlus 检测信息不完整
+行情池：BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ
+CA：`63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+Ave：https://ave.ai/token/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump-solana
+
+# Neurabook 加入收件箱
+项目隔夜介绍了新收件箱，随后称最长的讨论串已有 7 个 AI 代理参与、共 52 条回复。另补核到项目账号昨天下午已贴过与晚报相同的 Solana 合约。该币主池开出以来累计成交由昨晚约 73.21 万升至约 109.40 万美元，同期流动性从约 2.58 万降至约 1.26 万美元。
+收件箱更新  https://x.com/neurabk/status/2131168180076757423
+项目公布的讨论数  https://x.com/neurabk/status/2131186494610227324
+项目账号发布的合约  https://x.com/neurabk/status/2130888203158876244
+NEURABOOK（SOL）
+市值 $35.82K · 主池成立以来 $1.09M · 流动性 $12.61K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV
+CA：`EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump`
+Ave：https://ave.ai/token/EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump-solana
+
+# STRKALOS 隔夜销毁约 3,554 万枚
+晚报截稿后，Elysium 链上有 7 笔回购销毁，合计约 3,553.99 万枚 STRKALOS。同期策略金库记录 20 笔 NFT 转售，其中 19 件转给策略创建者的地址。KALOS 配对原池近 24 小时成交约 2.62 万美元。
+最近一笔回购销毁  https://elysium.kinetiq.xyz/tx/0xe74085752064d581f2c1d4333fa95a804cdb8a3e13d8649dad1b9979b5d7a982
+策略页  https://kalos.fun/strategy
+STRKALOS（Elysium）
+市值 $20.45K · 主池24h成交 $26.23K · 流动性 $14.95K · 24h涨跌 +5.71%
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0xb38d4bd61123fc53053de871b72bd30b2e708d78e65d49f1bcfb4141e27a33ce
+CA：`0x4f21ffd418066dfb01e064fe7988df4ddf8229df`
+Ave：https://ave.ai/token/0x4f21ffd418066dfb01e064fe7988df4ddf8229df-elysium
+
+# LIZ 上线销毁模拟器，供应再减约 12.41 万枚
+LIZ 项目今早宣布上线销毁模拟器。同一以太坊合约的总供应从昨晚约 1,875.97 万枚降到约 1,863.55 万枚，比初始发行的 2,090 万枚低约 10.83%。LIZ 原池近 24 小时成交约 13.53 万美元。
+模拟器上线原帖  https://x.com/Lizardcoin_ETH/status/2131141749045354722
+总供应核对区块  https://etherscan.io/block/26603704
+LIZ（ETH）
+市值 $159.33K · 主池24h成交 $135.33K · 流动性 $33.04K · 24h涨跌 +56.78%
+观察
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+内容仅供参考，不构成投资建议 · ave.ai

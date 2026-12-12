@@ -1,0 +1,116 @@
+【Ave Morning Brief · 12-09】
+
+BTC $47,458.08 +1.02%  ETH $1,429.05 -0.51%  BNB $446.66 +0.11%  SOL $59.88 +1.46%
+DEX volume (24h): Solana $414.67M -71.14%  BSC $309.81M -62.89%  Base $844.12M -16.64%  Ethereum $1.48B -29.32%
+Card figures follow the stated pool and time window.
+
+# The phrase “hearing rumors” becomes a token
+Esoteric noticed people on X saying they had heard rumors and asked whether the phrase would become a meme. The same account then posted the full RUMORS contract. About three and a half hours after it opened, the Solana pool had traded $2.23M and held about $34.0K in liquidity.
+Original post  https://x.com/esotericpigeon/status/2130418147664752658
+Full contract post  https://x.com/esotericpigeon/status/2130418249695158554
+RUMORS (SOL)
+MCap $212.56K · Since launch $2.23M · Liquidity $33.98K · 24h change Unavailable
+Pool: FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb
+CA: `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
+Ave: https://ave.ai/token/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump-solana
+
+# Justin Sun reports a donation to Jacky Liang's family
+Justin Sun said he donated $150,000 to Jacky Liang’s family and linked its fundraiser. The BSC ALM pool tracked last night traded $392.86K over six hours. Separately, the wallet listed by the Solana project LIANG withdrew 87.12 SOL in creator fees across two transactions overnight. A community account said it would forward the funds to GoFundMe. The chain confirms the withdrawals. Receipt by the fundraiser remains unverified.
+Justin Sun’s statement  https://x.com/justinsuntron/status/2130315371886645494
+Family fundraiser  https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway
+LIANG community statement  https://x.com/Gl1tc8/status/2130353773679878526
+LIANG project site  https://justiceforliang.xyz/
+First fee withdrawal  https://solscan.io/tx/3oGbNbEn4UJsErHJ6kKH7wu3yydvC7THuez4WbAXF76pvyBe3V5rQprX4YktomoMCWPQnpddZbnQYn27nak6Kd6G
+Second fee withdrawal  https://solscan.io/tx/4doo7VBx3qKHGwTFqW3VdFo5U3h5krnre2D2oHRsV28H2TemQhRg5g6HeN35xTQmtc2NNk5r73qUpyisPMbiwLmd
+Portrait from the LIANG community memorial page  https://justiceforliang.xyz/jacky.webp
+ALM (BSC)
+MCap $2.12M · Pool 24h vol $9.41M · Liquidity $157.15K · 24h change +2522.00%
+Pool: 0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA: `0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave: https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+LIANG (SOL)
+MCap $345.13K · Pool 24h vol $1.76M · Liquidity $44.64K · 24h change +133.00%
+GoPlus check incomplete
+Pool: J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA: `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave: https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+
+# A 2016 Lizardcoin joke gets an Ethereum pool
+In an April Fools’ post on the Ethereum Foundation blog in 2016, Vitalik Buterin joked about a currency called Lizardcoin. An independent community revived the name with a new Ethereum pool overnight, posted the full LIZ contract, and rolled out a burn dashboard. The deployment receipt shows 20.90M tokens minted at launch. The contract reported total supply of 19.59M this morning. The tracked pool traded $608.34K since launch and held about $41.28K in liquidity.
+Original Ethereum Foundation blog post  https://blog.ethereum.org/2016/04/01/ethereum-partners-with-r3cev-on-lizardcoin-bringing-together-the-best-of-centralized-finance-and-blockchain-technology
+Project’s full contract post  https://x.com/Lizardcoin_ETH/status/2130362907427020995
+Dashboard announcement  https://x.com/Lizardcoin_ETH/status/2130392457082978627
+Deployment transaction  https://etherscan.io/tx/0x0b9ba69850f515e343de74c3350c6a81a10d4f752d0f50e404e79cc33e7d2a2a
+LIZ (ETH)
+MCap $308.57K · Since launch $608.34K · Liquidity $41.28K · 24h change Unavailable
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# Obelisk announces a team multisig vault
+Obelisk posted its full contract last night, then announced that its team multisig vault was live on Elysium. The team says the vault uses post-quantum signatures. The OBELISK pool traded $897.36K since launch and held $44.44K in liquidity.
+Vault launch announcement  https://x.com/Obelisk_Vault/status/2130348950503014863
+Full contract post  https://x.com/Obelisk_Vault/status/2130311321287905671
+OBELISK (Elysium)
+MCap $206.96K · Since launch $897.36K · Liquidity $44.44K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0x9e958E4844353f3c17Ffca701214dad5c6F96dEC
+CA: `0xcecd48f7bef25102d4c35a700ef8511c90782554`
+Ave: https://ave.ai/token/0xcecd48f7bef25102d4c35a700ef8511c90782554-elysium
+
+# A graded TCC card is pulled twice
+TCC said two holders pulled the same graded card less than a day apart. Cards sold back can re-enter the pool, and a count of card IDs in the public opening records confirms that 32 cards have been drawn more than once. The dashboard showed 442 packs opened, up from 439 last night, and 846 packs funded. The same TCC pool traded $213.57K over 24 hours.
+Repeat-pull post  https://x.com/tradingcardbnb/status/2130354220586955123
+Official pack dashboard  https://www.tcc.online/api/pulls
+TCC (BSC)
+MCap $301.01K · Pool 24h vol $213.57K · Liquidity $47.36K · 24h change -54.45%
+Pool: 0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA: `0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+# Blip adds BNB and ETH top-ups
+After launching BTC top-ups last night, Blip said BNB and ETH top-ups are now live. It says 0x powers swaps and the funds can be spent by card. Rolling 24-hour volume in the same Solana BLIP/WBTC pool was $508.84K last evening and $269.62K this morning.
+Blip’s top-up announcement  https://x.com/Blip_Cards/status/2130374262603350089
+BLIP (SOL)
+MCap $92.48K · Pool 24h vol $269.62K · Liquidity $28.19K · 24h change -65.08%
+Pool: 2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA: `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave: https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# Iceberg tops up its trader payout vault
+Iceberg said it was adding about $15,000 to its trader payout pool. Before the announcement, the public Arbitrum payout vault received 14,975.71 USDC across two transfers. The ICE/KNTQ pool on Elysium traded $222.02K over 24 hours. The transfers funded the payout vault. No execution receipt was found for the separate ICE buyback announced by Ascend.
+Iceberg’s announcement  https://x.com/Icebergdotcash/status/2130308979838292280
+Payout vault documentation  https://docs.iceberg.cash/transparency
+First transfer  https://arbiscan.io/tx/0x8dc6c4715eb613b390dffe402e6c6d044adc87f391a8987f4626b88597f4220a
+Second transfer  https://arbiscan.io/tx/0x5901475e0fcdb2f4460d33262bf00e8d86bbc31ddabaedcbc16d99593425a53c
+ICE (Elysium)
+MCap $2.90M · Pool 24h vol $222.02K · Liquidity $200.57K · 24h change -15.47%
+GoPlus check incomplete
+Pool: 0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e
+CA: `0x49c08c6bb912f512a467a2973fb93cb2c91436de`
+Ave: https://ave.ai/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de-elysium
+
+# Scarab reads the burn address on-chain
+Scarab updated its launchpad dashboard to read the burn address directly. A BSC node query on the same contract showed total supply at 1 billion tokens and about 188.7 million at 0x…dEaD, or 18.87%. The main pool traded $110.10K in six hours and held about $33.90K in liquidity.
+Project update  https://x.com/ScarabMeme/status/2130342399926993149
+Burn address token holdings  https://bscscan.com/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777?a=0x000000000000000000000000000000000000dead
+Scarab (BSC)
+MCap $143.19K · Pool 24h vol $562.42K · Liquidity $33.90K · 24h change +841.00%
+Observation
+Pool: 0x721548d23F766a38800dD147e5289327cc6F825A
+CA: `0x792a8226cfba102a5262fc4c5f31b1aa47fe7777`
+Ave: https://ave.ai/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777-bsc
+
+# Motion activates its NAV safeguard
+Motion’s status endpoint showed its strategy safeguard was active after vault NAV fell 79.9% from its 24-hour peak. It still reported the engine online. A separate prize-pool contract paid 5.77 HYPE across 32 draws from 9:45 p.m. Beijing time to the morning snapshot. The original MOTION/WHYPE pool was down 82.56% over 24 hours.
+Project status endpoint  https://www.motionvaults.xyz/api/v1/status
+Last overnight payout  https://elysium.kinetiq.xyz/explorer/tx/0x483250c905159a6116b47436e3884ff3a23c380352d93d0e3a96834ee54b5e57
+MOTION (Elysium)
+MCap $36.88K · Pool 24h vol $209.95K · Liquidity $20.24K · 24h change -82.56%
+Observation
+GoPlus check incomplete
+Pool: 0x1375302e69c9a360ff6c54f7c44e962dd0b8e59b441cf6bdfb915ce2888bf79a
+CA: `0xde38f0e5f6597075ba94401137d279a1037898a7`
+Ave: https://ave.ai/token/0xde38f0e5f6597075ba94401137d279a1037898a7-elysium
+
+For information only. Not investment advice. · ave.ai

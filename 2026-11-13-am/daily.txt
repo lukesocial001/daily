@@ -1,0 +1,196 @@
+﻿【Ave 行情快报 · 早报 11/13】
+行情采样 09:56（北京时间）
+
+大盘行情（Binance 现货，滚动 24h 涨跌）
+BTC  $70,897.36  -3.75%
+ETH  $2,010.55  -1.90%
+BNB  $653.48  -3.63%
+SOL  $81.29  -2.10%
+
+链上温度（11/12 UTC 日 DEX 成交及较前日变化）
+Solana  $836.47M  -48.29%
+BSC  $899.06M  +0.82%
+Base  $1.13B  +9.52%
+Ethereum  $1.71B  +11.53%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━
+一、GTA 发售倒计时
+
+DacityCoin（AudaCity）｜ETH
+今晨，Rockstar 发帖提醒《GTA VI》离发售还有一周，玩家已可到店领取带下载码的盒装版，游戏也可提前下载。十月的发售预告里，一架粉红特技飞机印着虚构的 DacityCoin。以太坊上的 AudaCity 社区借这个梗做了同名币。
+市值 $11.27M｜主池24h成交 $3.13M｜主池流动性 $299.09K
+CA：0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2
+Ave：https://ave.ai/token/0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2-eth
+GoPlus 未返回全额卖出限制字段。
+X 单帖浏览采样｜Rockstar 发售倒计时原帖 4,354,107 · AudaCity 社区发布合约 195 · AudaCity 社区解释游戏梗 44
+Rockstar 发售倒计时原帖  https://x.com/RockstarGames/status/2120909499200421900
+Rockstar 官方发售预告  https://www.rockstargames.com/VI/launch-trailer
+AudaCity 社区发布合约  https://x.com/audacityeth_x/status/2120175546978177352
+AudaCity 社区解释游戏梗  https://x.com/audacityeth_x/status/2120204780224254011
+
+━━━━━━━━━━━━━━━━
+二、FOOD 手续费做公益
+
+FOOD｜SOL
+感恩节前，Solana 社区币 Foodcoin 发帖称，会用 Pump.fun 的 Charity Coins 功能，经 Donate.gg 把创作者手续费导向美国食物援助机构 Feeding America。今早 8:56，项目自报募集 15,585 美元。
+市值 $390.69K｜主池成立以来成交 $2.53M｜主池流动性 $52.04K
+CA：FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump
+Ave：https://ave.ai/token/FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump-solana
+X 单帖浏览采样｜FOOD 发布合约与捐赠机制 11,825 · FOOD 项目披露募集数字 1,102
+FOOD 发布合约与捐赠机制  https://x.com/foodcoinpf/status/2121013887537733723
+FOOD 项目披露募集数字  https://x.com/foodcoinpf/status/2121044398100349427
+
+━━━━━━━━━━━━━━━━
+三、Solana 两个新梗
+
+plumber｜SOL
+今晨，Pump.fun 联创介绍新版 Diamond 喊单奖励，提到永续合约和非 Solana 代币的奖励会提高。平台转帖把消息送给「加密推特上的水管工」。Solana 同名社区币 plumber 随后开池，代币元数据指向这条平台帖，项目账号也转引接梗。
+市值 $207.42K｜主池成立以来成交 $1.89M｜主池流动性 $43.01K
+CA：9a13W5HdqE95g3YE8Dk9wCHPucrCH33h6BTfdFvRpump
+Ave：https://ave.ai/token/9a13W5HdqE95g3YE8Dk9wCHPucrCH33h6BTfdFvRpump-solana
+X 单帖浏览采样｜Pump.fun 联创介绍 Diamond 奖励 95,598 · Pump.fun 水管工原帖 40,340 · plumber 社区账号转引 2,465
+Pump.fun 联创介绍 Diamond 奖励  https://x.com/a1lon9/status/2120970758000185850
+Pump.fun 水管工原帖  https://x.com/Pumpfun/status/2120998470886846751
+plumber 社区账号转引  https://x.com/PlumberCabal/status/2121020568296472835
+plumber 的代币元数据  https://metadata.j7tracker.io/metadata/94da61014d114f4e.json
+
+inuhao｜SOL
+Solana 粉丝账号把你好猫的白胡子和问候语搬到雾山里的柴犬身上。昨晚，账号发帖解释新角色，并在另一条帖子公布 inuhao 合约。今晨主池仍在交易。
+市值 $1.79M｜主池成立以来成交 $2.78M｜主池流动性 $108.35K
+CA：FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump
+Ave：https://ave.ai/token/FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump-solana
+GoPlus 本轮限流。09:27 样本的三项转让相关权限字段均为 0。
+X 单帖浏览采样｜inuhao 粉丝账号解释梗源 332 · inuhao 公布精确合约 515
+inuhao 粉丝账号解释梗源  https://x.com/nihaoinusol/status/2120837384531263556
+inuhao 公布精确合约  https://x.com/nihaoinusol/status/2120837607018070457
+
+━━━━━━━━━━━━━━━━
+四、BSC 夜盘新动向
+
+GANG｜BSC
+GANG 公布首期项目《游戏人生》，计划今晚 20:00 上线。故事改编自 CZ 的回忆录《Freedom of Money》，从温哥华夜班讲到创立币安。玩家在每章选择不同走法，可以翻出另一种人生的结局卡。按预告，游戏币交易税的一半拟在章节解锁时用于回购并销毁 GANG，另一半进入玩家奖池。
+市值 $4.62M｜主池24h成交 $656.81K｜主池流动性 $299.55K
+CA：0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+X 单帖浏览采样｜GANG 公布首期项目 2,584
+GANG 公布首期项目  https://x.com/gangdotfun/status/2120932132994662456
+GANG 首期项目预告  https://gang.fun/api/weekly/2026-11-13
+
+GM（原合约）｜BSC
+原 GM 沿用 CZ 的绿脸图，主池今晨仍有交易。昨晚另有同名池开出，两个合约分别看成交。
+市值 $2.38M｜主池24h成交 $753.30K｜主池流动性 $214.97K
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+GoPlus 未返回全额卖出限制字段。Flap 显示卖出税 1%，GoPlus 返回 0%，两处显示不同。
+CZ 绿脸旧帖  https://x.com/cz_binance/status/2105024133566468288
+GM 精确 CA 主池  https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9
+
+GM（新同名池）｜BSC
+昨晚 23:17，另一枚 GREEN MORNING 在 BSC 开池。它和原 GM 的 DEX 资料都挂着 CZ 的「Soon…」绿脸旧帖。新池的成交从开池算起，两枚 GM 各有独立合约。
+市值 $294.13K｜主池成立以来成交 $5.40M｜主池流动性 $125.15K
+CA：0xdd298875ccfd919b57c6111619a7c453bd1e7777
+Ave：https://ave.ai/token/0xdd298875ccfd919b57c6111619a7c453bd1e7777-bsc
+CZ 绿脸旧帖  https://x.com/cz_binance/status/2105024133566468288
+GM-new 精确 CA 主池  https://dexscreener.com/bsc/0x9f6280b9b8281acdb5b2cc9aeac4b39c1d9f3007
+
+BAGENT（新合约）｜BSC
+BAGENT 昨晚宣布按旧币持仓做快照。项目今晨称已完成旧币映射，在同一帖公布新合约，随后发出上线公告。项目另称金库已转由社区管理。新 CA 已有主池交易。
+市值 $333.73K｜主池成立以来成交 $116.79K｜主池流动性 $131.90K
+CA：0xf96c66a8730df490037b7cd1cc2ca1a17a544444
+Ave：https://ave.ai/token/0xf96c66a8730df490037b7cd1cc2ca1a17a544444-bsc
+GoPlus 标记可增发，全额卖出限制字段缺失。项目公告称买入税 2%、卖出税 3%，GoPlus 返回 0%。
+X 单帖浏览采样｜BAGENT 公布映射结果和新 CA 3,631 · BAGENT 宣布新合约上线 3,398 · BAGENT 说明迁移及金库安排 2,837
+BAGENT 公布映射结果和新 CA  https://x.com/Bagent_binance/status/2120911993347702964
+BAGENT 宣布新合约上线  https://x.com/Bagent_binance/status/2120916286800908453
+BAGENT 说明迁移及金库安排  https://x.com/Bagent_binance/status/2120997316626907185
+
+━━━━━━━━━━━━━━━━
+五、BSC 昨刊标的跟踪
+
+牛逼｜BSC
+Pump.fun 联创 Alon 今晨介绍 Diamond 喊单奖励时，截图里有一笔三天前、名为「牛逼」的 BNB Chain 喊单记录。截图显示的是喊单者所得，图中未列合约。交易卡沿用昨报已核的牛逼合约。
+市值 $1.21M｜主池24h成交 $1.00M｜主池流动性 $148.60K
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+X 单帖浏览采样｜Alon 的奖励示例帖 97,470 · 牛逼社区同 CA 讨论样本 17
+Alon 的奖励示例帖  https://x.com/a1lon9/status/2120970758000185850
+牛逼社区同 CA 讨论样本  https://x.com/0xwoou9698/status/2121043167164465428
+
+SAFU｜BSC
+SAFU 社区把「Funds are SAFU」拍成一段《币安宪法》短片，把这句老梗写成第一修正案，贴文标注了 Bizonacci。
+市值 $852.91K｜主池24h成交 $628.17K｜主池流动性 $126.17K
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+GoPlus 本轮未返回全额卖出限制字段。Flap 显示卖出税 1%，GoPlus 返回 0%，两处显示不同。
+X 单帖浏览采样｜SAFU 社区发布短片 413
+SAFU 社区发布短片  https://x.com/FundsAre_Safu/status/2121016255989551611
+
+中国人能飞｜BSC
+社区旧帖转引一项火箭征集，拟把普通人的头像拼成箭体上的「中国人能飞」，并把参与照片称作「登箭牌」。今晨跟踪同一合约，主池滚动成交较昨报增加。
+市值 $1.28M｜主池24h成交 $156.63K｜主池流动性 $164.54K
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+X 单帖浏览采样｜中国人能飞社区火箭旧帖 35,784
+中国人能飞社区火箭旧帖  https://x.com/Ayash71435569/status/2101939549652045915
+中国人能飞 精确 CA 主池  https://dexscreener.com/bsc/0x8650b97cc260125119d8c6fbe7cce69a2676ee49
+
+羊了个羊（YLY）｜BSC
+BSC 同名社区币借的是《羊了个羊》难过第二关的消除游戏梗。昨报收录的合约今晨仍有交易，主池已满一天，成交改看滚动 24 小时。
+市值 $366.12K｜主池24h成交 $217.09K｜主池流动性 $68.69K
+CA：0x42c76d2665f97343469b1d22ce504dccabd97777
+Ave：https://ave.ai/token/0x42c76d2665f97343469b1d22ce504dccabd97777-bsc
+GoPlus 本轮返回买卖税各 3%。
+YLY 精确 CA 主池  https://dexscreener.com/bsc/0xba0b7ee0ad2e4d743bdf723f82fc492ae0bbd6c7
+
+━━━━━━━━━━━━━━━━
+六、Base 发币新动向
+
+REVVY｜Base
+REVVY 今晨开放股票交易对。在 Base 创建代币时，发币人可用平台选定的代币化股票配池，并为交易费设定用途。REVVY 自报平台首日有 36 个新币发行。交易卡展示的是 REVVY 自身主池成交。
+市值 $197.01K｜主池24h成交 $219.23K｜主池流动性 $51.58K
+CA：0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc
+Ave：https://ave.ai/token/0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc-base
+GoPlus 未返回全额卖出限制字段。
+X 单帖浏览采样｜REVVY 公布股票配对 1,091 · REVVY 披露平台首日数据 1,205
+REVVY 公布股票配对  https://x.com/tryrevvy/status/2120915368080523540
+REVVY 披露平台首日数据  https://x.com/tryrevvy/status/2120990769641402617
+
+PENNY｜Base
+Coinbase 昨晚发布《If You Find a Penny》，用一美分硬币给孩子讲钱。Base 社区借题做了 PENNY，发射页写的是捡到硬币就把它打成盔甲。社区帖区分新旧两版，并贴出本卡对应的新合约。
+市值 $122.57K｜主池成立以来成交 $633.22K｜主池流动性 $40.24K
+CA：0xeb3841d05d2ad5d941abd0defafd41a8dda19801
+Ave：https://ave.ai/token/0xeb3841d05d2ad5d941abd0defafd41a8dda19801-base
+GoPlus 本轮限流。09:27 样本未返回全额卖出限制字段。
+X 单帖浏览采样｜Coinbase 发布一美分童书 104,516 · Base 社区列出这版 PENNY 的合约 862
+Coinbase 发布一美分童书  https://x.com/coinbase/status/2120871880047661504
+PENNY 发射页公开索引  https://pump.fun/coin/0xEB3841d05D2aD5d941Abd0DEfAfD41a8DDa19801?chain=eip155%3A8453&highlight_callout=9e59deb0-4127-4d8c-a125-5717aaba62c1
+Base 社区列出这版 PENNY 的合约  https://x.com/pe___lu/status/2120897499804434623
+PENNY 精确 CA 主池  https://dexscreener.com/base/0xeae6a45e7b72b1ad74bddb5f8c74a1f6b6d8748ff1d74319ec671e37ab7b4f55
+
+━━━━━━━━━━━━━━━━
+七、SLOP 引荐合约获拨款
+
+SLOP｜Robinhood
+昨夜，Slop Cash 的首个决策市场结算，引荐拨款方案通过。今晨 3:04，链上记录显示金库已向引荐合约转入 200 万枚 SLOP，奖励尚未开始发放。项目随后宣布，Slop Cash 收取的每笔手续费将有一半自动用于买入 SLOP，买回数量的一半用于销毁。
+市值 $1.43M｜主池24h成交 $66.46K｜主池流动性 $316.91K
+CA：0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae
+Ave：https://ave.ai/token/0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae-robinhood
+GoPlus 暂不支持 Robinhood Chain 安全查询。
+X 单帖浏览采样｜Umia 公布引荐案结算 1,439 · Slop Cash 公布自动回购规则 1,095
+Umia 公布引荐案结算  https://x.com/umia_finance/status/2120894386229989391
+Robinhood Chain 链上拨款交易  https://robinhoodchain.blockscout.com/tx/0x7d9ea1fcd90d8c4cda51b47c8d2660dedc02c07e983b3568b7c1cd675480d593
+Slop Cash 引荐计划条款  https://record.slop.cash/referrals
+Slop Cash 公布自动回购规则  https://x.com/SlopCash/status/2120978832052150400
+
+📲 网页版 · 直达 Ave，一键复制 CA
+https://daily.ave.ai/2026-11-13-am/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

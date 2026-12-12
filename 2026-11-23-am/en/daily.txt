@@ -1,0 +1,170 @@
+﻿[Ave Market Brief | Morning | Nov 23, 2026]
+
+Binance Spot at 10:02 Beijing time (UTC+8) | USDT quotes and rolling 24-hour changes
+BTC  60,883.02 USDT  +1.19%
+ETH  1,711.15 USDT  +1.39%
+BNB  556.09 USDT  +1.12%
+SOL  70.46 USDT  +0.16%
+
+BTC rose 1.19% in the 24 hours to 10:02 Beijing time. ETH, BNB and SOL also gained. Token figures were recorded from 10:01 to 10:03. The DEX comparison uses the full UTC day of Nov 22.
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 22 UTC DEX volume vs. the prior day
+BSC  $5.17B  +432.25%
+Solana  $430.26M  -68.03%
+Ethereum  $901.69M  -48.33%
+Base  $966.07M  -24.95%
+
+Pool volume is measured since opening for new pools and over a rolling 24 hours for older pools.
+English renderings of Chinese token names are display labels.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. Two ZOL pools open a minute apart
+
+At 06:11, a post on X interpreted “Zolana” in Helius code as a Solana rename. A separate post shared the first ZOL contract. Helius's 06:34 commit added an audit report to the Privacy Rings repository.
+
+Two tokens named ZOL opened hSOL-quoted pools at 06:32 and 06:33. The second pool's profile cited a different post about the rumor. cCAT opened its own hSOL pool at 07:05, and Ansem shared its full contract at 07:08.
+
+Helius commit adding the audit report  https://github.com/helius-labs/privacy-rings/commit/d1bb39a1eb276765b40038229e9ac53b9a44a05d
+Post with the first ZOL contract  https://x.com/0xBreesy/status/2124627269494931458
+Post cited in the second pool's profile  https://x.com/ArxCooks/status/2124629553880408447
+Ansem's post with the cCAT contract  https://x.com/ansem/status/2124641288100208749
+ZOL 06:32 pool  https://www.geckoterminal.com/solana/pools/CX8km6AYJwvzfnjHwYVxc51V8LGvJc1kiXefiLK1UYXd
+ZOL 06:33 pool  https://dexscreener.com/solana/GoqdZQCt24c3WHLeuiz1dD1Lh38fzWLuZmdyxVk5i1a3
+cCAT pool  https://www.geckoterminal.com/solana/pools/39JthKyGRUWvpHcD5Q9ebtXnzd4QXsT7uiKgPGLzAcDF
+
+ZOL (06:32 pool) | SOL
+MCap $28.67K | Since launch $1.93M | Liquidity $22.80K | 24h change Unavailable
+CA: 3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump
+Ave: https://ave.ai/token/3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump-solana
+Primary pool: https://www.geckoterminal.com/solana/pools/CX8km6AYJwvzfnjHwYVxc51V8LGvJc1kiXefiLK1UYXd
+Market data: GeckoTerminal for pool volume and liquidity. Jupiter for market cap.
+
+ZOL (06:33 pool) | SOL
+MCap $157.40K | Since launch $1.70M | Liquidity $27.71K | 24h change Unavailable
+CA: AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5
+Ave: https://ave.ai/token/AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5-solana
+Primary pool: https://dexscreener.com/solana/GoqdZQCt24c3WHLeuiz1dD1Lh38fzWLuZmdyxVk5i1a3
+Market data: DEX Screener.
+
+cCAT | SOL
+MCap $447.24K | Since launch $967.69K | Liquidity $60.66K | 24h change Unavailable
+CA: 6aiyJ9uwGYRE3tM6rk7oeqLwpdDcdtVgU7aW2mFFpump
+Ave: https://ave.ai/token/6aiyJ9uwGYRE3tM6rk7oeqLwpdDcdtVgU7aW2mFFpump-solana
+Primary pool: https://www.geckoterminal.com/solana/pools/39JthKyGRUWvpHcD5Q9ebtXnzd4QXsT7uiKgPGLzAcDF
+Market data: GeckoTerminal for pool volume and liquidity. Jupiter for market cap.
+
+----------------------------------------
+2. BSC namesake pool follows GTA VI post
+
+At 21:42:57 on Sunday, a player shared images and said they spotted a coin they called Bold Coin (大胆币) at 1:14 in GTA VI footage. At 21:43:05, a wTTWOx-quoted BSC pool opened. The token's Flap profile cites the player's post.
+
+The pool recorded $1.44M since opening, including $53.1K in the final six hours before the snapshot. The BSC token and last week's Solana DCTY have separate contracts and pools.
+
+Player's original post  https://x.com/F1NDYOUUU/status/2124498875717448000
+Flap page for the exact BSC contract  https://flap.sh/bnb/0xaddab8a73b6cbc5272ebf37af159b666cdd37777
+wTTWOx-quoted BSC pool  https://www.geckoterminal.com/bsc/pools/0xd3bf00160c4884dc0243658e98da6558d955fc84
+
+Bold Coin (大胆币) | BSC
+MCap Unavailable | Since launch $1.44M | Liquidity $26.07K | 24h change Unavailable
+CA: 0xaddab8a73b6cbc5272ebf37af159b666cdd37777
+Ave: https://ave.ai/token/0xaddab8a73b6cbc5272ebf37af159b666cdd37777-bsc
+Primary pool: https://www.geckoterminal.com/bsc/pools/0xd3bf00160c4884dc0243658e98da6558d955fc84
+Market data: GeckoTerminal. Circulating market cap was unavailable at the snapshot.
+
+----------------------------------------
+3. Musk compares Tesla's new FSD view to GTA
+
+Early Sunday, Tesla announced it had begun rolling out FSD v15, which includes Tesla Reality View. Musk quote-posted a demo of the interface and compared it to GTA.
+
+The SOL-quoted FSDV15 pool opened at 05:45 and recorded $1.66M in volume by the morning snapshot. At 09:01 the token project said it had applied for a CoinGecko listing. Its post links to the same pool.
+
+Tesla's rollout announcement  https://x.com/Tesla/status/2124222447855743019
+Musk's post  https://x.com/elonmusk/status/2124238249686159590
+Project's listing application post and pool link  https://x.com/FSDV15SOL/status/2124669740413321703
+FSDV15 pool  https://dexscreener.com/solana/DXVpx5PnefCiLVMucmUxrX2x7MgSDMTggmQgiRA2zV6W
+
+FSDV15 | SOL
+MCap $2.77M | Since launch $1.66M | Liquidity $121.60K | 24h change Unavailable
+CA: 3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump
+Ave: https://ave.ai/token/3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump-solana
+Primary pool: https://dexscreener.com/solana/DXVpx5PnefCiLVMucmUxrX2x7MgSDMTggmQgiRA2zV6W
+Market data: DEX Screener.
+
+----------------------------------------
+4. Yangyang confirms its BSC launch overnight
+
+The BNCB pool opened at 20:01 Sunday. The project account shared the full contract at 20:05 and confirmed the launch at 02:45 Monday. Flap lists a 3% fee on buys and sells. The project previously mentioned charitable spending, and actual disbursements remain to be seen. The pool recorded $241.8K since opening, including $16.7K in the final six hours before the snapshot.
+
+Project post with the full contract  https://x.com/ckj1105/status/2124474313915175362
+Project's launch confirmation  https://x.com/ckj1105/status/2124575105099710621
+Flap page for the exact BSC contract  https://flap.sh/bnb/0xe01a317003621d634b6e5fdfff451f8db4087777
+BNCB-quoted pool  https://dexscreener.com/bsc/0xA659C9431213A48f0f56661D979F92d46Be059BE
+
+Yangyang (羊羊) | BSC
+MCap $873.20K | Since launch $241.79K | Liquidity $86.96K | 24h change Unavailable
+CA: 0xe01a317003621d634b6e5fdfff451f8db4087777
+Ave: https://ave.ai/token/0xe01a317003621d634b6e5fdfff451f8db4087777-bsc
+Primary pool: https://dexscreener.com/bsc/0xA659C9431213A48f0f56661D979F92d46Be059BE
+Market data: DEX Screener.
+
+----------------------------------------
+Watch | Lucky Sheep appears on CoinGecko
+
+Lucky Sheep announced its CoinGecko listing over the weekend. The listing displays the full BSC contract. Its existing WBNB pool recorded $91.2K in rolling 24-hour volume.
+
+Lucky Sheep's listing announcement  https://x.com/LuckySheep2027/status/2124118870021800019
+CoinGecko listing  https://www.coingecko.com/en/coins/burn-lucky-sheep
+Existing WBNB pool  https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+
+Lucky Sheep (幸运羊) | BSC
+MCap $2.83M | Pool 24h vol $91.19K | Liquidity $204.20K | 24h change -12.05%
+CA: 0x72eff1574f9042adaea5a9832a182735fcd97777
+Ave: https://ave.ai/token/0x72eff1574f9042adaea5a9832a182735fcd97777-bsc
+Primary pool: https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+Market data: DEX Screener.
+Observation
+
+----------------------------------------
+Watch | A separate FIONA on Ethereum
+
+The Ethereum FIONA pool opened Sunday at 14:29. Its creators describe the project as a community tribute. The pool recorded $2.34M since opening, including $892.4K in the final six hours before the snapshot. Last week's Solana FIONA has a different contract.
+
+Ethereum community project website  https://www.fionahippomeme.vip/
+Chain and full contract in the site's config  https://www.fionahippomeme.vip/js/config.js
+Ethereum FIONA pool  https://www.geckoterminal.com/eth/pools/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+
+FIONA (Ethereum) | ETH
+MCap $8.95M | Since launch $2.34M | Liquidity $246.23K | 24h change Unavailable
+CA: 0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5
+Ave: https://ave.ai/token/0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5-eth
+Primary pool: https://www.geckoterminal.com/eth/pools/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+Market data: GeckoTerminal for pool volume and liquidity. DEX Screener for market cap.
+Observation
+
+----------------------------------------
+Watch | Solana DCTY extends its decline
+
+In the same Solana spot pool, DCTY fell from $0.004008 at 15:50 Friday to $0.002317 at this morning's snapshot, a decline of about 42%. Rolling 24-hour volume fell from $23.43M to $1.17M.
+
+Friday's revised Ave weekly report  https://daily.ave.ai/2026-11-20-weekly/
+Same Solana DCTY spot pool  https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+
+DCTY | SOL
+MCap $2.19M | Pool 24h vol $1.17M | Liquidity $222.09K | 24h change -43.29%
+CA: 9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
+Ave: https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana
+Primary pool: https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+Market data: DEX Screener.
+Observation
+
+Web edition
+https://daily.ave.ai/2026-11-23-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

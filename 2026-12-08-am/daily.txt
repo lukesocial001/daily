@@ -1,0 +1,136 @@
+【Ave 早报 · 12-08】
+
+BTC $47,239.96 +0.83%  ETH $1,440.05 -0.88%  BNB $448.66 -2.89%  SOL $59.54 -3.15%
+链上温度（24h DEX 成交）：Solana $581.96M -51.56%  BSC $465.24M -34.77%  Base $942.65M -4.03%  Ethereum $2.01B +42.96%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# BSC 两家发射台同晚推卡包
+Four.meme 推出 4Gacha，把美股代币和 Meme 币放进同一卡池。Flap 同晚发布 TVM，提供 28 和 128 美元两档卡包。Four.meme 上同名代币的 USDT 主池自开池以来成交 102.16 万美元，流动性 3.49 万美元。该币的完整合约已与发行页核对。4Gacha 产品公告未确认平台发行了这枚代币。
+Four.meme 4Gacha 功能公告  https://x.com/Four_FORM_/status/2129925679613628691
+Flap TVM 公告  https://x.com/flapdotsh/status/2129929601451491368
+指定 4GACHA 发行页  https://four.meme/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff
+4GACHA（BSC）
+市值 $138.49K · 主池成立以来 $1.02M · 流动性 $34.92K · 24h涨跌 暂缺
+观察
+行情池：0xD3fdD7353793Eb18349376F7eBD90efA329aCe21
+CA：`0x274d884deb465da1edc0f9fa6fa01cebeda6ffff`
+Ave：https://ave.ai/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff-bsc
+
+# RuneScape 圣诞帽被做成币
+《Old School RuneScape》的假日广告把游戏里的圣诞帽拍成了交易大厅里的标的。Solana 社区引用短片发币，还做了给头像戴帽子的工具。SANTAHAT 主池成立以来成交 253.80 万美元，近 6 小时价格跌 30.27%。
+游戏官方短片  https://www.youtube.com/watch?v=f7aDZ2q0Pto
+社区站和合约  https://santahatsol.com/
+社区引帖  https://x.com/zumpsol/status/2129988344851439644
+SANTAHAT（SOL）
+市值 $120.79K · 主池成立以来 $2.54M · 流动性 $25.94K · 24h涨跌 暂缺
+行情池：AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs
+CA：`4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
+Ave：https://ave.ai/token/4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru-solana
+
+# BSC 社区把反差萌猫做成「喵喵」
+Instagram 上一段「反差萌」猫视频获约 51 万赞。凌晨有人在 X 上说猫的表情像 DOGE，随后另一条社区帖贴出同一视频及完整合约。BSC「喵喵」主池成立以来成交 68.15 万美元，流动性 2.27 万美元。
+Instagram 原视频  https://www.instagram.com/p/DgoyYPNJdOj/
+DOGE 比较帖  https://x.com/thealexmorgan15/status/2130007355605573864
+完整 CA 社区帖  https://x.com/xKaaox/status/2130080620714020865
+喵喵（BSC）
+市值 $63.66K · 主池成立以来 $681.50K · 流动性 $22.75K · 24h涨跌 暂缺
+行情池：0x73d89634B780D17b377533aE8cDe2764db5FDE1F
+CA：`0xd4bc80146ee610023876cbe642740b9b994b7777`
+Ave：https://ave.ai/token/0xd4bc80146ee610023876cbe642740b9b994b7777-bsc
+
+# Ascend 拟拨约 9.1 万美元买回 ICE
+Elysium 发射台 Ascend 公布首周结果。KNTQ 赛道赢家 Iceberg 获约 9.1 万美元等值 KNTQ 的 ICE 买回预算。HYPE 赛道赢家 Pocket Perps 的约 3.9 万美元预算，拟先用于争取 HyperCore ticker，剩余再用于买回。本期核到的是预算公告。ICE 的 KNTQ 池近 24 小时成交 34.06 万美元。
+Ascend 公告  https://x.com/AscendLaunch/status/2130016356443799691
+ICE（Elysium）
+市值 $3.36M · 主池24h成交 $340.57K · 流动性 $216.66K · 24h涨跌 +9.91%
+GoPlus 检测信息不完整
+行情池：0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e
+CA：`0x49c08c6bb912f512a467a2973fb93cb2c91436de`
+Ave：https://ave.ai/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de-elysium
+POCKET（Elysium）
+市值 $2.16M · 主池24h成交 $66.95K · 流动性 $152.13K · 24h涨跌 -14.59%
+GoPlus 检测信息不完整
+行情池：0x37a99c5c3fb3f8431e718494fed8746c856de1c6a61f8cd96aa145cf3f1bc9a5
+CA：`0xf0394d1e25be152c9746791f5da3b287743f0e52`
+Ave：https://ave.ai/token/0xf0394d1e25be152c9746791f5da3b287743f0e52-elysium
+
+# 钱包文档示例被社区做成 COOL
+Brian Armstrong 介绍 Coinbase Wallet MCP，并贴出官方文档。文档用 Cool Project／COOL 演示如何发币，随后有独立项目用同名直接调用 Clanker 部署，公开日志显示它没有通过 Clawnch API 完成这次发行。COOL 主池成立以来成交 38.76 万美元。
+Brian Armstrong 原帖  https://x.com/brian_armstrong/status/2130032925983052105
+官方插件示例  https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp/plugins#clawnch
+Clanker 发行页  https://www.clanker.world/clanker/0x2a6D42eEA6e026d033b4b1dA7672738ebA39E147
+项目部署记录  https://cool-agent-launch.pages.dev/steps.json
+COOL（Base）
+市值 $63.01K · 主池成立以来 $387.62K · 流动性 $45.68K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0xee9081dccbb2bc8c79e64efd6a14cd786cf18348bf35ed2e7380ed5dc2bfc641
+CA：`0x2a6d42eea6e026d033b4b1da7672738eba39e147`
+Ave：https://ave.ai/token/0x2a6d42eea6e026d033b4b1da7672738eba39e147-base
+
+# Quanthereum 公布 QTH 合约
+Quanthereum 昨晚宣布 QSwap 上线，称用户可以从金库发起需要两种签名的交易。今早项目贴出 QTH 合约和对应的 Uniswap v4 池。该池成立以来成交 8.46 万美元，流动性 5.01 万美元。
+QSwap 公告  https://x.com/Quanthereum_/status/2129955208264347769
+项目 CA  https://x.com/Quanthereum_/status/2130107321569186202
+项目公布的池  https://x.com/Quanthereum_/status/2130107323980873810
+QTH（ETH）
+市值 $68.90K · 主池成立以来 $84.57K · 流动性 $50.12K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xd7d5825b6af08eac578e8a43f6ec236782d6d3202bf0acd67cd7092e0aabcdd8
+CA：`0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51`
+Ave：https://ave.ai/token/0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51-eth
+
+# Poppy 请愿传到 Solana
+肯塔基当地媒体引述警方消息称，一宗涉及负鼠的事件正在调查。Change.org 请愿页面已显示约 1.67 万条验证签名。Solana 社区把请愿贴到 X，同题 Poppy 主池成立以来成交 231.27 万美元。社区提及的交易费去向暂无可核回执。
+当地媒体  https://www.kfvs12.com/2026/12/06/murray-police-investigating-incident-involving-opossum-fraternity/
+请愿页面  https://www.change.org/p/justice-for-poppy-the-opossum-tortured-and-killed-at-murray-state-university
+社区帖  https://x.com/pepewifdev/status/2129957948356956219
+Poppy（SOL）
+市值 $341.90K · 主池成立以来 $2.31M · 流动性 $43.04K · 24h涨跌 暂缺
+观察
+行情池：GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL
+CA：`6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+Ave：https://ave.ai/token/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8-solana
+
+# CABINS 开放卡片交易
+Robinhood Chain 上的 CABINS 项目开放了收藏卡场外交易，首轮查到 7 笔卡片成交。按项目白皮书，每一整枚币对应一张链上收藏卡。CABINS 的 ETH 池成立以来成交约 78.94 万美元，池内流动性约 1.32 万美元。
+项目官网与白皮书  https://cabalinsider.art/
+挂牌页公告  https://x.com/0xhadrian/status/2130078550015521168
+首笔买卡交易  https://robin.etherscan.io/tx/0x8bbd25f33824708b63d8ad95b92d97c389bffadf510c91b65bb2a40b95acbcef
+CABINS（Robinhood）
+市值 $30.94K · 主池成立以来 $789.45K · 流动性 $13.21K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0x1cb27405d78b43008471d8cb18636d18125bf099a6f0b8b34a82268a4b4b2c86
+CA：`0xe3c9982b169420747826d9ddf72264284437d6c5`
+Ave：https://ave.ai/token/0xe3c9982b169420747826d9ddf72264284437d6c5-robinhood
+
+# Blip 宣布发射台上线
+Blip 宣布发射台上线，称新币可选择用 BLIP 作交易配对，创作者收益可进入 Blip 卡。公告贴出的是昨晚跟踪的同一 Solana 合约。原 WBTC 池近 24 小时成交 76.84 万美元。
+Blip 发射台公告  https://x.com/Blip_Cards/status/2129992973479977241
+BLIP（SOL）
+市值 $270.42K · 主池24h成交 $768.38K · 流动性 $48.63K · 24h涨跌 -11.40%
+观察
+行情池：2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA：`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave：https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# AMC 同名币回复，成交降温
+Robinhood Chain 上 A Meme Coin 的项目账号在 AMC CEO Adam Aron 拟发函要求下架的原帖下回复「有什么顾虑？」。暂未看到 Robinhood 就此发布下架公告。同一个主池的近 6 小时成交由昨晚约 409 万美元降至 20.51 万美元。
+项目账号回复  https://x.com/amemecoinrh/status/2129896497038889445
+AMC CEO 原帖  https://x.com/CEOAdam/status/2129787824014610545
+A Meme Coin（Robinhood）
+市值 $5.86M · 主池24h成交 $4.74M · 流动性 $1.01M · 24h涨跌 +47.69%
+观察
+GoPlus 检测信息不完整
+行情池：0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071
+CA：`0x385f4f8ae47651ce5f58f5265395a669f8281e18`
+Ave：https://ave.ai/token/0x385f4f8ae47651ce5f58f5265395a669f8281e18-robinhood
+
+# 补充 · TCC 和 Starknet
+TCC 开包记录由昨晚 437 包增至 439 包，两包都是 C 档。Starknet 称，Pump.fun App 用户已可用账户内 USDC 交易 Starknet 代币。
+TCC 金库  https://www.tcc.online/api/pulls
+Starknet 公告  https://x.com/Starknet/status/2129991870499688825
+
+内容仅供参考，不构成投资建议 · ave.ai

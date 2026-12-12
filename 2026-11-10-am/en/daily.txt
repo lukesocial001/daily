@@ -1,0 +1,102 @@
+﻿[Ave Market Brief | Morning | Nov 10, 2026]
+
+Market Snapshot | 24h change
+BTC  $74,985.26  -0.35%
+ETH  $2,124.25  -1.01%
+BNB  $690.39  +0.21%
+SOL  $86.07  -2.15%
+
+On-chain Activity | DEX volume for Nov 9 UTC, vs. the previous UTC day
+Solana  $800.73M  -23.26%
+BSC  $1.01B  +27.36%
+Base  $1.24B  +63.97%
+Ethereum  $2.00B  +75.69%
+
+Main-pool volume: rolling 24h, or since pool creation for pools under 24h.
+
+----------------------------------------
+1. Niubi meets a launchpad
+
+Yesterday Elon Musk posted "Chinese X is 牛逼" on X, and the same-name Chinese slang meme continued trading. Awesome's website lists the token at this CA as the main token of its BNB Chain launchpad. Its Bull Run design would use creator fees from new tokens opting for that fee type to buy and burn Niubi. The project reposted this CA this morning, extending the slang meme into a token-launching story.
+
+Niubi (牛逼) | BSC
+MCap $5.22M | Liquidity $292.07K
+Since launch $16.71M
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+----------------------------------------
+2. Elysium's first wave
+
+Elysium, the Layer 2 built by Kinetiq for Hyperliquid, launched its mainnet last night and uses HYPE for gas. Its official ecosystem page lists BOXA, a trading platform and launchpad. This morning BOXA announced a creator leaderboard and said creators can earn HYPE from trading activity. On the same chain, HYPEPE uses a Pepe sticker character, ETHEL posts cat memes around the mainnet launch, and SHOKU is the new Shoku Mode token on Montra.
+
+BOXA | Elysium
+Trading platform and launchpad; its creator leaderboard launched this morning.
+CA: 0xa3c1d6a8648df3978a38ce1478fbc284c75d95d7
+
+HYPEPE | Elysium
+Pepe sticker character; this morning's introduction included the full CA.
+CA: 0x5dcfb191f0cdb853bac3a6a4385e160e779e377f
+
+ETHEL | Elysium
+Cat meme community posting about the mainnet launch this morning.
+CA: 0x866be81dc10971983737c6deea0c6d4294ae1ca6
+
+SHOKU | Elysium
+Shoku Mode, a new token launched on Montra.
+CA: 0x405caa914fd1c1408ea526c90a6cfd429ee57ebe
+
+----------------------------------------
+3. GTA enters preload day
+
+Rockstar's website lists today as GTA VI's preload date, with release scheduled for November 19. GATO takes its character from the cat on a convenience-store ATM in the game trailer and continues posting cat videos. Leonida borrows the game's fictional state name. Yesterday it previewed SUNSET HEAT, a two-dimensional multiplayer street-art game in which players share a city and interact with paintball guns. The game remains in development and has not launched. Both are community projects making memes and fan creations around the game.
+
+GATO | SOL
+MCap $10.75M | Liquidity $348.09K
+Pool 24h vol $1.60M
+24h change -16.34%
+CA: HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave: https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+
+Leonida | SOL
+MCap $213.12K | Liquidity $37.33K
+Pool 24h vol $132.81K
+24h change +41.18%
+CA: BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump
+Ave: https://ave.ai/token/BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump-solana
+
+----------------------------------------
+4. AI idol picks winners
+
+Claudia is an AI singer whose character can be used in fan-made music videos. This morning creator anabology announced the first contest's winners, then announced extra prizes for two entrants and reminded participants that round two remains open. Entrants can make MVs using the website's character assets and tools. The same-name Solana fan token continues the virtual-idol and content-creation theme.
+
+CLAUDIA | SOL
+MCap $7.04M | Liquidity $391.09K
+Pool 24h vol $1.38M
+24h change +20.12%
+CA: 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM
+Ave: https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+
+----------------------------------------
+5. The dog gets a job
+
+DogWifJob turns the dog with a hat into a dog with a job. The same Shiba Inu keeps switching occupations, while the website looks like a retro office desk with a payslip. From last night into this morning, the account posted street-cleaning, cat-rescue and press-secretary image memes. The latest puts the dog behind a briefing-room podium with the line "These allegations are baseless." This series of workplace roles is the token's recurring joke.
+
+JOB | SOL
+MCap $3.87M | Liquidity $194.34K
+Pool 24h vol $1.29M
+24h change -18.53%
+CA: 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump
+Ave: https://ave.ai/token/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump-solana
+
+----------------------------------------
+
+Ave Tips | Trade on Ave
+Faster execution, richer data: one-click buys, anti-sandwich protection and meme-gem alerts. Hunt meme gems on Ave.
+
+Web edition | Open tokens on Ave and copy full CAs
+https://ave-daily.pages.dev/2026-11-10-am/en/
+
+Daily at 10 AM and 6 PM (UTC+8)
+Trade on Ave: ave.ai
+For information only. Not investment advice.

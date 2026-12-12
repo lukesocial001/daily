@@ -1,0 +1,209 @@
+﻿[Ave Market Brief | Morning | Nov 13, 2026]
+Market snapshot at 09:56 (UTC+8)
+
+Binance Spot | Rolling 24h change
+BTC  $70,897.36  -3.75%
+ETH  $2,010.55  -1.90%
+BNB  $653.48  -3.63%
+SOL  $81.29  -2.10%
+
+On-chain activity | DEX volume for Nov 12 UTC, vs. the previous UTC day
+Solana  $836.47M  -48.29%
+BSC  $899.06M  +0.82%
+Base  $1.13B  +9.52%
+Ethereum  $1.71B  +11.53%
+
+Volume is for the primary pool. Pools under 24 hours old show volume since launch.
+
+----------------------------------------
+1. One week to GTA VI
+
+Rockstar says boxed editions with download codes are ready for pickup. An Ethereum community borrowed the trailer's fictional DacityCoin for a token.
+
+DacityCoin (AudaCity) | ETH
+Rockstar said this morning that GTA VI was one week from release. Boxed editions with download codes are available for pickup, and players can preload the game. A pink stunt plane in October's launch trailer bears the fictional DacityCoin name. Ethereum's AudaCity community borrowed it for a namesake token.
+MCap $11.27M | Pool 24h vol $3.13M | Pool liquidity $299.09K
+CA: 0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2
+Ave: https://ave.ai/token/0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2-eth
+GoPlus did not report whether the full balance can be sold.
+
+Sources
+Rockstar's release countdown (4,354,107 sampled post views)  https://x.com/RockstarGames/status/2120909499200421900
+Rockstar's official launch trailer  https://www.rockstargames.com/VI/launch-trailer
+AudaCity community posts the contract (195 sampled post views)  https://x.com/audacityeth_x/status/2120175546978177352
+AudaCity community explains the GTA meme (44 sampled post views)  https://x.com/audacityeth_x/status/2120204780224254011
+
+----------------------------------------
+2. Foodcoin pledges fees to fight hunger
+
+Foodcoin opened a Solana pool ahead of Thanksgiving. The project says it will route creator fees to a hunger relief organization through Donate.gg.
+
+FOOD | SOL
+Ahead of Thanksgiving, the Solana community token Foodcoin said it would use Pump.fun's Charity Coins feature to route creator fees to the U.S. hunger relief organization Feeding America through Donate.gg. At 8:56 a.m., the project reported raising $15,585.
+MCap $390.69K | Since launch $2.53M | Pool liquidity $52.04K
+CA: FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump
+Ave: https://ave.ai/token/FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump-solana
+
+Sources
+Foodcoin posts its contract and donation plan (11,825 sampled post views)  https://x.com/foodcoinpf/status/2121013887537733723
+Foodcoin reports the amount raised (1,102 sampled post views)  https://x.com/foodcoinpf/status/2121044398100349427
+
+----------------------------------------
+3. Two new Solana memes
+
+A community token picked up Pump.fun's plumber joke, while a fan put the ni hao cat's white beard on a Shiba Inu.
+
+plumber | SOL
+This morning, Pump.fun’s co-founder outlined the new Diamond Callout Rewards, including higher rewards for callouts on perpetual futures and tokens outside Solana. Pump.fun quote-posted it for the “plumbers on crypto Twitter.” A namesake Solana community token then opened a pool. Its token metadata links to the Pump.fun post, and its community account quoted the post too.
+MCap $207.42K | Since launch $1.89M | Pool liquidity $43.01K
+CA: 9a13W5HdqE95g3YE8Dk9wCHPucrCH33h6BTfdFvRpump
+Ave: https://ave.ai/token/9a13W5HdqE95g3YE8Dk9wCHPucrCH33h6BTfdFvRpump-solana
+
+inuhao | SOL
+A Solana fan account gave a Shiba Inu in misty mountains the ni hao cat's white beard and greeting. Last night it introduced the character and posted the inuhao contract separately. The main pool was still trading this morning.
+MCap $1.79M | Since launch $2.78M | Pool liquidity $108.35K
+CA: FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump
+Ave: https://ave.ai/token/FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump-solana
+GoPlus rate-limited the latest check. In the 9:27 a.m. sample, all three transfer-related authority fields returned 0.
+
+Sources
+Pump.fun co-founder explains Diamond Callout Rewards (95,598 sampled post views)  https://x.com/a1lon9/status/2120970758000185850
+Pump.fun's plumber post (40,340 sampled post views)  https://x.com/Pumpfun/status/2120998470886846751
+plumber community quotes the post (2,465 sampled post views)  https://x.com/PlumberCabal/status/2121020568296472835
+plumber token metadata  https://metadata.j7tracker.io/metadata/94da61014d114f4e.json
+inuhao fan account explains the meme (332 sampled post views)  https://x.com/nihaoinusol/status/2120837384531263556
+inuhao posts the exact contract (515 sampled post views)  https://x.com/nihaoinusol/status/2120837607018070457
+
+----------------------------------------
+4. Overnight on BSC
+
+A new GM pool borrows the green-face meme. BAGENT posted a new contract, and GANG previewed a game based on CZ's memoir.
+
+GANG | BSC
+GANG announced Game Life, its first featured project, and scheduled it for 8 p.m. Beijing time. The interactive story adapts CZ's memoir Freedom of Money, from his night shifts in Vancouver to founding Binance. Players can make different choices in each chapter and unlock alternate ending cards. Under the plan, half the game token's trading tax would go to buying back and burning GANG as chapters unlock, and the other half would fund a player prize pool.
+MCap $4.62M | Pool 24h vol $656.81K | Pool liquidity $299.55K
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+GM (original contract) | BSC
+The original GM uses CZ's green-face image, and its main pool was still trading this morning. A namesake pool opened last night. Each contract has its own volume.
+MCap $2.38M | Pool 24h vol $753.30K | Pool liquidity $214.97K
+CA: 0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+GoPlus did not report whether the full balance can be sold. Flap lists a 1% sell tax, while GoPlus returned 0%.
+
+GM (new namesake pool) | BSC
+A separate GREEN MORNING token opened a BSC pool at 11:17 p.m. last night. Both tokens’ DEX profiles link to CZ’s older green-face post, “Soon…” The new pool’s volume is measured since it opened. The two GM tokens have separate contracts.
+MCap $294.13K | Since launch $5.40M | Pool liquidity $125.15K
+CA: 0xdd298875ccfd919b57c6111619a7c453bd1e7777
+Ave: https://ave.ai/token/0xdd298875ccfd919b57c6111619a7c453bd1e7777-bsc
+
+BAGENT (new contract) | BSC
+BAGENT announced a snapshot of old-token balances last night. This morning it said it had mapped those balances to the new token and shared the new contract in the same post. It later announced the launch and said the treasury had moved to community management. The new token's main pool is trading.
+MCap $333.73K | Since launch $116.79K | Pool liquidity $131.90K
+CA: 0xf96c66a8730df490037b7cd1cc2ca1a17a544444
+Ave: https://ave.ai/token/0xf96c66a8730df490037b7cd1cc2ca1a17a544444-bsc
+GoPlus flagged minting as enabled and did not report whether the full balance can be sold. The project announced a 2% buy tax and a 3% sell tax, while GoPlus returned 0%.
+
+Sources
+GANG announces its first featured project (2,584 sampled post views)  https://x.com/gangdotfun/status/2120932132994662456
+GANG's GameLife preview  https://gang.fun/api/weekly/2026-11-13
+CZ's earlier green-face post (11,586,893 sampled post views)  https://x.com/cz_binance/status/2105024133566468288
+Main pool for the original GM contract  https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9
+Main pool for the new GM contract  https://dexscreener.com/bsc/0x9f6280b9b8281acdb5b2cc9aeac4b39c1d9f3007
+BAGENT announces migration results and new contract (3,631 sampled post views)  https://x.com/Bagent_binance/status/2120911993347702964
+BAGENT announces the new contract's launch (3,398 sampled post views)  https://x.com/Bagent_binance/status/2120916286800908453
+BAGENT explains the migration and treasury plans (2,837 sampled post views)  https://x.com/Bagent_binance/status/2120997316626907185
+
+----------------------------------------
+5. BSC follow-up
+
+Alon used a past callout to illustrate rewards. SAFU posted a Binance Constitution clip. Pool figures are updated for Chinese People Can Fly and YLY.
+
+Niubi (牛逼) | BSC
+When Pump.fun co-founder Alon explained Diamond Callout Rewards this morning, his screenshot included a BNB Chain callout from three days earlier labeled “牛逼.” The figure shows the caller’s reward. The screenshot gives no contract address. The card uses the same Niubi contract verified for yesterday’s brief.
+MCap $1.21M | Pool 24h vol $1.00M | Pool liquidity $148.60K
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+SAFU | BSC
+The SAFU community made a short “Binance Constitution” video that turns the old “Funds are SAFU” meme into its First Amendment. The post tags Bizonacci.
+MCap $852.91K | Pool 24h vol $628.17K | Pool liquidity $126.17K
+CA: 0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave: https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+GoPlus did not report whether the full balance can be sold. Flap lists a 1% sell tax, while GoPlus returned 0%.
+
+Chinese People Can Fly (中国人能飞) | BSC
+An older community post shared a call for portraits to spell out “Chinese People Can Fly” on a rocket’s body. It called the submitted photos “rocket boarding passes.” The same contract’s rolling main-pool volume was higher this morning than in yesterday’s brief.
+MCap $1.28M | Pool 24h vol $156.63K | Pool liquidity $164.54K
+CA: 0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+YLY (羊了个羊) | BSC
+The BSC community token borrows its name from Sheep Sheep, the matching puzzle known for its tough second level. Yesterday's contract was still trading this morning. Its main pool is now more than a day old, so the card uses rolling 24-hour volume.
+MCap $366.12K | Pool 24h vol $217.09K | Pool liquidity $68.69K
+CA: 0x42c76d2665f97343469b1d22ce504dccabd97777
+Ave: https://ave.ai/token/0x42c76d2665f97343469b1d22ce504dccabd97777-bsc
+GoPlus reported a 3% tax on both buys and sells.
+
+Sources
+Alon's callout reward example (97,470 sampled post views)  https://x.com/a1lon9/status/2120970758000185850
+Community post naming the same Niubi contract (17 sampled post views)  https://x.com/0xwoou9698/status/2121043167164465428
+SAFU community posts its short film (413 sampled post views)  https://x.com/FundsAre_Safu/status/2121016255989551611
+Earlier Chinese People Can Fly rocket post (35,784 sampled post views)  https://x.com/Ayash71435569/status/2101939549652045915
+Main pool for the exact Chinese People Can Fly contract  https://dexscreener.com/bsc/0x8650b97cc260125119d8c6fbe7cce69a2676ee49
+Main pool for the exact YLY contract  https://dexscreener.com/bsc/0xba0b7ee0ad2e4d743bdf723f82fc492ae0bbd6c7
+
+----------------------------------------
+6. New launches on Base
+
+REVVY added tokenized stock pairs, and the Base community turned Coinbase's picture book about a penny into PENNY.
+
+REVVY | Base
+REVVY opened stock pairs this morning. On Base, creators can pair a new token with one of the platform's selected tokenized stocks and set rules for trading fees. REVVY said 36 tokens launched on its first day. The card shows trading volume for REVVY's own main pool.
+MCap $197.01K | Pool 24h vol $219.23K | Pool liquidity $51.58K
+CA: 0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc
+Ave: https://ave.ai/token/0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc-base
+GoPlus did not report whether the full balance can be sold.
+
+PENNY | Base
+Coinbase released If You Find a Penny last night, a children's book that uses a one-cent coin to teach kids about money. The Base community made PENNY around the idea. The launch page says to turn the coin into armor if you find it. A community post distinguishes the old and new tokens and gives the exact new contract shown here.
+MCap $122.57K | Since launch $633.22K | Pool liquidity $40.24K
+CA: 0xeb3841d05d2ad5d941abd0defafd41a8dda19801
+Ave: https://ave.ai/token/0xeb3841d05d2ad5d941abd0defafd41a8dda19801-base
+GoPlus rate-limited the latest check. The 9:27 a.m. sample did not report whether the full balance can be sold.
+
+Sources
+REVVY announces stock pairs (1,091 sampled post views)  https://x.com/tryrevvy/status/2120915368080523540
+REVVY shares its first-day figures (1,205 sampled post views)  https://x.com/tryrevvy/status/2120990769641402617
+Coinbase announces its children's book about a penny (104,516 sampled post views)  https://x.com/coinbase/status/2120871880047661504
+Public index of PENNY's launch page  https://pump.fun/coin/0xEB3841d05D2aD5d941Abd0DEfAfD41a8DDa19801?chain=eip155%3A8453&highlight_callout=9e59deb0-4127-4d8c-a125-5717aaba62c1
+Base community posts the contract for this version of PENNY (862 sampled post views)  https://x.com/pe___lu/status/2120897499804434623
+Main pool for the exact PENNY contract  https://dexscreener.com/base/0xeae6a45e7b72b1ad74bddb5f8c74a1f6b6d8748ff1d74319ec671e37ab7b4f55
+
+----------------------------------------
+7. SLOP funds its referral contract
+
+Slop Cash's referral funding proposal passed. The treasury funded the contract this morning. Referrals can be registered, and payouts have yet to begin.
+
+SLOP | Robinhood
+Slop Cash's first decision market closed last night with the referral funding proposal approved. On-chain records show that the treasury transferred 2 million SLOP to the referral contract at 3:04 a.m. Payouts have yet to begin. Slop Cash later said half of each fee it collects would automatically buy SLOP, with half of the tokens bought then burned.
+MCap $1.43M | Pool 24h vol $66.46K | Pool liquidity $316.91K
+CA: 0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae
+Ave: https://ave.ai/token/0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae-robinhood
+GoPlus does not currently support safety checks on Robinhood Chain.
+
+Sources
+Umia announces the referral proposal result (1,439 sampled post views)  https://x.com/umia_finance/status/2120894386229989391
+Funding transfer on Robinhood Chain  https://robinhoodchain.blockscout.com/tx/0x7d9ea1fcd90d8c4cda51b47c8d2660dedc02c07e983b3568b7c1cd675480d593
+Slop Cash referral program terms  https://record.slop.cash/referrals
+Slop Cash announces automated buybacks (1,095 sampled post views)  https://x.com/SlopCash/status/2120978832052150400
+
+Ave Tips
+One-tap buys, anti-sandwich protection and token alerts. Find and trade on Ave.
+
+Web edition | Open tokens on Ave and copy full CAs
+https://daily.ave.ai/2026-11-13-am/en/
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

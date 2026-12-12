@@ -1,0 +1,129 @@
+【Ave 早报 · 12-10】
+
+BTC $49,270.73 +3.82%  ETH $1,483.27 +3.93%  BNB $449.25 +0.84%  SOL $60.84 +1.84%
+链上温度（24h DEX 成交）：Solana $1.15B +10.98%  BSC $661.68M +7.61%  Base $974.35M +9.66%  Ethereum $1.27B -14.26%
+新池成交按成立以来统计，其余为滚动 24 小时。
+
+【宏观】北京时间凌晨，美联储加息 25 个基点，联邦基金利率目标区间升至 4.00%–4.25%。今晚 21:30 将公布美国 11 月 CPI。
+美联储声明 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2
+美国劳工统计局日历 https://www.bls.gov/schedule/2026/12_sched_list.htm
+
+# TwoStrangers 作者公开 TWO 合约
+匿名文字聊天网站 TwoStrangers 的作者 @imadvay 昨晚贴出其认领创作者费的 TWO 完整合约。他随后解释，早先分享的两个同名币是他人发行的，相关帖子已撤下。本期跟踪作者贴出的合约。这个合约对应的 PumpSwap 原池自开出以来累计成交约 281.80 万美元。
+作者发币原帖  https://x.com/imadvay/status/2130635853492084908
+作者说明同名币  https://x.com/imadvay/status/2130642969187541366
+TwoStrangers 官网  https://twostrangers.pages.dev/
+TWO（SOL）
+市值 $627.95K · 主池成立以来 $2.82M · 流动性 $65.16K · 24h涨跌 暂缺
+行情池：HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA：`7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave：https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# 卢米斯提出数字资产分叉议案，社区接梗
+美国参议员辛西娅·卢米斯今晨宣布提出 HOLD Act，涉及比特币等数字资产发生分叉时消费者的权利和基金处理方式。Solana 社区币 HOLD 的代币资料链接她的公告。主池约 05:58（北京时间）开出，累计成交约 132.94 万美元。
+卢米斯原帖  https://x.com/SenLummis/status/2130777991047454956
+参议员办公室说明  https://www.lummis.senate.gov/press-releases/lummis-introduces-legislation-giving-consumers-rights-if-digital-assets-fork/
+议案文本  https://www.lummis.senate.gov/wp-content/uploads/EHF26828_HOLD-Act.pdf
+HOLD（SOL）
+市值 $449.55K · 主池成立以来 $1.33M · 流动性 $73.63K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E
+CA：`qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+Ave：https://ave.ai/token/qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump-solana
+
+# CZ 写「团结就是力量」，社区开了同名池
+CZ 昨晚转发一段央视画面，写下「又上央视了。团结就是力量」。BSC 社区币「团结」的 Flap 发行页直接链接这条帖。其 FXIon 配对主池在帖后开出，累计成交约 64.24 万美元，流动性约 2.91 万美元。
+CZ 原帖  https://x.com/cz_binance/status/2130620045604848038
+Flap 精确代币页  https://flap.sh/bnb/0xe1c9d709a5033e5d60e3c068cee5d07b150a7777
+团结 / Unity（BSC）
+市值 $99.75K · 主池成立以来 $642.40K · 流动性 $29.08K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0x367E89c2bEa0396FFAbf4c93dc91fF3B9Ab3e997
+CA：`0xe1c9d709a5033e5d60e3c068cee5d07b150a7777`
+Ave：https://ave.ai/token/0xe1c9d709a5033e5d60e3c068cee5d07b150a7777-bsc
+
+# 英伟达披露黄仁勋 1 美元年基本薪酬
+英伟达 12 月 9 日签署的 8-K 披露，薪酬委员会 12 月 7 日批准将黄仁勋的年度基本薪酬调为 1 美元。BSC 社区随后推出「1」，Flap 发行页链接了社区转述这则消息的帖子。NVDAB 配对主池累计成交约 25.44 万美元，流动性约 1.34 万美元。
+英伟达 SEC 8-K  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm
+发行页引用的社区帖  https://x.com/th3onlyoneleft/status/2130781053400789079
+Flap 精确代币页  https://flap.sh/bnb/0xeb6817694618380c99a01bd0365fe33bd8447777
+1（BSC）
+市值 $25.82K · 主池成立以来 $254.44K · 流动性 $13.42K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0x4a042D21731168E864eD4E0649Bd8C918Db37F25
+CA：`0xeb6817694618380c99a01bd0365fe33bd8447777`
+Ave：https://ave.ai/token/0xeb6817694618380c99a01bd0365fe33bd8447777-bsc
+
+# Kalos 发射台称可同时在最多五链发币
+KALOS 的 Elysium 上的 HYPE 配对主池今晨 03:06 先开，Kalos 04:00 宣布发射台上线，称可同时在最多五条链发行代币。用项目公开的完整合约核到 Elysium、Base 和 Robinhood Chain 各有独立池。Elysium 这只主池开出以来累计成交约 34.03 万美元。
+Kalos 上线公告  https://x.com/kalosfun/status/2130754427451740641
+项目公布完整地址及支持链  https://x.com/FugakuX/status/2130757036447334501
+Elysium 币的项目确认  https://x.com/kalosfun/status/2130798739837382993
+Base 独立池  https://dexscreener.com/base/0xa10f98cd796e9044e02fc0559569b2f0e349486a95dba954f262b820eee7b92a
+Robinhood Chain 独立池  https://dexscreener.com/robinhood/0xa10f98cd796e9044e02fc0559569b2f0e349486a95dba954f262b820eee7b92a
+KALOS（Elysium）
+市值 $475.75K · 主池成立以来 $340.28K · 流动性 $39.77K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0xa10f98cd796e9044e02fc0559569b2f0e349486a95dba954f262b820eee7b92a
+CA：`0xe792555c82f3992d33311c6f81ac27d6f0b44384`
+Ave：https://ave.ai/token/0xe792555c82f3992d33311c6f81ac27d6f0b44384-elysium
+
+# TripleT 转发商标案反诉裁定
+TripleT 社区今晨贴出美国联邦法院 12 月 7 日的一项裁定。法院驳回 Mementum 在 Spyder Games 案中的商标侵权及不正当竞争反诉，并不准再修改这些反诉。主案仍在审理，裁定未给代币项目授予 IP 权利。TripleT 原池近 6 小时成交约 45.38 万美元。
+社区转发原帖  https://x.com/TripleTsol/status/2130709964176183580
+联邦法院裁定原文  https://docs.justia.com/cases/federal/district-courts/california/candce/5:2025cv10248/460442/70
+TripleT（SOL）
+市值 $2.74M · 主池24h成交 $535.54K · 流动性 $301.06K · 24h涨跌 +65.26%
+行情池：3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD
+CA：`J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump`
+Ave：https://ave.ai/token/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump-solana
+
+# Moonshot 核验昨晚跟踪的 CLAWDE
+Moonshot 今晨发帖确认 CLAWDE 已在其平台通过验证，随后贴出完整合约，与昨晚跟踪的 Robinhood Chain 合约一致。原 CLAWDE/ANT 池近 24 小时成交约 292.55 万美元，流动性约 45.09 万美元。
+Moonshot 验证公告  https://x.com/moonshot/status/2130792024647541023
+含完整合约的回复  https://x.com/moonshot/status/2130792028086694159
+CLAWDE（Robinhood）
+市值 $2.43M · 主池24h成交 $2.93M · 流动性 $450.90K · 24h涨跌 +205.00%
+GoPlus 检测信息不完整
+行情池：0x2843b33f042108d22423760e183522b9832a06ac0ffa6a27e60626e4c00a4bc8
+CA：`0x9fae5c14252275bea63cb5bcaac9793cd87c1e18`
+Ave：https://ave.ai/token/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18-robinhood
+
+# LIANG 新提 42.90 SOL 创作者费用
+链上三笔交易显示，LIANG 创作者费用合计 42.90 SOL 转入项目归集地址。项目网站另登记一笔 5,000 美元捐款，自报累计 20,760 美元。该笔捐款的实际到账尚未获独立核实。
+项目捐款记录  https://justiceforliang.xyz/
+创作者费交易 1  https://solscan.io/tx/5jyKEZLsfJpwb3dUD98tzmKeRKTF2bSVE6ToMLzL3yjwpd5QXi46uMwGKun2x6TdvgjeyM973RMW9UkK6aGE9qcf
+创作者费交易 2  https://solscan.io/tx/4YP1wD8bUP4hqP4jaAhqDobMDa9voYucRUkADnFXvJATCoQ6UVNqNtgMWhTkYQovnhnJkTr6MxGQSLJjPFYoBpAH
+创作者费交易 3  https://solscan.io/tx/3Fog6YJ9dFrHw8ZkggrZoKJPR6CwrXognEmBG2caaG7LWqLYRMMJKC4bktEMJCGEUcb5eJGVUvdFZtHpYZneaXfX
+LIANG（SOL）
+市值 $165.52K · 主池24h成交 $459.64K · 流动性 $31.23K · 24h涨跌 -46.31%
+GoPlus 检测信息不完整
+行情池：J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA：`h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave：https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+
+# LIZ 总供应隔夜再减约 55.21 万枚
+今早复查同一以太坊合约，LIZ 总供应降到约 1,885.56 万枚，较昨晚样本再少约 55.21 万枚，较初铸少约 9.78%。原池近 24 小时成交约 33.60 万美元。
+项目凌晨更新  https://x.com/Lizardcoin_ETH/status/2130754181896057032
+以太坊合约  https://etherscan.io/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f
+LIZ（ETH）
+市值 $105.70K · 主池24h成交 $336.04K · 流动性 $26.38K · 24h涨跌 -59.07%
+观察
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# TCC 开包增到 598，出现一张 S 档卡
+TCC 官网累计实际开包由昨天早上的 442 增到 598，涉及 61 名持有人。当前 598 次记录里，C 档 544、B 档 48、A 档 5、S 档 1。TCC 原 WBNB 池近 24 小时成交约 10.91 万美元。
+TCC 开包看板数据  https://www.tcc.online/api/pulls
+项目昨晚更新  https://x.com/tradingcardbnb/status/2130648662342864987
+最新核对的一笔开包交易  https://bscscan.com/tx/0x113f1866c1df5e9acb219e56774e1aaf7c40cdf08c94f6908eb9b86c00f962d8
+TCC（BSC）
+市值 $163.86K · 主池24h成交 $109.14K · 流动性 $35.24K · 24h涨跌 -51.65%
+行情池：0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

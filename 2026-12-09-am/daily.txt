@@ -1,0 +1,116 @@
+【Ave 早报 · 12-09】
+
+BTC $47,458.08 +1.02%  ETH $1,429.05 -0.51%  BNB $446.66 +0.11%  SOL $59.88 +1.46%
+链上温度（24h DEX 成交）：Solana $414.67M -71.14%  BSC $309.81M -62.89%  Base $844.12M -16.64%  Ethereum $1.48B -29.32%
+新池成交按成立以来统计，其余为滚动 24 小时。
+
+# 「听说有传闻」做成新币
+凌晨，X 用户 Esoteric 注意到时间线上很多人都说「听说有传闻」，反问这是不是又要被做成 Meme。随后同一账号贴出 RUMORS 完整合约。Solana 主池开出约三个半小时，累计成交 222.73 万美元，流动性约 3.40 万美元。
+梗源原帖  https://x.com/esotericpigeon/status/2130418147664752658
+完整合约帖  https://x.com/esotericpigeon/status/2130418249695158554
+RUMORS（SOL）
+市值 $212.56K · 主池成立以来 $2.23M · 流动性 $33.98K · 24h涨跌 暂缺
+行情池：FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb
+CA：`CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
+Ave：https://ave.ai/token/CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump-solana
+
+# 孙宇晨称捐助梁杰财家属
+孙宇晨昨晚称已向梁杰财家属捐出 15 万美元，并贴出家属筹款页。BSC 昨晚跟踪的 ALM 主池近 6 小时成交 39.29 万美元。Solana 另一个同题项目 LIANG 的收费用钱包，在昨晚和今晨两次提领合计 87.12 SOL 创作者费。该社区账号表示会把款项转到 GoFundMe。链上回执可核实两笔提领，最终入账仍待凭证。
+孙宇晨中文原帖  https://x.com/justinsuntron/status/2130315371886645494
+家属筹款页  https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway
+LIANG 社区说明  https://x.com/Gl1tc8/status/2130353773679878526
+LIANG 项目站  https://justiceforliang.xyz/
+首笔提领  https://solscan.io/tx/3oGbNbEn4UJsErHJ6kKH7wu3yydvC7THuez4WbAXF76pvyBe3V5rQprX4YktomoMCWPQnpddZbnQYn27nak6Kd6G
+第二笔提领  https://solscan.io/tx/4doo7VBx3qKHGwTFqW3VdFo5U3h5krnre2D2oHRsV28H2TemQhRg5g6HeN35xTQmtc2NNk5r73qUpyisPMbiwLmd
+LIANG 社区纪念页肖像  https://justiceforliang.xyz/jacky.webp
+ALM（BSC）
+市值 $2.12M · 主池24h成交 $9.41M · 流动性 $157.15K · 24h涨跌 +2522.00%
+行情池：0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA：`0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave：https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+LIANG（SOL）
+市值 $345.13K · 主池24h成交 $1.76M · 流动性 $44.64K · 24h涨跌 +133.00%
+GoPlus 检测信息不完整
+行情池：J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA：`h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave：https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+
+# 十年前的 Lizardcoin 玩笑
+2016 年 4 月 1 日，Vitalik 在以太坊基金会博客用 Lizardcoin 开了个玩笑。今天凌晨，独立社区借用这个名字在 Ethereum 开池，项目账号贴出 LIZ 完整合约，随后上线销毁看板。链上回执显示初铸 2,090 万枚，今早合约总供应约 1,958.72 万枚。LIZ 主池开池以来成交 60.83 万美元，流动性约 4.13 万美元。
+基金会博客原文  https://blog.ethereum.org/2016/04/01/ethereum-partners-with-r3cev-on-lizardcoin-bringing-together-the-best-of-centralized-finance-and-blockchain-technology
+项目完整 CA  https://x.com/Lizardcoin_ETH/status/2130362907427020995
+看板公告  https://x.com/Lizardcoin_ETH/status/2130392457082978627
+部署回执  https://etherscan.io/tx/0x0b9ba69850f515e343de74c3350c6a81a10d4f752d0f50e404e79cc33e7d2a2a
+LIZ（ETH）
+市值 $308.57K · 主池成立以来 $608.34K · 流动性 $41.28K · 24h涨跌 暂缺
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# Obelisk 开放团队金库
+Obelisk 昨晚贴出完整合约，凌晨宣布团队多签金库在 Elysium 上线。项目称金库使用抗量子签名。OBELISK 代币原池成立以来成交 89.74 万美元，流动性 4.44 万美元。
+金库上线公告  https://x.com/Obelisk_Vault/status/2130348950503014863
+完整合约原帖  https://x.com/Obelisk_Vault/status/2130311321287905671
+OBELISK（Elysium）
+市值 $206.96K · 主池成立以来 $897.36K · 流动性 $44.44K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0x9e958E4844353f3c17Ffca701214dad5c6F96dEC
+CA：`0xcecd48f7bef25102d4c35a700ef8511c90782554`
+Ave：https://ave.ai/token/0xcecd48f7bef25102d4c35a700ef8511c90782554-elysium
+
+# TCC 同卡两次被抽中
+TCC 项目称，同一张评级卡在不到一天内先后被两名持有人抽到。玩家把卡卖回后，卡会重新加入抽取池。按官网开包记录的卡片编号复算，其中 32 张曾被重复抽到。官网显示实际开包从昨晚的 439 增至 442，获资助的包数更新到 846。TCC 原池近 24 小时成交 21.36 万美元。
+同卡重复抽到原帖  https://x.com/tradingcardbnb/status/2130354220586955123
+官网开包记录  https://www.tcc.online/api/pulls
+TCC（BSC）
+市值 $301.01K · 主池24h成交 $213.57K · 流动性 $47.36K · 24h涨跌 -54.45%
+行情池：0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+# Blip 新增两种充值
+昨晚开放 BTC 充值后，Blip 凌晨说已新增 BNB 和 ETH 充值，兑换由 0x 提供，资金可用于卡消费。跟踪的 Solana BLIP/WBTC 池滚动 24 小时成交从晚报的 50.88 万美元降至今早的 26.96 万美元。
+充值原帖  https://x.com/Blip_Cards/status/2130374262603350089
+BLIP（SOL）
+市值 $92.48K · 主池24h成交 $269.62K · 流动性 $28.19K · 24h涨跌 -65.08%
+行情池：2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA：`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave：https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# Iceberg 兑付池获入金
+Iceberg 昨晚说，将再向交易员兑付池拨入约 1.5 万美元。公告前，官网透明度页列出的 Arbitrum 兑付金库两笔合计收到 14,975.71 USDC。早报追踪的 ICE 在 Elysium，原 KNTQ 池近 24 小时成交 22.20 万美元。这两笔资金用于兑付池入金。Ascend 此前公布的 ICE 回购预算，暂未查到执行回执。
+Iceberg 公告  https://x.com/Icebergdotcash/status/2130308979838292280
+兑付金库文档  https://docs.iceberg.cash/transparency
+第一笔到账  https://arbiscan.io/tx/0x8dc6c4715eb613b390dffe402e6c6d044adc87f391a8987f4626b88597f4220a
+第二笔到账  https://arbiscan.io/tx/0x5901475e0fcdb2f4460d33262bf00e8d86bbc31ddabaedcbc16d99593425a53c
+ICE（Elysium）
+市值 $2.90M · 主池24h成交 $222.02K · 流动性 $200.57K · 24h涨跌 -15.47%
+GoPlus 检测信息不完整
+行情池：0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e
+CA：`0x49c08c6bb912f512a467a2973fb93cb2c91436de`
+Ave：https://ave.ai/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de-elysium
+
+# Scarab 更新销毁读数
+Scarab 凌晨更新发射台页面，表示销毁数字改为直接读黑洞地址。用 BSC 节点查同一合约，合约总供应仍为 10 亿枚，其中约 1.887 亿枚在 0x…dEaD 地址，占 18.87%。Scarab 主池近 6 小时成交 11.01 万美元，流动性约 3.39 万美元。
+项目更新  https://x.com/ScarabMeme/status/2130342399926993149
+合约持币地址  https://bscscan.com/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777?a=0x000000000000000000000000000000000000dead
+Scarab（BSC）
+市值 $143.19K · 主池24h成交 $562.42K · 流动性 $33.90K · 24h涨跌 +841.00%
+观察
+行情池：0x721548d23F766a38800dD147e5289327cc6F825A
+CA：`0x792a8226cfba102a5262fc4c5f31b1aa47fe7777`
+Ave：https://ave.ai/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777-bsc
+
+# Motion 触发净值风控
+Motion 的状态接口今早显示策略风控开关已开启，给出的原因是金库净值较过去 24 小时峰值回落 79.9%。接口仍显示引擎在线。同一项目的奖池是另一套合约，昨晚 21:45 后至今早共 32 轮实际发出 5.77 HYPE。MOTION/WHYPE 原池近 24 小时币价跌 82.56%。
+项目实时状态  https://www.motionvaults.xyz/api/v1/status
+最后一笔隔夜派奖  https://elysium.kinetiq.xyz/explorer/tx/0x483250c905159a6116b47436e3884ff3a23c380352d93d0e3a96834ee54b5e57
+MOTION（Elysium）
+市值 $36.88K · 主池24h成交 $209.95K · 流动性 $20.24K · 24h涨跌 -82.56%
+观察
+GoPlus 检测信息不完整
+行情池：0x1375302e69c9a360ff6c54f7c44e962dd0b8e59b441cf6bdfb915ce2888bf79a
+CA：`0xde38f0e5f6597075ba94401137d279a1037898a7`
+Ave：https://ave.ai/token/0xde38f0e5f6597075ba94401137d279a1037898a7-elysium
+
+内容仅供参考，不构成投资建议 · ave.ai

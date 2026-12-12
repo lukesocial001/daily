@@ -1,0 +1,85 @@
+【Ave 早报 · 12-04】
+
+BTC $53,344.19 -9.92%  ETH $1,616.41 -2.48%  BNB $523.94 -6.58%  SOL $69.55 -1.89%
+链上温度（24h DEX 成交）：BSC $612.17M -17.65%  Solana $1.14B -2.08%  Ethereum $3.75B +215.18%  Base $2.01B +103.18%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# OP_CAT 被做成猫梗
+比特币社区重提 OP_CAT。Solana 出现 OPCAT，以太坊也有独立的量子题材币 Quantum Inu。
+OPCAT（SOL）
+市值 $280.21K · 主池成立以来 $1.56M · 流动性 $48.57K · 24h涨跌 暂缺
+行情池：8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP
+CA：`9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
+Ave：https://ave.ai/token/9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh-solana
+QI（ETH）
+市值 $4.59M · 主池成立以来 $434.64K · 流动性 $170.83K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0xe228deced52e9bc76a75c9032325ace56eb2eb66c578dfb29198bd4c998ed3f9
+CA：`0xe079097991cd6bae45ae41b7161bd1e773288169`
+Ave：https://ave.ai/token/0xe079097991cd6bae45ae41b7161bd1e773288169-eth
+
+# 开源捐款讨论带出 GCC
+吴说提议交易所资助 GCC 基金。BSC 社区币的发行页引用了这条回复。
+GCC（BSC）
+市值 $123.74K · 主池成立以来 $964.16K · 流动性 $33.95K · 24h涨跌 暂缺
+行情池：0x05f4fd0f9d73bf611c7dad9d18bbb7f73fd7e827
+CA：`0xb98731ded1a63e3e749eb2a42338fa8d908f7777`
+Ave：https://ave.ai/token/0xb98731ded1a63e3e749eb2a42338fa8d908f7777-bsc
+
+# 黄仁勋听证，JACKET 冲高回落
+黄仁勋在美国参议院就芯片出口管制作证。JACKET 主池在听证会开始当小时上涨，随后回落。
+JACKET（BSC）
+市值 $1.18M · 主池24h成交 $231.46K · 流动性 $148.53K · 24h涨跌 -17.58%
+观察
+GoPlus 检测信息不完整
+行情池：0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+CA：`0xb82535e74b03ffe4910efea1c759b6bbbf0a7777`
+Ave：https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+
+# 游戏旧藏拍卖暂停接价
+GameStop 称，旧藏报价达到一亿美元后，eBay 停止接价。VAULT 原池隔夜走高。
+VAULT（SOL）
+市值 $106.55K · 主池成立以来 $913.87K · 流动性 $28.38K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：8PiW2VViJ6pP3My6xWMi55cBf6Xu5oCr6EKLiW1ZKTKF
+CA：`Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+Ave：https://ave.ai/token/Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump-solana
+
+# Montra 加池入口上线
+发射台响应用户建议，给平台内各币加上流动性入口。官方同时更新了累计回购。
+MONTRA（Elysium）
+市值 $16.40M · 主池24h成交 $2.21M · 流动性 $1.00M · 24h涨跌 -1.54%
+GoPlus 检测信息不完整
+行情池：0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+CA：`0x063f7cc5339f92a5fd7baf3d22233044fda1f327`
+Ave：https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+
+# 蚂蚁卡包开放正式铸造
+BSC 卡包项目 ANTAGENT 结束预售后开放正式铸造，社区币主池以 ANTB 报价。
+ANTAGENT（BSC）
+市值 暂缺 · 主池成立以来 $63.29K · 流动性 $26.00K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+市值暂缺
+行情池：0x7ef7890eb217106e6d2eb987190050062bcb65aa
+CA：`0x408d565479381214ad676433fc7e910fc8837777`
+Ave：https://ave.ai/token/0x408d565479381214ad676433fc7e910fc8837777-bsc
+
+# Offcut TV 播出角色剧集
+昨晚发布角色故事功能后，Offcut 今早上线 TV 频道，按节目表播出平台角色剧集。
+OFFCUT（SOL）
+市值 $84.24K · 主池24h成交 $134.91K · 流动性 $21.55K · 24h涨跌 -17.91%
+GoPlus 检测信息不完整
+行情池：HLgsW76RuTX6LcMCGao8oKfk4HiyErgAYT2cmCyeWxXP
+CA：`Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+Ave：https://ave.ai/token/Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump-solana
+
+# 解说长音变成赛马梗
+CBS 重发上周赛马片段。解说员拖长音念出马名，Solana 社区由此做了同梗币。
+Mmmmmmm（SOL）
+市值 $179.66K · 主池成立以来 $378.90K · 流动性 $29.39K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：7ZwWDuVLAuh2S6URpFvGWHRXcVZspnaxg7avzv7GRgPL
+CA：`7RdJgXzmjKRBJZkmxWCx6r7py65xApAHpuF5CGZrpump`
+Ave：https://ave.ai/token/7RdJgXzmjKRBJZkmxWCx6r7py65xApAHpuF5CGZrpump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai

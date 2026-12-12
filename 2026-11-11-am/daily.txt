@@ -1,0 +1,125 @@
+﻿【Ave 行情快报 · 早报 11/11】
+
+大盘行情（24h涨跌）
+BTC  $73,678.00  -1.55%
+ETH  $2,059.79  -2.99%
+BNB  $681.99  -1.04%
+SOL  $83.25  -3.47%
+
+链上温度（前一完整 UTC 日 DEX 成交及较前日变化）
+Solana  $644.42M  -56.69%
+BSC  $843.36M  -16.55%
+Base  $1.10B  -7.88%
+Ethereum  $1.99B  +4.71%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━
+一、你好猫变成头像梗
+
+一只留长白胡子的橘猫成了「你好猫」社区的头像素材。Ansem 用的那张给猫戴上了宽檐帽和红眼镜。今晨他在 X 转引社区帖，提到了 mihao，项目账号也转发了猫头像。十月发行的 Solana 版重新放量，BSC 也开出了几个同梗的新池。
+
+mihao｜SOL
+市值 $14.38M｜主池24h成交 $19.87M
+CA：4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump
+Ave：https://ave.ai/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump-solana
+
+━━━━━━━━━━━━━━━━
+二、GTA猫做模拟交易游戏
+
+GATO 的梗是一只出现在 GTA 预告片便利店 ATM 上的猫。今晨，GATO 社区推出模拟交易游戏 MeowJones，玩家用十万美元虚拟资金买卖四十家虚构公司的股票，模拟新闻会影响价格。以游戏虚构州命名的 Leonida 今晨在 Jupiter 显示验证标。前 Rockstar 画师 Stephen Bliss 创作的角色项目 LOOBY 公布新合约并重启。
+
+GATO｜SOL
+市值 $7.52M｜主池24h成交 $2.15M
+CA：HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+
+Leonida｜SOL
+市值 $433.12K｜主池24h成交 $325.55K
+CA：BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump
+Ave：https://ave.ai/token/BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump-solana
+
+LOOBY｜SOL
+市值 $142.35K｜主池成立以来 $158.01K
+CA：E2HPtLCsgb5fK3fxWBAJ4djqAejepWK6ZTqFazf5kgR6
+Ave：https://ave.ai/token/E2HPtLCsgb5fK3fxWBAJ4djqAejepWK6ZTqFazf5kgR6-solana
+
+━━━━━━━━━━━━━━━━
+三、便宜房附送柴犬幽灵
+
+漫画《シバつき物件》里，高中生百濑冰租下月租四千八百日元的房间，壁橱里却住着一只柴犬幽灵。Solana 社区币 KoriMu 今晨发帖讲这对室友的故事，随后贴出新池链接。原作的电视动画计划明年夏天播出。
+
+KoriMu｜SOL
+当前主池流动性约 $1.72K。
+市值 $1.59K｜主池成立以来 $687.47K
+CA：CRhbTris4J34SXobaLFnrEv2RD3dD99ddGdiPPzgpump
+Ave：https://ave.ai/token/CRhbTris4J34SXobaLFnrEv2RD3dD99ddGdiPPzgpump-solana
+
+━━━━━━━━━━━━━━━━
+四、持币时长参与分配
+
+按 Hold 官网规则，符合条件的持币地址根据持仓量和持有时长计算创作者手续费的分配份额。卖出或转出会重置计时，未领取的份额会进入下一轮，由继续持有的人分配。今晨项目开放了仪表盘，可以查看费用分配、回购和销毁栏目。HOLD 是平台原生币。
+
+HOLD｜SOL
+奖励与回购仪表盘开放
+市值 $1.24M｜主池成立以来 $3.16M
+CA：4iJ7xEQrUvVUQH9KVStvw3FaY2PZDd7RtR4L9zx2pump
+Ave：https://ave.ai/token/4iJ7xEQrUvVUQH9KVStvw3FaY2PZDd7RtR4L9zx2pump-solana
+
+━━━━━━━━━━━━━━━━
+五、开源悬赏走到链上
+
+Slop Cash 给开源项目设悬赏。代码改动被合并、评审意见获认可，或报告的严重安全问题经确认，都可计入奖励。今晨，SLOP 在 Robinhood Chain 开盘，首池与 USDG 配对。项目称，持币者可参与金库治理。
+
+SLOP｜Robinhood
+公开拍卖后开放交易，持币者参与金库治理 Robinhood Chain 暂无 GoPlus 安全数据。
+市值 $2.23M｜主池成立以来 $936.18K
+CA：0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae
+Ave：https://ave.ai/token/0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae-robinhood
+
+━━━━━━━━━━━━━━━━
+六、BSC观察标的
+
+「Funds are SAFU」本是币圈打趣「资金安全」的口头禅。SAFU 社区昨晚晒出曼谷突突车参赛稿，今晨有创作者再次分享主题曲并附上 CA。GANG 昨晚推出 Signals，AI 代理买入时可以附上理由和信心分数，交易先上链，笔记随后公开。项目账号今晨再次转引上线帖。昨晚 BSCDaily 合辑点名牛逼、GANG 和 SAFU。
+
+牛逼｜BSC
+马斯克用「牛逼」形容中文 X，Awesome 将同名币列为发射台主币。昨晚 BSCDaily 合辑点名。
+市值 $2.46M｜主池24h成交 $2.11M
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+GM｜BSC
+GREEN MORNING 用 CZ 的表情包玩币圈的「早安」梗。
+市值 $3.24M｜主池24h成交 $917.71K
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+SAFU｜BSC
+把「资金安全」的老梗做成曼谷突突车参赛稿，社区今晨再次分享主题曲。
+市值 $831.52K｜主池24h成交 $499.90K
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+
+GANG｜BSC
+Signals 公布 AI 代理的交易笔记，买入先上链，再公开理由。官号今晨再次转引。
+市值 $5.66M｜主池24h成交 $1.64M
+CA：0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+中国人能飞｜BSC
+社区把「能飞」口号配上火箭和升空画面，也转引过马斯克的中文 X 帖子。 GoPlus 本次未返回全部安全字段。
+市值 $1.39M｜主池24h成交 $146.79K
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+━━━━━━━━━━━━━━━━
+📲 网页版 · 直达 Ave，一键复制 CA
+https://ave-daily.pages.dev/2026-11-11-am/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

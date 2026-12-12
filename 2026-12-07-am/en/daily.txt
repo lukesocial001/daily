@@ -1,0 +1,133 @@
+【Ave Morning Brief · 12-07】
+
+BTC $46,207.05 +6.26%  ETH $1,433.12 +6.19%  BNB $457.08 +5.60%  SOL $60.69 +4.13%
+DEX volume (24h): Solana $452.78M -79.69%  BSC $342.93M -71.69%  Base $910.76M -56.03%  Ethereum $1.37B -71.79%
+Card figures follow the stated pool and time window.
+
+# TCC records its first S-tier Rayquaza
+TCC’s BSC vault recorded its first S-tier pull, a PSA 10 Japanese Rayquaza. The same on-chain address paid 128 USDT to open the pack and received 892.08 USDT about 45 seconds later. The project marked the card as sold. The count moved from 352 pulls and no S-tier cards in the weekly report to 436 pulls and one S-tier card. The main pool traded $144.21K over 24 hours.
+Vault records  https://www.tcc.online/api/pulls
+Pack transaction  https://bscscan.com/tx/0xc2fdf15788d757ea18939aa3eccfc4e4df794d4fb56d44bf50b8dcdc4b97e894
+Sellback transaction  https://bscscan.com/tx/0x56bf138409c6784f3f4066498f701e1d7369516a6280f8bb747ec9cc0abd0b3f
+TCC (BSC)
+MCap $646.07K · Pool 24h vol $144.21K · Liquidity $69.46K · 24h change +35.75%
+Pool: 0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA: `0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+# Adam Back replies to an old Bitcoin meme
+X user @AxTrades32 quoted a Bitcoin meme Adam Back had posted in May and said the community had launched BITCOINER through Etchy. Back replied to the image in the post, saying it was borrowed and he liked it. The Solana token’s WBTC pool traded $1.98M since launch and held $62.05K in liquidity.
+Community post  https://x.com/AxTrades32/status/2129743185341825252
+Adam Back’s reply  https://x.com/adam3us/status/2129743541865980408
+Launch page  https://etchy.fun/rune/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH
+BITCOINER (SOL)
+MCap $508.22K · Since launch $1.98M · Liquidity $62.05K · 24h change Unavailable
+Pool: GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn
+CA: `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+Ave: https://ave.ai/token/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH-solana
+
+# Blip announces 0x integration
+Blip posted its Solana contract Sunday night. This morning it said users could swap through 0x and spend from a Blip virtual card. The main pool traded $2.69M since launch, and BLIP fell 50.45% over six hours.
+Token announcement  https://x.com/Blip_Cards/status/2129542687267357126
+Integration announcement  https://x.com/Blip_Cards/status/2129670697597198540
+BLIP (SOL)
+MCap $284.38K · Since launch $2.69M · Liquidity $48.06K · 24h change Unavailable
+Pool: 2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA: `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave: https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# LAURA revives a Saylor meme
+The Forever Laura community posted the Solana contract, quoting Michael Saylor’s October post: “It’s going up forever, Laura.” The main pool traded $1.62M since launch, with about $117.94K in liquidity. The community disclosed paid promotion on DexScreener.
+Community launch  https://x.com/LauraMemeSOL/status/2129739329039917558
+Saylor’s post  https://x.com/saylor/status/2112523560413507602
+Promotion disclosure  https://x.com/LauraMemeSOL/status/2129745224880804095
+Forever Laura (SOL)
+MCap $2.96M · Since launch $1.62M · Liquidity $117.94K · 24h change Unavailable
+GoPlus check incomplete
+Pool: bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN
+CA: `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+Ave: https://ave.ai/token/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump-solana
+
+# BSC meme watch
+Elon Musk said he hoped to distribute the first SpaceX shares to eligible children’s accounts in about a week. About three minutes later, a pool for the BSC community token “1 share and a dream” opened. It traded $126.20K from launch and held $10.77K in liquidity.
+
+The miao biao community shared its contract and called for five million likes on the original Douyin video. Its main pool traded $368.66K over 24 hours and fell 24.30% in the latest hour.
+Musk’s original post  https://x.com/elonmusk/status/2129706654359036267
+Community launch page  https://flap.sh/bnb/0xc924653a5e70fffee9f4ed2b1a99f9be952d7777
+miao biao post  https://x.com/chinabiaomiao/status/2129620133249519843
+1 share and a dream (BSC)
+MCap $14.15K · Since launch $126.20K · Liquidity $10.77K · 24h change Unavailable
+Observation
+Low pool liquidity
+Pool: 0x3a47fa3d163d045B58914E43997f58b48912e31e
+CA: `0xc924653a5e70fffee9f4ed2b1a99f9be952d7777`
+Ave: https://ave.ai/token/0xc924653a5e70fffee9f4ed2b1a99f9be952d7777-bsc
+miao biao (BSC)
+MCap $124.56K · Pool 24h vol $368.66K · Liquidity $33.00K · 24h change -36.69%
+Observation
+Pool: 0x7e48a0BDd0a693C75C59309bB2408Adb7A001407
+CA: `0x0e6ddc488ec8f739dc32291e7cdd8fe511227777`
+Ave: https://ave.ai/token/0x0e6ddc488ec8f739dc32291e7cdd8fe511227777-bsc
+
+# Ethereum and Base pools
+So Did Jesus takes its name from an X comeback by @Heavy_Traffick in a thread about having 12 followers. The Ethereum pool traded $1.38M over 24 hours and rose 36.69% over six hours.
+
+The WETH pool for MIGGLES on Base traded $457.51K over 24 hours. The token rose 28.90% over that period and fell 17.92% over the latest six hours.
+Original reply  https://x.com/Heavy_Traffick/status/2128171745463185471
+Ethereum community site  https://sodidjesus.lol
+So Did Jesus (ETH)
+MCap Unavailable · Pool 24h vol $1.38M · Liquidity $281.52K · 24h change +2513.00%
+Observation
+GoPlus check incomplete
+Circulating market cap unavailable
+Pool: 0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8
+CA: `0x99194c790dd6de7d959b98c919b884e995dbfd6f`
+Ave: https://ave.ai/token/0x99194c790dd6de7d959b98c919b884e995dbfd6f-eth
+MIGGLES (Base)
+MCap $844.13K · Pool 24h vol $457.51K · Liquidity $219.54K · 24h change +28.90%
+Observation
+Pool: 0x17A3Ad8c74c4947005aFEDa9965305ae2EB2518a
+CA: `0xb1a03eda10342529bbf8eb700a06c60441fef25d`
+Ave: https://ave.ai/token/0xb1a03eda10342529bbf8eb700a06c60441fef25d-base
+
+# Weekly follow-up: BSC pools
+The original GREEN MORNING, JACKET and 中国人能飞 pools traded $226.71K, $103.27K and $65.55K over 24 hours, versus $144.7K, $148.6K and $64.5K in the weekly report. GM had the strongest increase in turnover. JACKET rose 26.15% over 24 hours. Its 24-hour volume was below the reading in last week’s report.
+Weekly Report No. 6  https://daily.ave.ai/2026-12-04-weekly/
+GREEN MORNING (BSC)
+MCap $1.17M · Pool 24h vol $226.71K · Liquidity $124.23K · 24h change +14.04%
+Observation
+GoPlus check incomplete
+Pool: 0xfd55bE774Ea18067bD06A6AeD49fb1cC4Ad966e9
+CA: `0x13920fe6467e9e3c852b8d365a036c995f0f7777`
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+JACKET (BSC)
+MCap $700.73K · Pool 24h vol $103.27K · Liquidity $110.78K · 24h change +26.15%
+Observation
+GoPlus check incomplete
+Pool: 0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+CA: `0xb82535e74b03ffe4910efea1c759b6bbbf0a7777`
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+中国人能飞 (BSC)
+MCap $415.27K · Pool 24h vol $65.55K · Liquidity $91.17K · 24h change +9.66%
+Observation
+Pool: 0x8650B97Cc260125119D8c6FBE7cCe69A2676eE49
+CA: `0x108876c3df3d893350e9b780563b3697aa3e7777`
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+# Weekly follow-up: Launchpads
+Liquidity in MONTRA’s original Elysium KNTQ pool rose from $982.5K in the weekly report to $1.22M, with $475.98K in 24-hour volume. Hermes also announced its perpetuals launch and published a vault dashboard.
+
+Pump.fun’s on-chain settings specify a 1% surcharge on creation-block bonding-curve trades. Trades by the creator wallet are exempt.
+Hermes launch  https://x.com/hermesliquid/status/2129669591349477882
+Hermes vault dashboard  https://x.com/hermesliquid/status/2129684716345491830
+Pump.fun fee documentation  https://pump.fun/docs/fees
+On-chain fee configuration  https://explorer.solana.com/address/4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf
+MONTRA (Elysium)
+MCap $19.58M · Pool 24h vol $475.98K · Liquidity $1.22M · 24h change +4.92%
+Observation
+GoPlus check incomplete
+Pool: 0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+CA: `0x063f7cc5339f92a5fd7baf3d22233044fda1f327`
+Ave: https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+
+For information only. Not investment advice. · ave.ai

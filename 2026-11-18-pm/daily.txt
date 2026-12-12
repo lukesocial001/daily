@@ -1,0 +1,199 @@
+﻿【Ave 行情快报 · 11/18 晚报】
+
+大盘行情｜北京时间 17:14 · 币安现货，滚动 24 小时
+BTC  64,684.00 USDT  +0.68%
+ETH  1,811.45 USDT  -0.13%
+BNB  592.11 USDT  +0.37%
+SOL  74.87 USDT  +3.67%
+
+BTC 下午报 64,684.00 USDT，近 24 小时涨 0.68%。SOL 报 74.87 USDT，近 24 小时涨 3.67%。美联储计划于北京时间 11 月 19 日 03:00 公布 10 月 27–28 日议息会议纪要。
+币安现货  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+美联储官方日历  https://www.federalreserve.gov/newsevents/2026-November.htm
+
+链上温度｜11/17 完整 UTC 日 DEX 成交，较前一日
+Solana  7.54 亿美元  -49.07%
+Ethereum  11.52 亿美元  -25.70%
+Base  11.07 亿美元  +3.53%
+BSC  8.60 亿美元  -10.20%
+来源  https://defillama.com/dexs
+按 DefiLlama 午后快照更新。
+
+━━━━━━━━━━━━━━━━
+一、币安钱包开放 Anthropic 代币化股票申购
+
+今天 14:00，币安钱包开放 Anthropic IPO xStocks 申购，今晚 22:00 截止。活动总上限为 5 亿 USDC，参考价是每份 70–78 USDC，另收 5% 服务费。最终价格和配售仍待确定。获配用户在发行完成后收到的是跟踪股价的代币化产品，持有者没有直接股东权利。
+
+Solana 上已在交易的 ANTHROPIC 是 PreStocks 发行的独立产品。下午其 Raydium 主池近 24 小时成交约 290 万美元。本期卡片对应 PreStocks 的合约，币安这次申购的产品仍待分发。
+
+币安钱包公告  https://www.binance.com/en/support/announcement/detail/81e5668f2453429593002ad515a06b4c
+发行方及分发规则  https://www.binance.com/en/support/faq/detail/b0cf4818ea6a4076af4cd35ac5d350e8
+PreStocks 产品页  https://prestocks.com/anthropic
+PreStocks 的 Solana 合约与发行权限  https://solscan.io/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw
+
+ANTHROPIC（PreStocks）｜Solana
+链上代币市值 717.64 万美元｜主池24h成交 290.40 万美元｜主池流动性 93.70 万美元
+CA：Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw
+Ave：https://ave.ai/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw-solana
+主池：https://dexscreener.com/solana/4qobaadvkmjzecyzdemphzgymxfhzx5fxvy4vqfcomjz
+Ave 币名显示异常。请以本卡完整 CA 和所列主池链接为准。
+GoPlus 显示合约保留增发、冻结及修改转账费等权限。
+
+━━━━━━━━━━━━━━━━
+二、Vice City Index 开始发 TTWO，另开点对点交易页
+
+早报提到的 TTWO 分配计划已开始发放。11:27，Vice City Index 宣布 BAWSAQ 持有人奖励已启动并公开流水，下午已有多笔实际到账记录。奖励发的是 Backpack Securities 发行的 Take-Two 代币化股票 TTWO。
+
+14:33，团队又上线 Solana 场外交易页面，并公布可执行的主网程序。页面支持挂出点对点交易报价，团队称采用托管合约，允许部分成交。
+
+团队宣布开启 TTWO 奖励  https://x.com/bawsaqfund/status/2122894447247835427
+公开奖励流水  https://bawsaq.fund/ttwo
+TTWO 实际到账交易  https://solscan.io/tx/2D2DghRuLnfBPzhSU1Rc61GFcYP64T8zbhRj2oaHnmhAYsbSY47BqkFxguAnRDqp1whGAKh35FgYFwkpqPsMBgEB
+场外交易上线公告  https://x.com/bawsaqfund/status/2122941344297496609
+托管及部分成交细则  https://x.com/bawsaqfund/status/2122944323541188980
+Backpack 代币化股票目录  https://wallet.backpack.exchange/tokenized-stocks/assets
+
+BAWSAQ｜Solana
+市值 55.88 万美元｜主池24h成交 134.99 万美元｜主池流动性 6.79 万美元
+CA：4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump
+Ave：https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana
+主池：https://dexscreener.com/solana/dqnoijies9krpjuiuclexicwh8jcrofl3zzuhgdl55kr
+
+TTWO｜Solana
+链上代币市值 580.27 万美元｜主池24h成交 345.09 万美元｜主池流动性 42.99 万美元
+CA：TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo
+Ave：https://ave.ai/token/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo-solana
+主池：https://www.geckoterminal.com/solana/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL
+Ave 币名显示异常。请以本卡完整 CA 和所列主池链接为准。
+代币保留增发与冻结权限。
+
+━━━━━━━━━━━━━━━━
+三、GANG 给毕业后的交易加上倒计时
+
+17:00，BSC 发币平台 GANG 公布倒计时奖励。代币毕业后，经 GANG 完成的买单会重置计时。倒计时结束时，最后一批符合规则的买家瓜分奖池，最后一笔另有加奖。
+
+奖池来自开发者设置的交易税，剩余部分滚入下一轮。早报提到的毕业奖对应代币达到毕业条件时的那一轮，这次公布的是毕业后持续运行的奖励机制。
+
+倒计时机制原帖  https://x.com/gangdotfun/status/2122978128871993752
+结算和余额滚动  https://x.com/gangdotfun/status/2122978129517908213
+奖池资金来源  https://x.com/gangdotfun/status/2122978129723449552
+
+GANG｜BSC
+市值 280.43 万美元｜主池24h成交 42.55 万美元｜主池流动性 22.72 万美元
+CA：0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+主池：https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+━━━━━━━━━━━━━━━━
+四、Suica 选出新吉祥物，BSC 紫兔社区跟进
+
+JR 东日本今天公布交通卡 Suica 的新吉祥物。紫色的 B 方案拿到约 86 万票，在三个候选设计中胜出。新角色的昵称征集到 12 月 15 日，最终名称计划于明年 3 月 31 日的交接仪式公布。
+
+BSC 上的「うさぎ」社区把这款长耳角色当作紫兔梗。社区账号下午发帖庆祝 B 方案胜出，随后贴出自己的合约。该币主池 13 点这一小时内一度较本小时开盘高约 79%，随后回落。17:08 的快照显示，滚动 24 小时跌约 38%，成交约 88 万美元。
+
+JR 东日本投票结果和昵称征集公告  https://www.jreast.co.jp/press/2026/20261118_ho01.pdf
+紫兔社区转述投票结果  https://x.com/suicarabbitcto/status/2122922859513405587
+社区贴出的 BSC 合约  https://x.com/suicarabbitcto/status/2122927269958353035
+
+うさぎ｜BSC
+市值 148.42 万美元｜主池24h成交 88.25 万美元｜主池流动性 15.31 万美元
+CA：0x113d68c8cca4fe5ba25f49c00784079d168e7777
+Ave：https://ave.ai/token/0x113d68c8cca4fe5ba25f49c00784079d168e7777-bsc
+主池：https://dexscreener.com/bsc/0xd6fe21107c05a153d419edc3d93072066d52dff9
+买入税 0%、卖出税 1%。
+
+━━━━━━━━━━━━━━━━
+五、BNB Chain 开放 Agent ID 黑客松投稿，JAGENT 称将参赛
+
+今天 16:00，币安钱包与 BNB Chain 的 Agent ID 黑客松开始收项目。参赛作品需部署在 BNB Chain 并实际接入 .ai Agent ID。公布的奖励总额为 6 万 USDC，其中 5.8 万面向项目，另外 2,000 用于社区传播活动。
+
+16:35，JAGENT 团队表示将提交作品。团队上午还称，JAGENT 的累计铸造份额已超过 60 万份。
+
+币安官方赛制  https://www.binance.com/en/support/announcement/detail/95f5dbe0ea674a48a739b59e046648bf
+币安钱包黑客松原帖  https://x.com/BinanceWallet/status/2122973166758945045
+JAGENT 团队表示将参赛  https://x.com/jagerbnb_/status/2122971952478580816
+JAGENT 团队披露铸造数量  https://x.com/jagerbnb_/status/2122899360002527367
+
+JAGENT｜BSC
+市值 600.44 万美元｜主池24h成交 141.70 万美元｜主池流动性 325.22 万美元
+CA：0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave：https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+主池：https://dexscreener.com/bsc/0xe6efcdef2b720d1eca2b69edb7ef357725680bea
+合约仍可增发，买入税 1%、卖出税 2%。
+
+━━━━━━━━━━━━━━━━
+六、BSC 盘面观察｜牛逼、JACKET 与两枚社区币
+
+以下 BSC 观察使用北京时间 18:00 附近的主池快照。
+
+牛逼｜马斯克来华话题让旧梗重回讨论
+
+马斯克昨天回复纽约 DealBook 峰会主持人，说届时人在中国，会以「数字版」出席纽约活动。今天 11:52，他引用一条拿来华和新梗开玩笑的帖子，配了一个笑哭表情。深圳 APEC 领导人会议是 11 月 18–19 日，马斯克尚未公开具体参会安排。BSC 的「牛逼」源于他 11 月 9 日用中文夸 X 的旧帖。这次已有社区用户把来华话题和旧梗放在一起，Fomo 也显示过几条针对同一合约的公开持仓动态。18:00，同一主池滚动 24 小时涨约 27%，成交约 32 万美元。
+
+马斯克回复 DealBook 主持人的原帖  https://x.com/elonmusk/status/2122542607653896255
+马斯克今天引用来华玩梗帖  https://x.com/elonmusk/status/2122900620495704530
+APEC 领导人会议官方日程  https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters
+马斯克 11 月 9 日中文原帖  https://x.com/elonmusk/status/2119629310969467053
+社区讨论来华和中文梗  https://x.com/bxiaokang/status/2122636078436024569
+绑定原帖的 Flap 合约页  https://flap.sh/bnb/0x9665f094d862f4d5c221843e019b463d3c607777
+同一 CA 的公开动态  https://fomolens.app/token/bsc/0x9665f094d862f4d5c221843e019b463d3c607777
+
+牛逼｜BSC
+市值 111.15 万美元｜主池24h成交 32.19 万美元｜主池流动性 13.79 万美元
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+主池：https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+本轮合约风险数据暂缺。
+
+JACKET｜皮夹克社区接上黄仁勋回任话题
+
+黄仁勋凌晨在 X 表示，若董事会支持，他愿意回任英伟达 CEO。随后就有社区用户在原帖下用黑皮夹克梗接话，并贴出 JACKET 的完整合约。英伟达董事会主席稍后在财报电话会上表示无意让他复任。JACKET 主池从凌晨高点到 18:00 回落约 63%，滚动 24 小时仍涨约 28%，成交约 131 万美元。
+
+黄仁勋的声明  https://x.com/JensenHuang/status/2122726005219737649
+原帖下接梗并贴 CA 的回复  https://x.com/juisXdaddy/status/2122728441959317509
+董事会主席电话会原声  https://www.yahoo.com/news/videos/nvidia-board-does-not-intend-222742757.html
+JACKET 社区与合约  https://jacket.network/
+
+JACKET｜BSC
+市值 94.14 万美元｜主池24h成交 131.13 万美元｜主池流动性 13.24 万美元
+CA：0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave：https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+主池：https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+Starsdog｜社区更新 BSC 代币资料
+
+Starsdog 社区今天公布 BSC 合约，并称从 OKX 生态转到 BSC。下午 13:49，社区账号称已更新 DEX 与 Ave 上的项目资料。18:00 主池仍未满 24 小时，成立以来成交约 117 万美元。
+
+社区公布 BSC 合约  https://x.com/STARSDOGCOIN/status/2122750555504476431
+社区公告下午资料更新  https://x.com/STARSDOGCOIN/status/2122930289081196636
+
+Starsdog｜BSC
+市值 33.24 万美元｜主池成立以来成交 117.03 万美元｜主池流动性 18.96 万美元
+CA：0x2af814e60778671b04cb6c4024b926fe114fb349
+Ave：https://ave.ai/token/0x2af814e60778671b04cb6c4024b926fe114fb349-bsc
+主池：https://dexscreener.com/bsc/0x22019109a611d491b24d5af0a1c175124dd66c42
+17:08 的合约数据为买入税 1.99%、卖出税 0%。
+
+慌啥子嘛｜同一主池从早报高位回落
+
+早报追踪过这枚取自《慌啥子嘛》歌词的 BSC 社区币。按同一主池，市值从 09:39 的约 87 万美元降到 18:00 的约 54 万美元。晚间快照的滚动 24 小时跌约 39%，成交约 75 万美元。
+
+社区把歌词和现货梗放在一起的原帖  https://x.com/NiaoShen988/status/2122340277776183652
+Flap 代币和合约  https://flap.sh/bnb/0x1501ee216eed4470ae89d0ae6310954c1e617777
+
+慌啥子嘛｜BSC
+市值 53.55 万美元｜主池24h成交 74.67 万美元｜主池流动性 6.97 万美元
+CA：0x1501ee216eed4470ae89d0ae6310954c1e617777
+Ave：https://ave.ai/token/0x1501ee216eed4470ae89d0ae6310954c1e617777-bsc
+主池：https://dexscreener.com/bsc/0xca61cc9b08e22ad70167e6aa2308e310ff78b666
+买入税约 1%，卖出税 0.99%。
+
+━━━━━━━━━━━━━━━━
+本期网页版：https://daily.ave.ai/2026-11-18-pm/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

@@ -1,0 +1,136 @@
+【Ave Morning Brief · 12-08】
+
+BTC $47,239.96 +0.83%  ETH $1,440.05 -0.88%  BNB $448.66 -2.89%  SOL $59.54 -3.15%
+DEX volume (24h): Solana $581.96M -51.56%  BSC $465.24M -34.77%  Base $942.65M -4.03%  Ethereum $2.01B +42.96%
+Card figures follow the stated pool and time window.
+
+# Two BSC launchpads debut card packs
+Four.meme launched 4Gacha with tokenized stocks and meme coins in the same collection. Flap separately announced $28 and $128 TVM packs. The namesake listed on Four.meme traded $1.02M in its USDT pool since launch and held $34.92K in liquidity. The full contract matches its launch page. The 4Gacha product announcement did not confirm Four.meme as the token’s issuer.
+Four.meme’s 4Gacha product announcement  https://x.com/Four_FORM_/status/2129925679613628691
+Flap’s TVM announcement  https://x.com/flapdotsh/status/2129929601451491368
+Specified 4GACHA launch page  https://four.meme/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff
+4GACHA (BSC)
+MCap $138.49K · Since launch $1.02M · Liquidity $34.92K · 24h change Unavailable
+Observation
+Pool: 0xD3fdD7353793Eb18349376F7eBD90efA329aCe21
+CA: `0x274d884deb465da1edc0f9fa6fa01cebeda6ffff`
+Ave: https://ave.ai/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff-bsc
+
+# RuneScape's Santa hat inspires a token
+An Old School RuneScape holiday ad put its in-game Santa hat on a trading floor. A Solana community shared the clip, launched a token and built a tool to add the hat to profile pictures. Its main pool traded $2.54M since launch, and the token fell 30.27% over six hours.
+Official game ad  https://www.youtube.com/watch?v=f7aDZ2q0Pto
+Community site and contract  https://santahatsol.com/
+Community post  https://x.com/zumpsol/status/2129988344851439644
+SANTAHAT (SOL)
+MCap $120.79K · Since launch $2.54M · Liquidity $25.94K · 24h change Unavailable
+Pool: AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs
+CA: `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
+Ave: https://ave.ai/token/4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru-solana
+
+# A cat clip inspires MiaoMiao on BSC
+An Instagram cat reel had about 510,000 likes. An X user compared the cat’s expression to DOGE, and another community post shared the clip alongside the full BSC contract. MiaoMiao’s main pool traded $681.50K since launch and held $22.75K in liquidity.
+Original Instagram reel  https://www.instagram.com/p/DgoyYPNJdOj/
+DOGE comparison  https://x.com/thealexmorgan15/status/2130007355605573864
+Full contract post  https://x.com/xKaaox/status/2130080620714020865
+喵喵 (BSC)
+MCap $63.66K · Since launch $681.50K · Liquidity $22.75K · 24h change Unavailable
+Pool: 0x73d89634B780D17b377533aE8cDe2764db5FDE1F
+CA: `0xd4bc80146ee610023876cbe642740b9b994b7777`
+Ave: https://ave.ai/token/0xd4bc80146ee610023876cbe642740b9b994b7777-bsc
+
+# Ascend earmarks about $91K for ICE
+Elysium launchpad Ascend named its first-week winners. Iceberg’s ICE was allotted about $91,000 worth of KNTQ for buybacks. Pocket Perps chose to use its roughly $39,000 allocation to pursue a HyperCore ticker first, with any remainder going to buybacks. The announcement set out the budgets and plans. The ICE/KNTQ pool traded $340.57K over 24 hours.
+Ascend announcement  https://x.com/AscendLaunch/status/2130016356443799691
+ICE (Elysium)
+MCap $3.36M · Pool 24h vol $340.57K · Liquidity $216.66K · 24h change +9.91%
+GoPlus check incomplete
+Pool: 0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e
+CA: `0x49c08c6bb912f512a467a2973fb93cb2c91436de`
+Ave: https://ave.ai/token/0x49c08c6bb912f512a467a2973fb93cb2c91436de-elysium
+POCKET (Elysium)
+MCap $2.16M · Pool 24h vol $66.95K · Liquidity $152.13K · 24h change -14.59%
+GoPlus check incomplete
+Pool: 0x37a99c5c3fb3f8431e718494fed8746c856de1c6a61f8cd96aa145cf3f1bc9a5
+CA: `0xf0394d1e25be152c9746791f5da3b287743f0e52`
+Ave: https://ave.ai/token/0xf0394d1e25be152c9746791f5da3b287743f0e52-elysium
+
+# A Coinbase Wallet example inspires COOL
+Brian Armstrong introduced Coinbase Wallet MCP and linked the docs, which use Cool Project/COOL as a token launch example. A separate project deployed the namesake by calling Clanker directly. Its public log shows it did not complete the deployment through the Clawnch API. Its main pool traded $387.62K since launch.
+Brian Armstrong’s post  https://x.com/brian_armstrong/status/2130032925983052105
+Official plugin example  https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp/plugins#clawnch
+Clanker deployment  https://www.clanker.world/clanker/0x2a6D42eEA6e026d033b4b1dA7672738ebA39E147
+Deployment log  https://cool-agent-launch.pages.dev/steps.json
+COOL (Base)
+MCap $63.01K · Since launch $387.62K · Liquidity $45.68K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0xee9081dccbb2bc8c79e64efd6a14cd786cf18348bf35ed2e7380ed5dc2bfc641
+CA: `0x2a6d42eea6e026d033b4b1da7672738eba39e147`
+Ave: https://ave.ai/token/0x2a6d42eea6e026d033b4b1da7672738eba39e147-base
+
+# Quanthereum publishes the QTH contract
+Quanthereum announced QSwap overnight, saying users could trade from its vault with two signatures. This morning it posted the QTH contract and matching Uniswap v4 pool. That pool traded $84.57K since launch and held $50.12K in liquidity.
+QSwap announcement  https://x.com/Quanthereum_/status/2129955208264347769
+Contract announcement  https://x.com/Quanthereum_/status/2130107321569186202
+Pool announcement  https://x.com/Quanthereum_/status/2130107323980873810
+QTH (ETH)
+MCap $68.90K · Since launch $84.57K · Liquidity $50.12K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0xd7d5825b6af08eac578e8a43f6ec236782d6d3202bf0acd67cd7092e0aabcdd8
+CA: `0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51`
+Ave: https://ave.ai/token/0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51-eth
+
+# The Poppy petition reaches Solana
+Kentucky media reported that police were investigating an incident involving an opossum. A Change.org petition showed about 16,700 verified signatures. A Solana community shared the petition, and the namesake Poppy pool traded $2.31M since launch. The community’s claim about where fees would go remains unverified.
+Local reporting  https://www.kfvs12.com/2026/12/06/murray-police-investigating-incident-involving-opossum-fraternity/
+Petition  https://www.change.org/p/justice-for-poppy-the-opossum-tortured-and-killed-at-murray-state-university
+Community post  https://x.com/pepewifdev/status/2129957948356956219
+Poppy (SOL)
+MCap $341.90K · Since launch $2.31M · Liquidity $43.04K · 24h change Unavailable
+Observation
+Pool: GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL
+CA: `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+Ave: https://ave.ai/token/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8-solana
+
+# CABINS opens card trading
+CABINS opened OTC trading for its collectibles on Robinhood Chain. Seven card sales were recorded in the first on-chain check. The project’s whitepaper says one whole token corresponds to one on-chain card. The token’s separate ETH pool traded $789.45K since launch, with $13.21K in liquidity.
+Project site and whitepaper  https://cabalinsider.art/
+OTC page announcement  https://x.com/0xhadrian/status/2130078550015521168
+First recorded card sale  https://robin.etherscan.io/tx/0x8bbd25f33824708b63d8ad95b92d97c389bffadf510c91b65bb2a40b95acbcef
+CABINS (Robinhood)
+MCap $30.94K · Since launch $789.45K · Liquidity $13.21K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Pool: 0x1cb27405d78b43008471d8cb18636d18125bf099a6f0b8b34a82268a4b4b2c86
+CA: `0xe3c9982b169420747826d9ddf72264284437d6c5`
+Ave: https://ave.ai/token/0xe3c9982b169420747826d9ddf72264284437d6c5-robinhood
+
+# Blip announces its launchpad
+Blip said its launchpad was live, with BLIP as an optional pair for new tokens and a way to send creator earnings to its card. The announcement gave the same Solana mint tracked last night. The original WBTC pool traded $768.38K over 24 hours.
+Blip launchpad announcement  https://x.com/Blip_Cards/status/2129992973479977241
+BLIP (SOL)
+MCap $270.42K · Pool 24h vol $768.38K · Liquidity $48.63K · 24h change -11.40%
+Observation
+Pool: 2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA: `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave: https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# AMC namesake replies as volume falls
+The account linked to A Meme Coin on Robinhood Chain replied to AMC CEO Adam Aron’s post about planned delisting requests, asking what the concern was. No related delisting announcement from Robinhood was found. Six-hour volume in the same pool fell from about $4.09M in the evening brief to $205.11K.
+Token account reply  https://x.com/amemecoinrh/status/2129896497038889445
+AMC CEO’s original post  https://x.com/CEOAdam/status/2129787824014610545
+A Meme Coin (Robinhood)
+MCap $5.86M · Pool 24h vol $4.74M · Liquidity $1.01M · 24h change +47.69%
+Observation
+GoPlus check incomplete
+Pool: 0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071
+CA: `0x385f4f8ae47651ce5f58f5265395a669f8281e18`
+Ave: https://ave.ai/token/0x385f4f8ae47651ce5f58f5265395a669f8281e18-robinhood
+
+# Also: TCC and Starknet
+TCC’s tracker moved from 437 to 439 total pulls, both at C-tier. Starknet says users can trade its tokens in the Pump.fun app using an existing USDC balance.
+TCC tracker  https://www.tcc.online/api/pulls
+Starknet announcement  https://x.com/Starknet/status/2129991870499688825
+
+For information only. Not investment advice. · ave.ai

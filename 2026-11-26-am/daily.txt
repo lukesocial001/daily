@@ -1,0 +1,113 @@
+﻿【Ave 行情快报 · 11/26 早报】
+
+大盘行情｜币安现货，滚动 24 小时
+BTC  60,863.17 USDT  +3.11%
+ETH  1,702.98 USDT  +2.94%
+BNB  557.94 USDT  +3.19%
+SOL  71.23 USDT  +3.59%
+
+Pump.fun 提议加收新币首区块交易费
+
+Pump.fun 创始人 Alon 公布一项收费计划。按提案，自 12 月 4 日起，新币上线首个区块内，开发者以外的钱包交易将额外收费，提案拟将一半新增费用用于回购并销毁 PUMP。
+
+Alon 原帖  https://x.com/a1lon9/status/2125718869058650591
+
+圣迭戈街头的布丁狗成了 Solana 币梗
+
+有人在 X 晒了圣迭戈街头的布丁狗图案。昨晚 19:12，账号 Kodaq 转发这张照片，随后在同一串贴出 Pompom 的完整 Solana 合约。19:16，PumpSwap 的 SOL 主池开出，累计成交 347.00 万美元。
+
+圣迭戈原图  https://x.com/myheartmargiela/status/2125118891391361344
+社区贴 CA  https://x.com/KodaqSOL/status/2125548798491459648
+主池  https://dexscreener.com/solana/7kNYdYbHbGMdQczmKSxqNzg4p4pGc6VpERzMfPBptGso
+
+Pompom（Solana）｜SOL
+市值 $120.12K｜主池成立以来 $3.47M｜流动性 $28.62K
+CA  5EmvWDizkpjAXbcfCcVq69w1id8GaLzi4LLwtuSgpump
+Ave  https://ave.ai/token/5EmvWDizkpjAXbcfCcVq69w1id8GaLzi4LLwtuSgpump-solana
+交易池  https://dexscreener.com/solana/7kNYdYbHbGMdQczmKSxqNzg4p4pGc6VpERzMfPBptGso
+
+一场直播争论被 Solana 社区做成 Zero
+
+ZeroSumEnjoyer 和 Rasmr 在直播里争论做交易与做节目。片段传开后，社区发帖把争论做成 Solana 的 Zero，SOL 主池于 08:13 开出。累计成交 184.32 万美元，近一小时成交 53.82 万美元，市值 73.45 万美元。
+
+直播片段  https://x.com/CryptoMikli/status/2125685920313516357
+社区发行帖  https://x.com/comethankme12/status/2125743883300524380
+Zero 主池  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+
+Zero｜SOL
+市值 $734.53K｜主池成立以来 $1.84M｜流动性 $66.10K
+CA  DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump
+Ave  https://ave.ai/token/DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump-solana
+交易池  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+
+BSC「黄大仙」用 NVDAB 做报价
+
+08:18，有人把一段动画里的「玄铁算力坊主」解读为黄仁勋梗，并提议用英伟达代币化股票做底池。BSC 同名币的 Flap 发行页引用了这条解读，实际主池以 NVDAB 报价，开池以来成交 42.25 万美元。该关联来自社区帖和发行资料。
+
+社区原帖  https://x.com/BSCJDW/status/2125745895274909968
+Flap 发行页  https://flap.sh/bnb/0xa3dfecd6298d37f98ca17e19bdff902d2bbf7777
+NVDAB 主池  https://dexscreener.com/bsc/0x0150fC068E28c3112f5E315BDD1028029Cb8f527
+
+黄大仙｜BSC
+市值 $59.86K｜主池成立以来 $422.50K｜流动性 $21.96K
+CA  0xa3dfecd6298d37f98ca17e19bdff902d2bbf7777
+Ave  https://ave.ai/token/0xa3dfecd6298d37f98ca17e19bdff902d2bbf7777-bsc
+交易池  https://dexscreener.com/bsc/0x0150fC068E28c3112f5E315BDD1028029Cb8f527
+
+晚报追踪｜昨刊「小人物」原池深度降到约 4,627 美元
+
+昨晚 BSC「小人物」的 USDT 原池流动性约 66.92 万美元，今早同池只剩 4,626.74 美元。美元价格较昨晚出刊快照跌逾 99.99%。这个对照来自同一合约和交易池，仍在核具体交易成因。
+
+昨晚简报  https://daily.ave.ai/2026-11-25-pm/
+同一 USDT 池  https://dexscreener.com/bsc/0x43E610Ef88A1cbC597C75FF138D7425b81421212
+
+小人物｜BSC
+市值 $2.46K｜主池成立以来 $6.41M｜流动性 $4.63K
+CA  0x6472aebcb6dfb31143fc3a47290d85c82c0a7777
+Ave  https://ave.ai/token/0x6472aebcb6dfb31143fc3a47290d85c82c0a7777-bsc
+交易池  https://dexscreener.com/bsc/0x43E610Ef88A1cbC597C75FF138D7425b81421212
+
+昨晚追踪｜抗癌主题币新增锁仓与入账
+
+Solana 抗癌主题币新增的 Streamflow 托管账户实存约 1,357.35 万枚。两个托管账户合计占当前链上总供应约 30.13%。公示募捐地址另新增 1.91 SOL，累计 56.90 SOL。公益机构的最终收款仍待独立确认。
+
+新增锁仓  https://app.streamflow.finance/contract/solana/mainnet/6GKuBG1Gk5Wv6tSf3vGAqX2mNGNxP6VkitrF7cmxEw5U
+新增募捐地址入账  https://explorer.solana.com/tx/8TcDPEJzbFtgRH9vY2Y8FUcEt2d5kEJhKJRw1zNfKcMVdNH421xV8vENS47hF5fK2b4a2oG3fZe9wpo4rxyZvqD
+
+抗癌主题币｜SOL
+市值 $11.28K｜主池成立以来 $429.13K｜流动性 $6.68K
+CA  4UMErmfmKzDCVmHrwBUbnDnbQnVKVYAcT7X5AdTkpump
+Ave  https://ave.ai/token/4UMErmfmKzDCVmHrwBUbnDnbQnVKVYAcT7X5AdTkpump-solana
+交易池  https://dexscreener.com/solana/BhyH1hCM1pUsCJBV5nASSWiX8p7xmtN4D7HPCVs63vbp
+
+昨晚追踪｜Bullpen 称已关闭相关旧系统
+
+昨晚，Bullpen 称相关旧系统已永久关停，计划请独立安全机构复核并公开结果。平台称事件看来针对 Ansem。Solana ANSEM 仍按昨晚同一 Black Bull 池跟踪，滚动 24 小时成交 206.45 万美元。
+
+Bullpen 公告  https://x.com/BullpenFi/status/2125585437687181318
+独立复核计划  https://x.com/BullpenFi/status/2125585439775998206
+ANSEM 原池  https://dexscreener.com/solana/FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC
+
+ANSEM（Black Bull）｜SOL
+市值 $19.35M｜主池24h成交 $2.06M｜流动性 $770.69K
+CA  9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump
+Ave  https://ave.ai/token/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump-solana
+交易池  https://dexscreener.com/solana/FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC
+
+四链 DEX 成交｜11/25 UTC 日，较前日
+BSC  7.87 亿美元  -10.73%
+Solana  7.13 亿美元  -51.06%
+Ethereum  13.89 亿美元  +0.76%
+Base  12.31 亿美元  +14.83%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-26-am/
+
+🧭 Ave「当下主线」
+https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

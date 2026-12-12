@@ -1,0 +1,127 @@
+﻿【Ave 行情快报 · 11/26 晚报】
+
+大盘行情｜币安现货，滚动 24 小时
+BTC  60,951.98 USDT  +3.51%
+ETH  1,704.00 USDT  +4.02%
+BNB  555.35 USDT  +2.99%
+SOL  71.22 USDT  +5.51%
+
+SpaceX 更新赠股时间，社区做出 SpaceXLife
+
+SpaceX 公告拟向目前有效的 Trump Accounts 各赠一股新发行的 A 类普通股，马斯克承诺按数量匹配。他下午补充了股票赠送的转入时间表：公司那一股计划 12 月转入，个人那一股要等到 2027 年 6 月限售期结束。
+BSC 的 SpaceXLife（0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777）来自社区接梗。@lebombjam 在上午引用马斯克赠股帖，以「Binance Life」作类比提出「SPACEX LIFE」。17 秒后，该合约开出以代币化 SpaceX 凭证 SPCXB 报价的池，Flap 发行页挂了两条原帖。
+18:34 复核，DexScreener 对应主池显示约 7.7 万美元估值、2.69 万美元流动性，开池以来成交约 147.94 万美元。7.7 万美元为池价乘以链上 10 亿枚总供应量的估值，流通市值暂未独立核实。同池 GeckoTerminal 的完全稀释估值约 7.65 万美元。
+其余两枚今日新开的接梗社区币分属 BSC 和 Solana：BSC 的 SpaceXCoin（DDE 合约）发行页挂了社区翻出的 CZ 2019 年旧帖，13:27 开出的 PancakeSwap 主池以 SpaceX 代币化证券凭证 SPCXB 报价，开池累计成交 196.94 万美元，市值约 26.19 万美元；Solana 这边，硅谷特斯拉车主俱乐部发了马斯克版圣诞老人图，社区顺势接梗做成 Elonmas，PumpSwap SOL 主池开池累计成交 135.93 万美元，市值约 26.60 万美元。上述均属独立社区币，SpaceX 的股票赠送走单独的账户安排。
+同题观察｜BSC 的 SpaceCoin（SPC）早在 11 月 12 日便已开出 SPCXB 报价老池。老池当前市值约 107.47 万美元，滚动 24 小时成交仅 2,626 美元。
+
+SpaceX 公司公告  https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx
+马斯克公布时间表  https://x.com/elonmusk/status/2125832205301878841
+SpaceXLife（FB8）社区原帖  https://x.com/lebombjam/status/2125798489829355606
+SpaceXLife 发行页  https://flap.sh/bnb/0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777
+SpaceXLife SPCXB 主池  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+GeckoTerminal 同池估值  https://www.geckoterminal.com/bsc/pools/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+SpaceXCoin BSC 发行页  https://flap.sh/bnb/0xdde27483de8c958e4d2657d64eb7551717457777
+CZ 2019 年帖  https://x.com/cz_binance/status/1123505046652506112
+SPCXB 发行说明  https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---12-june-2026---spacex-bstocks_06_12_2026_17-32-11.pdf
+SpaceXCoin SPCXB 池  https://dexscreener.com/bsc/0x88011D9107C6a8118aFB0a1e7ff4F376F988b846
+车主俱乐部原图  https://x.com/teslaownersSV/status/2125815882312204626
+Elonmas 接梗帖  https://x.com/dv3333333/status/2125816503110935022
+Elonmas SOL 池  https://dexscreener.com/solana/3HZez3ezzSDTZaT12pqMZwii8Ury9rknjQumsJQYwYt7
+SpaceCoin SPCXB 池  https://dexscreener.com/bsc/0x9B2613A8D53eC53fBFdfbfA2c0B835057FEF3f0b
+
+SpaceXLife｜BSC
+市值 $77.01K｜主池成立以来 $1.48M｜流动性 $26.86K
+CA  0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777
+Ave  https://ave.ai/token/0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777-bsc
+交易池  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+GoPlus 检测信息不完整
+SPCXB 报价，市值按总量估算
+
+SpaceXCoin｜BSC
+市值 $261.88K｜主池成立以来 $1.97M｜流动性 $49.80K
+CA  0xdde27483de8c958e4d2657d64eb7551717457777
+Ave  https://ave.ai/token/0xdde27483de8c958e4d2657d64eb7551717457777-bsc
+交易池  https://dexscreener.com/bsc/0x88011D9107C6a8118aFB0a1e7ff4F376F988b846
+GoPlus 检测信息不完整
+以 SpaceX 代币化证券凭证 SPCXB 报价
+
+SpaceCoin（SPC）｜BSC
+市值 $1.07M｜主池24h成交 $2.63K｜流动性 $100.13K
+CA  0xe864ef020922ff95ba9fa7cee78c26143c5b7777
+Ave  https://ave.ai/token/0xe864ef020922ff95ba9fa7cee78c26143c5b7777-bsc
+交易池  https://dexscreener.com/bsc/0x9B2613A8D53eC53fBFdfbfA2c0B835057FEF3f0b
+观察
+11/12 已开池，SPCXB 报价
+
+Elonmas｜SOL
+市值 $266.01K｜主池成立以来 $1.36M｜流动性 $39.27K
+CA  6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump
+Ave  https://ave.ai/token/6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump-solana
+交易池  https://dexscreener.com/solana/3HZez3ezzSDTZaT12pqMZwii8Ury9rknjQumsJQYwYt7
+GoPlus 检测信息不完整
+PumpSwap SOL 主池
+
+「发币曲线」被画成绿发角色，PUMPCHAN 午后成交活跃
+
+Solana 的 PUMPCHAN 社区把发币曲线画成一个绿发角色，项目号上午发帖介绍这个设定，官网将其明确标为独立社区项目（非 Pump.fun 官方吉祥物）。PumpSwap 的 SOL 主池开池以来累计成交 207.09 万美元，其中近 6 小时成交 156.12 万美元，当前市值约 582.11 万美元。
+
+PUMPCHAN 项目帖  https://x.com/PumpChanMeme/status/2125777253632241903
+项目官网  https://www.thepumpchan.lol
+PUMPCHAN 主池  https://dexscreener.com/solana/DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB
+
+PUMPCHAN｜SOL
+市值 $5.82M｜主池成立以来 $2.07M｜流动性 $176.71K
+CA  Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump
+Ave  https://ave.ai/token/Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump-solana
+交易池  https://dexscreener.com/solana/DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB
+独立社区币，非 Pump.fun 官方吉祥物
+
+纽约感恩节游行因强风改期，社区做出「迎风气球鸟」
+
+梅西百货百年感恩节游行因预期强风改至周六举行。Solana 的 NORFEATH 社区把这场风暴画进一只原创气球鸟，项目站用虚构航行日志讲述它顶着大风穿过纽约的故事。官网对应的 SOL 主池成立以来累计成交 171.88 万美元，近 6 小时成交 49.47 万美元，当前市值约 43.96 万美元。
+
+游行改期  https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba
+社区角色与合约  https://norfeather.lol
+NORFEATH 主池  https://dexscreener.com/solana/FUzScAtZzSt9rzMtt2pCDLPpJ1ikYC5LgDNjYtfWyqdj
+
+NORFEATH｜SOL
+市值 $439.61K｜主池成立以来 $1.72M｜流动性 $49.02K
+CA  3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump
+Ave  https://ave.ai/token/3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump-solana
+交易池  https://dexscreener.com/solana/FUzScAtZzSt9rzMtt2pCDLPpJ1ikYC5LgDNjYtfWyqdj
+Solana 社区原创角色
+
+早报追踪｜争论牵出 1 万美元插曲，Zero 原池降温
+
+早上，ZeroSumEnjoyer 发图称给 Rasmr 转了 1 万美元。下午，Rasmr 发自拍视频称自己收到一笔 1 万美元（未点名对方）。转账细节目前只有两人的发文和截图可对照。
+早报跟踪的 Solana Zero 同一 SOL 原池，美元价格较早报快照（0.0007359 美元）跌 65.10% 至 0.0002568 美元，近一小时成交从 53.82 万美元降至 2.47 万美元，当前市值约 25.64 万美元，开池累计成交 411.02 万美元。
+
+ZeroSumEnjoyer 发帖  https://x.com/ZeroSumEnjoyer/status/2125725309928374462
+Rasmr 下午视频  https://x.com/rasmr_eth/status/2125837479022600631
+今早简报  https://daily.ave.ai/2026-11-26-am/
+Zero 原 SOL 池  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+
+Zero｜SOL
+市值 $256.36K｜主池成立以来 $4.11M｜流动性 $41.49K
+CA  DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump
+Ave  https://ave.ai/token/DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump-solana
+交易池  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+观察
+GoPlus 检测信息不完整
+早报同一 SOL 原池
+
+四链 DEX 成交｜11/25 UTC 日，较前日
+BSC  7.87 亿美元  -10.73%
+Solana  7.13 亿美元  -51.06%
+Ethereum  13.95 亿美元  +1.15%
+Base  12.31 亿美元  +14.83%
+
+🧭 Ave「当下主线」
+https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

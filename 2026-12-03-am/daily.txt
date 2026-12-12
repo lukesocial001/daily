@@ -1,0 +1,74 @@
+【Ave 早报 · 12-03】
+
+BTC $59,167.29 -0.87%  ETH $1,656.43 -0.18%  BNB $560.42 -0.92%  SOL $70.87 -1.99%
+链上温度（24h DEX 成交）：BSC $743.40M -15.39%  Solana $619.71M -52.85%  Ethereum $1.17B -11.25%  Base $989.80M -9.53%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# 同一地址从 BSC 两池换出 271 万 USDT
+昨天下午是 Nina 同名池，今晨是 MON 同名池。BSC 池与币安上线的 Monad 原生 MON 是两种资产。
+
+# 小蚂蚁开盘，申购约 4.24 万 BNB
+Flap 的 ONE 合约实际接受约 18 BNB。WBNB 主池开盘以来成交约 247 万美元。
+小蚂蚁（BSC）
+市值 $582.12K · 主池成立以来 $2.47M · 流动性 $149.08K · 24h涨跌 暂缺
+GoPlus 检出风险
+GoPlus · external_call
+行情池：0x7ddefb4631ef271665e78cd0d82b84778fcc629f
+CA：`0x398e28cb1af85cf8f0af2735502c222a71267777`
+Ave：https://ave.ai/token/0x398e28cb1af85cf8f0af2735502c222a71267777-bsc
+
+# 马斯克谈《基地》，社区发 TERMINUS
+访谈里提到的是《基地》里的虚构星球。Solana 的 SPCXx 主池开盘以来成交约 109 万美元。
+TERMINUS（SOL）
+市值 $360.01K · 主池成立以来 $1.09M · 流动性 $46.25K · 24h涨跌 暂缺
+GoPlus 检出风险
+GoPlus · transfer_fee_upgradable
+行情池：4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB
+CA：`6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
+Ave：https://ave.ai/token/6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR-solana
+
+# IShowSpeed 公布新鞋，粉丝发币
+Balun 首款鞋叫 SPD-01。粉丝币 ishoespeed 的 Solana 主池开盘以来成交约 108 万美元。
+ishoespeed（SOL）
+市值 $106.85K · 主池成立以来 $1.08M · 流动性 $23.92K · 24h涨跌 暂缺
+行情池：FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa
+CA：`BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
+Ave：https://ave.ai/token/BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad-solana
+
+# Omni 新增九种创作者费分配选项
+发币时可设定创作者费去向，实际选中的用途和比例显示在各币详情页的币名旁。
+Omni（SOL）
+市值 $162.73K · 主池成立以来 $604.46K · 流动性 $32.06K · 24h涨跌 暂缺
+行情池：2E2jnDZX6bgDqt1z7nRwWABspv89d7zbxi6iFdnrbpiA
+CA：`3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
+Ave：https://ave.ai/token/3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU-solana
+
+# BLACKOUT 开池，项目展示离线扫码
+项目展示断网签名和联网提交的扫码流程，页面配置指向 Solana 主网。短信支付还在预告。
+BLACKOUT（SOL）
+市值 $252.07K · 主池成立以来 $734.19K · 流动性 $35.76K · 24h涨跌 暂缺
+观察
+行情池：34joAtqzBMyA5vN4jAcUxGvL26GJMcn2UoDNsxZDz3VF
+CA：`8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+Ave：https://ave.ai/token/8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump-solana
+
+# 登月纪念板启发 BSC 的 Soratan
+Astrobotic 计划把吉祥物造型的纪念板送往月球南极。BSC 社区币的 SPCXB 主池累计成交约 40 万美元。
+Soratan（BSC）
+市值 $115.02K · 主池成立以来 $399.61K · 流动性 $32.18K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0x0cbe98bf2fd6b6a580aff79151858c0e0460d238
+CA：`0x049d62f45f1d4a22db9eeabcb37d2f873b027777`
+Ave：https://ave.ai/token/0x049d62f45f1d4a22db9eeabcb37d2f873b027777-bsc
+
+# EGG 发布短片《The Last Shell》首集
+EGG 主池开盘以来成交约 78.2 万美元。币价近 6 小时跌约 71%。
+EGG（Elysium）
+市值 $77.41K · 主池成立以来 $782.46K · 流动性 $26.15K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xa28f3342f20caa49c8ba0edcc217a0dbaad931911dafd6cca95fb9ea1f7290ff
+CA：`0xcb0bb01149163afeb8e1a80787a265f87634b6b5`
+Ave：https://ave.ai/token/0xcb0bb01149163afeb8e1a80787a265f87634b6b5-elysium
+
+内容仅供参考，不构成投资建议 · ave.ai

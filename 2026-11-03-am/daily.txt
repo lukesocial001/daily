@@ -1,0 +1,68 @@
+【Ave 早报 · 11-03】
+
+BTC $76,687.33 -2.28%  ETH $2,250.39 -2.04%  BNB $695.76 -2.32%  SOL $91.75 -3.47%
+链上温度（24h DEX 成交）：Solana $1.40B +55.11%  BSC $755.97M +32.18%  Base $1.65B +190.65%  Ethereum $1.99B +67.63%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# 安全梗与金库玩法活跃
+BSC的SAFU延续资金安全梗，主池交易活跃；币安魂称正在部署金库，Friends & Family社区更新费用钱包。
+SAFU（BSC）
+市值 $1.71M · 主池24h成交 $2.89M
+CA：`0xdd806e436dda5588bf54061c11590c77ddc87777`
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+币安魂（BSC）
+市值 $211.91K · 主池成立以来 $337.58K
+CA：`0x58dc8085b2518c4c1c543b116caec08e1b527777`
+Ave：https://ave.ai/token/0x58dc8085b2518c4c1c543b116caec08e1b527777-bsc
+4FNF（BSC）
+市值 $61.37K · 主池24h成交 $136.36K
+CA：`0x66ed09be14417e8a2f06e1cc5e324599109a7777`
+Ave：https://ave.ai/token/0x66ed09be14417e8a2f06e1cc5e324599109a7777-bsc
+
+# Agent身份铸造延伸
+BSC的AGC按日重置Agent铸造额度；JAGENT将身份铸造与流动性注入结合，社区围绕链上身份探索代币发行。
+AGC（BSC）
+市值 $524.06K · 主池成立以来 $1.13M
+CA：`0x63dea5acdbe1f27c968907d08610a5f0a0284ba6`
+Ave：https://ave.ai/token/0x63dea5acdbe1f27c968907d08610a5f0a0284ba6-bsc
+JAGENT（BSC）
+市值 $3.28M · 主池24h成交 $1.87M
+CA：`0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15`
+Ave：https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+
+# 侠盗梗添犬类分支
+Solana的RICO结合侠盗游戏题材与犬类形象，GATO延续猫图二创；同题材社区币继续交易，游戏梗扩展到不同动物形象。
+GATO（SOL）
+市值 $13.42M · 主池24h成交 $3.04M
+CA：`HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump`
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+RICO（SOL）
+市值 $214.22K · 主池成立以来 $750.07K
+CA：`8kuQg3WivDtL85VEdw2jEmSXjYt6EEeYBATJ4DtQpump`
+Ave：https://ave.ai/token/8kuQg3WivDtL85VEdw2jEmSXjYt6EEeYBATJ4DtQpump-solana
+GTA6（SOL）
+市值 $13.19M · 主池24h成交 $158.41K
+CA：`4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz`
+Ave：https://ave.ai/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz-solana
+
+# 仓鼠头像与豆助二创
+Solana的HAMSTER围绕张嘴仓鼠制作像素头像并形成新池交易；MAMESUKE沿用豆助柴犬与绿色包袱形象，宠物二创延续。
+HAMSTER（SOL）
+市值 $141.66K · 主池成立以来 $694.36K
+CA：`7gCND4jhgJ8Mq1XxNhRdercinXh7fcCDPjA9uEQLk3f2`
+Ave：https://ave.ai/token/7gCND4jhgJ8Mq1XxNhRdercinXh7fcCDPjA9uEQLk3f2-solana
+MAMESUKE（SOL）
+市值 $880.94K · 主池成立以来 $807.20K
+CA：`SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK`
+Ave：https://ave.ai/token/SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK-solana
+
+# 刺猬梗接上对冲话题
+Solana的HEDGE将刺猬蜷缩自保与市场对冲相连，以USDC配对形成交易，动物形象延伸出金融文字梗。
+HEDGE（SOL）
+市值 $77.07K · 主池成立以来 $1.50M
+CA：`wDSAqt4tEZpDAwB9XY6ejkZvMFuT1zUMjUh67txeYhf`
+Ave：https://ave.ai/token/wDSAqt4tEZpDAwB9XY6ejkZvMFuT1zUMjUh67txeYhf-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

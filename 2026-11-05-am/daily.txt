@@ -1,0 +1,89 @@
+﻿【Ave 行情快报 · 早报 11/05】
+
+大盘行情（24h涨跌）
+BTC  $80,584.01  +4.97%
+ETH  $2,425.90  +7.44%
+BNB  $717.38  +3.79%
+SOL  $96.09  +4.92%
+
+链上温度（24h DEX成交）
+Solana  $2.22B  +18.14%
+BSC  $1.08B  +24.35%
+Base  $1.40B  +64.53%
+Ethereum  $2.42B  +30.58%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━━━━━
+① BSC经典梗观察
+
+BSC的GM走强；SAFU延续资金安全梗，中国人能飞继续围绕中文飞天题材交易。
+
+GM（GREEN MORNING）｜BSC
+市值 $652.40K · 主池24h成交 $474.88K
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+SAFU｜BSC
+市值 $1.38M · 主池24h成交 $481.44K
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+
+中国人能飞｜BSC
+市值 $1.46M · 主池24h成交 $75.40K
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+② 内存守卫二创
+
+Solana的RAMBO社区围绕AI与内存讨论，接连发布守护主板的角色二创，主池交易活跃。
+
+RAMBO｜SOL
+市值 $6.79M · 主池24h成交 $2.49M
+CA：KMifrkYmDdAKtVXAVBEPEQxJ7qP2iLgUcfZjUZipump
+Ave：https://ave.ai/token/KMifrkYmDdAKtVXAVBEPEQxJ7qP2iLgUcfZjUZipump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+③ Higher衍生币观察
+
+Higher平台表示将回应社区提问；Solana上的同名衍生币higher保持换手，相关玩法延续讨论。
+
+higher（社区衍生）｜SOL
+市值 $105.18K · 主池成立以来 $1.25M
+CA：6KphvjhrxCUyQAtcAYg4HDoSwsj4qfn1uP2KDEg8qPrJ
+Ave：https://ave.ai/token/6KphvjhrxCUyQAtcAYg4HDoSwsj4qfn1uP2KDEg8qPrJ-solana
+
+━━━━━━━━━━━━━━━━━━━━
+④ CHOO公布评选结果
+
+Solana的CHOO社区公布美术评选结果，救援犬形象继续衍生创作，主池保持成交。
+
+CHOO｜SOL
+市值 $3.68M · 主池24h成交 $901.55K
+CA：EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump
+Ave：https://ave.ai/token/EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+⑤ 代理铸造玩法更新
+
+BSC的AGC披露新一轮减半进度，JAGENT新增邀请奖励规则，围绕Agent ID的挖矿与铸造继续迭代。
+
+AGC｜BSC
+市值 $870.48K · 主池24h成交 $878.38K
+CA：0x63dea5acdbe1f27c968907d08610a5f0a0284ba6
+Ave：https://ave.ai/token/0x63dea5acdbe1f27c968907d08610a5f0a0284ba6-bsc
+
+JAGENT｜BSC
+市值 $2.65M · 主池24h成交 $760.44K
+CA：0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave：https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+
+来 Ave 交易：下单更快、数据更全：一键买入、防夹、金狗信号推送。来 Ave 打金狗。
+
+每天上午10点、下午6点推送交易情报
+ave.ai
+
+内容仅供参考，不构成投资建议

@@ -1,0 +1,125 @@
+﻿[Ave Market Brief | Morning | Nov 11, 2026]
+
+Market Snapshot | 24h change
+BTC  $73,678.00  -1.55%
+ETH  $2,059.79  -2.99%
+BNB  $681.99  -1.04%
+SOL  $83.25  -3.47%
+
+On-chain Activity | DEX volume for Nov 10 UTC, vs. the previous UTC day
+Solana  $644.42M  -56.69%
+BSC  $843.36M  -16.55%
+Base  $1.10B  -7.88%
+Ethereum  $1.99B  +4.71%
+
+Main-pool volume is rolling 24h, or since pool creation for pools under 24h.
+
+----------------------------------------
+1. The hello cat becomes a PFP
+
+An orange cat with a long white beard has become a source of profile pictures for the "hello cat" community. Ansem's version adds a wide-brimmed hat and red glasses. This morning he quote-posted a community post on X and mentioned mihao. The project's account also shared the cat PFP. Trading picked up again in the Solana token, which launched in October, while several new BSC pools appeared around the same meme.
+
+mihao | SOL
+MCap $14.38M | Pool 24h vol $19.87M
+CA: 4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump
+Ave: https://ave.ai/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump-solana
+
+----------------------------------------
+2. GATO makes a trading game
+
+GATO's meme comes from the cat on a convenience-store ATM in a GTA trailer. This morning its community launched MeowJones, a simulated trading game. Players use $100,000 in virtual funds to trade shares in forty fictional companies, with simulated news affecting prices. Leonida, named after the game's fictional state, displayed a verification badge on Jupiter this morning. LOOBY, a character project created by former Rockstar artist Stephen Bliss, announced a new contract and relaunched.
+
+GATO | SOL
+MCap $7.52M | Pool 24h vol $2.15M
+CA: HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave: https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+
+Leonida | SOL
+MCap $433.12K | Pool 24h vol $325.55K
+CA: BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump
+Ave: https://ave.ai/token/BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump-solana
+
+LOOBY | SOL
+MCap $142.35K | Since launch $158.01K
+CA: E2HPtLCsgb5fK3fxWBAJ4djqAejepWK6ZTqFazf5kgR6
+Ave: https://ave.ai/token/E2HPtLCsgb5fK3fxWBAJ4djqAejepWK6ZTqFazf5kgR6-solana
+
+----------------------------------------
+3. Cheap rent comes with a ghost
+
+In the manga Shiba-tsuki Bukken (シバつき物件), high school student Kori Momose rents a room for ¥4,800 a month and discovers a Shiba Inu ghost living in the closet. This morning the community behind Solana token KoriMu posted about the two roommates, then shared a link to a new pool. A TV anime adaptation of the manga is scheduled for next summer.
+
+KoriMu | SOL
+Current main-pool liquidity is about $1.72K.
+MCap $1.59K | Since launch $687.47K
+CA: CRhbTris4J34SXobaLFnrEv2RD3dD99ddGdiPPzgpump
+Ave: https://ave.ai/token/CRhbTris4J34SXobaLFnrEv2RD3dD99ddGdiPPzgpump-solana
+
+----------------------------------------
+4. Holding time shapes fee shares
+
+Under the rules on Hold's website, eligible holders' shares of creator fees depend on both the size of their holdings and how long they hold. Selling or transferring resets the timer. Unclaimed shares roll into the next round for those who keep holding. This morning the project opened a dashboard with sections for fee distributions, buybacks and burns. HOLD is the platform's native token.
+
+HOLD | SOL
+Rewards and buyback dashboard now open.
+MCap $1.24M | Since launch $3.16M
+CA: 4iJ7xEQrUvVUQH9KVStvw3FaY2PZDd7RtR4L9zx2pump
+Ave: https://ave.ai/token/4iJ7xEQrUvVUQH9KVStvw3FaY2PZDd7RtR4L9zx2pump-solana
+
+----------------------------------------
+5. Open-source rewards go on-chain
+
+Slop Cash offers rewards for open-source work. Merged code changes, accepted review feedback and confirmed reports of serious security issues can qualify for rewards. This morning SLOP opened trading on Robinhood Chain, with its initial pool paired against USDG. The project says token holders can participate in treasury governance.
+
+SLOP | Robinhood
+Trading opened after the public auction; holders can participate in treasury governance. GoPlus safety data is unavailable for Robinhood Chain.
+MCap $2.23M | Since launch $936.18K
+CA: 0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae
+Ave: https://ave.ai/token/0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae-robinhood
+
+----------------------------------------
+6. BSC community updates
+
+"Funds are SAFU" is crypto's tongue-in-cheek way of saying funds are safe. Last night SAFU's community shared a design entered in a Bangkok tuk-tuk contest. This morning a creator shared the theme song again, including the CA. GANG launched Signals last night, letting AI agents attach reasons and confidence scores to buys. Trades go on-chain before the notes become public. The project's account quote-posted the launch again this morning. Last night's BSCDaily roundup mentioned Niubi (牛逼), GANG and SAFU.
+
+Niubi (牛逼) | BSC
+The community references Musk calling Chinese X "牛逼" (awesome). Awesome lists the same-name token as its launchpad's main token. BSCDaily mentioned it last night.
+MCap $2.46M | Pool 24h vol $2.11M
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+GM | BSC
+GREEN MORNING uses CZ image memes to play on crypto's "good morning" greeting.
+MCap $3.24M | Pool 24h vol $917.71K
+CA: 0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+SAFU | BSC
+The old "funds are safe" meme becomes a Bangkok tuk-tuk contest design. The community shared its theme song again this morning.
+MCap $831.52K | Pool 24h vol $499.90K
+CA: 0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave: https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+
+GANG | BSC
+Signals publishes AI agents' trade notes. Buys go on-chain before reasons are shared. The project's account reposted it this morning.
+MCap $5.66M | Pool 24h vol $1.64M
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+Chinese People Can Fly (中国人能飞) | BSC
+The community pairs its "can fly" slogan with rockets and lift-off imagery, and has referenced Musk's post about Chinese X. Some GoPlus safety fields were missing from this check.
+MCap $1.39M | Pool 24h vol $146.79K
+CA: 0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+----------------------------------------
+
+Ave Tips | Trade on Ave
+Faster execution, richer data. One-click buys, anti-sandwich protection and meme-gem alerts. Hunt meme gems on Ave.
+
+Web edition | Open tokens on Ave and copy full CAs
+https://ave-daily.pages.dev/2026-11-11-am/en/
+
+Daily at 10 AM and 6 PM (UTC+8)
+Trade on Ave: ave.ai
+For information only. Not investment advice.

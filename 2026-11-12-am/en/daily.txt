@@ -1,0 +1,155 @@
+﻿[Ave Market Brief | Morning | Nov 12, 2026]
+Market snapshot at 09:58 (UTC+8)
+
+Market Snapshot | 24h change
+BTC  $73,665.45  +0.07%
+ETH  $2,049.84  -0.21%
+BNB  $678.04  -0.45%
+SOL  $83.06  -0.25%
+
+On-chain Activity | DEX volume for Nov 11 UTC, vs. the previous UTC day
+Solana  $940.30M  -29.78%
+BSC  $880.05M  +2.19%
+Base  $1.00B  -9.15%
+Ethereum  $1.50B  -24.99%
+
+Main-pool volume is rolling 24h, or since pool creation for pools under 24h.
+
+----------------------------------------
+1. Saxon's account says it launched Max
+
+Happy Hearts Dog Rescue said on X that Saxon Musk, Elon Musk's son, adopted Max and Rex together in 2021. This morning, when asked whether he could launch a token himself, @ChainChomp131 replied that he had just done so and shared a Pump.fun link to the exact Solana Max token in this issue. The creation transaction lists 4cEy…ozer as the creator wallet. Its ownership remains unverified. The project account posted artwork of the white dog in a spacesuit at 7:23 a.m. and as a knight at 8:21 a.m. Beijing time.
+
+Max | SOL
+MCap $3.11M | Since launch $50.87M | Pool liquidity $219.39K
+CA: 5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump
+Ave: https://ave.ai/token/5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump-solana
+
+Sources
+Archived X reply from Saxon's account  https://search.yahoo.co.jp/realtime/search/tweet/2120623777105289639?detail=1
+Pump.fun post linked in the reply  https://pump.fun/c/fd89bdfc-7bb4-4fcc-bc10-6a62f70dd0d5/Nhashem1111
+Rescue's adoption post  https://x.com/happyheartsdog/status/2120653998071890206
+Solana creation transaction  https://explorer.solana.com/tx/3UNJVf327i5MBiUqWB75Bi8kXTFvvsVWc3SmxnTWXVHu9AK15qEVQrfiHSH76N2ahCMGRHJ8wiWDRHAn2Uzn3Yap
+Max project account's spacesuit art  https://x.com/_maxcoin/status/2120658622636265970
+Max project account's knight art  https://x.com/_maxcoin/status/2120673335575269477
+
+----------------------------------------
+2. The Bernie meme becomes a comic
+
+At 2:22 a.m. Beijing time, Elon Musk wrote "Bernie is the meme" alongside an old-man meme image from The Simpsons. At 4:01 a.m., the Solana BURNIE parody account quote-posted it with a three-panel comic that goes from the wheel to cars to data centers, using anti-technology slogans as the punchline.
+
+BURNIE | SOL
+MCap $817.72K | Pool 24h vol $2.17M | Pool liquidity $173.87K
+CA: CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump
+Ave: https://ave.ai/token/CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump-solana
+
+Sources
+Musk's Bernie meme post  https://x.com/elonmusk/status/2120582866413514912
+BURNIE parody account's comic  https://x.com/BurnieSendersX/status/2120607810178396553
+
+----------------------------------------
+3. Sheep Sheep gets a namesake token
+
+Sheep Sheep went viral for its difficult second level. At 9 p.m. Beijing time last night, a BSC community token with the same name, YLY, launched on Flap. The launch page shows a dark-faced sheep with curly white wool and links to an older post discussing how much the original game's team made. The main pool was still trading this morning.
+
+YLY (羊了个羊) | BSC
+GoPlus reported a 3% tax on both buys and sells.
+MCap $327.64K | Since launch $1.08M | Pool liquidity $65.87K
+CA: 0x42c76d2665f97343469b1d22ce504dccabd97777
+Ave: https://ave.ai/token/0x42c76d2665f97343469b1d22ce504dccabd97777-bsc
+
+Sources
+Flap launch page for this contract  https://flap.sh/bnb/0x42c76d2665f97343469b1d22ce504dccabd97777
+Older post about the original game  https://x.com/HYhongyu8/status/2118578625184415903
+Game developer's website  https://easygame2021.com/
+
+----------------------------------------
+4. Choose where trading fees go
+
+REVVY announced its Base launch at 12:12 a.m. Beijing time. When launching a token, creators can select Programs to set rules for a portion of trading fees. Clanker later quote-posted the announcement and confirmed that REVVY uses its v5 contracts. The launch post includes REVVY's Base contract address.
+
+REVVY | Base
+Some GoPlus safety fields were missing from this check.
+MCap $203.03K | Since launch $1.25M | Pool liquidity $52.88K
+CA: 0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc
+Ave: https://ave.ai/token/0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc-base
+
+Sources
+REVVY's Base launch announcement  https://x.com/tryrevvy/status/2120550338667417910
+Clanker's v5 confirmation  https://x.com/clanker_world/status/2120577205252100411
+
+----------------------------------------
+5. Slop Cash opens its first decision market
+
+At 11:08 p.m. Beijing time last night, Slop Cash opened its first decision market on Umia. The proposal would allocate 2 million SLOP from the treasury for project referrals. Referrers qualify for a reward only after the projects they bring in actually pay open-source contributors. Founders are excluded. The market closes tonight at 11 p.m. Beijing time, with funding subject to the outcome.
+
+SLOP | Robinhood
+GoPlus safety data is unavailable for Robinhood Chain.
+MCap $1.54M | Pool 24h vol $237.31K | Pool liquidity $204.73K
+CA: 0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae
+Ave: https://ave.ai/token/0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae-robinhood
+
+Sources
+Slop Cash opens the decision market  https://x.com/SlopCash/status/2120534153523339724
+Umia announces the deadline  https://x.com/umia_finance/status/2120535180049785187
+
+----------------------------------------
+6. BSC watchlist
+
+The Niubi (牛逼) account reposted its contract address last night and shared Awesomechain's GitHub page, citing transparency. SAFU posted artwork of Wojak drinking coffee amid flames under the caption "Funds Are SAFU". Binance Wallet added GANG as a DApp yesterday. GANG then announced tools that let users ask an agent to analyze, monitor and preview before they confirm. Users can also view agent positions and log evidence locally. Last night GANG reminded creators that applications for Friday were about to close. This morning it asked whether the community calls its features through agents. GM plays on crypto's "good morning" greeting with CZ memes. The Chinese People Can Fly (中国人能飞) community pairs its slogan with rocket launches. Main-pool volume for both was lower this morning than in the previous brief.
+
+Niubi (牛逼) | BSC
+Reposted its CA last night and shared Awesomechain's GitHub page.
+MCap $1.60M | Pool 24h vol $1.28M | Pool liquidity $166.24K
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+GM | BSC
+CZ memes play on crypto's "good morning" greeting. Main-pool volume was lower than in the previous brief.
+MCap $2.78M | Pool 24h vol $617.04K | Pool liquidity $238.06K
+CA: 0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+SAFU | BSC
+Wojak sips coffee amid flames under "Funds Are SAFU". Some GoPlus safety fields were missing.
+MCap $702.22K | Pool 24h vol $208.69K | Pool liquidity $116.81K
+CA: 0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave: https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+
+GANG | BSC
+Added tools for agent analysis, position checks and local evidence. Last night it said Friday's application window was closing.
+MCap $4.00M | Pool 24h vol $1.48M | Pool liquidity $282.70K
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+Chinese People Can Fly (中国人能飞) | BSC
+The community pairs its slogan with rocket launches. Main-pool volume was lower than in the previous brief.
+MCap $1.47M | Pool 24h vol $124.94K | Pool liquidity $176.77K
+CA: 0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+Sources
+Niubi reposts its CA, Nov 11 at 23:06  https://x.com/nuibipad/status/2120533636332085566
+Niubi shares GitHub, Nov 11 at 23:48  https://x.com/nuibipad/status/2120544297363582981
+GM meme reference, Sep 30 at 03:57  https://x.com/cz_binance/status/2105024133566468288
+GM community post, Nov 9 at 21:24  https://x.com/bananas66666/status/2119783214814302417
+SAFU posts artwork, Nov 11 at 21:21  https://x.com/FundsAre_Safu/status/2120507207242359171
+SAFU morning post, Nov 12 at 06:42  https://x.com/FundsAre_Safu/status/2120648460567511256
+Binance Wallet adds GANG, Nov 11 at 14:17  https://x.com/BinanceWallet/status/2120400578694304195
+GANG adds agent tools, Nov 11 at 15:43  https://x.com/gangdotfun/status/2120422200444653984
+GANG application reminder, Nov 11 at 20:14  https://x.com/gangdotfun/status/2120490319708131654
+GANG asks about agent use, Nov 12 at 07:40  https://x.com/gangdotfun/status/2120662858983751685
+Chinese People Can Fly meme reference, Sep 21 at 15:40  https://x.com/Ayash71435569/status/2101939549652045915
+Chinese People Can Fly community post, Sep 28 at 17:49  https://x.com/Chinesefly_BNB/status/2104508734710120759
+
+----------------------------------------
+
+Ave Tips | Trade on Ave
+Faster execution, richer data. One-click buys, anti-sandwich protection and meme-gem alerts. Hunt meme gems on Ave.
+
+Web edition | Open tokens on Ave and copy full CAs
+https://ave-daily.pages.dev/2026-11-12-am/en/
+
+Daily at 10 AM and 6 PM (UTC+8)
+Trade on Ave: ave.ai
+For information only. Not investment advice.

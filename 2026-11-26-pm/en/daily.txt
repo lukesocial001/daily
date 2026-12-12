@@ -1,0 +1,140 @@
+﻿[Ave Market Brief | Evening | Nov 26, 2026]
+
+Musk outlined when the SpaceX share gifts would transfer. The BSC community turned the announcement into SpaceXLife. Solana traders followed PUMPCHAN and NORFEATH, while Zero fell sharply in the same pool covered this morning.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  60,951.98 USDT  +3.51%
+ETH  1,704.00 USDT  +4.02%
+BNB  555.35 USDT  +2.99%
+SOL  71.22 USDT  +5.51%
+
+Nov 25 UTC DEX volume vs. the prior day
+BSC  $787.29M  -10.73%
+Solana  $712.93M  -51.06%
+Ethereum  $1.39B  +1.15%
+Base  $1.23B  +14.83%
+
+Volume is since opening for new pools and rolling 24 hours for older pools unless stated otherwise. SpaceXLife’s valuation uses total supply.
+Story times are Beijing time (UTC+8).
+
+1. SpaceX Share Gifts Inspire SpaceXLife
+
+SpaceX plans to give one newly issued Class A common share to each currently active Trump Account. Musk said he would match the gift. He expects the company’s shares to transfer in December and his own shares in June 2027, when his lockup ends.
+
+On BSC, @lebombjam quoted Musk’s giveaway post and pitched ‘SpaceX Life’ as a play on Binance Life. An SPCXB pool for SpaceXLife (0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777) opened 17 seconds later. Its Flap launch page links to both posts. The pool is quoted in SPCXB, a tokenized SpaceX security.
+
+At the 18:34 recheck, DexScreener showed about $77,006 in valuation, $26,859 in liquidity and $1.479 million in volume since the SPCXB pool opened. The valuation uses the pool price and the on-chain total supply of one billion tokens. Circulating supply is unverified. GeckoTerminal’s fully diluted valuation for the same pool was about $76,457.
+
+SpaceXCoin is a separate BSC community token. Its launch page links to a 2019 post by CZ. Its SPCXB pool traded $1.969 million since opening, and its market cap was about $261,900. On Solana, the Tesla Owners Silicon Valley account shared an image of Musk as Santa. Community members turned it into Elonmas. Its SOL pool on PumpSwap traded $1.359 million since opening, and its market cap was about $266,000. SpaceX’s share gift goes through the eligible accounts.
+
+SpaceCoin (SPC) is an older BSC token. Its SPCXB pool opened on November 12. Its market cap was about $1.075 million, and its rolling 24-hour pool volume was about $2,626.
+
+SpaceX announcement  https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx
+Musk’s schedule  https://x.com/elonmusk/status/2125832205301878841
+Original SpaceXLife community post (FB8)  https://x.com/lebombjam/status/2125798489829355606
+SpaceXLife launch page  https://flap.sh/bnb/0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777
+SpaceXLife SPCXB main pool  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+GeckoTerminal valuation for the same pool  https://www.geckoterminal.com/bsc/pools/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+SpaceXCoin BSC launch page  https://flap.sh/bnb/0xdde27483de8c958e4d2657d64eb7551717457777
+CZ’s 2019 post  https://x.com/cz_binance/status/1123505046652506112
+SPCXB offering document  https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---12-june-2026---spacex-bstocks_06_12_2026_17-32-11.pdf
+SpaceXCoin SPCXB pool  https://dexscreener.com/bsc/0x88011D9107C6a8118aFB0a1e7ff4F376F988b846
+Original Tesla owners’ club image  https://x.com/teslaownersSV/status/2125815882312204626
+Elonmas community post  https://x.com/dv3333333/status/2125816503110935022
+Elonmas SOL pool  https://dexscreener.com/solana/3HZez3ezzSDTZaT12pqMZwii8Ury9rknjQumsJQYwYt7
+SpaceCoin SPCXB pool  https://dexscreener.com/bsc/0x9B2613A8D53eC53fBFdfbfA2c0B835057FEF3f0b
+SpaceXLife listed pool  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+SpaceXCoin listed pool  https://dexscreener.com/bsc/0x88011D9107C6a8118aFB0a1e7ff4F376F988b846
+SpaceCoin (SPC) listed pool  https://dexscreener.com/bsc/0x9B2613A8D53eC53fBFdfbfA2c0B835057FEF3f0b
+Elonmas listed pool  https://dexscreener.com/solana/3HZez3ezzSDTZaT12pqMZwii8Ury9rknjQumsJQYwYt7
+
+SpaceXLife | BSC
+MCap $77.01K | Since launch $1.48M | Liquidity $26.86K | 24h change Unavailable
+CA: 0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777
+Ave: https://ave.ai/token/0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777-bsc
+Primary pool: https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+GoPlus check incomplete
+SPCXB-quoted pool. Valuation uses total supply.
+
+SpaceXCoin | BSC
+MCap $261.88K | Since launch $1.97M | Liquidity $49.80K | 24h change Unavailable
+CA: 0xdde27483de8c958e4d2657d64eb7551717457777
+Ave: https://ave.ai/token/0xdde27483de8c958e4d2657d64eb7551717457777-bsc
+Primary pool: https://dexscreener.com/bsc/0x88011D9107C6a8118aFB0a1e7ff4F376F988b846
+GoPlus check incomplete
+Quoted in SPCXB, a tokenized SpaceX security.
+
+SpaceCoin (SPC) | BSC
+MCap $1.07M | Pool 24h vol $2.63K | Liquidity $100.13K | 24h change +3.07%
+CA: 0xe864ef020922ff95ba9fa7cee78c26143c5b7777
+Ave: https://ave.ai/token/0xe864ef020922ff95ba9fa7cee78c26143c5b7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x9B2613A8D53eC53fBFdfbfA2c0B835057FEF3f0b
+Observation
+SPCXB-quoted pool opened on Nov 12.
+
+Elonmas | SOL
+MCap $266.01K | Since launch $1.36M | Liquidity $39.27K | 24h change Unavailable
+CA: 6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump
+Ave: https://ave.ai/token/6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump-solana
+Primary pool: https://dexscreener.com/solana/3HZez3ezzSDTZaT12pqMZwii8Ury9rknjQumsJQYwYt7
+GoPlus check incomplete
+Main SOL pool on PumpSwap.
+
+2. PUMPCHAN Gives the Bonding Curve a Face
+
+The Solana community behind PUMPCHAN turned the bonding curve used for token launches into a green-haired character. The project introduced the character in a morning post, and its site describes it as an independent community project. Its SOL pool on PumpSwap traded $2.071 million since opening, including $1.561 million over six hours. Market cap was about $5.82 million.
+
+PUMPCHAN project post  https://x.com/PumpChanMeme/status/2125777253632241903
+Project website  https://www.thepumpchan.lol
+PUMPCHAN main pool  https://dexscreener.com/solana/DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB
+PUMPCHAN listed pool  https://dexscreener.com/solana/DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB
+
+PUMPCHAN | SOL
+MCap $5.82M | Since launch $2.07M | Liquidity $176.71K | 24h change Unavailable
+CA: Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump
+Ave: https://ave.ai/token/Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump-solana
+Primary pool: https://dexscreener.com/solana/DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB
+Independent community token with no official Pump.fun affiliation.
+
+3. A Parade Delay Inspires NORFEATH
+
+Macy’s centennial Thanksgiving Day parade in New York moved to Saturday because of forecast high winds. The NORFEATH community on Solana created a balloon bird. The project site tells its story in a fictional flight log about crossing the city in the wind. Its listed SOL pool traded $1.719 million since opening, including $494,700 over six hours. Market cap was about $439,600.
+
+Parade rescheduling report  https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba
+NORFEATH character and contract  https://norfeather.lol
+NORFEATH main pool  https://dexscreener.com/solana/FUzScAtZzSt9rzMtt2pCDLPpJ1ikYC5LgDNjYtfWyqdj
+NORFEATH listed pool  https://dexscreener.com/solana/FUzScAtZzSt9rzMtt2pCDLPpJ1ikYC5LgDNjYtfWyqdj
+
+NORFEATH | SOL
+MCap $439.61K | Since launch $1.72M | Liquidity $49.02K | 24h change Unavailable
+CA: 3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump
+Ave: https://ave.ai/token/3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump-solana
+Primary pool: https://dexscreener.com/solana/FUzScAtZzSt9rzMtt2pCDLPpJ1ikYC5LgDNjYtfWyqdj
+Original character by the Solana community.
+
+4. Zero Falls as a $10K Claim Resurfaces
+
+ZeroSumEnjoyer posted a screenshot in the morning and said he had sent Rasmr $10,000. Rasmr later said in a video that he had received $10,000, without naming the sender. The available evidence consists of their posts and screenshots.
+
+Zero fell 65.10% from the morning snapshot in the same SOL pool, from $0.0007359 to $0.0002568. One-hour volume fell from $538,200 to $24,700. The pool traded $4.110 million since opening, and market cap was about $256,400.
+
+ZeroSumEnjoyer’s post  https://x.com/ZeroSumEnjoyer/status/2125725309928374462
+Rasmr’s afternoon video  https://x.com/rasmr_eth/status/2125837479022600631
+This morning’s Ave brief (Chinese)  https://daily.ave.ai/2026-11-26-am/
+Original Zero SOL pool  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+Zero listed pool  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+
+Zero | SOL
+MCap $256.36K | Since launch $4.11M | Liquidity $41.49K | 24h change Unavailable
+CA: DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump
+Ave: https://ave.ai/token/DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump-solana
+Primary pool: https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+Observation
+GoPlus check incomplete
+Same SOL pool tracked in the morning brief.
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

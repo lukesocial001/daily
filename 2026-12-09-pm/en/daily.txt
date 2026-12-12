@@ -1,0 +1,121 @@
+【Ave Evening Brief · 12-09】
+
+BTC $48,370.35 +1.03%  ETH $1,440.59 -0.66%  BNB $449.07 -0.53%  SOL $60.41 +0.67%
+DEX volume (24h): Solana $535.75M -62.71%  BSC $614.88M -26.34%  Base $888.49M -12.26%  Ethereum $1.48B -29.52%
+Card figures follow the stated pool and time window.
+
+# Rubin's ® reply becomes a Solana meme
+Bitcoin developer Jeremy Rubin proposed RegScript, a potential successor to Bitcoin Script designed with post-quantum needs in mind. When asked which emoji supporters should use, he replied with ®. A Solana community launched a token and linked a post picking up the joke in its metadata. Its ®/WBTC pool opened at 06:19 UTC and traded about $983K in under three hours. RegScript remains a proposal.
+RegScript proposal  https://jeremyrubin.github.io/regscript/index.html
+Rubin’s reply  https://x.com/JeremyRubin/status/2130546412215738430
+Post linked in the token metadata  https://x.com/grok12_john/status/2130546693581971928
+® (SOL)
+MCap $103.09K · Since launch $982.62K · Liquidity $28.52K · 24h change Unavailable
+Pool: BjpwcdfcUrr6M1kqfLvcoRRYsJ1R9WrEUMrZd6GKCyNu
+CA: `Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump`
+Ave: https://ave.ai/token/Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump-solana
+
+# CLAWDE puts its contract on a mock cat-food label
+CLAWDE posted a mock cat-food package on X with its full token address in the barcode area. Its CLAWDE/ANT pool on Long.xyz was already trading on Robinhood Chain before the post. The pool has traded about $2.71M since opening, including $1.45M over the past six hours.
+CLAWDE post  https://x.com/clawdecat/status/2130523890988564517
+Project site and contract  https://www.clawde.cat/
+CLAWDE (Robinhood)
+MCap $2.03M · Since launch $2.71M · Liquidity $402.32K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0x2843b33f042108d22423760e183522b9832a06ac0ffa6a27e60626e4c00a4bc8
+CA: `0x9fae5c14252275bea63cb5bcaac9793cd87c1e18`
+Ave: https://ave.ai/token/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18-robinhood
+
+# BITCAT previews a browser game
+BITCAT previewed BITCAT WIZARD, a browser game planned for around 13:00 UTC, and announced 3,500 USDC in prizes for the top three. Its Solana pool has traded about $1.39M since opening early on Dec 9 Beijing time. The game launch and prize payouts remain unverified.
+Game announcement  https://x.com/dyorbitcat/status/2130556994591637753
+BITCAT (SOL)
+MCap $383.34K · Since launch $1.39M · Liquidity $42.72K · 24h change Unavailable
+Pool: SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8
+CA: `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
+Ave: https://ave.ai/token/EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump-solana
+
+# Musk shares Tesla's holiday update. A BSC meme follows
+Elon Musk shared Tesla’s holiday software update. On BSC, the Flap page for a community token called Merry Christmas links to Musk’s post. Its WBNB pool opened at 08:41 UTC and traded about $69K, with about $36K in liquidity.
+Tesla announcement  https://x.com/Tesla/status/2130392430231093463
+Musk’s post  https://x.com/elonmusk/status/2130579650699268208
+Flap token page  https://flap.sh/bnb/0x4bc7b705eda92c61e161e0b42650e33579de7777
+Merry Christmas (BSC)
+MCap $224.79K · Since launch $68.63K · Liquidity $36.11K · 24h change Unavailable
+Pool: 0x8c55a930501C8332cb37C5bBB2db2Fd22b905Dfb
+CA: `0x4bc7b705eda92c61e161e0b42650e33579de7777`
+Ave: https://ave.ai/token/0x4bc7b705eda92c61e161e0b42650e33579de7777-bsc
+
+# Two 0xPAD buys trigger lockup subsidies
+Two transactions spent a combined 0.55 BNB on 0xPAD. On-chain records show the treasury paid buyers a total subsidy of 0.0165 BNB, and about 2.78M tokens were locked for 24 hours. The WBNB pool has traded about $412K since opening.
+Project explanation  https://x.com/0x_pad/status/2130558828760727881
+First transaction  https://bscscan.com/tx/0x5c1a0e66bc5755a380237bd2ddddb177a9d5b244670938c5680b30367369e0d1
+Second transaction  https://bscscan.com/tx/0x073013145a8d76156dd3d0214f5bce867e3916937b8f966f38e384a7fb76206c
+0xPAD (BSC)
+MCap $34.05K · Since launch $411.96K · Liquidity $31.96K · 24h change Unavailable
+GoPlus flagged a risk
+GoPlus · external_call
+Pool: 0xb7d5526Bda86e87985D8356620A455098CD9fe04
+CA: `0xcd823370d9f1c05d78ff2e68fde5404695417777`
+Ave: https://ave.ai/token/0xcd823370d9f1c05d78ff2e68fde5404695417777-bsc
+
+# SOTTO shares a Dec 2 payment demo
+SOTTO published a Dec 2 demo of one payment from Elysium to HyperEVM. The two chains show 5 USDC sent and 4.970328 USDC received, respectively. The SOTTO token’s Elysium pool has traded about $278K since opening.
+Demo post  https://x.com/Sotto_Privacy/status/2130562087680430142
+Elysium transaction  https://elysium.kinetiq.xyz/tx/0x3a34881142db16c1bb0d06fcfde2e6fe5f65dec7af039a374ef29a9b85dae0cf
+HyperEVM transaction  https://hyperevmscan.io/tx/0xc6783b824e94b0f01efda128f28a23b0e4151c7aa8d62f6130f97fdccdbd0f4d
+Project home  https://sottoprivacy.xyz/
+SOTTO (Elysium)
+MCap $68.45K · Since launch $277.69K · Liquidity $29.26K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0xdbe306fecab084398faa2da6bfbe0d19c557ad682aad20e3cc133da41d271778
+CA: `0x4af512645a5468aa89652e993ee4c9ba62739012`
+Ave: https://ave.ai/token/0x4af512645a5468aa89652e993ee4c9ba62739012-elysium
+
+# LIANG claims 31.12 SOL in creator fees
+Three new transactions claimed 31.12 SOL in creator fees from the same LIANG pool. The verified transfers end at the project’s collection wallet. The project separately reports over $15K in donations, with receipt by beneficiaries still unverified. UCA announced Dec 12 Jacky Day events across several cities. Justin Sun says his team contacted volunteers and has yet to announce its plans. The original BSC ALM pool traded about $732K in six hours. A separate same-name ALM/USDT pool opened in the afternoon and traded about $2.04M since opening.
+LIANG project update  https://x.com/Gl1tc8/status/2130566645836034073
+Project’s public donation log  https://justiceforliang.xyz/
+Justin Sun’s post  https://x.com/justinsuntron/status/2130559745094476225
+UCA event announcement  https://ucausa.org/national-rally
+Separate new ALM/USDT pool  https://dexscreener.com/bsc/0xE658867237b6eb4c2c1A7A75075c6C40cec7d3ae
+Creator-fee transaction 1  https://solscan.io/tx/3j5PCe8fx5YWiovjT3gJTxuPWR2YsJCwVsWNNw2Aew8YQMgcNpz21UrtHPmnokuKEHKqGXfjEuxrv7LHxtm2Uzuq
+Creator-fee transaction 2  https://solscan.io/tx/3TPoBGmEzCPtbVXibk8UtNDzSpx4Y9a2ZkLAy3rYTyRNzyGpobr5sCnCV1AMGntsRaJtxmtNLNSUEeJ2XV5NRCz3
+Creator-fee transaction 3  https://solscan.io/tx/4Tn5RpBbARHyZ5BEbudENo6J7UV5Mqih4z73mdEcbXGnSjDVBh6jMoctrgnvN1sesS7qaDPNrcStBRNUzCt8h7V3
+LIANG (SOL)
+MCap $230.38K · Pool 24h vol $932.05K · Liquidity $36.98K · 24h change -39.52%
+GoPlus check incomplete
+Pool: J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA: `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave: https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+ALM (BSC)
+MCap $1.66M · Pool 24h vol $4.21M · Liquidity $140.71K · 24h change +57.28%
+Pool: 0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA: `0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave: https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+
+# LIZ supply falls by another 179K tokens
+The same LIZ contract showed a total supply of 19.41M tokens, down about 179,413 since the morning check and 7.14% below the initial 20.9M. Its original pool has traded about $741K since opening.
+Project update  https://x.com/Lizardcoin_ETH/status/2130580227889770927
+Token contract  https://etherscan.io/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f
+LIZ (ETH)
+MCap $305.36K · Since launch $740.52K · Liquidity $41.71K · 24h change Unavailable
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# Scarab's burn address holds 20.05% of supply
+Scarab says its bot can now top up gas and switch routes when a service fails. The BSC burn address balance grew from about 188.7M tokens in the morning to 200.5M, or 20.05% of supply. The contract’s total supply stayed at 1B.
+Project update  https://x.com/ScarabMeme/status/2130575684242473315
+On-chain burn-address balance  https://bscscan.com/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777?a=0x000000000000000000000000000000000000dead
+
+【AM follow-up: OBELISK】The morning edition cited the project’s team vault launch announcement. The .site domain linked to that exact token has a public front-end config with its transaction feature disabled and no factory or implementation address. The token pool is trading. Vault execution still needs on-chain confirmation.
+Public site config https://obeliskvault.site/config.js
+Scarab (BSC)
+MCap $112.68K · Pool 24h vol $356.34K · Liquidity $30.53K · 24h change +190.00%
+Pool: 0x721548d23F766a38800dD147e5289327cc6F825A
+CA: `0x792a8226cfba102a5262fc4c5f31b1aa47fe7777`
+Ave: https://ave.ai/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777-bsc
+
+For information only. Not investment advice. · ave.ai

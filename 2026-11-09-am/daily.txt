@@ -1,0 +1,127 @@
+﻿【Ave 行情快报 · 早报 11/09】
+
+大盘行情（24h涨跌）
+BTC  $74,974.01  -1.25%
+ETH  $2,143.25  -4.23%
+BNB  $688.93  -1.11%
+SOL  $87.56  -1.97%
+
+链上温度（2026-11-08 UTC完整日 DEX成交及较前日变化）
+Solana  $548.05M  -40.26%
+BSC  $794.36M  +32.38%
+Base  $755.40M  +42.24%
+Ethereum  $1.14B  +43.14%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━━━━━
+① 马斯克与中文热梗
+
+马斯克今早11:13:03在X发帖“Chinese X is 牛逼”，BSC同名代币“牛逼”的所选主池在11:13:19建立。老梗方面，GM（GREEN MORNING）围绕“早安”与CZ表情包传播；SAFU接“Funds are safu”经典视频，社区今晨继续发老视频与自嘲段子；中国人能飞作为中文口号币一并跟踪。
+
+牛逼｜BSC
+市值 $2.72M · 流动性 $183.78K
+主池成立以来 $4.53M
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+GM（GREEN MORNING）｜BSC
+市值 $2.38M · 流动性 $230.25K
+主池24h成交 $2.02M
+24h涨跌 -53.81%
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+SAFU｜BSC
+市值 $774.16K · 流动性 $125.79K
+主池24h成交 $263.15K
+24h涨跌 -22.23%
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+
+中国人能飞｜BSC
+市值 $1.84M · 流动性 $199.53K
+主池24h成交 $210.24K
+24h涨跌 +12.05%
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+② 黄仁勋绯闻与间谍梗
+
+围绕“黄仁勋出轨”和“英伟达间谍”的报道在X传播，社区把人物与品牌做成Meme：Alice借用报道中的人物名，代币全名为The Nvidia Spy；NVIDIH则以名字和绿色改标玩成人双关。
+
+NVIDIH｜SOL
+市值 $688.34K · 流动性 $66.06K
+主池成立以来 $839.29K
+CA：3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump
+Ave：https://ave.ai/token/3mPaWq3s4MoF7mXLHPo3N9ueRjG4oRQVPqnHTJLkpump-solana
+
+Alice｜SOL
+市值 $128.81K · 流动性 $35.79K
+主池24h成交 $817.70K
+24h涨跌 +175.00%
+CA：BdouwEr3mwXkT6S6EmHNCjn9oEtykRKCKiUSTRF9pump
+Ave：https://ave.ai/token/BdouwEr3mwXkT6S6EmHNCjn9oEtykRKCKiUSTRF9pump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+③ 语音AI变成话痨梗
+
+DESSA的人设是“没读过书，却特别能聊”。本轮社区接着Jack此前转发的“语音输入、语音输出”话题造梗：输入一句早安，却输出家族史、争议观点和播客计划，之后又把网络安全培训编成“用长篇说教劝退攻击者”的段子。相关币为Solana的DESSA。
+
+DESSA｜SOL
+市值 $44.39M · 流动性 $633.15K
+主池24h成交 $4.37M
+24h涨跌 +76.83%
+CA：npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump
+Ave：https://ave.ai/token/npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+④ AI歌姬开始接商单
+
+Claudia是供创作者制作影片的AI歌姬角色，粉丝把她称作“AI时代的初音”。今晨角色账号称已开始接赞助帖，并计划用相关收入支持Claudia比赛，从角色影片延伸到赞助与赛事。Solana的CLAUDIA是围绕她的同名粉丝币，赞助收入用途属于角色账号的安排。
+
+CLAUDIA｜SOL
+市值 $6.28M · 流动性 $369.45K
+主池24h成交 $4.61M
+24h涨跌 +30.02%
+CA：2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM
+Ave：https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+
+━━━━━━━━━━━━━━━━━━━━
+⑤ Agent发币补运营
+
+这组关注Agent铸币与新发射台怎样留住社区。JAGENT以Agent ID参与铸币，今晨新增限量一百席的大使招募；AGC主打由Agent挖币，计划从第六轮起把原营销部分的交易税改为定时回购销毁。支持Flap直建池的CORLA则征集活跃社区币，称将择优回购支持。
+
+JAGENT｜BSC
+市值 $2.06M · 流动性 $665.19K
+主池24h成交 $507.94K
+24h涨跌 -23.22%
+CA：0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave：https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+
+AGC｜BSC
+市值 $391.53K · 流动性 $181.69K
+主池24h成交 $208.30K
+24h涨跌 -23.15%
+CA：0x63dea5acdbe1f27c968907d08610a5f0a0284ba6
+Ave：https://ave.ai/token/0x63dea5acdbe1f27c968907d08610a5f0a0284ba6-bsc
+
+CORLA 社区币｜BSC
+市值 $399.25K · 流动性 $176.88K
+主池24h成交 $826.31K
+24h涨跌 -12.78%
+CA：0xba300df4c929eb137e266d17d1fe6db058837777
+Ave：https://ave.ai/token/0xba300df4c929eb137e266d17d1fe6db058837777-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+
+下单更快、数据更全：一键买入、防夹、金狗信号推送。来 Ave 打金狗。
+
+📲 网页版：直达 Ave，一键复制 CA
+https://ave-daily.pages.dev/2026-11-09-am/
+
+每天上午10点、下午6点推送交易情报
+来 Ave 交易：ave.ai
+
+内容仅供参考，不构成投资建议

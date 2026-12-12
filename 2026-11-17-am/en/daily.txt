@@ -1,0 +1,205 @@
+﻿[Ave Market Brief | Morning | Nov 17, 2026]
+Market quotes at 09:15 | Token snapshots 09:11–09:18 | Why Panic? at 09:26 (UTC+8)
+
+Binance Spot | Quoted in USDT | Rolling 24-hour change
+BTC  $64,676.75  -0.36%
+ETH  $1,819.04  +0.23%
+BNB  $591.39  -0.40%
+SOL  $71.75  +0.18%
+
+BTC fell to 63,905 USDT on Binance spot last night, climbed back to 65,535 this morning and was at 64,676.75 at 09:15 Beijing time, slightly lower over 24 hours. Strategy disclosed yesterday that it bought 485 BTC last week, taking its total holdings to about 850,800 BTC. Nvidia is due to report quarterly results around 05:20 tomorrow, and the Federal Reserve will release its October meeting minutes at 03:00 Thursday. All times are Beijing time.
+Binance spot quotes  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D&type=FULL
+Binance BTC 15-minute candles  https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=15m&startTime=1794758400000&endTime=1794878102575&limit=200
+Strategy’s Nov 16 Form 8-K  https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm
+Nvidia earnings schedule  https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873
+Federal Reserve November calendar  https://www.federalreserve.gov/newsevents/2026-November.htm
+
+On-chain activity | DefiLlama DEX volume for Nov 16 UTC, vs. the prior UTC day
+BSC  $408.52M  -62.53%
+Solana  $509.15M  -62.36%
+Ethereum  $1,536.75M  -12.85%
+Base  $955.76M  -19.64%
+Source  https://defillama.com/dexs
+
+Volume is for the primary pool. Pools under 24 hours old show volume since launch.
+
+----------------------------------------
+1. Two BAWSAQ tokens bring GTA’s stock market meme to Solana
+
+The GTA series has a fictional stock market called BAWSAQ. This morning, two Solana communities launched their own takes on it. Vice City Bawsaq simulates prices for fictional companies. Its project token BAWSAQ trades on-chain. Vice City Index says it lists 12 tokens themed around fictional companies, all paired with the index’s own BAWSAQ token. The two projects use separate BAWSAQ contracts.
+
+Separately, the Solana GATO team announced plans to mint 3,333 NFTs, with a published price of 0.5 SOL per NFT. It says 0.1 SOL from each mint will go toward buying back and burning GATO. The first round is scheduled for Nov 19 at 04:00 Beijing time.
+
+Vice City Bawsaq launch post  https://x.com/VCBawsaqSOL/status/2122443533831577941
+Vice City Bawsaq website  https://gtabawsaq.fun/
+Vice City Index trading design  https://x.com/bawsaqfund/status/2122441099293962589
+Solana GATO’s NFT announcement  https://x.com/TheGTA6cat/status/2122457514000208283
+
+BAWSAQ (Vice City Bawsaq) | Solana
+MCap $1.71M | Since launch $1.60M | Pool liquidity $96.77K
+CA: D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump
+Ave: https://ave.ai/token/D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump-solana
+Primary pool: https://dexscreener.com/solana/b8a1mw1vfm5pnm4rgud8zhbtbnkpb2fbmdiku33z1jqv
+
+BAWSAQ (Vice City Index) | Solana
+MCap $803.60K | Since launch $3.73M | Pool liquidity $74.07K
+CA: 4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump
+Ave: https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana
+Primary pool: https://dexscreener.com/solana/dqnoijies9krpjuiuclexicwh8jcrofl3zzuhgdl55kr
+
+GATO | Solana
+MCap $6.14M | Pool 24h vol $1.07M | Pool liquidity $258.78K
+CA: HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave: https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+Primary pool: https://dexscreener.com/solana/5e3dxlxgwmtdcoka51wyyakttjfzbwqcoyuhbui5gt2m
+Some contract risk data is unavailable.
+
+----------------------------------------
+2. Solana updates from Jupiter, Pump.fun and Socks
+
+At Breakpoint in London, Jupiter announced a partnership with Bullish. It plans to launch a Jupiter Lend market that accepts tokenized BLSH shares as collateral, initially for approved participants.
+
+Pump.fun and Polymarket both confirmed this morning that Polymarket prediction markets are live in the Pump.fun app for users in eligible regions.
+
+Zelle demonstrated a $1.25 million confidential transfer using ZelleUSD at the conference. Socks says it will wait for ZelleUSD to officially launch and become tradable before supporting it for card issuance and top-ups. Socks separately announced gift cards last night. This morning it said new card issuance was temporarily paused for a system update and that existing cards and customer funds were unaffected.
+
+Jupiter–Bullish partnership announcement  https://x.com/JupiterExchange/status/2122367569495564567
+Pump.fun rollout announcement  https://x.com/Pumpfun/status/2122404731415093477
+Polymarket confirmation  https://x.com/Polymarket/status/2122405693391319444
+Solana’s post on the Zelle demonstration  https://x.com/solana/status/2122284580405236216
+Socks’ ZelleUSD integration plans  https://x.com/SocksDotFun/status/2122356813932716085
+Socks’ card issuance update  https://x.com/SocksDotFun/status/2122376216384528594
+Socks’ gift card announcement  https://x.com/SocksDotFun/status/2122304374202397177
+
+JUP | Solana
+MCap $798.45M | Pool 24h vol $1.41M | Pool liquidity $1.56M
+CA: JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN
+Ave: https://ave.ai/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN-solana
+Primary pool: https://dexscreener.com/solana/c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg
+
+PUMP | Solana
+MCap $1.27B | Pool 24h vol $2.78M | Pool liquidity $18.81M
+CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn
+Ave: https://ave.ai/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn-solana
+Primary pool: https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd
+
+Socks | Solana
+MCap $25.42K | Pool 24h vol $247.48K | Pool liquidity $12.07K
+CA: FS1pBmZKp2Qw1atC64GoLamHstECAos9ot8bGPgDpump
+Ave: https://ave.ai/token/FS1pBmZKp2Qw1atC64GoLamHstECAos9ot8bGPgDpump-solana
+Primary pool: https://dexscreener.com/solana/agqolmpxk7etjy74tnyepqksqqyttscrmmvgyqrkajk3
+Some contract risk data is unavailable.
+
+----------------------------------------
+3. Binance Wallet reports 200,000+ Agent ID claims
+
+Binance Wallet said yesterday that more than 200,000 Agent IDs had been claimed. StarsAI said it used 36 BNB to buy back and burn about 8.64 million tokens in its fifth round, bringing its reported total to about 51.57 million. The AI project it incubated, Binance Life AI, opened minting last night. The project previously announced a Premium tier with a 1,600 BNB target.
+
+JAGENT’s second-season rules grant one fishing attempt per mint. The team said this morning that more than 510,000 shares had been minted.
+
+Binance Wallet’s Agent ID figures  https://x.com/BinanceWallet/status/2122218568561590694
+StarsAI’s fifth buyback and burn  https://x.com/StarsAI_BSC/status/2122173027991630328
+Binance Life AI’s Premium tier  https://x.com/BinanceLifeAI/status/2122247647432224927
+Binance Life AI’s mint opens  https://x.com/BinanceLifeAI/status/2122295457590489304
+JAGENT event rules  https://jager.live/ai-guide
+JAGENT’s minting update  https://x.com/jagerbnb_/status/2122489843620119026
+
+StarsAI | BSC
+MCap $1.55M | Pool 24h vol $1.31M | Pool liquidity $322.03K
+CA: 0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039
+Ave: https://ave.ai/token/0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039-bsc
+Primary pool: https://dexscreener.com/bsc/0x38fbdd5ce58a73de08e670ad114b2a78c4298956
+
+JAGENT | BSC
+MCap $4.90M | Pool 24h vol $1.07M | Pool liquidity $2.50M
+CA: 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave: https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+Primary pool: https://dexscreener.com/bsc/0xe6efcdef2b720d1eca2b69edb7ef357725680bea
+The contract still allows new tokens to be minted.
+
+----------------------------------------
+4. Venice and Remix announce an AI game jam
+
+Venice announced the Venice Game Jam this morning. Entrants use Venice’s private inference tools on Remix to build a game set in Venice and hide a secret in its story. Organizers asked for entries by Nov 29. The $15,000 prize pool includes $10,000 in Remix platform credits and $5,000 worth of VVV.
+
+Venice’s event announcement  https://x.com/AskVenice/status/2122405122001223717
+Remix event page  https://remix.gg/z/venice
+
+VVV | Base
+MCap $997.68M | Pool 24h vol $717.51K | Pool liquidity $6.55M
+CA: 0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf
+Ave: https://ave.ai/token/0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf-base
+Primary pool: https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce
+The contract still allows new tokens to be minted.
+
+----------------------------------------
+5. BSC watchlist: No Fear in Spot opens a pool
+
+Yi He posted a screenshot of her account’s drawdown over the past 30 days and wrote “I’m not worried about my spot holdings.” A BSC community token named for the phrase appeared that day. This morning, its market cap was about $133,000 and its primary pool had traded about $1.54 million since opening.
+
+The BSC token Why Panic? (慌啥子嘛) borrows its name from “Why Panic? Take It Slow,” a song performed by Zhao Benshan. A community post paired the lyric with Yi He’s comment about spot holdings last night. DexScreener showed about $1.56 million in 24-hour primary-pool volume this morning.
+
+GANG opened applications for the second round of its weekly launch program. The project page lists a deadline of Nov 19 at 00:00, selection announcements for Nov 19 at 20:00, and launch for Nov 20 at 20:00, all Beijing time.
+
+GM (GREEN MORNING) had a market cap of about $1.76 million this morning, with about $334,000 in 24-hour primary-pool volume. Jacket fell about 36.5% over 24 hours and had a market cap of about $944,000. The primary pools for Niubi, SAFU and Chinese People Can Fly traded about $240,000, $153,000 and $54,000, respectively, over 24 hours.
+
+Yi He’s original post  https://x.com/heyibinance/status/2122215536314749018
+No Fear in Spot’s Flap token page  https://flap.sh/bnb/0x09127ecb8b7345b04a8b07f3933c53f636197777
+GANG round two schedule  https://gang.fun/api/weekly/2026-11-20
+Why Panic?’s Flap token page  https://flap.sh/bnb/0x1501ee216eed4470ae89d0ae6310954c1e617777
+Song post linked from the token page  https://x.com/DragonHear21473/status/2121385694946005197
+Community post pairing the lyric with Yi He’s comment  https://x.com/NiaoShen988/status/2122340277776183652
+
+No Fear in Spot (现货不怕) | BSC
+MCap $132.82K | Since launch $1.54M | Pool liquidity $34.47K
+CA: 0x09127ecb8b7345b04a8b07f3933c53f636197777
+Ave: https://ave.ai/token/0x09127ecb8b7345b04a8b07f3933c53f636197777-bsc
+Primary pool: https://dexscreener.com/bsc/0x9a93b04878def5430cf5bf28b95250be13896f48
+
+Why Panic? (慌啥子嘛) | BSC
+MCap $752.24K | Pool 24h vol $1.56M | Pool liquidity $81.74K
+CA: 0x1501ee216eed4470ae89d0ae6310954c1e617777
+Ave: https://ave.ai/token/0x1501ee216eed4470ae89d0ae6310954c1e617777-bsc
+Primary pool: https://dexscreener.com/bsc/0xca61cc9b08e22ad70167e6aa2308e310ff78b666
+
+GANG | BSC
+MCap $2.79M | Pool 24h vol $352.49K | Pool liquidity $225.54K
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+Primary pool: https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+GM (GREEN MORNING) | BSC
+MCap $1.76M | Pool 24h vol $334.19K | Pool liquidity $170.72K
+CA: 0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+Primary pool: https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9
+
+Jacket | BSC
+MCap $944.38K | Pool 24h vol $546.08K | Pool liquidity $127.26K
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+Niubi (牛逼) | BSC
+MCap $935.17K | Pool 24h vol $240.31K | Pool liquidity $123.09K
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+Primary pool: https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+
+SAFU | BSC
+MCap $830.96K | Pool 24h vol $153.20K | Pool liquidity $114.71K
+CA: 0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave: https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+Primary pool: https://dexscreener.com/bsc/0x13b86fcf85c9c8f5c36593822d216b8893c25450
+
+Chinese People Can Fly (中国人能飞) | BSC
+MCap $1.21M | Pool 24h vol $54.11K | Pool liquidity $159.14K
+CA: 0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x8650b97cc260125119d8c6fbe7cce69a2676ee49
+
+Web edition
+https://daily.ave.ai/2026-11-17-am/en/
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

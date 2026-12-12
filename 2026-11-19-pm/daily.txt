@@ -1,0 +1,122 @@
+﻿【Ave 行情快报 · 11/19 晚报】
+
+大盘行情｜北京时间 17:44 · 币安现货，滚动 24 小时
+BTC  63,895.27 USDT  -1.21%
+ETH  1,808.46 USDT  -0.30%
+BNB  590.93 USDT  -0.20%
+SOL  74.58 USDT  -0.56%
+
+币卡取同时间段的 DEX Screener 所列交易池快照，金额为美元。
+
+一、马斯克聊儿子的玩具，BSC 社区接了“中国制造”这个梗
+
+13:55，澎湃新闻刊出一段深圳会面的视频。马斯克问身边的小儿子喜不喜欢中国，接着说，孩子的玩具上都印着“中国制造”。
+
+14:22，X 用户 @shitshitppl 转出这段话对应的微博话题，提议发一枚叫“中国制造”的币，帖中未附合约。同一分钟，BSC 上同名交易池建立。17:12，另一位社区用户把这个梗和完整合约贴在一起。到 17:44，这个开了三个多小时的池子已成交约 55.87 万美元。
+
+现场视频  https://www.thepaper.cn/newsDetail_forward_34510225
+社区提议  https://x.com/shitshitppl/status/2123300913230331904
+社区贴出合约  https://x.com/0SOL_io/status/2123343683877830897
+
+中国制造｜BSC
+市值 7.55 万美元｜主池成立以来 55.87 万美元｜池流动性 2.50 万美元
+CA  0xc8ad89c77fc11be3b00176ace2895df9ed447777
+Ave  https://ave.ai/token/0xc8ad89c77fc11be3b00176ace2895df9ed447777-bsc
+交易池  https://dexscreener.com/bsc/0x475890860eF964400Bd9C301F4a2a6631c878ba4
+GoPlus 未检出蜜罐或禁止全额卖出，测得卖出税约 0.99%。
+
+二、迈阿密玻璃车直播，收到了 GTA6IRL 的 6.96 SOL
+
+主播 Arab 预告，要坐在自己的玻璃直播车里，在迈阿密街头挑战 30 天打通《GTA VI》。今天 11:18，有观众贴出 Solana 上 GTA6IRL 的合约，招呼大家去看直播。
+
+16:39，一笔链上交易把这枚币的 6.962347843 SOL 创作者费用转进直播官网公示的钱包。16:53，社区成员 @HaanzeR 贴出同一合约，说自己触发了领取。这笔交易里，直播收款地址没有签名。
+
+主播的挑战预告  https://x.com/YourFellowArab/status/2123037478634602707
+直播与收款地址  https://gta6irl.com/
+观众贴出合约  https://x.com/ChainStriderX/status/2123254622701695267
+社区领取帖  https://x.com/HaanzeR/status/2123338867386577208
+Solana 费用分配记录  https://solscan.io/tx/5arbxGwTsPFEGEVxPjC3aRZTkCTz21JAMZrT4qj3NPdbgLkE5Mxq8a6g5HYGkAnKyPyjvzh8A5oDUZHkFjPACAri
+
+GTA6IRL｜SOL
+市值 17.40 万美元｜主池成立以来 18.49 万美元｜池流动性 2.96 万美元
+CA  4NShmh1AkwX2PMA8KSJDbbp8ExLUuHXbYBmzRjNNpump
+Ave  https://ave.ai/token/4NShmh1AkwX2PMA8KSJDbbp8ExLUuHXbYBmzRjNNpump-solana
+交易池  https://dexscreener.com/solana/gWZ7AyUJZpPhm9zGxW892im7tskgtDJ3RoYYZWNn14u
+链上未设置增发和冻结权限。
+
+三、“你好猫”给网友画头像，换了猫头像的人开始互关
+
+13:33，@Estszy 贴出 mihao 的 Solana 合约，说自己发帖后只过了 19 分钟，@faceofsol 就开始给他画头像，其他人也来发猫梗图。六分钟后，另一位用户招呼已经换上猫头像的人留言，好让大家互相关注。
+
+15:00，@iAmNihaoCat 又喊话，希望 X 上 27% 的人把这只猫放进头像。社区网站列了 218 种猫头像组合，可以生成、下载。实际换头像的人数尚无统计。
+
+收到头像提议的用户  https://x.com/Estszy/status/2123288532391436795
+换头像的用户互相关注  https://x.com/hyperstatic0/status/2123290114696843383
+你好猫账号的目标  https://x.com/iAmNihaoCat/status/2123310309817622846
+猫头像生成器  https://mihao.fun/
+
+mihao｜SOL
+市值 774.73 万美元｜主池24h成交 274.02 万美元｜池流动性 33.36 万美元
+CA  4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump
+Ave  https://ave.ai/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump-solana
+交易池  https://dexscreener.com/solana/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz
+链上未设置增发和冻结权限。
+
+四、《GTA VI》里一句推销词，社区对照两枚同名 Apocrycoin
+
+15:53，一名玩家贴出一段三分多钟的游戏录像。到 1 分 35 秒，角色向人推销自己的“Apocrycoin 区块链艺术品”。随后有玩家专门标出台词的位置，社区争起这个名字该对应哪份合约。
+
+两枚币的时间线不同。Solana 上一枚 Apocrycoin 的主池昨晚 23:29 就已建立，早于今天这段录像；另一枚同名币的主池今天 16:21 才建立。17:22，@Swipe_Markets 把两个完整地址并排列出。两池都用 TTWO 报价，TTWO 是 Backpack Securities 发行的 Take-Two 的代币化股票。
+
+玩家录像  https://x.com/THETRENCHERYA/status/2123323764859351481
+玩家标出台词位置  https://x.com/solanadevor/status/2123330100074553497
+社区并列两个合约  https://x.com/Swipe_Markets/status/2123346229400576230
+TTWO 资产资料  https://wallet.backpack.exchange/tokenized-stocks/assets
+
+Apocrycoin（昨晚建池）｜SOL
+市值 47.58 万美元｜主池成立以来 480.49 万美元｜池流动性 7.33 万美元
+CA  79rE2ac8JhN3U12QLhymgDmCTiwBN1d4maTcK1fhpump
+Ave  https://ave.ai/token/79rE2ac8JhN3U12QLhymgDmCTiwBN1d4maTcK1fhpump-solana
+交易池  https://dexscreener.com/solana/31ZwgJENwbxd2NkNfmhTbaFFEGtMviijVx3niqVb9CN9
+链上未设置增发和冻结权限。两家行情源对涨幅分歧较大，该字段暂缺。
+
+APOCRYCOIN（今午建池）｜SOL
+市值 11.08 万美元｜主池成立以来 58.46 万美元｜池流动性 3.01 万美元
+CA  6dy9DhP5wCSb5uf1m9WPaTA1xjzVNR6uskCUVQnEpump
+Ave  https://ave.ai/token/6dy9DhP5wCSb5uf1m9WPaTA1xjzVNR6uskCUVQnEpump-solana
+交易池  https://dexscreener.com/solana/Bfi9KBMaCkqW8ndtfyk3udzL7LEGALsVUqUG85Dunk1F
+链上未设置增发和冻结权限。
+
+五、早报跟踪｜Gate Perp DEX 上线 DCTY 永续，现货较早报跌约 23%
+
+早报写到与《GTA VI》话题有关的 Solana 社区币 DCTY。下午 15:00，社区账号再次贴出早报所列合约。15:48，Gate Perp DEX 宣布开放 DCTY/USDT 永续交易，支持 1 至 10 倍杠杆。Gate 的 Solana 代币公告也列出了同一完整地址。
+
+同一 DCTY/TTWO 现货池 11:10 每枚报 0.01654 美元，17:44 报 0.01281 美元，两次快照相差 -22.55%。截至 17:44，DEX Screener 统计该池滚动 24 小时成交 4,779.27 万美元。
+
+社区重贴合约  https://x.com/DCTY_VI/status/2123310310996037731
+Gate 列出的链和合约  https://www.gate.com/announcements/article/102852
+Gate Perp DEX 开放交易  https://x.com/GateDEX/status/2123322577401565657
+
+DCTY｜SOL
+市值 1,212.08 万美元｜主池24h成交 4,779.27 万美元｜池流动性 45.67 万美元
+CA  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
+Ave  https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana
+交易池  https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+链上未设置增发和冻结权限。滚动 24 小时涨跌幅因来源分歧暂缺。
+
+四链 DEX 成交｜11/18 UTC 日，较前日
+Solana  9.50 亿美元  -37.07%
+BSC  8.35 亿美元  -4.39%
+Base  9.94 亿美元  -10.18%
+Ethereum  14.48 亿美元  +24.66%
+DefiLlama  https://defillama.com/dexs
+
+📲 本期网页版：https://daily.ave.ai/2026-11-19-pm/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

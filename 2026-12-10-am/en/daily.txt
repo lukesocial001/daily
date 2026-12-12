@@ -1,0 +1,129 @@
+【Ave Morning Brief · 12-10】
+
+BTC $49,270.73 +3.82%  ETH $1,483.27 +3.93%  BNB $449.25 +0.84%  SOL $60.84 +1.84%
+DEX volume (24h): Solana $1.15B +10.98%  BSC $661.68M +7.61%  Base $974.35M +9.66%  Ethereum $1.27B -14.26%
+Card figures follow the stated pool and time window.
+
+【Macro】The Fed raised its target range by 25 basis points to 4.00%–4.25%. U.S. November CPI is due at 13:30 UTC today.
+Fed statement https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2
+BLS calendar https://www.bls.gov/schedule/2026/12_sched_list.htm
+
+# TwoStrangers creator posts the TWO contract
+The creator of TwoStrangers, a site for anonymous text chats, posted the full TWO mint and said he claims creator fees from it. He later explained that he took down posts about two same-name tokens launched by other people. The original PumpSwap pool for the mint he posted has traded about $2.82M since opening.
+Creator’s launch post  https://x.com/imadvay/status/2130635853492084908
+Creator’s clarification  https://x.com/imadvay/status/2130642969187541366
+TwoStrangers website  https://twostrangers.pages.dev/
+TWO (SOL)
+MCap $627.95K · Since launch $2.82M · Liquidity $65.16K · 24h change Unavailable
+Pool: HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave: https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# Lummis's digital-asset fork bill spawns a meme
+U.S. Senator Cynthia Lummis announced the HOLD Act, a bill on consumer rights and how funds handle forks of digital assets such as Bitcoin. A Solana community token called HOLD links to her announcement. Its pool opened at about 21:58 UTC on Dec 9 and has traded about $1.33M since opening.
+Lummis’s post  https://x.com/SenLummis/status/2130777991047454956
+Senate office release  https://www.lummis.senate.gov/press-releases/lummis-introduces-legislation-giving-consumers-rights-if-digital-assets-fork/
+Bill text  https://www.lummis.senate.gov/wp-content/uploads/EHF26828_HOLD-Act.pdf
+HOLD (SOL)
+MCap $449.55K · Since launch $1.33M · Liquidity $73.63K · 24h change Unavailable
+GoPlus check incomplete
+Pool: HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E
+CA: `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+Ave: https://ave.ai/token/qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump-solana
+
+# A BSC token picks up CZ's unity post
+CZ shared a CCTV clip and wrote, “We’re on CCTV again. Unity is strength.” The Flap page for a BSC community token named 团结 (Unity) links directly to his post. Its FXIon-paired pool opened shortly afterward and traded about $642K, with about $29K in liquidity.
+CZ’s post  https://x.com/cz_binance/status/2130620045604848038
+Flap token page  https://flap.sh/bnb/0xe1c9d709a5033e5d60e3c068cee5d07b150a7777
+团结 / Unity (BSC)
+MCap $99.75K · Since launch $642.40K · Liquidity $29.08K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0x367E89c2bEa0396FFAbf4c93dc91fF3B9Ab3e997
+CA: `0xe1c9d709a5033e5d60e3c068cee5d07b150a7777`
+Ave: https://ave.ai/token/0xe1c9d709a5033e5d60e3c068cee5d07b150a7777-bsc
+
+# Nvidia discloses Huang's $1 base salary
+Nvidia’s Dec 9 Form 8-K disclosed that its compensation committee approved a $1 annual base salary for Jensen Huang on Dec 7. A BSC community token called “1” links to a community post about the news. Its NVDAB-paired pool has traded about $254K since opening, with around $13K in liquidity.
+Nvidia’s SEC filing  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm
+Community post linked by Flap  https://x.com/th3onlyoneleft/status/2130781053400789079
+Flap token page  https://flap.sh/bnb/0xeb6817694618380c99a01bd0365fe33bd8447777
+1 (BSC)
+MCap $25.82K · Since launch $254.44K · Liquidity $13.42K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Pool: 0x4a042D21731168E864eD4E0649Bd8C918Db37F25
+CA: `0xeb6817694618380c99a01bd0365fe33bd8447777`
+Ave: https://ave.ai/token/0xeb6817694618380c99a01bd0365fe33bd8447777-bsc
+
+# Kalos says its launchpad can deploy on up to five chains
+KALOS opened its Elysium pool against HYPE at 19:06 UTC on Dec 9. Kalos announced the launchpad at 20:00 UTC and said it supports token launches on up to five chains at once. The published KALOS address has separate pools on Elysium, Base and Robinhood Chain. The Elysium pool alone has traded about $340K since opening.
+Kalos launch announcement  https://x.com/kalosfun/status/2130754427451740641
+Contract address and supported chains  https://x.com/FugakuX/status/2130757036447334501
+Project confirms the Elysium token  https://x.com/kalosfun/status/2130798739837382993
+Separate Base pool  https://dexscreener.com/base/0xa10f98cd796e9044e02fc0559569b2f0e349486a95dba954f262b820eee7b92a
+Separate Robinhood Chain pool  https://dexscreener.com/robinhood/0xa10f98cd796e9044e02fc0559569b2f0e349486a95dba954f262b820eee7b92a
+KALOS (Elysium)
+MCap $475.75K · Since launch $340.28K · Liquidity $39.77K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0xa10f98cd796e9044e02fc0559569b2f0e349486a95dba954f262b820eee7b92a
+CA: `0xe792555c82f3992d33311c6f81ac27d6f0b44384`
+Ave: https://ave.ai/token/0xe792555c82f3992d33311c6f81ac27d6f0b44384-elysium
+
+# TripleT shares a U.S. trademark ruling
+The TripleT community shared a Dec 7 U.S. federal court order. The court dismissed Mementum’s trademark infringement and unfair competition counterclaims in the Spyder Games case without leave to amend. The main case continues, and the order grants no IP rights to the token project. TripleT’s original pool traded about $454K in six hours.
+Community post  https://x.com/TripleTsol/status/2130709964176183580
+Federal court order  https://docs.justia.com/cases/federal/district-courts/california/candce/5:2025cv10248/460442/70
+TripleT (SOL)
+MCap $2.74M · Pool 24h vol $535.54K · Liquidity $301.06K · 24h change +65.26%
+Pool: 3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD
+CA: `J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump`
+Ave: https://ave.ai/token/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump-solana
+
+# Moonshot verifies the same CLAWDE contract
+Moonshot said CLAWDE was verified on its platform and posted the full contract. It matches the Robinhood Chain token tracked last night. The original CLAWDE/ANT pool traded about $2.93M over 24 hours and held about $451K in liquidity.
+Moonshot verification post  https://x.com/moonshot/status/2130792024647541023
+Reply with the exact contract  https://x.com/moonshot/status/2130792028086694159
+CLAWDE (Robinhood)
+MCap $2.43M · Pool 24h vol $2.93M · Liquidity $450.90K · 24h change +205.00%
+GoPlus check incomplete
+Pool: 0x2843b33f042108d22423760e183522b9832a06ac0ffa6a27e60626e4c00a4bc8
+CA: `0x9fae5c14252275bea63cb5bcaac9793cd87c1e18`
+Ave: https://ave.ai/token/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18-robinhood
+
+# LIANG claims another 42.90 SOL in creator fees
+Three on-chain transactions moved 42.90 SOL in LIANG creator fees to the project’s collection address. The project site separately lists a new $5,000 donation and reports $20,760 in total. The donation’s receipt remains independently unverified.
+Project donation log  https://justiceforliang.xyz/
+Creator-fee transaction 1  https://solscan.io/tx/5jyKEZLsfJpwb3dUD98tzmKeRKTF2bSVE6ToMLzL3yjwpd5QXi46uMwGKun2x6TdvgjeyM973RMW9UkK6aGE9qcf
+Creator-fee transaction 2  https://solscan.io/tx/4YP1wD8bUP4hqP4jaAhqDobMDa9voYucRUkADnFXvJATCoQ6UVNqNtgMWhTkYQovnhnJkTr6MxGQSLJjPFYoBpAH
+Creator-fee transaction 3  https://solscan.io/tx/3Fog6YJ9dFrHw8ZkggrZoKJPR6CwrXognEmBG2caaG7LWqLYRMMJKC4bktEMJCGEUcb5eJGVUvdFZtHpYZneaXfX
+LIANG (SOL)
+MCap $165.52K · Pool 24h vol $459.64K · Liquidity $31.23K · 24h change -46.31%
+GoPlus check incomplete
+Pool: J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA: `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave: https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+
+# LIZ supply fell by another 552K tokens
+The same Ethereum contract showed 18.86M LIZ outstanding, about 552K fewer than last night and 9.78% below the initial supply. The original pool traded about $336K over 24 hours.
+Overnight project update  https://x.com/Lizardcoin_ETH/status/2130754181896057032
+Ethereum token contract  https://etherscan.io/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f
+LIZ (ETH)
+MCap $105.70K · Pool 24h vol $336.04K · Liquidity $26.38K · 24h change -59.07%
+Observation
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# TCC records 598 pack openings and one S-tier card
+TCC’s dashboard shows 598 recorded pack openings across 61 holders, up from 442 yesterday morning. It lists 544 C-tier, 48 B-tier, five A-tier and one S-tier pulls. The original TCC/WBNB pool traded about $109K over 24 hours.
+TCC openings dashboard data  https://www.tcc.online/api/pulls
+Project’s evening update  https://x.com/tradingcardbnb/status/2130648662342864987
+Latest pack-opening transaction checked  https://bscscan.com/tx/0x113f1866c1df5e9acb219e56774e1aaf7c40cdf08c94f6908eb9b86c00f962d8
+TCC (BSC)
+MCap $163.86K · Pool 24h vol $109.14K · Liquidity $35.24K · 24h change -51.65%
+Pool: 0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA: `0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+For information only. Not investment advice. · ave.ai

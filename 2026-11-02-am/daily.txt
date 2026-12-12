@@ -1,0 +1,56 @@
+【Ave 早报 · 11-02】
+
+BTC $78,482.02 +1.02%  ETH $2,295.15 +1.30%  BNB $712.06 +1.33%  SOL $95.02 -0.43%
+链上温度（24h DEX 成交）：Solana $832.67M -12.68%  BSC $571.63M -1.48%  Base $568.05M +8.51%  Ethereum $1.19B -36.87%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# 马斯克回应星战梗
+马斯克用笑脸回应维达恶搞图，安纳金等星战角色被做成链上Meme，人物形象、头像和表情包二创串起这一影视题材。
+Anakin（ETH）
+市值 $4.60M · 主池成立以来 $1.96M
+CA：`0xcaf9faa57678e67636bdf87e2e6245c13e95316d`
+Ave：https://ave.ai/token/0xcaf9faa57678e67636bdf87e2e6245c13e95316d-eth
+
+# BSC的Agent身份玩法
+BSC的Agent题材延伸到身份铸造和卡牌机制。JAGENT将铸造与流动性注入结合，FAGENT则围绕卡牌持有、交易税分配和销毁兑换设计玩法。
+JAGENT（BSC）
+市值 $6.02M · 主池24h成交 $1.81M
+CA：`0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15`
+Ave：https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+FAGENT（BSC）
+市值 $55.30K · 主池24h成交 $392.60K
+CA：`0x457badee84b6be7539458eac993983058c7f7777`
+Ave：https://ave.ai/token/0x457badee84b6be7539458eac993983058c7f7777-bsc
+
+# GTA游戏与猫图二创
+Solana上的GTA题材涵盖游戏同名币和预告片猫图。GATO持续发布猫图与社区内容，游戏IP、动物形象和二创内容构成这一板块的主线。
+GATO（SOL）
+市值 $9.13M · 主池24h成交 $1.66M
+CA：`HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump`
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+GTA6（SOL）
+市值 $12.49M · 主池24h成交 $150.09K
+CA：`4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz`
+Ave：https://ave.ai/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz-solana
+
+# 年年旺柴交易延续
+BSC上的年年与旺柴延续交易，两者主池近时段价格走强，中文社区币继续保持活跃。
+年年（BSC）
+市值 $3.96M · 主池24h成交 $659.67K
+CA：`0xf4d5765e448774ed9482870420da7c3c4c787777`
+Ave：https://ave.ai/token/0xf4d5765e448774ed9482870420da7c3c4c787777-bsc
+旺柴（BSC）
+市值 $5.28M · 主池24h成交 $127.89K
+CA：`0x14f6a94909c407854390aa2d2462a3095d317777`
+Ave：https://ave.ai/token/0x14f6a94909c407854390aa2d2462a3095d317777-bsc
+
+# AI供电衍生犬类梗
+AI供电与算力讨论被社区转成Power Inu犬类Meme。项目以Power、AI和SI的文字梗展开二创，在Solana形成新池交易。
+PI（SOL）
+市值 $141.17K · 主池成立以来 $1.60M
+CA：`93VGqXL76voGxc43apJTDJoKkqnxTht1BKWoEmUypump`
+Ave：https://ave.ai/token/93VGqXL76voGxc43apJTDJoKkqnxTht1BKWoEmUypump-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

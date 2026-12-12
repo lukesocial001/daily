@@ -1,0 +1,179 @@
+﻿[Ave Market Brief | Morning | Nov 16, 2026]
+Market quotes at 09:16 | Token snapshots 09:16–09:19 | GM updated at 10:27 (UTC+8)
+
+Binance Spot | Rolling 24-hour change
+BTC  $64,864.97  +3.22%
+ETH  $1,811.77  +4.62%
+BNB  $593.34  +3.65%
+SOL  $71.48  +3.37%
+
+BTC fell to $62,006 on Sunday and recovered above $64,800 this morning. BTC, ETH, BNB and SOL all rose over the past 24 hours. Nvidia is scheduled to report earnings at 05:20 Wednesday Beijing time. The Federal Reserve will release its October meeting minutes at 03:00 Thursday.
+Binance spot quotes  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+Binance BTC/USDT 15-minute candles  https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=15m&startTime=1794585600000&endTime=1794791700000&limit=1000
+Nvidia earnings schedule  https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873
+Federal Reserve November calendar  https://www.federalreserve.gov/newsevents/2026-November.htm
+
+On-chain activity | DefiLlama DEX volume for Nov 15 UTC, vs. the prior UTC day
+BSC  $466.21M  -65.52%
+Solana  $483.00M  -71.21%
+Ethereum  $1,994.28M  -20.00%
+Base  $1,098.78M  -27.30%
+Source  https://defillama.com/dexs
+
+Volume is for the primary pool. Pools under 24 hours old show volume since launch.
+
+----------------------------------------
+1. Game Life opens three chapters
+
+Game Life, GANG’s first interactive game, draws on CZ’s memoir. Players make choices that unlock different endings. The game token’s pool opened Friday. The team says Chapters 3 and 4 opened early after trading taxes hit their thresholds, and Chapter 5 unlocked when cumulative trading taxes reached the equivalent of 15 BNB. Early Sunday, the team said about 1.155 million GANG had been sent to a burn address. This morning, GANG’s primary pool recorded over $350,000 in 24-hour volume. The game token’s primary pool had about $10,000 in liquidity.
+Game rules and trading tax allocation  https://gang.fun/api/weekly/2026-11-13
+Chapters 3 and 4 unlock announcement  https://x.com/gamelifememe/status/2121286974040584474
+Chapter 5 unlock announcement  https://x.com/gamelifememe/status/2121626081317040395
+Game team’s GANG burn update  https://x.com/gamelifememe/status/2121644532744040757
+
+GANG | BSC
+MCap $2.65M | Pool 24h vol $354.38K | Pool liquidity $219.60K
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+Primary pool: https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+Game Life (游戏人生) | BSC
+MCap $31.11K | Pool 24h vol $15.45K | Pool liquidity $10.22K
+CA: 0xe9563df445e8625a28017333d757394f8fb8abcd
+Ave: https://ave.ai/token/0xe9563df445e8625a28017333d757394f8fb8abcd-bsc
+Primary pool: https://dexscreener.com/bsc/0xda0fc0126a916c49920428bf8f0f545e4b1aae88
+The primary pool has about $10,000 in liquidity.
+
+----------------------------------------
+2. “Bring Jensen Back” becomes a Solana meme
+
+Last week Nvidia announced that Jensen Huang stepped down and CFO Colette Kress would serve as interim CEO. An open letter under the slogan “Bring Jensen Back” urged the board to reinstate him. Elon Musk posted on Saturday that he would sign it. This morning, a Solana community turned the slogan into BJB. Its primary pool opened around 05:10 Beijing time.
+Nvidia’s CEO transition announcement  https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+Open letter  https://standwithjensen.com/
+Elon Musk’s response  https://x.com/elonmusk/status/2121345211959804234
+BJB community introduction  https://x.com/JensenBackSol/status/2122069861757227019
+BJB pool announcement  https://x.com/JensenBackSol/status/2122076557913268662
+BJB website  https://bringjensenback.site/
+
+BJB | Solana
+MCap $2.03M | Since launch $1.27M | Pool liquidity $103.93K
+CA: CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump
+Ave: https://ave.ai/token/CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump-solana
+Primary pool: https://dexscreener.com/solana/8184mbydwzxdzswsnvdxcdvbffqqjnzqukm1qa5ll17k
+
+----------------------------------------
+3. GTA VI’s pink alligator gets a namesake token
+
+GTA VI is set to launch Nov 19. Last Friday night, DiscussingFilm posted a preview of Macca & Friends, an in-game cartoon. Macca, a pink alligator in sunglasses, and his swamp friends have adventures in the fictional state of Leonida. The cartoon is due on the in-game TV channel WEAZEL on launch day. An Ethereum community released a token named for Macca and posted the contract address in a pinned post. DacityCoin, inspired by the pink stunt plane in the game’s launch trailer, was also still trading this morning.
+Rockstar’s release schedule  https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s
+DiscussingFilm’s preview  https://x.com/DiscussingFilm/status/2121241786525810907
+Macca community contract post  https://x.com/MaccaGatorMeme/status/2121658774436114756
+DacityCoin community contract post  https://x.com/audacityeth_x/status/2120175546978177352
+
+Macca | ETH
+MCap $16.71M | Pool 24h vol $1.76M | Pool liquidity $346.46K
+CA: 0x37f5dad784304ac1911b95046134c1b74e4d72a9
+Ave: https://ave.ai/token/0x37f5dad784304ac1911b95046134c1b74e4d72a9-eth
+Primary pool: https://dexscreener.com/ethereum/0xc8348da228ba2b0940f2e569a15270927ee05307e0bcf65e19702c3cbede270a
+
+DacityCoin (AudaCity) | ETH
+MCap $15.65M | Pool 24h vol $1.06M | Pool liquidity $335.26K
+CA: 0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2
+Ave: https://ave.ai/token/0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2-eth
+Primary pool: https://dexscreener.com/ethereum/0x03310c366360cc330652b7a56cea1785546a7e30023652fe5e1313211bdcccbd
+
+----------------------------------------
+4. StarsAI adds a Supreme mint tier
+
+BSC’s StarsAI introduced the Supreme mint tier for its Agent project on Saturday, with 1.6 million mints available at 0.001 BNB each. On Sunday night, the team said it burned about 5.976 million StarsAI in the fourth round, bringing its reported total to about 42.929 million. This morning, the primary pool recorded about $1.04 million in 24-hour volume. The price was up roughly 175% over 24 hours and 3% over six hours.
+StarsAI’s Supreme tier announcement  https://x.com/StarsAI_BSC/status/2121365387040395558
+StarsAI’s fourth burn update  https://x.com/StarsAI_BSC/status/2121939098537710037
+StarsAI website  https://starsagent.org/
+
+StarsAI | BSC
+MCap $2.16M | Pool 24h vol $1.04M | Pool liquidity $368.03K
+CA: 0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039
+Ave: https://ave.ai/token/0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039-bsc
+Primary pool: https://dexscreener.com/bsc/0x38fbdd5ce58a73de08e670ad114b2a78c4298956
+
+----------------------------------------
+5. Socks expands virtual card top-ups
+
+Socks announced the launch of its virtual card on Sunday afternoon and said users could top it up with supported Solana assets. This morning, the team said it added more tokenized stocks, real-world asset tokens and meme coins. The physical card remains in testing. The Socks token’s primary pool opened the same afternoon. By this morning, it had traded about $2.13 million since opening and held about $29,000 in liquidity.
+Socks virtual card launch  https://x.com/SocksDotFun/status/2121895197793493385
+Socks expands top-up assets  https://x.com/SocksDotFun/status/2122113416982659100
+Socks physical card testing  https://x.com/SocksDotFun/status/2122097814398443586
+Socks website and contract  https://www.thesocks.fun/
+
+Socks | Solana
+MCap $139.06K | Since launch $2.13M | Pool liquidity $29.32K
+CA: FS1pBmZKp2Qw1atC64GoLamHstECAos9ot8bGPgDpump
+Ave: https://ave.ai/token/FS1pBmZKp2Qw1atC64GoLamHstECAos9ot8bGPgDpump-solana
+Primary pool: https://dexscreener.com/solana/agqolmpxk7etjy74tnyepqksqqyttscrmmvgyqrkajk3
+
+----------------------------------------
+6. Venice keeps its video generation discounts
+
+Venice, the AI app on Base, shared a creator’s short campfire video made with Seedance 2.5 this morning. Co-founder Jesse Proudman subsequently said discounts on video models in Venice Studio would continue. VVV’s primary pool traded about $1.31 million over the past 24 hours.
+Venice’s campfire clip  https://x.com/AskVenice/status/2122024816265826808
+Jesse Proudman on discounts  https://x.com/jesseproudman/status/2122111151240868165
+Venice changelog  https://docs.venice.ai/changelog
+
+VVV | Base
+MCap $978.68M | Pool 24h vol $1.31M | Pool liquidity $6.48M
+CA: 0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf
+Ave: https://ave.ai/token/0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf-base
+Primary pool: https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce
+The VVV contract still allows new tokens to be minted.
+
+----------------------------------------
+7. BSC watchlist
+
+Jacket, inspired by Jensen Huang’s black leather jacket, rose about 25% over 24 hours and fell about 24% over six hours. Its primary pool recorded roughly $1.10 million in 24-hour volume.
+Jacket | BSC
+MCap $1.50M | Pool 24h vol $1.10M | Pool liquidity $161.67K
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+Nvidia’s CEO transition announcement  https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+Yi He’s jacket post  https://x.com/heyibinance/status/2121138486891942184
+
+Niubi, a transliterated name, draws on the phrase “Chinese X is Niubi.” Its primary pool traded about $205,000 over 24 hours, down from about $1 million in the previous edition. Its price rose about 15% over 24 hours and fell about 10% over six hours.
+Niubi (牛逼) | BSC
+MCap $1.07M | Pool 24h vol $205.03K | Pool liquidity $132.04K
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+Primary pool: https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+Niubi community post  https://x.com/0xwoou9698/status/2121043167164465428
+
+SAFU draws on the long-running meme “Funds are SAFU.” The community recently made a short called Binance Constitution and posted a call for contributors this morning. The primary pool traded about $415,000 over 24 hours. The morning post had around 530 views.
+SAFU | BSC
+MCap $801.66K | Pool 24h vol $415.28K | Pool liquidity $116.10K
+CA: 0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave: https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+Primary pool: https://dexscreener.com/bsc/0x13b86fcf85c9c8f5c36593822d216b8893c25450
+SAFU’s morning community post  https://x.com/FundsAre_Safu/status/2122059360893583782
+Binance Constitution short  https://x.com/FundsAre_Safu/status/2121016255989551611
+
+The “Get on the Rocket” campaign collects participants’ profile pictures for a rocket livery called “Chinese People Can Fly.” A launch date has yet to be announced. The token’s primary pool traded about $61,000 over 24 hours.
+Chinese People Can Fly (中国人能飞) | BSC
+MCap $1.21M | Pool 24h vol $60.80K | Pool liquidity $159.07K
+CA: 0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x8650b97cc260125119d8c6fbe7cce69a2676ee49
+Repost of the rocket campaign  https://x.com/Ayash71435569/status/2101939549652045915
+
+Inspired by CZ’s green-faced image, GM had a market cap of about $1.72 million at 10:27 Beijing time. Its GM/BNCB primary pool traded about $415,000 over the preceding 24 hours.
+GM (GREEN MORNING) | BSC
+MCap $1.72M | Pool 24h vol $415.03K | Pool liquidity $173.27K
+CA: 0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave: https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+Primary pool: https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9
+CZ’s green-face post  https://x.com/cz_binance/status/2105024133566468288
+Green Morning on CoinGecko  https://www.coingecko.com/en/coins/green-morning
+
+Web edition
+https://daily.ave.ai/2026-11-16-am/en/
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

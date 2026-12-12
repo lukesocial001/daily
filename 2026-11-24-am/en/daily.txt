@@ -1,0 +1,190 @@
+﻿[Ave Market Brief | Morning | Nov 24, 2026]
+
+NVIDIA confirmed Jensen Huang’s return, and the newer BSC JACKET pool outtraded the older one over the latest hour. Solana’s CLAUDIO traded more than $3.3 million since its pool opened, but its 10:31 price was about 94% below the 09:23 snapshot. The THANKS project ledger recorded 11 transfers by the planned cutoff. The three additions matched on-chain receipts.
+
+Binance Spot at 10:31 Beijing time (UTC+8) | USDT quotes and rolling 24-hour changes
+BTC  60,637.49 USDT  -0.07%
+ETH  1,696.80 USDT  -0.42%
+BNB  554.08 USDT  +0.11%
+SOL  71.23 USDT  +1.45%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 23 UTC DEX volume vs. the prior day
+BSC  $1.28B  +60.09%
+Solana  $860.07M  -11.85%
+Ethereum  $1.76B  +93.51%
+Base  $1.21B  +24.98%
+
+The planned editorial cutoff was 09:45 Beijing time. Most pool figures come from the 10:31 follow-up, with the Four.Meme Ant pool checked at 10:35. Earlier snapshots are labeled separately. For pools under 24 hours old, headline volume is cumulative since opening. For older pools, it comes from the stated rolling window. Spot prices are as of their snapshot times.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. Jensen Huang Returns
+
+At about 21:58 Beijing time last night, NVIDIA’s announcement and SEC filing disclosed that the board had reinstated Jensen Huang as president, CEO and a board director. Colette Kress remains executive vice president and CFO.
+
+At 10:31, the older BSC JACKET pool, quoted in NVDAB, had traded $4.6890 million over the prior 24 hours. The newer BSC JACKET pool, quoted in USDT, opened at 05:24 and traded $2.6105 million since opening. It recorded $518,600 in the latest hour, versus $92,000 for the older pool. Solana’s JENSEN is a third, separate contract. It traded $2.2094 million after its pool opened at 01:49.
+
+NVIDIA announcement  https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+SEC filing  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm
+Original Solana project post  https://x.com/JensenBackMeme/status/2124944815033069934
+Jacket meme cited by the newer BSC pool  https://x.com/EvanWeb3/status/2124869759065878671
+Older BSC pool  https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+Newer BSC pool  https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+JACKET (old) listed pool  https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+JENSEN listed pool  https://dexscreener.com/solana/DqpqkbBQr3wMTy5rYjoq3NZrrZWbh7H9x2GJ7oSN9mHH
+JACKET (new) listed pool  https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+
+JACKET (old) | BSC
+MCap $2.11M | Pool 24h vol $4.69M | Liquidity $205.07K | 24h change +143.00%
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+Older contract, quoted in NVDAB
+
+JENSEN | SOL
+MCap $829.03K | Since launch $2.21M | Liquidity $68.14K | 24h change Unavailable
+CA: HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump
+Ave: https://ave.ai/token/HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump-solana
+Primary pool: https://dexscreener.com/solana/DqpqkbBQr3wMTy5rYjoq3NZrrZWbh7H9x2GJ7oSN9mHH
+New Solana contract, quoted in SOL
+
+JACKET (new) | BSC
+MCap $534.58K | Since launch $2.61M | Liquidity $153.56K | 24h change Unavailable
+CA: 0x1535daf85e77363c6a9101dd7bc3ccec1bf97777
+Ave: https://ave.ai/token/0x1535daf85e77363c6a9101dd7bc3ccec1bf97777-bsc
+Primary pool: https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+New BSC contract, quoted in USDT
+
+----------------------------------------
+2. CLAUDIO Slides After Launch
+
+Independent creator @anabology’s BLISS features Claudia, a fictional AI singer. The Solana community presents its fan-made character Claudio as Claudia’s boyfriend. The project site lists the full mint address and disclaims affiliation with either the original creator or Anthropic.
+
+The SOL pool opened at 08:14. By 09:23, it had traded $1.9081 million and held $80,900 in liquidity. At 10:31, cumulative volume had reached $3.3237 million. The price fell about 94% between the two snapshots, from $0.001143 to $0.00006642, and liquidity fell to $19,100.
+
+Project site and mint  https://claudiosol.com/
+The original BLISS  https://claudia.gallery/bliss/
+Exact trading pool  https://dexscreener.com/solana/EGBkjQvVd86nmygXWpkEtNyL3cnCkHV6vMGmv6fVZL35
+CLAUDIO listed pool  https://dexscreener.com/solana/EGBkjQvVd86nmygXWpkEtNyL3cnCkHV6vMGmv6fVZL35
+
+CLAUDIO | SOL
+MCap $66.22K | Since launch $3.32M | Liquidity $19.11K | 24h change Unavailable
+CA: 5St93zSNQvWxK22Cj5mJBXcjUNNB452h5uNmrttSpump
+Ave: https://ave.ai/token/5St93zSNQvWxK22Cj5mJBXcjUNNB452h5uNmrttSpump-solana
+Primary pool: https://dexscreener.com/solana/EGBkjQvVd86nmygXWpkEtNyL3cnCkHV6vMGmv6fVZL35
+Low pool liquidity
+PumpSwap SOL pool
+
+----------------------------------------
+3. Hippo Cove Reopens
+
+The Cincinnati Zoo announced that Hippo Cove had reopened. The Solana FIONA community account reposted the full mint address at 06:01 and later shared an NFL video of Tee Higgins wearing a Fiona sweater.
+
+Donate.gg’s public ledger shows 56 settled entries totaling about $116,800 for this Solana mint, with the latest entry at 09:03. At the same 10:31 snapshot, the original Solana pool had traded $1.7331 million over six hours, versus $644,900 for the Ethereum namesake.
+
+Cincinnati Zoo announcement  https://cincinnatizoo.org/hippo-cove-reopens-today-at-the-cincinnati-zoo/
+Solana community mint post  https://x.com/FionaHippoOG/status/2124986714771059068
+Original NFL post  https://x.com/NFL/status/2124993898355282226
+Donate.gg charity ledger  https://www.donate.gg/charity-coins
+FIONA (Solana) listed pool  https://dexscreener.com/solana/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB
+FIONA (Ethereum) listed pool  https://dexscreener.com/ethereum/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+
+FIONA (Solana) | SOL
+MCap $3.63M | Pool 24h vol $3.50M | Liquidity $204.31K | 24h change +211.00%
+CA: B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump
+Ave: https://ave.ai/token/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump-solana
+Primary pool: https://dexscreener.com/solana/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB
+Solana mint in the Donate.gg ledger
+
+FIONA (Ethereum) | ETH
+MCap $9.25M | Pool 24h vol $2.01M | Liquidity $248.91K | 24h change +1.26%
+CA: 0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5
+Ave: https://ave.ai/token/0x8fd15c6d44747f7f2e1300577f9dcd1c3fa22ed5-eth
+Primary pool: https://dexscreener.com/ethereum/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+Observation
+GoPlus check incomplete
+Separate Ethereum token with the same name
+
+----------------------------------------
+4. Two BSC Ant Tokens
+
+At 20:10 last night, the buyback wallet bought about 8.3936 million ANT from the BSC ANT/ANTB pool. A Flap ecosystem account posted the third buyback at 20:19. At 10:31, the original pool had traded $1.0027 million over the prior 24 hours, with the price down 46.63% over that window.
+
+The separate BSC token Ant (蚂蚁), also quoted in ANTB, airdropped about 2.3213 million tokens from an earlier buyback to 37 addresses at 21:39. A Four.Meme ecosystem account posted the update at 23:41. At 10:35, the pool had traded $817,300 over the prior 24 hours. A separate ANT asset was featured in an early-morning TradFi promotion from Binance’s Chinese-language account.
+
+Original Flap post  https://x.com/flap_eco/status/2124840148471034215
+On-chain buyback transaction  https://bscscan.com/tx/0xe1513ca459ca5e3cf79f5153b3b80dca01524312ba3ccaf79be3e62cf9d80ae3
+Four.Meme ecosystem announcement  https://x.com/four_meme_Fora/status/2124891063655837955
+On-chain airdrop transaction  https://bscscan.com/tx/0xaf4141325ebd540915745e8265b035e99cee89b38f1066fd0c38ca705a1e9caa
+Binance Chinese-language post  https://x.com/binancezh/status/2124904986073264144
+ANT (Flap) listed pool  https://dexscreener.com/bsc/0x8d6aA5Eb54e6fD52B7cBf1CEaffbCAa636D0cfc6
+Ant (Four.Meme) listed pool  https://dexscreener.com/bsc/0x243de50DDBf4762dD13e106790a3ceDC3886093E
+
+ANT (Flap) | BSC
+MCap $657.18K | Pool 24h vol $1.00M | Liquidity $88.12K | 24h change -46.63%
+CA: 0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave: https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x8d6aA5Eb54e6fD52B7cBf1CEaffbCAa636D0cfc6
+GoPlus check incomplete
+Quoted in ANTB. Flap reported its third buyback.
+
+Ant (Four.Meme) | BSC
+MCap $736.89K | Pool 24h vol $817.32K | Liquidity $88.38K | 24h change -13.72%
+CA: 0x523611ed006ef9b16f3315e36ea427fceb36ffff
+Ave: https://ave.ai/token/0x523611ed006ef9b16f3315e36ea427fceb36ffff-bsc
+Primary pool: https://dexscreener.com/bsc/0x243de50DDBf4762dD13e106790a3ceDC3886093E
+GoPlus check incomplete
+Separate Four.Meme ecosystem contract, quoted in ANTB
+
+----------------------------------------
+5. THANKS Logs 11 Transfers
+
+Thanksgiving community token THANKS published its full mint address. The project said it would direct creator fees through Donate.gg to the U.S. meal-delivery nonprofit Meals on Wheels America.
+
+The project ledger showed 11 transfers by 09:44. On-chain receipts show about 81.00 wSOL reached the same project-designated collection account between 06:22 and 08:45. Receipt by the charity remains unconfirmed. The THANKS SOL pool opened at 06:30. By 10:31, it had traded $752,200 since opening, and the price was down 45.14% over the prior hour.
+
+Project post with full mint  https://x.com/thankscoinpf/status/2124993069334602134
+Project ledger  https://raw.githubusercontent.com/barnsrebirth1/thanksgiving/meter-data/meter.json
+Eleventh on-chain transaction  https://solscan.io/tx/2GRWmutHDSCExUb39G5P4Dss8arBnN1yLsVLm5ZKDRPL24GFHwNNfLmtvVjcZhyjkEMMLj69gqfTBrne54mJxpoQ
+THANKS listed pool  https://dexscreener.com/solana/5K4J5SVv3PzVDgdNmbjnUbbmoe7Dimr4nxDNZA17tSkS
+
+THANKS | SOL
+MCap $17.26K | Since launch $752.23K | Liquidity $8.88K | 24h change Unavailable
+CA: BECqBzwZmkzM7A3tWimc2qvm7ookzYi8XACHMZgipump
+Ave: https://ave.ai/token/BECqBzwZmkzM7A3tWimc2qvm7ookzYi8XACHMZgipump-solana
+Primary pool: https://dexscreener.com/solana/5K4J5SVv3PzVDgdNmbjnUbbmoe7Dimr4nxDNZA17tSkS
+Low pool liquidity
+PumpSwap SOL pool. Charity receipt is unconfirmed.
+
+----------------------------------------
+6. A Cat Clip and CHIBI
+
+At 22:54 last night, visitor @Fantoumi posted footage from an earlier visit to Kabo Base in Sakura, Chiba Prefecture, Japan. The post referred to the cat in the clip as Chibi Neko. At 07:56 this morning, the owner of Kabosu, the Shiba Inu behind Doge, quote-posted the video to thank the visitor.
+
+The Solana community token’s SOL pool opened at 09:11 and had traded $432,300 by 09:26. At 10:31, the same pool had traded $1.1781 million since opening, with the price down 60.92% over the prior hour. At review, the Pump.fun page linked to the owner’s quote-post, and the trading-pool profile linked to the visitor’s original. Use the full mint address to distinguish same-name tokens.
+
+Original visitor video  https://x.com/Fantoumi/status/2124879213261988319
+Post from Kabosu's owner  https://x.com/kabosumama/status/2125015564670410998
+Launch page  https://pump.fun/coin/4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump
+Original pool opened at 09:11  https://dexscreener.com/solana/2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq
+CHIBI listed pool  https://dexscreener.com/solana/2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq
+
+CHIBI | SOL
+MCap $67.61K | Since launch $1.18M | Liquidity $19.58K | 24h change Unavailable
+CA: 4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump
+Ave: https://ave.ai/token/4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump-solana
+Primary pool: https://dexscreener.com/solana/2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq
+Low pool liquidity
+PumpSwap SOL pool opened at 09:11. Check the mint for other CHIBI tokens.
+
+Web edition
+https://daily.ave.ai/2026-11-24-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

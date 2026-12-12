@@ -1,0 +1,85 @@
+【Ave 晚报 · 12-02】
+
+BTC $59,658.20 -2.41%  ETH $1,667.61 -2.36%  BNB $564.20 -0.20%  SOL $72.37 -1.46%
+链上温度（24h DEX 成交）：BSC $878.63M -2.14%  Solana $715.86M -42.22%  Ethereum $1.32B -2.90%  Base $1.09B +3.11%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# BSC 同名 Nina 一笔换出 136.65 万 USDT
+早报所追踪的 Nina/USDT 池单笔换出 136.65 万 USDT，交易后约剩 0.005 USDT。发起地址归属未知。
+
+# Jellykit 开发者称打算领取创作者费
+第三方在 Solana 发了同名币。开发者贴出合约，称打算领取创作者费，同时明确未为币背书。
+Jellykit（SOL）
+市值 $797.81K · 主池成立以来 $1.47M · 流动性 $68.65K · 24h涨跌 暂缺
+行情池：uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU
+CA：`As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
+Ave：https://ave.ai/token/As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump-solana
+
+# 币安公告列原生 MON，BSC 另有同名池
+币安公告上线 Monad 原生 MON。DEX Screener 显示，BSC 同名池开池以来成交约 9,618 万美元。
+
+# BSC Warren 借巴菲特旧访谈发币
+BSC Warren 引用巴菲特 2020 年假设发币的访谈，开池以来成交约 177 万美元，近一小时币价跌约 98%。BSC 池流动性已不足 1 万美元。
+Warren（BSC）
+市值 $2.39K · 主池成立以来 $1.77M · 流动性 $4.56K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0x7e1df3170a785c1c6463e57035598afca32820b4
+CA：`0xd00c5cc20308d9142305d168d96be4ce8bdc7777`
+Ave：https://ave.ai/token/0xd00c5cc20308d9142305d168d96be4ce8bdc7777-bsc
+Warren（SOL）
+市值 $924.61K · 主池成立以来 $1.65M · 流动性 $117.45K · 24h涨跌 暂缺
+观察
+行情池：HkPnLFyrPhFWyC1XTuaEEPMY7n4gDtu4zKDNsZc3Gjv7
+CA：`F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+Ave：https://ave.ai/token/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4-solana
+BUFFETT（SOL）
+市值 暂缺 · 主池成立以来 $5.85M · 流动性 $24.24K · 24h涨跌 暂缺
+观察
+流通市值暂缺
+行情池：HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j
+CA：`GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump`
+Ave：https://ave.ai/token/GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump-solana
+
+# Elysium 社区借电影梗发 DAMON
+DAMON/HYPE 新池累计成交约 43 万美元。同链 LONGCAT 主池近 24 小时成交约 140 万美元，近 6 小时币价跌约 11%。
+DAMON（Elysium）
+市值 $15.88K · 主池成立以来 $428.73K · 流动性 $10.54K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0x20aafc6c102a5eb465456a046597abe89a96f3f1a5a12a774735e61211e5a5b7
+CA：`0x03c83246ed54c5ae88ff59f666d878284cf6408c`
+Ave：https://ave.ai/token/0x03c83246ed54c5ae88ff59f666d878284cf6408c-elysium
+LONGCAT（Elysium）
+市值 $758.58K · 主池24h成交 $1.40M · 流动性 $90.71K · 24h涨跌 -31.62%
+观察
+GoPlus 检测信息不完整
+行情池：0xea5ce625c5dc4d657755d526ca8ef16936ca1ba13d60cfe653c38048631f35f7
+CA：`0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6`
+Ave：https://ave.ai/token/0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6-elysium
+
+# 虚构 AI 主播 LAURA 被做成币
+粉丝站推出虚构主播 LAURA 的模拟直播，并公开同名币合约。PumpSwap 主池开池以来成交约 109 万美元。
+LAURA（SOL）
+市值 $240.05K · 主池成立以来 $1.09M · 流动性 $35.86K · 24h涨跌 暂缺
+行情池：GLAPp3siaYpoHSuQmseDhRr6qevJUcC5M3mx6jMr2fMe
+CA：`7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
+Ave：https://ave.ai/token/7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump-solana
+
+# Offcut 开放接入自带 AI 智能体
+创作者可接入自己的智能体，由它提交题材和文案，再交给 Offcut 渲染。另一视频工具用 OFFCUT 付费。
+OFFCUT（SOL）
+市值 $76.00K · 主池成立以来 $931.60K · 流动性 $20.16K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：HLgsW76RuTX6LcMCGao8oKfk4HiyErgAYT2cmCyeWxXP
+CA：`Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+Ave：https://ave.ai/token/Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump-solana
+
+# TCC 金库抽出第三张 A 档卡
+开包数从 192 次增至 253 次。新抽出的是 PSA 10 伊布与卡比兽 GX，原池币价近一小时反弹约 2%。
+TCC（BSC）
+市值 $457.98K · 主池24h成交 $1.06M · 流动性 $62.84K · 24h涨跌 -72.92%
+行情池：0x84d0a51b5aced91014c1e09e488c0bf908ef420c
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

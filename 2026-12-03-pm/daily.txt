@@ -1,0 +1,77 @@
+【Ave 晚报 · 12-03】
+
+BTC $55,285.94 -7.64%  ETH $1,561.07 -6.72%  BNB $529.57 -6.36%  SOL $66.35 -8.62%
+链上温度（24h DEX 成交）：BSC $743.37M -15.39%  Solana $619.82M -52.85%  Ethereum $1.19B -10.02%  Base $989.80M -9.53%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# 马斯克说比特币「暂时安全」，BSC 出现 SAFE
+社区将「暂时安全」做成币。SAFE/BTCB 池累计成交约 102 万美元，CZ 在开池后才转帖。
+SAFE（BSC）
+市值 $30.34K · 主池成立以来 $1.02M · 流动性 $15.61K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0x0b3ac9eac3ab42b1bb20b39b9707286120cf48f7
+CA：`0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777`
+Ave：https://ave.ai/token/0x21d0a1e3419d3da0b3d7674ab341c6ae4d267777-bsc
+
+# 抗量子话题升温，Solana 和 Elysium 各有新池
+科技公司联署支持加快迁移。q/acc、QUBIT 两个独立新池分别成交约 77 万和 18.2 万美元。
+q/acc（SOL）
+市值 $313.22K · 主池成立以来 $769.19K · 流动性 $39.74K · 24h涨跌 暂缺
+行情池：2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW
+CA：`HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
+Ave：https://ave.ai/token/HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump-solana
+QUBIT（Elysium）
+市值 $13.14K · 主池成立以来 $182.45K · 流动性 $9.04K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0x3ceed1ba751552d57339983220709883db71c3e2c6c40bc690cffc21d4d025a4
+CA：`0x3a472b7fa5e735cf173e8ccc9b425d8324484e8c`
+Ave：https://ave.ai/token/0x3a472b7fa5e735cf173e8ccc9b425d8324484e8c-elysium
+
+# BLACKOUT 团队称卖出部分持仓
+团队未披露交易细节。早报跟踪的同池币价下跌约 98.7%，流动性约 2,937 美元。
+
+# GameStop 拍卖游戏旧藏，Solana 出现 VAULT
+GameStop 把逾 1.4 万件藏品打包上拍。社区币 VAULT 用 GMEx 报价，主池累计成交约 70 万美元。
+VAULT（SOL）
+市值 $77.28K · 主池成立以来 $699.29K · 流动性 $23.61K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：8PiW2VViJ6pP3My6xWMi55cBf6Xu5oCr6EKLiW1ZKTKF
+CA：`Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+Ave：https://ave.ai/token/Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump-solana
+
+# OSHI 开放 NFT 奖励，链上已有到账
+项目开放 NFT 持有人领取。链上核到其中一个地址净收约 1,887 枚 OSHI。
+OSHI（SOL）
+市值 $64.33K · 主池24h成交 $15.07K · 流动性 $38.68K · 24h涨跌 -21.84%
+GoPlus 检出风险
+GoPlus · transfer_fee_upgradable
+行情池：HZ1ttPyVr32jQRtr7xJk6SjeLtoa2rDSzBCqdQYUXRrV
+CA：`76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi`
+Ave：https://ave.ai/token/76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi-solana
+
+# Hypaww 揭晓 NFT，PAWW 在 Elysium 交易
+Genesis NFT 在 Robinhood Chain。Elysium 上同主题 PAWW 的 HYPE 主池累计成交约 28 万美元。
+PAWW（Elysium）
+市值 $11.35K · 主池成立以来 $280.82K · 流动性 $8.23K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0xf112bd029d6dce34fb17bbb76bf1de166aec7d36be0b3251b6e3aae5a1735373
+CA：`0xce315fe91dd89ac0adb8a644e4b29e43ca540540`
+Ave：https://ave.ai/token/0xce315fe91dd89ac0adb8a644e4b29e43ca540540-elysium
+
+# Ethereum 同名 Warren 池两笔换出 43.83 ETH
+两笔交易来自不同地址。原 Uniswap V4 池流动性从约 32.6 万美元降到约 1,722 美元。
+
+# Offcut 上线角色故事功能
+项目说，同一角色生成的多条视频可沿一条剧情发展，创作者可再将它们拼成一部短片。
+OFFCUT（SOL）
+市值 $77.04K · 主池24h成交 $281.41K · 流动性 $19.96K · 24h涨跌 +0.80%
+池内流动性偏低
+行情池：HLgsW76RuTX6LcMCGao8oKfk4HiyErgAYT2cmCyeWxXP
+CA：`Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+Ave：https://ave.ai/token/Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai

@@ -1,0 +1,161 @@
+﻿[Ave Market Brief | Morning | Nov 26, 2026]
+
+Pump.fun proposed a fee for trades in a new token’s launch block. On Solana, a photo of San Diego street art inspired Pompom and a livestream clash inspired Zero. On BSC, Xiaorenwu’s original USDT pool lost almost all its liquidity overnight.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  60,863.17 USDT  +3.11%
+ETH  1,702.98 USDT  +2.94%
+BNB  557.94 USDT  +3.19%
+SOL  71.23 USDT  +3.59%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 25 UTC DEX volume vs. the prior day
+BSC  $787.31M  -10.73%
+Solana  $712.93M  -51.06%
+Ethereum  $1.39B  +0.76%
+Base  $1.23B  +14.83%
+
+Volume is measured since opening for new pools and over a rolling 24 hours for older pools unless another window is stated.
+English renderings of Chinese token names are display labels.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. Pump.fun Plans a Launch Fee
+
+Pump.fun founder Alon outlined a new launch fee. Under the proposal, starting December 4, trades in the block in which a token is created would incur an extra fee. Trades from the deployer’s wallet would be exempt. Half of the new fees would go toward buying back and burning PUMP.
+
+Alon’s original post  https://x.com/a1lon9/status/2125718869058650591
+
+----------------------------------------
+2. San Diego Street Art Inspires Pompom
+
+An X user shared a photo of Pompompurin street art in San Diego. At 19:12 last night, Kodaq shared the photo and later posted the full Solana mint address for Pompom in the same thread.
+
+The main SOL pool opened on PumpSwap at 19:16 and traded $3.47 million since opening.
+
+Original San Diego photo  https://x.com/myheartmargiela/status/2125118891391361344
+Community reply with the contract address  https://x.com/KodaqSOL/status/2125548798491459648
+Main pool  https://dexscreener.com/solana/7kNYdYbHbGMdQczmKSxqNzg4p4pGc6VpERzMfPBptGso
+Pompom (Solana) listed pool  https://dexscreener.com/solana/7kNYdYbHbGMdQczmKSxqNzg4p4pGc6VpERzMfPBptGso
+
+Pompom (Solana) | SOL
+MCap $120.12K | Since launch $3.47M | Liquidity $28.62K | 24h change Unavailable
+CA: 5EmvWDizkpjAXbcfCcVq69w1id8GaLzi4LLwtuSgpump
+Ave: https://ave.ai/token/5EmvWDizkpjAXbcfCcVq69w1id8GaLzi4LLwtuSgpump-solana
+Primary pool: https://dexscreener.com/solana/7kNYdYbHbGMdQczmKSxqNzg4p4pGc6VpERzMfPBptGso
+GoPlus check incomplete
+PumpSwap pool quoted in SOL
+
+----------------------------------------
+3. A Livestream Clash Spawns Zero
+
+ZeroSumEnjoyer and Rasmr argued on a livestream about what separates trading from putting on a show. After the clip spread, community members turned the exchange into Solana’s Zero.
+
+Its main SOL pool opened at 08:13. It traded $1.8432 million since opening and $538,200 in the latest hour. The token’s market cap was about $734,500.
+
+Livestream clip  https://x.com/CryptoMikli/status/2125685920313516357
+Community launch post  https://x.com/comethankme12/status/2125743883300524380
+Zero main pool  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+Zero listed pool  https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+
+Zero | SOL
+MCap $734.53K | Since launch $1.84M | Liquidity $66.10K | 24h change Unavailable
+CA: DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump
+Ave: https://ave.ai/token/DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump-solana
+Primary pool: https://dexscreener.com/solana/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg
+GoPlus check incomplete
+SOL-quoted pool
+
+----------------------------------------
+4. Huang Daxian Trades Against NVDAB
+
+At 08:18, a community member read an animated character known as the Black Iron Computing Master as a Jensen Huang meme and proposed using tokenized Nvidia stock as the quote asset. The Flap launch page for BSC’s Huang Daxian (黄大仙) links to that post.
+
+The listed main pool is quoted in NVDAB and traded $422,500 since opening. The connection comes from the community post and launch materials.
+
+Original community post  https://x.com/BSCJDW/status/2125745895274909968
+Flap launch page  https://flap.sh/bnb/0xa3dfecd6298d37f98ca17e19bdff902d2bbf7777
+NVDAB-quoted pool  https://dexscreener.com/bsc/0x0150fC068E28c3112f5E315BDD1028029Cb8f527
+Huang Daxian listed pool  https://dexscreener.com/bsc/0x0150fC068E28c3112f5E315BDD1028029Cb8f527
+
+Huang Daxian | BSC
+MCap $59.86K | Since launch $422.50K | Liquidity $21.96K | 24h change Unavailable
+CA: 0xa3dfecd6298d37f98ca17e19bdff902d2bbf7777
+Ave: https://ave.ai/token/0xa3dfecd6298d37f98ca17e19bdff902d2bbf7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x0150fC068E28c3112f5E315BDD1028029Cb8f527
+GoPlus check incomplete
+NVDAB-quoted pool
+
+----------------------------------------
+5. Update | Xiaorenwu Liquidity Collapses
+
+BSC’s Xiaorenwu (小人物) had about $669,200 in liquidity in its original USDT pool last night. This morning, the same pool held $4,626.74. The token’s USD price in that pool fell more than 99.99% from last night’s publication snapshot.
+
+The comparison uses the same contract and pool. The trades behind the drop are still being checked.
+
+Last night’s brief (Chinese)  https://daily.ave.ai/2026-11-25-pm/
+Same USDT pool  https://dexscreener.com/bsc/0x43E610Ef88A1cbC597C75FF138D7425b81421212
+Xiaorenwu listed pool  https://dexscreener.com/bsc/0x43E610Ef88A1cbC597C75FF138D7425b81421212
+
+Xiaorenwu | BSC
+MCap $2.46K | Since launch $6.41M | Liquidity $4.63K | 24h change Unavailable
+CA: 0x6472aebcb6dfb31143fc3a47290d85c82c0a7777
+Ave: https://ave.ai/token/0x6472aebcb6dfb31143fc3a47290d85c82c0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x43E610Ef88A1cbC597C75FF138D7425b81421212
+Observation
+GoPlus check incomplete
+Low pool liquidity
+USDT-quoted pool
+
+----------------------------------------
+6. Update | Cancer Token Lockup
+
+A new Streamflow escrow for Solana’s cancer-themed token holds about 13,573,500 tokens. The two escrow accounts together hold about 30.13% of the current on-chain supply.
+
+The publicly listed donation address received another 1.91 SOL, bringing its recorded receipts to 56.90 SOL. The charity’s receipt of the funds still needs independent confirmation.
+
+New Streamflow escrow  https://app.streamflow.finance/contract/solana/mainnet/6GKuBG1Gk5Wv6tSf3vGAqX2mNGNxP6VkitrF7cmxEw5U
+New transfer to the published donation wallet  https://explorer.solana.com/tx/8TcDPEJzbFtgRH9vY2Y8FUcEt2d5kEJhKJRw1zNfKcMVdNH421xV8vENS47hF5fK2b4a2oG3fZe9wpo4rxyZvqD
+Cancer-Themed Token listed pool  https://dexscreener.com/solana/BhyH1hCM1pUsCJBV5nASSWiX8p7xmtN4D7HPCVs63vbp
+
+Cancer-Themed Token | SOL
+MCap $11.28K | Since launch $429.13K | Liquidity $6.68K | 24h change Unavailable
+CA: 4UMErmfmKzDCVmHrwBUbnDnbQnVKVYAcT7X5AdTkpump
+Ave: https://ave.ai/token/4UMErmfmKzDCVmHrwBUbnDnbQnVKVYAcT7X5AdTkpump-solana
+Primary pool: https://dexscreener.com/solana/BhyH1hCM1pUsCJBV5nASSWiX8p7xmtN4D7HPCVs63vbp
+Observation
+GoPlus check incomplete
+Low pool liquidity
+SOL-quoted pool
+
+----------------------------------------
+7. Update | Bullpen Shuts Old System
+
+Last night, Bullpen said it had permanently shut down the affected legacy system. It plans to bring in an independent security firm and publish the findings. Bullpen said the incident appears to have targeted Ansem.
+
+The original Solana Black Bull (ANSEM) pool tracked in last night’s brief traded $2.0645 million over a rolling 24 hours.
+
+Bullpen statement  https://x.com/BullpenFi/status/2125585437687181318
+Independent review plan  https://x.com/BullpenFi/status/2125585439775998206
+Original Black Bull (ANSEM) pool  https://dexscreener.com/solana/FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC
+Black Bull (ANSEM) listed pool  https://dexscreener.com/solana/FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC
+
+Black Bull (ANSEM) | SOL
+MCap $19.35M | Pool 24h vol $2.06M | Liquidity $770.69K | 24h change -0.73%
+CA: 9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump
+Ave: https://ave.ai/token/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump-solana
+Primary pool: https://dexscreener.com/solana/FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC
+Observation
+GoPlus check incomplete
+SOL-quoted pool
+
+Web edition
+https://daily.ave.ai/2026-11-26-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

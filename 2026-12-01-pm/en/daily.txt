@@ -1,0 +1,114 @@
+﻿[Ave Market Brief | Evening | Dec 1, 2026]
+
+Krusty Krypto found a Solana audience. Froggie paired with TENCENTB on BSC, while TCC and DUCK had new updates.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  60,814.79 USDT  +2.44%
+ETH  1,700.14 USDT  +2.81%
+BNB  564.45 USDT  +2.29%
+SOL  73.25 USDT  +2.45%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 30 UTC DEX volume vs. the prior day
+BSC  $517.01M  -26.89%
+Solana  $512.74M  -46.31%
+Ethereum  $1.36B  +63.08%
+Base  $985.37M  +14.47%
+
+Volume is reported since opening for new pools and over a rolling 24 hours for older pools.
+
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. A Simpsons Auction Joke Becomes KRUSTY
+
+In “Jersey Score,” Krusty asks whether he can pay in “Krusty Krypto” at an auction for a player’s warm-up jacket. A community account shared the clip at 12:59 Beijing time, and another singled out the name at 13:11. The community token’s SOL pool opened at 13:13 and traded about $2.12M since launch. Its price fell about 22% over the latest hour.
+
+FOX episode listing  https://www.foxflash.com/shows/the-simpsons/photos/?season=s38&type=episodic
+Community clip  https://x.com/ReclateSol/status/2127628602196066625
+Post naming Krusty Krypto  https://x.com/Clowntrenches/status/2127631658589311037
+Exact launch page  https://pump.fun/coin/6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump
+KRUSTY primary pool  https://dexscreener.com/solana/HnrZoTjToLpQnrMFQx7rmNYSPAr9v1LQsdYcgiJMBP4c
+
+KRUSTY | SOL
+MCap $98.86K | Since launch $2.12M | Liquidity $24.62K | 24h change Unavailable
+CA: 6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump
+Ave: https://ave.ai/token/6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump-solana
+Primary pool: https://dexscreener.com/solana/HnrZoTjToLpQnrMFQx7rmNYSPAr9v1LQsdYcgiJMBP4c
+
+----------------------------------------
+2. Froggie Opens a TENCENTB-Quoted Pool
+
+Binance opened spot trading for TENCENTB at 13:00 Beijing time. About 37 minutes later, the BSC meme token Froggie opened a pool quoted in TENCENTB. The quote token’s contract matches Binance’s announcement. The pool traded about $754K since launch.
+
+Binance spot listing and quote-token contract  https://www.binance.com/en/support/announcement/detail/f0af5f4dd2864cd288b8b74ce01952f5
+Froggie launch page  https://flap.sh/bnb/0x43763504c30c109306dfb2def93e3aa4c8557777
+Froggie primary pool  https://dexscreener.com/bsc/0x8E0123f96D1C7c58B1A83a902616e81Bf67FA9fb
+
+Froggie | BSC
+MCap $94.64K | Since launch $753.54K | Liquidity $29.33K | 24h change Unavailable
+CA: 0x43763504c30c109306dfb2def93e3aa4c8557777
+Ave: https://ave.ai/token/0x43763504c30c109306dfb2def93e3aa4c8557777-bsc
+Primary pool: https://dexscreener.com/bsc/0x8E0123f96D1C7c58B1A83a902616e81Bf67FA9fb
+
+----------------------------------------
+3. TCC Dashboard Logs 110 Pack Opens
+
+The TCC dashboard tracked in the morning recorded 110 pack opens, up from 76. Its dashboard shows 30 participating holder addresses and 101 C-tier, eight B-tier and one A-tier pulls, with zero at S tier. The original WBNB pool traded about $3.01M since launch. A separate BSC token with the same name opened a USDT pool that traded about $2.21M. Its launch page showed no vault, and the pack counts belong to the morning contract.
+
+Pack-opening dashboard  https://www.tcc.online/
+Issuer’s update  https://x.com/tradingcardbnb/status/2127689159657558163
+Afternoon namesake launch page  https://flap.sh/bnb/0x4b204c6c182857551dbe470b50c15fec225c7777
+TCC primary pool  https://dexscreener.com/bsc/0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+
+TCC | BSC
+MCap $1.53M | Since launch $3.01M | Liquidity $112.20K | 24h change Unavailable
+CA: 0x5dca35e149721d7fa598fdb6f239f5e3e4227777
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+Primary pool: https://dexscreener.com/bsc/0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+
+----------------------------------------
+4. LMSM Mashes Up Four Buzzwords
+
+Oxford University Press picked “slopaganda,” its term for low-quality propaganda made with generative AI and widely circulated. The LMSM project combines larp, mog, slop and maxx in its name. Its SOL pool traded about $1.30M since launch and fell about 65% over six hours.
+
+Oxford Word of the Year  https://corp.oup.com/word-of-the-year/?os=a
+Community post  https://x.com/LarpMogSlopMaxx/status/2127565072251920756
+LMSM primary pool  https://dexscreener.com/solana/H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm
+
+LMSM | SOL
+MCap $41.95K | Since launch $1.30M | Liquidity $14.93K | 24h change Unavailable
+CA: 8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump
+Ave: https://ave.ai/token/8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump-solana
+Primary pool: https://dexscreener.com/solana/H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm
+Low pool liquidity
+
+----------------------------------------
+5. DUCK Pays in Round 28
+
+Solana records a 39.18 USDC payment for DUCK’s 28th round. The project says the 100 rubber ducks are intended for Robinhood’s headquarters. The order page shows no carrier tracking number or shipping record. Round 27 was skipped after a price increase. The project reports 27 paid orders for 28,800 ducks, up from 20 orders and 28,000 in the morning.
+
+Project’s round 28 post  https://x.com/rubberduckfam/status/2127690050208964789
+Round 28 order record  https://rubberduck.family/api/order/28
+Round 27 record  https://rubberduck.family/api/order/27
+On-chain payment  https://solscan.io/tx/2wNEjLgNcPJNvrA652AVGw8zFXB31Ep88e2ASdGdfNfLGttW51QEHW3oXVk3QSWu9xaRo1fv9fuLYbncUNcLKref
+DUCK primary pool  https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+
+DUCK | SOL
+MCap $58.09K | Pool 24h vol $511.57K | Liquidity $18.80K | 24h change -47.86%
+CA: 7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump
+Ave: https://ave.ai/token/7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump-solana
+Primary pool: https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+Observation
+Low pool liquidity
+
+Web edition
+https://daily.ave.ai/2026-12-01-pm/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

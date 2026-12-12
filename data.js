@@ -1,0 +1,3185 @@
+window.AVE_DEMO_DATA = {
+  "asOf": "2026-11-24T17:45:00+08:00",
+  "topics": [
+    {
+      "id": "gta",
+      "title": {
+        "zh": "GTA VI 解锁，TTWO 成为两个社区币的报价资产",
+        "en": "GTA VI unlocks as two community tokens trade against TTWO"
+      },
+      "category": {
+        "zh": "游戏文化",
+        "en": "Gaming"
+      },
+      "summary": {
+        "zh": "《GTA VI》按地区解锁。GTA6 和 DCTY 分别与 TTWO 组成交易池。此前发放 TTWO 奖励的是同名 BAWSAQ 中的 Vice City Index。",
+        "en": "GTA VI unlocked by region. GTA6 and DCTY each traded against TTWO. Of the two tokens called BAWSAQ, Vice City Index was the one distributing TTWO rewards."
+      },
+      "background": {
+        "zh": "GTA 游戏中的 BAWSAQ 是虚构股票交易所。Solana 上两个独立团队用了这个名字，一家做模拟报价，另一家用代币化的 Take-Two 股票 TTWO 向持有人发奖励。游戏发售日又出现以 TTWO 报价的社区币交易。发行方、奖励和交易对分别可查。",
+        "en": "BAWSAQ is the fictional stock exchange in GTA. Two independent Solana teams borrowed its name. One simulates stock quotes. The other distributes TTWO, tokenized Take-Two stock, to holders. On game release day TTWO also served as the quote asset in community-token pools."
+      },
+      "updated": "2026-11-19T11:10:39+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "gta-01",
+          "time": "2026-11-17",
+          "title": {
+            "zh": "两个项目分别公布 BAWSAQ 合约",
+            "en": "Two teams publish separate BAWSAQ contracts"
+          },
+          "body": {
+            "zh": "Vice City Bawsaq 公布模拟交易所的代币合约。Vice City Index 用另一个地址推出 12 个虚构公司代币的配对方案。",
+            "en": "Vice City Bawsaq published the token address for its simulated exchange. Vice City Index published a different address and described pairing 12 fictional-company tokens with its BAWSAQ."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模拟交易所公告",
+                "en": "Simulator announcement"
+              },
+              "url": "https://x.com/VCBawsaqSOL/status/2122443533831577941"
+            },
+            {
+              "label": {
+                "zh": "Vice City Index 公告",
+                "en": "Vice City Index announcement"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122441099293962589"
+            }
+          ]
+        },
+        {
+          "id": "gta-02",
+          "time": "2026-11-18T06:18:45+08:00",
+          "title": {
+            "zh": "Vice City Index 公布 TTWO 奖励计划",
+            "en": "Vice City Index outlines its TTWO rewards plan"
+          },
+          "body": {
+            "zh": "团队计划用 BAWSAQ 创作者奖励的 20% 买入 TTWO，每五分钟向持有人分配一次。11 月 18 日早报记录了这项计划。08:45 的项目更新仍在预告奖励追踪页。",
+            "en": "The team outlined a plan to spend 20% of BAWSAQ creator rewards on TTWO and distribute it to holders every five minutes. The November 18 morning brief covered the proposal. At 08:45, the team was still previewing its rewards tracker."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "TTWO 合约与分配计划",
+                "en": "TTWO contract and distribution plan"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122816738911752443"
+            },
+            {
+              "label": {
+                "zh": "奖励追踪页预告",
+                "en": "Rewards tracker preview"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122853787392266379"
+            }
+          ]
+        },
+        {
+          "id": "gta-03",
+          "time": "2026-11-18T11:27:00+08:00",
+          "title": {
+            "zh": "Vice City Index 启动 TTWO 发放",
+            "en": "Vice City Index starts paying TTWO"
+          },
+          "body": {
+            "zh": "团队公开了奖励流水。随后抽查的 Solana 转账确认了精确 TTWO 合约的实际到账。",
+            "en": "The team published its payout ledger. A subsequent on-chain check confirmed transfers of the identified TTWO token to recipients."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "发放公告",
+                "en": "Payout announcement"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122894447247835427"
+            },
+            {
+              "label": {
+                "zh": "公开奖励流水",
+                "en": "Public payout ledger"
+              },
+              "url": "https://bawsaq.fund/ttwo"
+            },
+            {
+              "label": {
+                "zh": "链上到账示例",
+                "en": "On-chain payment"
+              },
+              "url": "https://solscan.io/tx/2D2DghRuLnfBPzhSU1Rc61GFcYP64T8zbhRj2oaHnmhAYsbSY47BqkFxguAnRDqp1whGAKh35FgYFwkpqPsMBgEB"
+            }
+          ]
+        },
+        {
+          "id": "gta-04",
+          "time": "2026-11-18T14:33:00+08:00",
+          "title": {
+            "zh": "Vice City Index 上线点对点交易页",
+            "en": "Vice City Index opens its peer-to-peer trading page"
+          },
+          "body": {
+            "zh": "团队公布 Solana 主网程序，并介绍托管和部分成交规则。",
+            "en": "The team published its Solana mainnet program and explained how escrow and partial fills work."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "上线公告",
+                "en": "Launch post"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122941344297496609"
+            },
+            {
+              "label": {
+                "zh": "托管与成交规则",
+                "en": "Escrow and fill rules"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122944323541188980"
+            }
+          ]
+        },
+        {
+          "id": "gta-05",
+          "time": "2026-11-18",
+          "title": {
+            "zh": "奖励钱包夜间继续转出 TTWO",
+            "en": "The rewards wallet sends more TTWO"
+          },
+          "body": {
+            "zh": "约 23:00，奖励钱包仍有一笔可读的小额 TTWO 转账。这是对分配持续进行的一次抽样。",
+            "en": "A small TTWO transfer around 23:00 provides another on-chain sample of the distribution."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "夜间链上转账",
+                "en": "Overnight transfer"
+              },
+              "url": "https://solscan.io/tx/3mLS22e1c6Tdc22jcHmJya7d4MZxa2wbJxMHY8UtsJzGsH16hkYw1JMKMpW7YkbnAgAmk5hMgQy75pcTfPpCTsiH"
+            }
+          ]
+        },
+        {
+          "id": "gta-06",
+          "time": "2026-11-19T09:30:00+08:00",
+          "title": {
+            "zh": "GTA VI 分区解锁，DCTY 社区再次披露合约",
+            "en": "GTA VI unlocks by region and DCTY repeats its contract"
+          },
+          "body": {
+            "zh": "Rockstar 的数字版按当地零点开放。DCTY 社区凌晨 03:03 贴出 Solana 合约，09:30 再贴出同一地址。GTA6 是另一个项目。",
+            "en": "Rockstar’s digital release unlocked at local midnight. DCTY posted its Solana contract at 03:03 and again at 09:30 Beijing time. GTA6 is a separate community project."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Rockstar 地区发售安排",
+                "en": "Rockstar regional release schedule"
+              },
+              "url": "https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s"
+            },
+            {
+              "label": {
+                "zh": "DCTY 社区凌晨贴出 CA",
+                "en": "DCTY community contract post"
+              },
+              "url": "https://x.com/DCTY_VI/status/2123130026556269017"
+            },
+            {
+              "label": {
+                "zh": "09:30 再次贴出同一 CA",
+                "en": "09:30 contract confirmation"
+              },
+              "url": "https://x.com/DCTY_VI/status/2123227257842057513"
+            }
+          ]
+        },
+        {
+          "id": "gta-07",
+          "time": "2026-11-19T11:10:39+08:00",
+          "title": {
+            "zh": "DCTY / TTWO 单池 24 小时成交约 3,725 万美元",
+            "en": "DCTY/TTWO records $37.25M of 24-hour pool volume"
+          },
+          "body": {
+            "zh": "同一轮采样中，GTA6/TTWO 主池的 GTA6 报价近 24 小时跌约 49%。两个池的成交分别统计。",
+            "en": "In the same sampling round, GTA6 was down about 49% over 24 hours in its GTA6/TTWO pool. The two pools report separate volumes."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "DCTY / TTWO 主池",
+                "en": "DCTY/TTWO pool"
+              },
+              "url": "https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
+            },
+            {
+              "label": {
+                "zh": "GTA6 / TTWO 主池",
+                "en": "GTA6/TTWO pool"
+              },
+              "url": "https://dexscreener.com/solana/FDamUzyiEA7Cq1VNiQcbhuHpfCmmcJfgA6DwQQ1hhLd2"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "BAWSAQ",
+          "name": {
+            "zh": "Vice City Index",
+            "en": "Vice City Index"
+          },
+          "chain": "Solana",
+          "address": "4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump",
+          "type": "subject",
+          "role": {
+            "zh": "奖励项目",
+            "en": "Rewards project"
+          },
+          "relation": {
+            "zh": "这一合约对应发放 TTWO 的项目。11 月 19 日样本池流动性约 1.44 万美元。",
+            "en": "This is the project distributing TTWO. Its sampled pool held about $14.4K in liquidity on Nov 19."
+          },
+          "marketCap": 28120,
+          "volume": 639819.53,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -94.22,
+          "liquidity": 14429.2,
+          "asOf": "2026-11-19T03:10:39+00:00",
+          "url": "https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana",
+          "marketUrl": "https://dexscreener.com/solana/DQnoiJies9KrPJUiuCLExiCWh8jCrofL3zzUhgdL55kR",
+          "sources": [
+            {
+              "label": {
+                "zh": "Vice City Index 公布 CA",
+                "en": "Vice City Index contract"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122441099293962589"
+            },
+            {
+              "label": {
+                "zh": "TTWO 发放方案",
+                "en": "TTWO distribution plan"
+              },
+              "url": "https://x.com/bawsaqfund/status/2122816738911752443"
+            },
+            {
+              "label": {
+                "zh": "昨晚 TTWO 实际转出",
+                "en": "On-chain TTWO transfer"
+              },
+              "url": "https://solscan.io/tx/3mLS22e1c6Tdc22jcHmJya7d4MZxa2wbJxMHY8UtsJzGsH16hkYw1JMKMpW7YkbnAgAmk5hMgQy75pcTfPpCTsiH"
+            }
+          ]
+        },
+        {
+          "symbol": "BAWSAQ",
+          "name": {
+            "zh": "Vice City Bawsaq",
+            "en": "Vice City Bawsaq"
+          },
+          "chain": "Solana",
+          "address": "D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump",
+          "role": {
+            "zh": "同名模拟交易所",
+            "en": "Namesake simulator"
+          },
+          "relation": {
+            "zh": "独立团队的虚构股票报价模拟器，代币合约与 Index 不同。",
+            "en": "An independent fictional-market simulator with its own token contract."
+          },
+          "marketCap": 1707544,
+          "volume": 1598398.97,
+          "volumePeriod": {
+            "zh": "主池成立以来",
+            "en": "Main pool since launch"
+          },
+          "asOf": "2026-11-17T09:13:09+08:00",
+          "url": "https://ave.ai/token/D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/B8a1mw1vfm5pnm4RgUd8zhbtBnkPB2fBMdikU33Z1jqv",
+          "type": "subject",
+          "change24h": null,
+          "sources": [
+            {
+              "label": {
+                "zh": "模拟交易所合约公告",
+                "en": "Simulator contract announcement"
+              },
+              "url": "https://x.com/VCBawsaqSOL/status/2122443533831577941"
+            }
+          ]
+        },
+        {
+          "symbol": "GTA6",
+          "name": {
+            "zh": "GTA6 社区币",
+            "en": "GTA6 community token"
+          },
+          "chain": "Solana",
+          "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+          "type": "subject",
+          "role": {
+            "zh": "社区币",
+            "en": "Community token"
+          },
+          "relation": {
+            "zh": "独立的 Solana 社区币，卡片取 GTA6/TTWO 池。",
+            "en": "Independent Solana community token quoted in the GTA6/TTWO pool."
+          },
+          "marketCap": 7729380,
+          "volume": 859565.04,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -48.89,
+          "liquidity": 362676.26,
+          "asOf": "2026-11-19T03:10:39+00:00",
+          "url": "https://ave.ai/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz-solana",
+          "marketUrl": "https://dexscreener.com/solana/FDamUzyiEA7Cq1VNiQcbhuHpfCmmcJfgA6DwQQ1hhLd2",
+          "sources": [
+            {
+              "label": {
+                "zh": "StonkFun 社区币与合约",
+                "en": "StonkFun token and contract"
+              },
+              "url": "https://stonkfun.xyz/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz"
+            }
+          ]
+        },
+        {
+          "symbol": "DCTY",
+          "name": {
+            "zh": "DCTY",
+            "en": "DCTY"
+          },
+          "chain": "Solana",
+          "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+          "type": "subject",
+          "role": {
+            "zh": "社区币",
+            "en": "Community token"
+          },
+          "relation": {
+            "zh": "社区在游戏解锁日贴出合约，卡片取 DCTY/TTWO 池。",
+            "en": "The community posted its contract on game release day. This card uses the DCTY/TTWO pool."
+          },
+          "marketCap": 15644792,
+          "volume": 37253297.32,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": null,
+          "liquidity": 496925.66,
+          "asOf": "2026-11-19T03:10:39+00:00",
+          "url": "https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana",
+          "marketUrl": "https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
+          "sources": [
+            {
+              "label": {
+                "zh": "DCTY 社区凌晨贴出 CA",
+                "en": "DCTY community contract post"
+              },
+              "url": "https://x.com/DCTY_VI/status/2123130026556269017"
+            },
+            {
+              "label": {
+                "zh": "09:30 再次贴出同一 CA",
+                "en": "09:30 contract confirmation"
+              },
+              "url": "https://x.com/DCTY_VI/status/2123227257842057513"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 同池行情",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
+            }
+          ],
+          "conflicts": {
+            "change24h": {
+              "zh": "11/19 10:53–10:56 的同池复核，DEX Screener 报 +39,303%（复查 +39,294%），GeckoTerminal 报 +2,077.318%。11:10 的卡片保留空值。",
+              "en": "For the same pool at 10:53–10:56 on Nov 19, DEX Screener reported +39,303% (+39,294% on recheck), while GeckoTerminal reported +2,077.318%. The 11:10 card leaves this field open."
+            }
+          }
+        },
+        {
+          "symbol": "TTWO",
+          "name": {
+            "zh": "Take-Two 代币化股票",
+            "en": "Tokenized Take-Two stock"
+          },
+          "chain": "Solana",
+          "address": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+          "type": "reward",
+          "role": {
+            "zh": "奖励资产",
+            "en": "Reward asset"
+          },
+          "relation": {
+            "zh": "由 Backpack Securities 发行。用于 Vice City Index 奖励，也是 GTA6 和 DCTY 的报价资产。此卡单列 TTWO/USDC 参考池。",
+            "en": "Issued by Backpack Securities. TTWO is the Index reward and the quote asset for GTA6 and DCTY. This card uses a separate TTWO/USDC reference pool."
+          },
+          "marketCap": null,
+          "volume": 31783870.19,
+          "volumePeriod": {
+            "zh": "参考池 24 小时成交",
+            "en": "Reference pool · 24h volume"
+          },
+          "change24h": 6.56,
+          "liquidity": 628286.87,
+          "asOf": "2026-11-19T03:10:39+00:00",
+          "url": "https://ave.ai/token/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo-solana",
+          "marketUrl": "https://dexscreener.com/solana/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL",
+          "sources": [
+            {
+              "label": {
+                "zh": "Backpack 资产名录",
+                "en": "Backpack asset directory"
+              },
+              "url": "https://wallet.backpack.exchange/tokenized-stocks/assets"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 参考池",
+                "en": "DEX Screener reference pool"
+              },
+              "url": "https://dexscreener.com/solana/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 参考池",
+                "en": "GeckoTerminal reference pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL"
+            }
+          ],
+          "conflicts": {
+            "marketCap": {
+              "zh": "11/19 10:55–10:56 复核同一 Raydium 池，DEX Screener 报 $95，GeckoTerminal 报 $6,388,657.21。11:10 的卡片保留空值。",
+              "en": "At 10:55–10:56 on Nov 19 the same Raydium pool showed $95 on DEX Screener and $6,388,657.21 on GeckoTerminal. The 11:10 card leaves market cap open."
+            }
+          }
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-17",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-11-19",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "shortName": {
+        "zh": "GTA VI 与 TTWO",
+        "en": "GTA VI and TTWO"
+      },
+      "aliases": [
+        "GTA VI",
+        "Vice City Index",
+        "Vice City Bawsaq",
+        "BAWSAQ",
+        "DCTY",
+        "GTA6",
+        "TTWO"
+      ],
+      "comparisonSnapshot": {
+        "asOf": "2026-11-17T09:13:09+08:00",
+        "tokens": [
+          {
+            "symbol": "BAWSAQ",
+            "name": {
+              "zh": "Vice City Index",
+              "en": "Vice City Index"
+            },
+            "chain": "Solana",
+            "address": "4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump",
+            "role": {
+              "zh": "奖励项目",
+              "en": "Rewards project"
+            },
+            "relation": {
+              "zh": "该项目启动 TTWO 分配并发布奖励流水。",
+              "en": "Runs the TTWO distribution and publishes the payout ledger."
+            },
+            "marketCap": 803597,
+            "volume": 3733072.53,
+            "volumePeriod": {
+              "zh": "主池成立以来",
+              "en": "Main pool since launch"
+            },
+            "asOf": "2026-11-17T09:13:09+08:00",
+            "url": "https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana",
+            "marketUrl": "https://dexscreener.com/solana/DQnoiJies9KrPJUiuCLExiCWh8jCrofL3zzUhgdL55kR",
+            "type": "subject",
+            "change24h": null,
+            "sources": [
+              {
+                "label": {
+                  "zh": "Index 合约公告",
+                  "en": "Index contract announcement"
+                },
+                "url": "https://x.com/bawsaqfund/status/2122441099293962589"
+              }
+            ]
+          },
+          {
+            "symbol": "BAWSAQ",
+            "name": {
+              "zh": "Vice City Bawsaq",
+              "en": "Vice City Bawsaq"
+            },
+            "chain": "Solana",
+            "address": "D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump",
+            "role": {
+              "zh": "同名模拟交易所",
+              "en": "Namesake simulator"
+            },
+            "relation": {
+              "zh": "独立团队的虚构股票报价模拟器，代币合约与 Index 不同。",
+              "en": "An independent fictional-market simulator with its own token contract."
+            },
+            "marketCap": 1707544,
+            "volume": 1598398.97,
+            "volumePeriod": {
+              "zh": "主池成立以来",
+              "en": "Main pool since launch"
+            },
+            "asOf": "2026-11-17T09:13:09+08:00",
+            "url": "https://ave.ai/token/D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump-solana",
+            "marketUrl": "https://dexscreener.com/solana/B8a1mw1vfm5pnm4RgUd8zhbtBnkPB2fBMdikU33Z1jqv",
+            "type": "subject",
+            "change24h": null,
+            "sources": [
+              {
+                "label": {
+                  "zh": "模拟交易所合约公告",
+                  "en": "Simulator contract announcement"
+                },
+                "url": "https://x.com/VCBawsaqSOL/status/2122443533831577941"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "suica",
+      "title": {
+        "zh": "Suica 选出紫色吉祥物，社区回应",
+        "en": "A purple mascot wins Suica’s vote, and a community responds"
+      },
+      "category": {
+        "zh": "社区文化",
+        "en": "Community"
+      },
+      "summary": {
+        "zh": "JR 东日本公布 Suica 吉祥物投票结果。BSC 紫兔社区随后发帖庆祝，并贴出自己的代币合约。",
+        "en": "JR East announced the result of the Suica mascot vote. A BSC rabbit-token community celebrated the winner and posted its own contract."
+      },
+      "background": {
+        "zh": "Suica 是 JR 东日本的交通卡。约 86 万票选中的紫色 B 方案将接替 Suica 企鹅。BSC 上的「うさぎ」由社区发行，JR 东日本的公告讨论的是吉祥物评选。",
+        "en": "Suica is JR East’s transit card. The purple design, option B, won around 860,000 votes and will succeed the Suica Penguin. The BSC token is a community project. JR East’s announcement concerns the mascot vote."
+      },
+      "updated": "2026-11-18T13:37:00+08:00",
+      "chains": [
+        "BSC"
+      ],
+      "timeline": [
+        {
+          "id": "suica-01",
+          "time": "2026-11-18",
+          "title": {
+            "zh": "紫色 B 方案赢得投票",
+            "en": "The purple design wins the vote"
+          },
+          "body": {
+            "zh": "JR 东日本公布三个候选设计的投票结果，并开放新角色昵称征集。",
+            "en": "JR East published the result of its three-way vote and opened nickname submissions."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "JR 东日本公告",
+                "en": "JR East announcement"
+              },
+              "url": "https://www.jreast.co.jp/press/2026/20261118_ho01.pdf"
+            }
+          ]
+        },
+        {
+          "id": "suica-02",
+          "time": "2026-11-18T13:37:00+08:00",
+          "title": {
+            "zh": "社区公开紫兔合约",
+            "en": "The community posts its token address"
+          },
+          "body": {
+            "zh": "紫兔账号在 13:20 发帖庆祝，17 分钟后贴出 BSC 合约，确认是哪一枚社区币在跟进。",
+            "en": "The rabbit account celebrated the result at 13:20 and posted its BSC contract 17 minutes later, identifying the community token involved."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "社区回应",
+                "en": "Community reaction"
+              },
+              "url": "https://x.com/suicarabbitcto/status/2122922859513405587"
+            },
+            {
+              "label": {
+                "zh": "合约原帖",
+                "en": "Contract post"
+              },
+              "url": "https://x.com/suicarabbitcto/status/2122927269958353035"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "うさぎ",
+          "name": {
+            "zh": "Suica 紫兔",
+            "en": "Suica Rabbit"
+          },
+          "chain": "BSC",
+          "address": "0x113d68c8cca4fe5ba25f49c00784079d168e7777",
+          "role": {
+            "zh": "社区衍生币",
+            "en": "Community token"
+          },
+          "relation": {
+            "zh": "社区账号用这一合约参与吉祥物投票结果的话题。",
+            "en": "The community account posted this address when it discussed the mascot result."
+          },
+          "marketCap": 1484181,
+          "volume": 882466.01,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "asOf": "2026-11-18T17:08:37+08:00",
+          "url": "https://ave.ai/token/0x113d68c8cca4fe5ba25f49c00784079d168e7777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0xd6fe21107c05a153d419edc3d93072066d52dff9",
+          "type": "subject",
+          "change24h": -37.92,
+          "sources": [
+            {
+              "label": {
+                "zh": "社区完整合约",
+                "en": "Community contract post"
+              },
+              "url": "https://x.com/suicarabbitcto/status/2122927269958353035"
+            },
+            {
+              "label": {
+                "zh": "紫兔主池",
+                "en": "Rabbit token pool"
+              },
+              "url": "https://dexscreener.com/bsc/0xd6fe21107c05a153d419edc3d93072066d52dff9"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-18",
+          "slot": "pm",
+          "en": true
+        }
+      ],
+      "shortName": {
+        "zh": "Suica 紫兔",
+        "en": "Suica Rabbit"
+      },
+      "aliases": [
+        "Suica",
+        "うさぎ",
+        "JR 东日本",
+        "Suica Rabbit",
+        "紫兔"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "title": {
+        "zh": "Anthropic IPO 定价 83 美元，钱包申购待分配",
+        "en": "Anthropic prices its IPO at $83 as wallet subscribers await allocations"
+      },
+      "category": {
+        "zh": "代币化股票",
+        "en": "Tokenized equities"
+      },
+      "summary": {
+        "zh": "Anthropic 公布每股发行价。币安钱包的申购触及 5 亿 USDC 上限，Base 预告 ANTc；Solana 已交易的 PreStocks 合约对应另一项产品。",
+        "en": "Anthropic announced its offer price. Binance Wallet subscriptions reached the 500M USDC cap and Base previewed ANTc. The existing PreStocks token on Solana is a separate product."
+      },
+      "background": {
+        "zh": "币安钱包的公告列出申购窗口、费用和配售安排。PreStocks 已有自己的 Solana 合约。两者都使用 Anthropic 的名字，发行方和产品规则各自独立。",
+        "en": "Binance Wallet’s notice sets out its subscription window, fees and allocation process. PreStocks already had a separate Solana contract. The products share the Anthropic name but have distinct issuers and terms."
+      },
+      "updated": "2026-11-19",
+      "chains": [
+        "Solana",
+        "Base"
+      ],
+      "timeline": [
+        {
+          "id": "anthropic-01",
+          "time": "2026-11-18T14:00:00+08:00",
+          "title": {
+            "zh": "币安钱包开启申购",
+            "en": "Binance Wallet opens subscriptions"
+          },
+          "body": {
+            "zh": "本期窗口从 14:00 到 22:00，活动申购上限为 5 亿 USDC，最终定价及配售以发行安排为准。",
+            "en": "The published window runs from 14:00 to 22:00 Beijing time, with a subscription cap of 500 million USDC. Final pricing and allocations follow the offering terms."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "币安钱包公告",
+                "en": "Binance Wallet announcement"
+              },
+              "url": "https://www.binance.com/en/support/announcement/detail/81e5668f2453429593002ad515a06b4c"
+            },
+            {
+              "label": {
+                "zh": "发行与分配规则",
+                "en": "Issuance and allocation terms"
+              },
+              "url": "https://www.binance.com/en/support/faq/detail/b0cf4818ea6a4076af4cd35ac5d350e8"
+            },
+            {
+              "label": {
+                "zh": "PreStocks 产品页",
+                "en": "PreStocks product page"
+              },
+              "url": "https://prestocks.com/anthropic"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-02",
+          "time": "2026-11-18T18:08:00+08:00",
+          "title": {
+            "zh": "币安钱包宣布申购结束",
+            "en": "Binance Wallet closes subscriptions"
+          },
+          "body": {
+            "zh": "官方宣布申购已达 5 亿 USDC 上限。配售、发放与退款按活动公告后续安排。",
+            "en": "The wallet said subscriptions had reached the 500M USDC cap. Allocation, delivery and refund timing follow the offering notices."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "币安钱包结束公告",
+                "en": "Binance Wallet closing notice"
+              },
+              "url": "https://x.com/BinanceWallet/status/2122995414072762528"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-03",
+          "time": "2026-11-19T04:03:00+08:00",
+          "title": {
+            "zh": "Base 预告代币化产品 ANTc",
+            "en": "Base previews ANTc"
+          },
+          "body": {
+            "zh": "Base 表示 ANTc 计划本周上线。预告本身没有提供可归入 PreStocks 或币安申购产品的同一合约。",
+            "en": "Base said ANTc was due that week. The preview identifies a separate product from PreStocks or the Binance Wallet offering."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Base 原帖",
+                "en": "Base announcement"
+              },
+              "url": "https://x.com/base/status/2123145183751815298"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-04",
+          "time": "2026-11-19",
+          "title": {
+            "zh": "Anthropic 确认每股发行价 83 美元",
+            "en": "Anthropic sets its IPO price at $83 per share"
+          },
+          "body": {
+            "zh": "11 月 19 日早报跟进了公司定价。公司及现有股东合计出售 9.8 亿股。",
+            "en": "The Nov 19 morning brief followed the company’s pricing announcement. The company and selling shareholders offered a combined 980 million shares."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "发行人定价公告",
+                "en": "Issuer pricing announcement"
+              },
+              "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "ANTHROPIC",
+          "name": {
+            "zh": "PreStocks Anthropic",
+            "en": "PreStocks Anthropic"
+          },
+          "chain": "Solana",
+          "address": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+          "type": "subject",
+          "role": {
+            "zh": "独立同名产品",
+            "en": "Separate product"
+          },
+          "relation": {
+            "zh": "该 Solana 合约对应 PreStocks 的上市前价格敞口。Ave 页面曾显示 COCKCHAIN，可用完整合约核对身份。",
+            "en": "The Solana contract tracks the PreStocks pre-listing product. Ave displayed COCKCHAIN at review, so the full contract identifies this asset."
+          },
+          "marketCap": 6564173,
+          "volume": 3457813.76,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -9.03,
+          "liquidity": 890685.85,
+          "asOf": "2026-11-19T03:10:39+00:00",
+          "url": "https://ave.ai/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw-solana",
+          "marketUrl": "https://dexscreener.com/solana/4QobaAdVKMJzECYzdemPHZgYMxfHZX5fxvy4vQFcomJZ",
+          "sources": [
+            {
+              "label": {
+                "zh": "PreStocks 产品说明",
+                "en": "PreStocks product page"
+              },
+              "url": "https://prestocks.com/anthropic"
+            },
+            {
+              "label": {
+                "zh": "Solana 精确合约",
+                "en": "Solana token contract"
+              },
+              "url": "https://solscan.io/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-18",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-11-19",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "shortName": {
+        "zh": "Anthropic IPO",
+        "en": "Anthropic IPO"
+      },
+      "aliases": [
+        "ANT",
+        "ANTc",
+        "PreStocks",
+        "ANTHROPIC",
+        "xStocks",
+        "IPO"
+      ]
+    },
+    {
+      "id": "gang",
+      "title": {
+        "zh": "GANG 的两种奖池，买家怎么领？",
+        "en": "Who gets paid from GANG’s two reward pools?"
+      },
+      "category": {
+        "zh": "发行平台",
+        "en": "Launchpads"
+      },
+      "summary": {
+        "zh": "GANG 先推出在代币毕业时结算的奖池，又公布了毕业后的倒计时奖。前者由开发者建币时出资，后者靠交易税积累，合格买单可以重置倒计时。",
+        "en": "GANG added a timed reward after token graduation. Developers fund the first pool at launch. Trading taxes fund the second, where qualifying buys reset the countdown."
+      },
+      "background": {
+        "zh": "GANG 是 BSC 上的发币平台。「毕业」是代币达到平台条件后的节点。第一种奖励在毕业时结算，第二种在毕业后的交易中按倒计时轮次运行。",
+        "en": "GANG is a BSC launchpad. A token graduates when it meets the platform’s criteria. The first reward settles at graduation. The second runs in timed rounds while the graduated token trades."
+      },
+      "updated": "2026-11-18T17:00:00+08:00",
+      "chains": [
+        "BSC"
+      ],
+      "timeline": [
+        {
+          "id": "gang-01",
+          "time": "2026-11-11T15:43:00+08:00",
+          "title": {
+            "zh": "GANG 发布代理操作工具",
+            "en": "GANG publishes agent tools"
+          },
+          "body": {
+            "zh": "在币安钱包收录 GANG 的 DApp 后，平台介绍了供代理分析、观察和预览的工具，交易由用户确认。",
+            "en": "After Binance Wallet listed its DApp, GANG described tools for agents to analyze, observe and preview actions. Users retain transaction approval."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "币安钱包 DApp 公告",
+                "en": "Binance Wallet DApp notice"
+              },
+              "url": "https://x.com/BinanceWallet/status/2120400578694304195"
+            },
+            {
+              "label": {
+                "zh": "GANG 代理工具公告",
+                "en": "GANG agent tools post"
+              },
+              "url": "https://x.com/gangdotfun/status/2120422200444653984"
+            }
+          ]
+        },
+        {
+          "id": "gang-02",
+          "time": "2026-11-13T01:30:00+08:00",
+          "title": {
+            "zh": "GANG 公布首期项目《游戏人生》",
+            "en": "GANG names Game of Life as its first featured project"
+          },
+          "body": {
+            "zh": "玩家通过不同剧情选择解锁结局。公告称，游戏代币交易税计划一半用于章节解锁时回购销毁 GANG，另一半进入玩家奖池。",
+            "en": "Players make story choices to unlock endings. The announcement proposed directing half of the game token’s trading tax to GANG buybacks and burns at chapter unlocks, and half to player rewards."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "GANG 公布首期项目",
+                "en": "GANG announces the first project"
+              },
+              "url": "https://x.com/gangdotfun/status/2120932132994662456"
+            }
+          ]
+        },
+        {
+          "id": "gang-03",
+          "time": "2026-11-15T00:40:00+08:00",
+          "title": {
+            "zh": "游戏团队披露章节解锁和销毁进度",
+            "en": "Game team reports chapter unlocks and token burns"
+          },
+          "body": {
+            "zh": "团队称第 3、4 章提前开放，第 5 章在累计交易税达到 15 BNB 等值后开放，并报告累计约 115.5 万枚 GANG 转入销毁地址。",
+            "en": "The team said chapters three and four opened early, chapter five unlocked at 15 BNB-equivalent in cumulative tax, and about 1.155M GANG had been sent to a burn address."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第 3、4 章公告",
+                "en": "Chapters three and four"
+              },
+              "url": "https://x.com/gamelifememe/status/2121286974040584474"
+            },
+            {
+              "label": {
+                "zh": "第五章与门槛",
+                "en": "Chapter five and its threshold"
+              },
+              "url": "https://x.com/gamelifememe/status/2121626081317040395"
+            },
+            {
+              "label": {
+                "zh": "游戏团队销毁披露",
+                "en": "Game team burn update"
+              },
+              "url": "https://x.com/gamelifememe/status/2121644532744040757"
+            }
+          ]
+        },
+        {
+          "id": "gang-04",
+          "time": "2026-11-17",
+          "title": {
+            "zh": "GANG 开放第二期发射计划报名",
+            "en": "GANG opens applications for its second launch round"
+          },
+          "body": {
+            "zh": "11 月 17 日的日程列出 19 日零点截止报名，并计划在 19 日 20:00 公布入选项目。",
+            "en": "The schedule recorded on Nov 17 set a Nov 19 midnight application deadline and planned to announce selections at 20:00 on Nov 19."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第二期官方日程",
+                "en": "Second-round schedule"
+              },
+              "url": "https://gang.fun/api/weekly/2026-11-20"
+            }
+          ]
+        },
+        {
+          "id": "gang-05",
+          "time": "2026-11-17T22:53:00+08:00",
+          "title": {
+            "zh": "毕业奖池上线",
+            "en": "Graduation rewards go live"
+          },
+          "body": {
+            "zh": "开发者可在创建代币时出资设立奖池。毕业时，最后一批合格买单按花费分奖，末单另有加奖。",
+            "en": "Creators can fund a pool when launching a token. At graduation, the last eligible buyers split it by spend and the final buyer receives a bonus."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "毕业奖池公告",
+                "en": "Graduation reward announcement"
+              },
+              "url": "https://x.com/gangdotfun/status/2122704803092742188"
+            },
+            {
+              "label": {
+                "zh": "领取规则",
+                "en": "Claim rules"
+              },
+              "url": "https://x.com/gangdotfun/status/2122704810185212244"
+            }
+          ]
+        },
+        {
+          "id": "gang-06",
+          "time": "2026-11-18T17:00:00+08:00",
+          "title": {
+            "zh": "GANG 公布代币毕业后的倒计时奖",
+            "en": "GANG announces timed rewards after token graduation"
+          },
+          "body": {
+            "zh": "平台公布下一阶段规则。经 GANG 的买单重置计时，倒计时结束时分奖，结余滚入下一轮。",
+            "en": "GANG announced the next phase. Buys through the platform reset the clock, rewards settle when time expires, and the remainder rolls into the next round."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "倒计时规则",
+                "en": "Countdown rules"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978128871993752"
+            },
+            {
+              "label": {
+                "zh": "余额滚动",
+                "en": "Rollover terms"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978129517908213"
+            },
+            {
+              "label": {
+                "zh": "奖池资金",
+                "en": "Reward funding"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978129723449552"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "GANG",
+          "name": {
+            "zh": "GANG",
+            "en": "GANG"
+          },
+          "chain": "BSC",
+          "address": "0x0c6302401aa5325c2e36f170f52c00b1d220b405",
+          "role": {
+            "zh": "平台代币",
+            "en": "Platform token"
+          },
+          "relation": {
+            "zh": "GANG 是发币平台的代币。两种奖池都面向具体发行项目中符合规则的买家。",
+            "en": "GANG is the launchpad token. Both pools reward qualifying buyers of individual tokens launched on the platform."
+          },
+          "marketCap": 2804281,
+          "volume": 425497.62,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "asOf": "2026-11-18T17:06:47+08:00",
+          "url": "https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d",
+          "type": "subject",
+          "change24h": -1.46,
+          "sources": [
+            {
+              "label": {
+                "zh": "倒计时规则",
+                "en": "Countdown rules"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978128871993752"
+            },
+            {
+              "label": {
+                "zh": "GANG 主池",
+                "en": "GANG main pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d"
+            }
+          ]
+        },
+        {
+          "symbol": "游戏人生",
+          "name": {
+            "zh": "游戏人生",
+            "en": "Game of Life"
+          },
+          "role": {
+            "zh": "往期游戏项目",
+            "en": "Featured game project"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xe9563df445e8625a28017333d757394f8fb8abcd",
+          "relation": {
+            "zh": "平台首期发射的独立游戏代币。按游戏方案，部分交易税用于章节解锁时回购销毁 GANG，另一部分进入玩家奖池。市场数据采自 11 月 16 日。",
+            "en": "The first featured game launched its own token. Under the game’s plan, part of its trading tax funds GANG buybacks and burns at chapter unlocks and part goes to player rewards. Market data was sampled on Nov 16."
+          },
+          "marketCap": 31107,
+          "volume": 15451.27,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": null,
+          "liquidity": 10219.53,
+          "asOf": "2026-11-16T01:16:42+00:00",
+          "url": "https://ave.ai/token/0xe9563df445e8625a28017333d757394f8fb8abcd-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0xda0fc0126a916c49920428bf8f0f545e4b1aae88",
+          "sources": [
+            {
+              "label": {
+                "zh": "GANG 公布首期项目",
+                "en": "GANG announces the first project"
+              },
+              "url": "https://x.com/gangdotfun/status/2120932132994662456"
+            },
+            {
+              "label": {
+                "zh": "第五章与门槛",
+                "en": "Chapter five and its threshold"
+              },
+              "url": "https://x.com/gamelifememe/status/2121626081317040395"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-12",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-13",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-16",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-17",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "pm",
+          "en": true
+        }
+      ],
+      "shortName": {
+        "zh": "GANG 发射平台",
+        "en": "GANG launchpad"
+      },
+      "aliases": [
+        "GANG",
+        "游戏人生",
+        "Game of Life",
+        "Graduation Reward",
+        "毕业奖",
+        "倒计时"
+      ],
+      "panels": [
+        {
+          "title": {
+            "zh": "代币毕业时",
+            "en": "At token graduation"
+          },
+          "body": {
+            "zh": "开发者创建代币时可出资设奖池。达到平台的毕业条件时，最后一批合格买单按各自实际花费分奖，末单另有加奖。买家可在毕业后 180 天内一次领取应得奖励。",
+            "en": "At creation, the developer may seed a reward pot. When the token graduates, the last eligible buyers share it in proportion to their actual spend, with a bonus for the final buy. Buyers have 180 days after graduation to claim."
+          },
+          "source": {
+            "label": {
+              "zh": "毕业奖池公告",
+              "en": "Graduation reward announcement"
+            },
+            "url": "https://x.com/gangdotfun/status/2122704803092742188"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "毕业奖池公告",
+                "en": "Graduation reward announcement"
+              },
+              "url": "https://x.com/gangdotfun/status/2122704803092742188"
+            },
+            {
+              "label": {
+                "zh": "领取规则",
+                "en": "Claim rules"
+              },
+              "url": "https://x.com/gangdotfun/status/2122704810185212244"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "毕业后的交易",
+            "en": "Trading after graduation"
+          },
+          "body": {
+            "zh": "开发者设置的交易税累积成奖池。毕业后，经 GANG 完成的买单会重置计时。倒计时结束时，最后一批合格买家分奖，末单另有加奖，结余滚入下一轮。",
+            "en": "Trading tax set by the developer funds the pot. Each qualifying buy through GANG after graduation resets the timer. When it expires, the last eligible buyers share the pot, the final buy earns a bonus, and the remainder rolls into the next round."
+          },
+          "source": {
+            "label": {
+              "zh": "倒计时规则",
+              "en": "Countdown rules"
+            },
+            "url": "https://x.com/gangdotfun/status/2122978128871993752"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "倒计时规则",
+                "en": "Countdown rules"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978128871993752"
+            },
+            {
+              "label": {
+                "zh": "余额滚动",
+                "en": "Rollover terms"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978129517908213"
+            },
+            {
+              "label": {
+                "zh": "奖池资金",
+                "en": "Reward funding"
+              },
+              "url": "https://x.com/gangdotfun/status/2122978129723449552"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agent-id",
+      "title": {
+        "zh": "JAGENT 主池流动性跨过 400 万美元",
+        "en": "JAGENT pool liquidity passes $4 million"
+      },
+      "category": {
+        "zh": "AI 智能体",
+        "en": "AI agents"
+      },
+      "summary": {
+        "zh": "JAGER 陆续披露铸造进度、参赛意向和主池流动性。11 月 19 日的区块记录可单独核对，池中的 USDT 余额约为 202.47 万枚。",
+        "en": "JAGER published mint updates, hackathon plans and a liquidity milestone. A Nov 19 block independently shows about 2.0247M USDT on one side of its pool."
+      },
+      "background": {
+        "zh": "JAGENT 围绕 BNB Chain 的 .ai Agent ID 推出铸造活动。第二季每次合格铸造可获得一次钓鱼机会，同一参与者可多次铸造。团队披露的 51 万、60 万、65 万份是累计铸造份额。",
+        "en": "JAGENT runs a mint campaign around BNB Chain’s .ai Agent ID. Each eligible season-two mint gives a fishing opportunity, and participants may mint more than once. The team’s successive 510K, 600K and 650K figures count cumulative mint shares."
+      },
+      "updated": "2026-11-19T10:51:00+08:00",
+      "chains": [
+        "BSC"
+      ],
+      "timeline": [
+        {
+          "id": "agent-id-01",
+          "time": "2026-11-17T08:39:00+08:00",
+          "title": {
+            "zh": "团队称 JAGENT 累计铸造超过 51 万份",
+            "en": "Team reports more than 510,000 JAGENT mint shares"
+          },
+          "body": {
+            "zh": "第二季将铸造与钓鱼游戏次数关联。这里的数字是团队统计的份额，同一参与者可以铸造多份。",
+            "en": "Season two links mints to fishing attempts. The count measures team-reported shares, and one participant may mint multiple shares."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "JAGENT 活动规则",
+                "en": "JAGENT activity guide"
+              },
+              "url": "https://jager.live/ai-guide"
+            },
+            {
+              "label": {
+                "zh": "团队披露 51 万份",
+                "en": "Team reports 510,000 mint shares"
+              },
+              "url": "https://x.com/jagerbnb_/status/2122489843620119026"
+            }
+          ]
+        },
+        {
+          "id": "agent-id-02",
+          "time": "2026-11-18T16:00:00+08:00",
+          "title": {
+            "zh": "主办方开放投稿",
+            "en": "Organizers open submissions"
+          },
+          "body": {
+            "zh": "项目奖池为 58,000 USDC，另有 2,000 USDC 用于社区活动。",
+            "en": "The published allocation is 58,000 USDC for projects and 2,000 USDC for community activities."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "币安赛制与时间",
+                "en": "Binance rules and schedule"
+              },
+              "url": "https://www.binance.com/en/support/announcement/detail/95f5dbe0ea674a48a739b59e046648bf"
+            },
+            {
+              "label": {
+                "zh": "币安钱包公告",
+                "en": "Binance Wallet announcement"
+              },
+              "url": "https://x.com/BinanceWallet/status/2122973166758945045"
+            }
+          ]
+        },
+        {
+          "id": "agent-id-03",
+          "time": "2026-11-18T16:35:31+08:00",
+          "title": {
+            "zh": "JAGENT 团队表示将提交作品",
+            "en": "JAGENT says it plans to submit"
+          },
+          "body": {
+            "zh": "团队在自己的账号表态参赛。此前披露的累计铸造超过 60 万份也是项目方自报数据。",
+            "en": "The team said on its own account that it planned to enter. Its earlier figure of more than 600,000 units minted is also self-reported."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "团队参赛原帖",
+                "en": "Team’s entry statement"
+              },
+              "url": "https://x.com/jagerbnb_/status/2122971952478580816"
+            },
+            {
+              "label": {
+                "zh": "团队铸造披露",
+                "en": "Team mint update"
+              },
+              "url": "https://x.com/jagerbnb_/status/2122899360002527367"
+            }
+          ]
+        },
+        {
+          "id": "agent-id-04",
+          "time": "2026-11-18T21:25:00+08:00",
+          "title": {
+            "zh": "JAGER 披露 65 万份铸造进度",
+            "en": "JAGER reports 650,000 cumulative mint shares"
+          },
+          "body": {
+            "zh": "19:56 团队表示正在参与 Agent ID 黑客松，21:25 又称累计铸造达到 65 万份。",
+            "en": "At 19:56 the team said it was taking part in the Agent ID hackathon. At 21:25 it put cumulative mint shares at 650,000."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "团队参赛声明",
+                "en": "Team hackathon update"
+              },
+              "url": "https://x.com/jagerbnb_/status/2123022557188382819"
+            },
+            {
+              "label": {
+                "zh": "团队披露 65 万份",
+                "en": "Team reports 650,000 mint shares"
+              },
+              "url": "https://x.com/jagerbnb_/status/2123044892637323395"
+            }
+          ]
+        },
+        {
+          "id": "agent-id-05",
+          "time": "2026-11-19T10:47:09+08:00",
+          "title": {
+            "zh": "JAGER 团队披露主池流动性超过 400 万美元",
+            "en": "JAGER reports more than $4M in pool liquidity"
+          },
+          "body": {
+            "zh": "JAGER 通过项目账号公布主池的美元流动性里程碑。",
+            "en": "The project account announced its dollar-denominated liquidity milestone."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "团队流动性披露",
+                "en": "Team liquidity announcement"
+              },
+              "url": "https://x.com/jagerbnb_/status/2123246671664718031"
+            }
+          ]
+        },
+        {
+          "id": "agent-id-06",
+          "time": "2026-11-19T10:51:00+08:00",
+          "title": {
+            "zh": "JAGENT 池的 USDT 储备得到链上核对",
+            "en": "On-chain check confirms JAGENT’s USDT reserve"
+          },
+          "body": {
+            "zh": "BSC 第 134426410 区块显示，主池中 USDT 一侧约有 202.47 万枚。11:10 的独立行情快照给出的双边流动性约 402.73 万美元。",
+            "en": "BSC block 134426410 shows about 2.0247M USDT on one side of the pool. An independent market snapshot at 11:10 valued both reserves at roughly $4.0273M."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "BSC 第 134426410 区块",
+                "en": "BSC block 134426410"
+              },
+              "url": "https://bscscan.com/block/134426410"
+            },
+            {
+              "label": {
+                "zh": "JAGENT / USDT 池合约",
+                "en": "JAGENT/USDT pool contract"
+              },
+              "url": "https://bscscan.com/address/0xe6efcdef2b720d1eca2b69edb7ef357725680bea"
+            },
+            {
+              "label": {
+                "zh": "11:10 采样的 JAGENT / USDT 主池",
+                "en": "JAGENT/USDT pool sampled at 11:10"
+              },
+              "url": "https://dexscreener.com/bsc/0xE6efCdEf2b720d1eca2b69eDB7ef357725680BEa"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "JAGENT",
+          "name": {
+            "zh": "JAGENT",
+            "en": "JAGENT"
+          },
+          "role": {
+            "zh": "活动项目代币",
+            "en": "Project token"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15",
+          "relation": {
+            "zh": "JAGER 团队公布的 BSC 合约。池为 JAGENT/USDT，活动铸造份额与链上持币人数分别统计。",
+            "en": "The BSC contract identified by JAGER. Its pair is JAGENT/USDT. Campaign mint shares and on-chain holders are separate measures."
+          },
+          "marketCap": 8781560,
+          "volume": 1904348.07,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": 39.53,
+          "liquidity": 4027309.5,
+          "asOf": "2026-11-19T03:10:39+00:00",
+          "url": "https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0xE6efCdEf2b720d1eca2b69eDB7ef357725680BEa",
+          "sources": [
+            {
+              "label": {
+                "zh": "团队公布代币合约",
+                "en": "Team contract announcement"
+              },
+              "url": "https://x.com/jagerbnb_/status/2121993489970033086"
+            },
+            {
+              "label": {
+                "zh": "JAGENT / USDT 池合约",
+                "en": "JAGENT/USDT pool contract"
+              },
+              "url": "https://bscscan.com/address/0xe6efcdef2b720d1eca2b69edb7ef357725680bea"
+            },
+            {
+              "label": {
+                "zh": "主池成交回执",
+                "en": "Pool swap receipt"
+              },
+              "url": "https://bscscan.com/tx/0xfd8538ab10822c1d896ae37ec77a3978be40a9568165428a51cb48b2078bbbd7"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-17",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-11-19",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "shortName": {
+        "zh": "JAGENT 与 Agent ID",
+        "en": "JAGENT and Agent ID"
+      },
+      "aliases": [
+        "JAGENT",
+        "JAGER",
+        "Agent ID",
+        "mint shares",
+        "Jager",
+        "BNB Chain"
+      ],
+      "panels": [
+        {
+          "title": {
+            "zh": "10:47 团队披露",
+            "en": "10:47 · Team disclosure"
+          },
+          "body": {
+            "zh": "JAGER 团队发帖称主池流动性已超过 400 万美元。这是项目方对整个池子美元价值的说法。",
+            "en": "The JAGER team posted that pool liquidity had passed $4M. The figure was the team’s dollar valuation of the entire pool."
+          },
+          "source": {
+            "label": {
+              "zh": "团队流动性披露",
+              "en": "Team liquidity announcement"
+            },
+            "url": "https://x.com/jagerbnb_/status/2123246671664718031"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "团队流动性披露",
+                "en": "Team liquidity announcement"
+              },
+              "url": "https://x.com/jagerbnb_/status/2123246671664718031"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "10:51 链上核对",
+            "en": "10:51 · On-chain check"
+          },
+          "body": {
+            "zh": "在 BSC 第 134426410 区块核到，池中 USDT 一侧约有 202.47 万枚。这是单边储备。11:10 的市场卡另行采样，双边流动性约 402.73 万美元。",
+            "en": "At BSC block 134426410 the pair held about 2.0247M USDT on one side. A separate market snapshot at 11:10 valued both reserves at about $4.0273M."
+          },
+          "source": {
+            "label": {
+              "zh": "BSC 第 134426410 区块",
+              "en": "BSC block 134426410"
+            },
+            "url": "https://bscscan.com/block/134426410"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "BSC 第 134426410 区块",
+                "en": "BSC block 134426410"
+              },
+              "url": "https://bscscan.com/block/134426410"
+            },
+            {
+              "label": {
+                "zh": "JAGENT / USDT 池合约",
+                "en": "JAGENT/USDT pool contract"
+              },
+              "url": "https://bscscan.com/address/0xe6efcdef2b720d1eca2b69edb7ef357725680bea"
+            },
+            {
+              "label": {
+                "zh": "11:10 采样的 JAGENT / USDT 主池",
+                "en": "JAGENT/USDT pool sampled at 11:10"
+              },
+              "url": "https://dexscreener.com/bsc/0xE6efCdEf2b720d1eca2b69eDB7ef357725680BEa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacket",
+      "title": {
+        "zh": "黄仁勋复任梗延展出「GPU 教父」版",
+        "en": "The Jensen Huang comeback meme gets a GPU Godfather spin"
+      },
+      "category": {
+        "zh": "人物与社区",
+        "en": "People & community"
+      },
+      "summary": {
+        "zh": "DONJENSEN 发布角色撒钞票的配图，SOL 原池开池以来成交 120.61 万美元。BSC 两枚 JACKET 分属不同合约。",
+        "en": "DONJENSEN shared an illustration of its character throwing cash. Its SOL pool traded $1.2061 million since opening. The two BSC JACKET tokens have separate contracts."
+      },
+      "background": {
+        "zh": "JACKET 是围绕黄仁勋黑皮夹克形象出现的社区币，项目官网称其独立于黄仁勋和英伟达。社区回复确认了梗的指向，同池行情则显示上涨在人物发帖前已经开始。",
+        "en": "JACKET is a community token built around Huang’s black leather jacket. Its site describes it as independent of Huang and NVIDIA. The reply links the meme to his statement, while pool records show the price rise had already begun."
+      },
+      "updated": "2026-11-24T16:03:00+08:00",
+      "chains": [
+        "Solana",
+        "BSC",
+        "Base"
+      ],
+      "timeline": [
+        {
+          "id": "jacket-01",
+          "time": "2026-11-18T00:18:00+08:00",
+          "title": {
+            "zh": "回任声明引来社区回复",
+            "en": "A community reply follows Huang’s statement"
+          },
+          "body": {
+            "zh": "黄仁勋提到回任的条件，约九分钟后，一名社区账号在原帖下贴出 JACKET 合约。",
+            "en": "Huang described the conditions for a return. About nine minutes later, a community account replied with the JACKET contract."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "黄仁勋原帖",
+                "en": "Huang’s original post"
+              },
+              "url": "https://x.com/JensenHuang/status/2122726005219737649"
+            },
+            {
+              "label": {
+                "zh": "含合约的回复",
+                "en": "Reply with the contract"
+              },
+              "url": "https://x.com/juisXdaddy/status/2122728441959317509"
+            }
+          ]
+        },
+        {
+          "id": "jacket-02",
+          "time": "2026-11-18",
+          "title": {
+            "zh": "董事会主席回应",
+            "en": "NVIDIA’s chair responds"
+          },
+          "body": {
+            "zh": "董事会主席在当天的财报电话会上表示，董事会无意让黄仁勋复任。",
+            "en": "On the earnings call, the chair said the board did not intend to bring Huang back."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "英伟达财报电话会",
+                "en": "NVIDIA earnings call"
+              },
+              "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2026/NVIDIA-3rd-Quarter-FY27-Financial-Results/default.aspx"
+            }
+          ]
+        },
+        {
+          "id": "jacket-03",
+          "time": "2026-11-18T18:00:38+08:00",
+          "title": {
+            "zh": "JACKET 主池价格较凌晨高点回落约 63%",
+            "en": "JACKET retreats about 63% from its overnight high in the main pool"
+          },
+          "body": {
+            "zh": "以凌晨 00:29 高点为基准，晚间报价已回落约 63%。同一采样的滚动 24 小时涨幅仍约为 28%。",
+            "en": "By evening, the price was about 63% below the 00:29 high. Its rolling 24-hour change at the same sample was still about +28%."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "JACKET / NVDAB 主池",
+                "en": "JACKET / NVDAB main pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf"
+            }
+          ]
+        },
+        {
+          "id": "jacket-04",
+          "time": "2026-11-19T06:57:00+08:00",
+          "title": {
+            "zh": "DealBook 发布马斯克谈黄仁勋的采访片段",
+            "en": "DealBook posts Musk’s comments on Huang"
+          },
+          "body": {
+            "zh": "马斯克在从中国远程连线的采访中，把英伟达失去黄仁勋比作一支连胜球队失去迈克尔·乔丹。",
+            "en": "Speaking remotely from China, Musk compared NVIDIA losing Huang to a winning team losing Michael Jordan."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "DealBook 采访片段",
+                "en": "DealBook interview clip"
+              },
+              "url": "https://x.com/dealbook/status/2123188895986733367"
+            }
+          ]
+        },
+        {
+          "id": "jacket-05",
+          "time": "2026-11-19T10:45:00+08:00",
+          "title": {
+            "zh": "NVDAc / USDC 池半小时录得约 31.18 万美元成交",
+            "en": "NVDAc/USDC records about $311,800 in half an hour"
+          },
+          "body": {
+            "zh": "10:15–10:45，北京时间，该池共有 174 条兑换记录，涉及 173 个交易哈希。10:44 一笔交易中池子支付 10,967.75 USDC。观察窗口处于美股休市期间。",
+            "en": "Between 10:15 and 10:45 Beijing time, the pool recorded 174 swaps across 173 transaction hashes while US stock markets were closed. One 10:44 swap paid 10,967.75 USDC from the pool."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Base 资产名录",
+                "en": "Base asset directory"
+              },
+              "url": "https://brand.base.org/assets"
+            },
+            {
+              "label": {
+                "zh": "10:44 成交回执",
+                "en": "10:44 swap receipt"
+              },
+              "url": "https://basescan.org/tx/0xbc36a2cd005258dffb16286f2f5500e94ef3f2fc9cc8c57238439074f29a0894"
+            },
+            {
+              "label": {
+                "zh": "Base NVDAc / USDC 主池",
+                "en": "NVDAc/USDC pool on Base"
+              },
+              "url": "https://dexscreener.com/base/0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC"
+            }
+          ]
+        },
+        {
+          "id": "jacket-1124-mint",
+          "time": "2026-11-24",
+          "title": {
+            "zh": "DONJENSEN 公布 Solana 合约",
+            "en": "DONJENSEN posts its Solana mint"
+          },
+          "body": {
+            "zh": "项目账号在上午贴出完整合约。",
+            "en": "The project account shared its full mint in the morning."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "DONJENSEN 合约原帖",
+                "en": "DONJENSEN mint post"
+              },
+              "url": "https://x.com/donjensenx/status/2125059330374582284"
+            }
+          ]
+        },
+        {
+          "id": "jacket-1124-reply",
+          "time": "2026-11-24T11:55:00+08:00",
+          "title": {
+            "zh": "Four.Meme 回应黄仁勋复任梗",
+            "en": "Four.Meme replies to the Huang comeback meme"
+          },
+          "body": {
+            "zh": "Four.Meme 中文账号在 CZ 评论下调侃，周末群聊从「完了」切到「回来了」。",
+            "en": "Four.Meme's Chinese account replied under CZ's comment, joking that the weekend group chat went from 'it's over' to 'we're so back.'"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Four.Meme 回复",
+                "en": "Four.Meme reply"
+              },
+              "url": "https://x.com/fourdotmemezh/status/2125075700281663953"
+            }
+          ]
+        },
+        {
+          "id": "jacket-1124-art",
+          "time": "2026-11-24T16:03:00+08:00",
+          "title": {
+            "zh": "DONJENSEN 发布「GPU 教父」二创配图",
+            "en": "DONJENSEN shares a GPU Godfather illustration"
+          },
+          "body": {
+            "zh": "配图画的是角色在黑色轿车里撒钞票。",
+            "en": "The artwork shows the character throwing cash inside a black sedan."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "DONJENSEN 配图",
+                "en": "DONJENSEN illustration"
+              },
+              "url": "https://x.com/donjensenx/status/2125138156630823169"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "DONJENSEN",
+          "name": {
+            "zh": "DONJENSEN",
+            "en": "DONJENSEN"
+          },
+          "role": {
+            "zh": "Solana 社区币",
+            "en": "Solana community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "5LDowscYVD3a6ZS4m8gCqG5nU16eLTwRXhciFi1bpump",
+          "relation": {
+            "zh": "以黄仁勋复任梗创作「GPU 教父」形象。",
+            "en": "Adapts the Jensen Huang comeback meme into the GPU Godfather character."
+          },
+          "marketCap": 2330317,
+          "volume": 1206101.04,
+          "volumePeriod": {
+            "zh": "主池开池以来成交",
+            "en": "Main pool · Since opening"
+          },
+          "change24h": null,
+          "liquidity": 110673.46,
+          "asOf": "2026-11-24T17:33:39+08:00",
+          "url": "https://ave.ai/token/5LDowscYVD3a6ZS4m8gCqG5nU16eLTwRXhciFi1bpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/7v3yUnuNayZ6KwbAxJSd3TXnk2WT92q18zJiB677nNso",
+          "sources": [
+            {
+              "label": {
+                "zh": "DONJENSEN 合约原帖",
+                "en": "DONJENSEN mint post"
+              },
+              "url": "https://x.com/donjensenx/status/2125059330374582284"
+            },
+            {
+              "label": {
+                "zh": "DONJENSEN 配图",
+                "en": "DONJENSEN illustration"
+              },
+              "url": "https://x.com/donjensenx/status/2125138156630823169"
+            },
+            {
+              "label": {
+                "zh": "当期主池",
+                "en": "Pool in the latest brief"
+              },
+              "url": "https://dexscreener.com/solana/7v3yUnuNayZ6KwbAxJSd3TXnk2WT92q18zJiB677nNso"
+            }
+          ]
+        },
+        {
+          "symbol": "JACKET",
+          "name": {
+            "zh": "JACKET（新 USDT 池）",
+            "en": "JACKET (newer USDT pool)"
+          },
+          "role": {
+            "zh": "BSC 同题观察",
+            "en": "Related BSC token"
+          },
+          "type": "comparison",
+          "chain": "BSC",
+          "address": "0x1535daf85e77363c6a9101dd7bc3ccec1bf97777",
+          "relation": {
+            "zh": "独立合约，本期跟踪新开的 USDT 池。",
+            "en": "A separate contract tracked through its newer USDT pool."
+          },
+          "marketCap": 602887,
+          "volume": 6312624.94,
+          "volumePeriod": {
+            "zh": "主池开池以来成交",
+            "en": "Main pool · Since opening"
+          },
+          "change24h": null,
+          "liquidity": 172559.84,
+          "asOf": "2026-11-24T17:33:39+08:00",
+          "url": "https://ave.ai/token/0x1535daf85e77363c6a9101dd7bc3ccec1bf97777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098",
+          "sources": [
+            {
+              "label": {
+                "zh": "当期主池",
+                "en": "Pool in the latest brief"
+              },
+              "url": "https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098"
+            }
+          ]
+        },
+        {
+          "symbol": "JACKET",
+          "name": {
+            "zh": "JACKET（老 NVDAB 池）",
+            "en": "JACKET (older NVDAB pool)"
+          },
+          "role": {
+            "zh": "BSC 同题观察",
+            "en": "Related BSC token"
+          },
+          "type": "comparison",
+          "chain": "BSC",
+          "address": "0xb82535e74b03ffe4910efea1c759b6bbbf0a7777",
+          "relation": {
+            "zh": "沿用此前收录的合约，本期跟踪 NVDAB 原池。",
+            "en": "The previously tracked contract, sampled through its original NVDAB pool."
+          },
+          "marketCap": 1743065,
+          "volume": 4741829.17,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": 81.37,
+          "liquidity": 183873.53,
+          "asOf": "2026-11-24T17:33:39+08:00",
+          "url": "https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf",
+          "sources": [
+            {
+              "label": {
+                "zh": "含合约的社区回复",
+                "en": "Community reply with contract"
+              },
+              "url": "https://x.com/juisXdaddy/status/2122728441959317509"
+            },
+            {
+              "label": {
+                "zh": "项目官网",
+                "en": "Project site"
+              },
+              "url": "https://jacket.network/"
+            },
+            {
+              "label": {
+                "zh": "当期主池",
+                "en": "Pool in the latest brief"
+              },
+              "url": "https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf"
+            }
+          ]
+        },
+        {
+          "symbol": "NVDAc",
+          "name": {
+            "zh": "代币化英伟达股票",
+            "en": "Tokenized NVIDIA stock"
+          },
+          "role": {
+            "zh": "盘后观察资产",
+            "en": "After-hours asset"
+          },
+          "type": "subject",
+          "chain": "Base",
+          "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+          "relation": {
+            "zh": "Base 上的英伟达股票敞口。Ave 曾显示为 NVDA，资产目录与发行方给出的合约可用于核对。",
+            "en": "NVIDIA-linked asset on Base. Ave displayed NVDA at review. The directory and Byzanlink’s contract post identify this token."
+          },
+          "marketCap": 8438031,
+          "volume": 15733601.96,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -3.93,
+          "liquidity": 1740090.55,
+          "asOf": "2026-11-19T03:10:40+00:00",
+          "url": "https://ave.ai/token/0xb20000000000000000000078ee7ce2fE4908108C-base",
+          "marketUrl": "https://dexscreener.com/base/0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC",
+          "sources": [
+            {
+              "label": {
+                "zh": "Byzanlink 合约公告",
+                "en": "Byzanlink contract post"
+              },
+              "url": "https://x.com/byzanlink/status/2123096394185793605"
+            },
+            {
+              "label": {
+                "zh": "Base 资产名录",
+                "en": "Base asset directory"
+              },
+              "url": "https://brand.base.org/assets"
+            },
+            {
+              "label": {
+                "zh": "10:44 成交回执",
+                "en": "10:44 swap receipt"
+              },
+              "url": "https://basescan.org/tx/0xbc36a2cd005258dffb16286f2f5500e94ef3f2fc9cc8c57238439074f29a0894"
+            }
+          ]
+        },
+        {
+          "symbol": "牛逼",
+          "name": {
+            "zh": "牛逼",
+            "en": "Niubi (牛逼)"
+          },
+          "role": {
+            "zh": "社区衍生币",
+            "en": "Community token"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0x9665f094d862f4d5c221843e019b463d3c607777",
+          "relation": {
+            "zh": "来源是马斯克以前用中文夸赞 X 的帖子。社区与 Flap 页面可核对这枚合约，和 JACKET 是两个项目。",
+            "en": "Tied to an earlier Chinese-language post by Musk about X. A community reply and the Flap token page identify a separate project from JACKET."
+          },
+          "marketCap": 968458,
+          "volume": 341320.43,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -1.89,
+          "liquidity": 130082.78,
+          "asOf": "2026-11-19T03:10:40+00:00",
+          "url": "https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a",
+          "sources": [
+            {
+              "label": {
+                "zh": "马斯克中文旧帖",
+                "en": "Musk’s earlier post"
+              },
+              "url": "https://x.com/elonmusk/status/2119629310969467053"
+            },
+            {
+              "label": {
+                "zh": "社区合约帖",
+                "en": "Community contract post"
+              },
+              "url": "https://x.com/baofu5851/status/2120135069570666667"
+            },
+            {
+              "label": {
+                "zh": "Flap 合约页",
+                "en": "Flap token page"
+              },
+              "url": "https://flap.sh/bnb/0x9665f094d862f4d5c221843e019b463d3c607777"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-17",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-11-19",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-24",
+          "slot": "pm",
+          "en": false
+        }
+      ],
+      "shortName": {
+        "zh": "黄仁勋复任梗有了「GPU 教父」版",
+        "en": "The GPU Godfather meme"
+      },
+      "aliases": [
+        "JACKET",
+        "黄仁勋",
+        "Jensen Huang",
+        "NVDAc",
+        "NVIDIA",
+        "Musk",
+        "牛逼"
+      ]
+    },
+    {
+      "id": "pump",
+      "shortName": {
+        "zh": "Pump.fun 永续赛",
+        "en": "Pump.fun perps contest"
+      },
+      "aliases": [
+        "PUMP",
+        "Pump.fun",
+        "永续合约",
+        "perpetuals",
+        "USDC"
+      ],
+      "title": {
+        "zh": "Pump.fun 公布百万美元永续交易赛",
+        "en": "Pump.fun announces a $1M perpetuals trading contest"
+      },
+      "category": {
+        "zh": "交易平台",
+        "en": "Trading platforms"
+      },
+      "summary": {
+        "zh": "平台公布为期两周的永续交易赛，北京时间 11 月 21 日零点才开赛。奖金用 USDC 支付，PUMP 卡对应平台既有代币。",
+        "en": "The two-week contest opens at midnight Beijing time on Nov 21. Prize money is paid in USDC. The PUMP card tracks the existing platform token."
+      },
+      "background": {
+        "zh": "符合资格且交易盈亏为正的前十名按规则分配 100 万美元，头名奖金 50 万美元。报名使用 Pump.fun App，参赛受地区和资格要求限制。",
+        "en": "Under the published terms, the top ten eligible participants with positive trading P&L split $1M. First place receives $500K. Entry is through the Pump.fun app and is subject to regional and eligibility restrictions."
+      },
+      "updated": "2026-11-19T01:22:00+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "pump-01",
+          "time": "2026-11-19T01:22:00+08:00",
+          "title": {
+            "zh": "Pump.fun 公布赛程与奖金规则",
+            "en": "Pump.fun publishes the schedule and prize rules"
+          },
+          "body": {
+            "zh": "公告把开赛时间列为北京时间 11 月 21 日零点，赛期两周。报名和获奖条件均由官方规则确定。",
+            "en": "The announcement sets the start at 00:00 Beijing time on Nov 21 for a two-week contest and details the entry and prize conditions."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Pump.fun 赛事公告",
+                "en": "Pump.fun competition announcement"
+              },
+              "url": "https://x.com/Pumpfun/status/2123104471966503040"
+            },
+            {
+              "label": {
+                "zh": "USDC 奖金分配",
+                "en": "USDC prize structure"
+              },
+              "url": "https://x.com/Pumpfun/status/2123104497841102959"
+            },
+            {
+              "label": {
+                "zh": "参赛资格与地区限制",
+                "en": "Eligibility and regional terms"
+              },
+              "url": "https://x.com/Pumpfun/status/2123104484352286857"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "PUMP",
+          "name": {
+            "zh": "Pump.fun",
+            "en": "Pump.fun"
+          },
+          "role": {
+            "zh": "平台代币",
+            "en": "Platform token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+          "relation": {
+            "zh": "PUMP 是平台已有代币。赛事奖金以 USDC 支付，PUMP/USDC 池用于观察该代币市场。",
+            "en": "PUMP is the existing platform token. USDC funds the prizes, and the PUMP/USDC pool tracks the platform token."
+          },
+          "marketCap": 1175583903,
+          "volume": 3000535.16,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -4.84,
+          "liquidity": 18108267.59,
+          "asOf": "2026-11-19T03:10:40+00:00",
+          "url": "https://ave.ai/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn-solana",
+          "marketUrl": "https://dexscreener.com/solana/2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+          "sources": [
+            {
+              "label": {
+                "zh": "PUMP 官方代币页",
+                "en": "Official PUMP token page"
+              },
+              "url": "https://pump.fun/pump-token"
+            },
+            {
+              "label": {
+                "zh": "USDC 奖金分配",
+                "en": "USDC prize structure"
+              },
+              "url": "https://x.com/Pumpfun/status/2123104497841102959"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-19",
+          "slot": "am",
+          "en": true
+        }
+      ]
+    },
+    {
+      "id": "katia",
+      "shortName": {
+        "zh": "Ship 42 与 KATIA",
+        "en": "Ship 42 and KATIA"
+      },
+      "aliases": [
+        "KATIA",
+        "Katia Karpenko",
+        "Ship 42",
+        "Starship 42",
+        "KatiaMemeX"
+      ],
+      "title": {
+        "zh": "《Ship 42》从短片传到 Solana 粉丝币",
+        "en": "How Ship 42 became the subject of a Solana fan token"
+      },
+      "category": {
+        "zh": "网络文化",
+        "en": "Internet culture"
+      },
+      "summary": {
+        "zh": "Katia Karpenko 发布短片，马斯克随后转发。另一个社区账号引用转发帖、贴出自己的 Solana 合约，还把角色做成了小游戏。",
+        "en": "Katia Karpenko posted the short film, then Musk shared it. A separate community account quoted his post with its own Solana contract and made a game around the character."
+      },
+      "background": {
+        "zh": "角色来自《Ship 42》短片。作者发布作品、马斯克传播短片、KatiaMemeX 社区发行粉丝币，是三个可分别核对的动作。社区网站将代币称为非官方粉丝币。",
+        "en": "The character comes from the short film Ship 42. The filmmaker’s release, Musk’s share and the fan community’s token announcement have separate sources. The community website describes the token as unofficial."
+      },
+      "updated": "2026-11-18T09:09:00+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "katia-01",
+          "time": "2026-11-15T18:33:00+08:00",
+          "title": {
+            "zh": "Katia Karpenko 发布《Ship 42》",
+            "en": "Katia Karpenko publishes Ship 42"
+          },
+          "body": {
+            "zh": "作者在自己的 X 账号发布短片。",
+            "en": "The filmmaker published the short on her own X account."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "短片作者原帖",
+                "en": "Filmmaker’s original post"
+              },
+              "url": "https://x.com/KatiaEarth/status/2121914568624820663"
+            }
+          ]
+        },
+        {
+          "id": "katia-02",
+          "time": "2026-11-17T14:23:00+08:00",
+          "title": {
+            "zh": "马斯克分享短片并写下“Starship 42”",
+            "en": "Musk shares the film as “Starship 42”"
+          },
+          "body": {
+            "zh": "转发原帖保留了作品与作者的关系。",
+            "en": "Musk shared the film from the original post."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "马斯克分享短片",
+                "en": "Musk shares the film"
+              },
+              "url": "https://x.com/elonmusk/status/2122576221846253837"
+            },
+            {
+              "label": {
+                "zh": "短片作者原帖",
+                "en": "Filmmaker’s original post"
+              },
+              "url": "https://x.com/KatiaEarth/status/2121914568624820663"
+            }
+          ]
+        },
+        {
+          "id": "katia-03",
+          "time": "2026-11-18T09:09:00+08:00",
+          "title": {
+            "zh": "KatiaMemeX 引用短片并公开社区合约",
+            "en": "KatiaMemeX quotes the post and publishes its contract"
+          },
+          "body": {
+            "zh": "社区给出精确 Solana 合约，网站展示玩家模拟发射和接住助推器的小游戏。",
+            "en": "The community identified its Solana mint. Its site hosts a game where players launch and catch a booster."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "社区公开合约",
+                "en": "Community contract post"
+              },
+              "url": "https://x.com/KatiaMemeX/status/2122859688551498129"
+            },
+            {
+              "label": {
+                "zh": "社区小游戏",
+                "en": "Community game"
+              },
+              "url": "https://katiasol.fun/"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "KATIA",
+          "name": {
+            "zh": "《Ship 42》社区粉丝币",
+            "en": "Ship 42 community fan token"
+          },
+          "role": {
+            "zh": "社区衍生币",
+            "en": "Community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump",
+          "relation": {
+            "zh": "合约来自 KatiaMemeX 社区，采样时主池未满一天，成交按开池以来统计。",
+            "en": "KatiaMemeX published this contract. The pool was under one day old at sampling, so its volume covers the period since launch."
+          },
+          "marketCap": 885979,
+          "volume": 622638.17,
+          "volumePeriod": {
+            "zh": "主池成立以来",
+            "en": "Main pool since launch"
+          },
+          "change24h": null,
+          "liquidity": 69025.47,
+          "asOf": "2026-11-18T01:32:12+00:00",
+          "url": "https://ave.ai/token/5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump-solana",
+          "marketUrl": "https://dexscreener.com/solana/HwpNgwS3MK3AR8NcaPXzQLZqKpyLcqaegFRqRyEXvcoJ",
+          "sources": [
+            {
+              "label": {
+                "zh": "社区公开合约",
+                "en": "Community contract post"
+              },
+              "url": "https://x.com/KatiaMemeX/status/2122859688551498129"
+            },
+            {
+              "label": {
+                "zh": "社区小游戏",
+                "en": "Community game"
+              },
+              "url": "https://katiasol.fun/"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-18",
+          "slot": "am",
+          "en": true
+        }
+      ]
+    },
+    {
+      "id": "zreal",
+      "shortName": {
+        "zh": "ZReaL 配对试验",
+        "en": "ZReaL pairing pilot"
+      },
+      "aliases": [
+        "ZREAL",
+        "ZReaL",
+        "ZReaL Universe",
+        "Pair Token",
+        "PumpSwap",
+        "配对发行"
+      ],
+      "title": {
+        "zh": "ZReaL 计划用现有代币为新币配对",
+        "en": "ZReaL proposes using its existing token to quote new launches"
+      },
+      "category": {
+        "zh": "发行机制",
+        "en": "Token launches"
+      },
+      "summary": {
+        "zh": "ZReaL 团队计划由原发行账户先试发一枚配对币，再看交易、流动性与分配结果。现有交易卡只对应团队先前公布的 ZReaL。",
+        "en": "ZReaL plans to launch one pilot from the original account and observe trading, liquidity and distribution. The market card tracks the existing ZReaL mint identified by the team."
+      },
+      "background": {
+        "zh": "团队举例说明，一笔用 SOL 买入试验币的交易可能先换成 ZReaL，再买入新币。后续是否引入社区提案、是否用 ZReaL 发奖励，取决于试验结果。",
+        "en": "The team illustrated a possible purchase in which SOL first swaps into ZReaL and then into the new token. Community proposals and rewards denominated in ZReaL depend on the pilot results."
+      },
+      "updated": "2026-11-18T21:36:00+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "zreal-01",
+          "time": "2026-01-27T14:34:00+08:00",
+          "title": {
+            "zh": "ZReaL 官方账号公布现有代币合约",
+            "en": "ZReaL identifies its existing mint"
+          },
+          "body": {
+            "zh": "账号给出的 Solana 地址与本页已取样的 PumpSwap 池基币一致。",
+            "en": "The Solana mint in the team’s post matches the base token of the sampled PumpSwap pool."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "团队公布现有合约",
+                "en": "Team identifies its existing mint"
+              },
+              "url": "https://x.com/ZReaL_OFFICIAL/status/2016037141827223583"
+            },
+            {
+              "label": {
+                "zh": "ZReaL / SOL 主池",
+                "en": "ZReaL/SOL pool"
+              },
+              "url": "https://dexscreener.com/solana/imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH"
+            }
+          ]
+        },
+        {
+          "id": "zreal-02",
+          "time": "2026-11-18T21:36:00+08:00",
+          "title": {
+            "zh": "ZReaL 公布首枚配对币试验计划",
+            "en": "ZReaL outlines its first paired-token pilot"
+          },
+          "body": {
+            "zh": "团队列出由原发行账户先启动试验、观察结果、再考虑开放提案的顺序。当前展示的行情来自已有代币。",
+            "en": "The plan puts a launch from the original account first, followed by observation and a possible community proposal phase. The market figures shown here belong to the existing token."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "团队分阶段试验计划",
+                "en": "Team’s phased pilot plan"
+              },
+              "url": "https://x.com/ZReaL_OFFICIAL/status/2123047693769638052"
+            },
+            {
+              "label": {
+                "zh": "团队公布现有合约",
+                "en": "Team identifies its existing mint"
+              },
+              "url": "https://x.com/ZReaL_OFFICIAL/status/2016037141827223583"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "ZREAL",
+          "name": {
+            "zh": "ZReaL",
+            "en": "ZReaL"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump",
+          "role": {
+            "zh": "拟用报价资产",
+            "en": "Proposed quote asset"
+          },
+          "relation": {
+            "zh": "既有 ZReaL 代币，卡片只统计所选 ZReaL/SOL 主池。拟发行资产另行识别。",
+            "en": "Existing ZReaL token. This card measures its selected ZReaL/SOL pool. Any future launch would need a separate identity."
+          },
+          "marketCap": 817029,
+          "volume": 7428.36,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": -0.99,
+          "liquidity": 105533.03,
+          "asOf": "2026-11-19T10:54:08+08:00",
+          "url": "https://ave.ai/token/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH",
+          "sources": [
+            {
+              "label": {
+                "zh": "团队公布现有合约",
+                "en": "Team identifies its existing mint"
+              },
+              "url": "https://x.com/ZReaL_OFFICIAL/status/2016037141827223583"
+            },
+            {
+              "label": {
+                "zh": "团队分阶段试验计划",
+                "en": "Team’s phased pilot plan"
+              },
+              "url": "https://x.com/ZReaL_OFFICIAL/status/2123047693769638052"
+            },
+            {
+              "label": {
+                "zh": "ZReaL / SOL 主池",
+                "en": "ZReaL/SOL pool"
+              },
+              "url": "https://dexscreener.com/solana/imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "venice",
+      "shortName": {
+        "zh": "Venice AI",
+        "en": "Venice AI"
+      },
+      "aliases": [
+        "Venice",
+        "Venice AI",
+        "VVV",
+        "Remix",
+        "Kling",
+        "Game Jam"
+      ],
+      "title": {
+        "zh": "Venice 从 AI 游戏赛延伸到文本和 4K 生图",
+        "en": "Venice follows its AI game jam with text and 4K image updates"
+      },
+      "category": {
+        "zh": "AI 应用",
+        "en": "AI applications"
+      },
+      "summary": {
+        "zh": "Venice 与 Remix 推出 AI 游戏赛，奖励包含 VVV。次日，Venice 接入两款文本模型，以及支持最多十张参考图的 Kling Image 4.0。",
+        "en": "Venice and Remix launched an AI game jam with VVV among the prizes. Venice then added two text models and Kling Image 4.0 with support for up to ten reference images."
+      },
+      "background": {
+        "zh": "Venice 是提供模型调用的 AI 平台，VVV 是其 Base 生态代币。活动奖励里的 VVV 与 Remix 平台额度有不同用途，模型更新来自 Venice 自己的公告。",
+        "en": "Venice provides access to AI models. VVV is its ecosystem token on Base. The jam awards both VVV and Remix platform credits. Venice’s own announcements describe the model updates."
+      },
+      "updated": "2026-11-18T08:23:00+08:00",
+      "chains": [
+        "Base"
+      ],
+      "timeline": [
+        {
+          "id": "venice-01",
+          "time": "2026-11-16",
+          "title": {
+            "zh": "Venice 展示 Seedance 创作者短片",
+            "en": "Venice showcases a creator’s Seedance clip"
+          },
+          "body": {
+            "zh": "Venice 展示用 Seedance 2.5 制作的篝火短片，11/16 早报记录了平台延续视频模型折扣。",
+            "en": "Venice featured a campfire video made using Seedance 2.5. The Nov 16 brief documented the continuing video-model discount."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Venice 视频展示",
+                "en": "Venice video demo"
+              },
+              "url": "https://x.com/AskVenice/status/2122024816265826808"
+            },
+            {
+              "label": {
+                "zh": "Venice 更新日志",
+                "en": "Venice changelog"
+              },
+              "url": "https://docs.venice.ai/changelog"
+            }
+          ]
+        },
+        {
+          "id": "venice-02",
+          "time": "2026-11-17T03:03:00+08:00",
+          "title": {
+            "zh": "Venice 和 Remix 公布游戏赛",
+            "en": "Venice and Remix announce a game jam"
+          },
+          "body": {
+            "zh": "参赛者使用 Venice 的推理工具制作以威尼斯为背景的游戏。1.5 万美元奖值包括 1 万美元 Remix 平台额度和 5,000 美元等值 VVV。",
+            "en": "Entrants use Venice inference tools to make a game set in Venice. The $15K prize package comprises $10K in Remix credits and $5K worth of VVV."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Venice 游戏赛公告",
+                "en": "Venice Game Jam"
+              },
+              "url": "https://x.com/AskVenice/status/2122405122001223717"
+            },
+            {
+              "label": {
+                "zh": "Remix 活动页",
+                "en": "Remix event page"
+              },
+              "url": "https://remix.gg/z/venice"
+            }
+          ]
+        },
+        {
+          "id": "venice-03",
+          "time": "2026-11-18T08:23:00+08:00",
+          "title": {
+            "zh": "Venice 当晨更新文本和图像模型",
+            "en": "Venice adds new text and image models"
+          },
+          "body": {
+            "zh": "06:14 平台公布两款文本模型。08:23 又宣布接入 Kling Image 4.0，可将最多十张参考图用于生成 4K 图像。",
+            "en": "At 06:14 the platform announced two text models. At 08:23 it added Kling Image 4.0, which can use up to ten reference images for 4K output."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Venice 文本模型公告",
+                "en": "Venice text model announcement"
+              },
+              "url": "https://x.com/AskVenice/status/2122815571658158468"
+            },
+            {
+              "label": {
+                "zh": "Venice 图像模型公告",
+                "en": "Venice image model announcement"
+              },
+              "url": "https://x.com/AskVenice/status/2122848048649031796"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "VVV",
+          "name": {
+            "zh": "Venice Token",
+            "en": "Venice Token"
+          },
+          "role": {
+            "zh": "生态与活动奖励代币",
+            "en": "Ecosystem and prize token"
+          },
+          "type": "subject",
+          "chain": "Base",
+          "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+          "relation": {
+            "zh": "Venice 生态代币，游戏赛设有 VVV 奖励。指标取 Base 上 VVV 主池。",
+            "en": "Venice ecosystem token and part of the jam prize package. The market card uses its main pool on Base."
+          },
+          "marketCap": 1029509615,
+          "volume": 872417.67,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": null,
+          "liquidity": 6629215.49,
+          "asOf": "2026-11-18T01:27:54+00:00",
+          "url": "https://ave.ai/token/0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf-base",
+          "marketUrl": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
+          "sources": [
+            {
+              "label": {
+                "zh": "Venice 游戏赛公告",
+                "en": "Venice Game Jam"
+              },
+              "url": "https://x.com/AskVenice/status/2122405122001223717"
+            },
+            {
+              "label": {
+                "zh": "Base 上的 VVV 主池",
+                "en": "VVV pool on Base"
+              },
+              "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-16",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-17",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-11-18",
+          "slot": "am",
+          "en": true
+        }
+      ]
+    },
+    {
+      "id": "grokia",
+      "title": {
+        "zh": "GROKIA 发特斯拉主题短片",
+        "en": "GROKIA shares a Tesla-themed clip"
+      },
+      "category": {
+        "zh": "AI 角色",
+        "en": "AI characters"
+      },
+      "summary": {
+        "zh": "项目号贴出 SOL 池后，以角色口吻发了特斯拉主题 ASMR 短片。原池近一小时成交 5.19 万美元。",
+        "en": "After sharing its SOL pool, the project posted a Tesla-themed ASMR clip in character. Its original pool traded $51,900 in the last hour."
+      },
+      "background": {
+        "zh": "GROKIA 把带 Grok 字样的角色做成独立 AI 账号。",
+        "en": "GROKIA built a standalone AI account around a character bearing the Grok name."
+      },
+      "updated": "2026-11-24T14:13:00+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "grokia-1124-pool",
+          "time": "2026-11-24",
+          "title": {
+            "zh": "GROKIA 贴出 SOL 交易池",
+            "en": "GROKIA shares its SOL pool"
+          },
+          "body": {
+            "zh": "项目号上午贴出 SOL 池。",
+            "en": "The project shared its SOL pool in the morning."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目公布交易池",
+                "en": "Pool shared by the project"
+              },
+              "url": "https://x.com/GrokiaMeme/status/2125053801132646755"
+            }
+          ]
+        },
+        {
+          "id": "grokia-1124-clip",
+          "time": "2026-11-24T14:13:00+08:00",
+          "title": {
+            "zh": "GROKIA 发特斯拉主题 ASMR 短片",
+            "en": "GROKIA posts Tesla-themed ASMR"
+          },
+          "body": {
+            "zh": "项目号以角色口吻发出短片。",
+            "en": "The account posted the clip in character."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "GROKIA 短片",
+                "en": "GROKIA clip"
+              },
+              "url": "https://x.com/GrokiaMeme/status/2125110632836174296"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "GROKIA",
+          "name": {
+            "zh": "GROKIA",
+            "en": "GROKIA"
+          },
+          "role": {
+            "zh": "Solana 社区币",
+            "en": "Solana community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump",
+          "relation": {
+            "zh": "项目以带 Grok 字样的角色运营 AI 账号。",
+            "en": "The project runs an AI account for a character bearing the Grok name."
+          },
+          "marketCap": 2981811,
+          "volume": 2188335.63,
+          "volumePeriod": {
+            "zh": "主池开池以来成交",
+            "en": "Main pool · Since opening"
+          },
+          "change24h": null,
+          "liquidity": 129957.23,
+          "asOf": "2026-11-24T17:33:39+08:00",
+          "url": "https://ave.ai/token/3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/CpfB8pTVj8Uzu55nKj6sX4KmV6zVe7J2t3C22mLgCVGg",
+          "sources": [
+            {
+              "label": {
+                "zh": "GROKIA 短片",
+                "en": "GROKIA clip"
+              },
+              "url": "https://x.com/GrokiaMeme/status/2125110632836174296"
+            },
+            {
+              "label": {
+                "zh": "项目公布交易池",
+                "en": "Pool shared by the project"
+              },
+              "url": "https://x.com/GrokiaMeme/status/2125053801132646755"
+            },
+            {
+              "label": {
+                "zh": "当期主池",
+                "en": "Pool in the latest brief"
+              },
+              "url": "https://dexscreener.com/solana/CpfB8pTVj8Uzu55nKj6sX4KmV6zVe7J2t3C22mLgCVGg"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-24",
+          "slot": "pm",
+          "en": false
+        }
+      ]
+    },
+    {
+      "id": "nohr",
+      "title": {
+        "zh": "NOHR 的 AI 办公室新段子",
+        "en": "NOHR posts a new AI office skit"
+      },
+      "category": {
+        "zh": "AI 角色",
+        "en": "AI characters"
+      },
+      "summary": {
+        "zh": "市场 AI 向财务 AI 表白，人事机器人提醒同事别在上班时间换币。Fourtis 上架公告账号也贴出同一合约。",
+        "en": "Marketing AI confesses to Finance AI, and the HR bot reminds staff to stop swapping tokens at work. The Fourtis listing account also shared the same mint."
+      },
+      "background": {
+        "zh": "NOHR 把办公室喜剧的角色写成全员 AI 员工。",
+        "en": "NOHR gives its workplace comedy an all-AI cast."
+      },
+      "updated": "2026-11-24T16:37:00+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "nohr-1124-skit",
+          "time": "2026-11-24T16:37:00+08:00",
+          "title": {
+            "zh": "NOHR 更新 AI 办公室段子",
+            "en": "NOHR shares an AI office skit"
+          },
+          "body": {
+            "zh": "项目号发布市场与财务 AI 的段子。稍早，Fourtis 上架公告账号贴出同一 Solana 合约。",
+            "en": "The project posted a skit about its Marketing and Finance AIs. Earlier, the Fourtis listing account shared the same Solana mint."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "NOHR 项目段子",
+                "en": "NOHR project skit"
+              },
+              "url": "https://x.com/nohrfun/status/2125146653669941308"
+            },
+            {
+              "label": {
+                "zh": "Fourtis 公告",
+                "en": "Fourtis listing post"
+              },
+              "url": "https://x.com/fourtislisting/status/2125145492313018597"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "NOHR",
+          "name": {
+            "zh": "NOHR",
+            "en": "NOHR"
+          },
+          "role": {
+            "zh": "Solana 社区币",
+            "en": "Solana community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump",
+          "relation": {
+            "zh": "项目以全员 AI 员工为设定制作办公室段子。",
+            "en": "The project makes office skits with an all-AI cast."
+          },
+          "marketCap": 3481152,
+          "volume": 1396556.57,
+          "volumePeriod": {
+            "zh": "主池 24 小时成交",
+            "en": "Main pool · 24h volume"
+          },
+          "change24h": 93.56,
+          "liquidity": 142971.21,
+          "asOf": "2026-11-24T17:33:39+08:00",
+          "url": "https://ave.ai/token/Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/FBqXu5ezPbBv4vKTFD83QPerYGcotcvqzrtAbSXHQs2m",
+          "sources": [
+            {
+              "label": {
+                "zh": "NOHR 项目段子",
+                "en": "NOHR project skit"
+              },
+              "url": "https://x.com/nohrfun/status/2125146653669941308"
+            },
+            {
+              "label": {
+                "zh": "Fourtis 公告",
+                "en": "Fourtis listing post"
+              },
+              "url": "https://x.com/fourtislisting/status/2125145492313018597"
+            },
+            {
+              "label": {
+                "zh": "当期主池",
+                "en": "Pool in the latest brief"
+              },
+              "url": "https://dexscreener.com/solana/FBqXu5ezPbBv4vKTFD83QPerYGcotcvqzrtAbSXHQs2m"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-24",
+          "slot": "pm",
+          "en": false
+        }
+      ]
+    },
+    {
+      "id": "jimmy",
+      "title": {
+        "zh": "JIMMY 午间开 X 群，下午再发合约",
+        "en": "JIMMY opens an X Community and reposts its mint"
+      },
+      "category": {
+        "zh": "反应梗",
+        "en": "Reaction memes"
+      },
+      "summary": {
+        "zh": "午间宣布开 X 群，下午配图重发同一合约。SOL 原池开池以来成交 237.28 万美元，价格近一小时跌 22.03%。",
+        "en": "The project opened an X Community at midday and reposted the same mint that afternoon. Its SOL pool traded $2.3728 million since opening, with the price down 22.03% in the last hour."
+      },
+      "background": {
+        "zh": "JIMMY 用的是「惹毛了」的旧反应梗，早报曾将其列为候补。",
+        "en": "JIMMY draws on the old rustled jimmies reaction meme and was a candidate for the morning brief."
+      },
+      "updated": "2026-11-24T16:00:00+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "jimmy-1124-community",
+          "time": "2026-11-24T11:26:00+08:00",
+          "title": {
+            "zh": "JIMMY 宣布开放 X 群",
+            "en": "JIMMY announces its X Community"
+          },
+          "body": {
+            "zh": "项目账号发布开群公告。",
+            "en": "The project account announced the community."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目开群公告",
+                "en": "Project X Community announcement"
+              },
+              "url": "https://x.com/JimmyRustlesSOL/status/2125068540386639883"
+            },
+            {
+              "label": {
+                "zh": "项目引用的旧梗",
+                "en": "Earlier meme cited by the project"
+              },
+              "url": "https://x.com/JimmyRustlesSOL/status/2124990920072499212"
+            }
+          ]
+        },
+        {
+          "id": "jimmy-1124-mint",
+          "time": "2026-11-24T16:00:00+08:00",
+          "title": {
+            "zh": "JIMMY 配图重发合约",
+            "en": "JIMMY reposts its mint with an image"
+          },
+          "body": {
+            "zh": "下午再次贴出早间的同一枚 Solana 合约。",
+            "en": "The project shared the same Solana mint again that afternoon."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "下午合约帖",
+                "en": "Afternoon mint post"
+              },
+              "url": "https://x.com/JimmyRustlesSOL/status/2125137344001151429"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "JIMMY",
+          "name": {
+            "zh": "JIMMY",
+            "en": "JIMMY"
+          },
+          "role": {
+            "zh": "Solana 社区币",
+            "en": "Solana community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+          "relation": {
+            "zh": "项目沿用「惹毛了」反应梗，开设 X 群。",
+            "en": "The project draws on the rustled jimmies reaction meme and opened an X Community."
+          },
+          "marketCap": 420129,
+          "volume": 2372823.69,
+          "volumePeriod": {
+            "zh": "主池开池以来成交",
+            "en": "Main pool · Since opening"
+          },
+          "change24h": null,
+          "liquidity": 52433.15,
+          "asOf": "2026-11-24T17:33:40+08:00",
+          "url": "https://ave.ai/token/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump-solana",
+          "marketUrl": "https://dexscreener.com/solana/FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+          "sources": [
+            {
+              "label": {
+                "zh": "项目开群公告",
+                "en": "Project X Community announcement"
+              },
+              "url": "https://x.com/JimmyRustlesSOL/status/2125068540386639883"
+            },
+            {
+              "label": {
+                "zh": "下午合约帖",
+                "en": "Afternoon mint post"
+              },
+              "url": "https://x.com/JimmyRustlesSOL/status/2125137344001151429"
+            },
+            {
+              "label": {
+                "zh": "当期主池",
+                "en": "Pool in the latest brief"
+              },
+              "url": "https://dexscreener.com/solana/FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-11-24",
+          "slot": "pm",
+          "en": false
+        }
+      ]
+    }
+  ]
+};

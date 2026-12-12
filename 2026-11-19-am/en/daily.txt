@@ -1,0 +1,182 @@
+﻿[Ave Market Brief | Morning | Nov 19, 2026]
+
+Binance Spot at 11:10 Beijing time (UTC+8) | USDT quotes and rolling 24-hour changes
+BTC  62,466.01 USDT  -3.08%
+ETH  1,765.45 USDT  -2.32%
+BNB  578.45 USDT  -2.39%
+SOL  72.98 USDT  -2.41%
+
+The Fed released its October minutes. The committee voted 10–2 at that meeting to hold its target rate at 3.75%–4.00%. Two members favored a 25-basis-point increase.
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+Fed's October meeting minutes  https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm
+DefiLlama DEX volume  https://defillama.com/dexs
+
+On-chain activity | Nov 18 UTC DEX volume vs. the previous UTC day
+Solana  $950.07M  -37.07%
+Ethereum  $1.44B  +23.93%
+Base  $993.88M  -10.18%
+BSC  $835.41M  -4.40%
+
+Volume and liquidity are for the pool listed on each card.
+Token snapshots are from 11:10 Beijing time. All story times are Beijing time unless noted.
+
+----------------------------------------
+1. GTA VI unlocks by region. GTA6 falls 49%, DCTY pool tops $37M
+
+GTA VI has unlocked in Hong Kong and Singapore. The U.S. East Coast gets access at 13:00 Beijing time. The GTA6 community token fell about 49% over 24 hours, while the DCTY/TTWO pool traded $37.25M.
+
+Rockstar set the digital PS5 and Xbox Series X|S release for local midnight on Nov 19. At 03:03, DCTY's community posted its full contract alongside a game livestream and shared the same address again at 09:30. GTA6 and DCTY are separate community tokens.
+
+Both community pools quote against TTWO, Backpack Securities' tokenized stock for Take-Two, Rockstar's parent company. TTWO's Raydium USDC reference pool recorded $31.78 million in 24-hour volume. Each pool is counted separately.
+
+At around 23:00 last night, a Vice City Index rewards wallet was still sending small amounts of TTWO. BAWSAQ fell about 94% over 24 hours, with roughly $14,400 in pool liquidity at the snapshot.
+
+Rockstar's regional release schedule  https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s
+
+GTA6 | Solana
+MCap $7.73M | Pool 24h vol $859.57K | Pool liquidity $362.68K
+CA: 4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz
+Ave: https://ave.ai/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz-solana
+Primary pool: https://dexscreener.com/solana/FDamUzyiEA7Cq1VNiQcbhuHpfCmmcJfgA6DwQQ1hhLd2
+No mint or freeze authority is set on-chain.
+StonkFun community token and contract  https://stonkfun.xyz/token/4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz
+
+DCTY | Solana
+MCap $15.64M | Pool 24h vol $37.25M | Pool liquidity $496.93K
+CA: 9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
+Ave: https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana
+Primary pool: https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+No mint or freeze authority is set on-chain. The 24-hour price change is unavailable because data providers disagree.
+DCTY community shares the contract  https://x.com/DCTY_VI/status/2123130026556269017
+Community reposts the same contract at 09:30  https://x.com/DCTY_VI/status/2123227257842057513
+
+TTWO | Solana
+On-chain token MCap N/A | Ref. pool 24h vol $31.78M | Pool liquidity $628.29K
+CA: TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo
+Ave: https://ave.ai/token/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo-solana
+Reference pool: https://dexscreener.com/solana/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL
+The issuer retains mint and freeze authority. Market cap is unavailable because data providers disagree. Ave displays this mint as Bank. Verify the full CA.
+Backpack tokenized stock directory  https://wallet.backpack.exchange/tokenized-stocks/assets
+
+BAWSAQ (Vice City Index) | Solana
+MCap $28.12K | Pool 24h vol $639.82K | Pool liquidity $14.43K
+CA: 4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump
+Ave: https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana
+Primary pool: https://dexscreener.com/solana/DQnoiJies9KrPJUiuCLExiCWh8jCrofL3zzUhgdL55kR
+No mint or freeze authority is set on-chain. The primary pool had about $14,400 in liquidity at the snapshot.
+Vice City Index shares the contract  https://x.com/bawsaqfund/status/2122441099293962589
+TTWO rewards plan  https://x.com/bawsaqfund/status/2122816738911752443
+On-chain TTWO payout last night  https://solscan.io/tx/3mLS22e1c6Tdc22jcHmJya7d4MZxa2wbJxMHY8UtsJzGsH16hkYw1JMKMpW7YkbnAgAmk5hMgQy75pcTfPpCTsiH
+
+----------------------------------------
+2. Anthropic prices IPO at $83 as Binance Wallet allocations remain pending
+
+ANT is expected to start trading on Nasdaq on Nov 19 U.S. time. Binance Wallet hit its 500M USDC subscription cap, and Base listed ANTc for rollout this week.
+
+Anthropic priced its IPO at $83 per share. The company and selling shareholders are offering 980 million shares worth about $81.34 billion at the offer price. Binance Wallet closed subscriptions last night and will announce allocation, distribution and refund timing through the campaign.
+
+Base said this morning that ANTc is due this week. The card tracks a separate Solana token from PreStocks that provides pre-IPO price exposure. That pool fell about 9% over 24 hours on roughly $3.46 million in volume.
+
+Anthropic's pricing announcement  https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+Binance Wallet closes subscriptions  https://x.com/BinanceWallet/status/2122995414072762528
+Base previews ANTc  https://x.com/base/status/2123145183751815298
+
+ANTHROPIC (PreStocks) | Solana
+On-chain token MCap $6.56M | Pool 24h vol $3.46M | Pool liquidity $890.69K
+CA: Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw
+Ave: https://ave.ai/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw-solana
+Primary pool: https://dexscreener.com/solana/4QobaAdVKMJzECYzdemPHZgYMxfHZX5fxvy4vQFcomJZ
+The mint authorities can mint, freeze, change transfer fees and pause transfers. Ave displays this mint as COCKCHAIN. Verify the full CA.
+PreStocks product page  https://prestocks.com/anthropic
+Exact Solana mint  https://solscan.io/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw
+
+----------------------------------------
+3. NVDAc logs $312K outside U.S. hours. Musk defends Jensen Huang
+
+Base's NVDAc/USDC pool recorded 174 swaps between 10:15 and 10:45 Beijing time. Musk joined DealBook remotely from China and defended Jensen Huang.
+
+Byzanlink shared the NVDAc contract overnight. It matches Base's asset directory. The USDC pool recorded 174 swaps across 173 transaction hashes from 10:15 to 10:45 Beijing time, worth about $311,800. A confirmed swap at 10:44 shows the pool received NVDAc and paid out 10,967.75 USDC.
+
+Musk traveled to Shenzhen with the U.S. delegation and joined The New York Times' DealBook Summit remotely from China. He likened Huang's departure as Nvidia CEO to a winning team losing Michael Jordan. Huang said yesterday he would return if the board backed him. Nvidia's board chair said on the earnings call that the board had no plans to bring him back.
+
+On BSC, a community member replied to Huang with a leather-jacket joke and the full JACKET contract. Its pool fell about 21% over 24 hours. Niubi (牛逼) traces back to Musk praising X in Chinese. The same pool's rolling 24-hour change went from about +12% at 09:31 to about −2% at 11:10.
+
+Musk in Shenzhen (China News Service footage)  https://m.thepaper.cn/newsDetail_forward_34504407
+DealBook interview clip  https://x.com/dealbook/status/2123188895986733367
+Nvidia board chair on the earnings call  https://www.yahoo.com/news/videos/nvidia-board-does-not-intend-222742757.html
+
+NVDAc | Base
+On-chain token MCap $8.44M | Pool 24h vol $15.73M | Pool liquidity $1.74M
+CA: 0xb20000000000000000000078ee7ce2fE4908108C
+Ave: https://ave.ai/token/0xb20000000000000000000078ee7ce2fE4908108C-base
+Primary pool: https://dexscreener.com/base/0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC
+Ave lists this Base contract as NVDA. The 10:44 receipt confirms the pool paid out 10,967.75 USDC.
+Byzanlink shares the contract  https://x.com/byzanlink/status/2123096394185793605
+Base asset directory  https://brand.base.org/assets
+10:44 swap receipt  https://basescan.org/tx/0xbc36a2cd005258dffb16286f2f5500e94ef3f2fc9cc8c57238439074f29a0894
+
+JACKET | BSC
+MCap $895.12K | Pool 24h vol $513.47K | Pool liquidity $125.65K
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+One successful sell was confirmed. The receipt covers that swap. Data on full-balance sell restrictions is unavailable.
+Huang on the terms of a return  https://x.com/JensenHuang/status/2122726005219737649
+Community reply with the JACKET contract  https://x.com/juisXdaddy/status/2122728441959317509
+Sample sell receipt from the primary pool  https://bscscan.com/tx/0xc0609ef6b57d380e053c9eea79b01b26b89ed3336e1686b136b9e76271fbe134
+
+Niubi (牛逼) | BSC
+MCap $968.46K | Pool 24h vol $341.32K | Pool liquidity $130.08K
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+Primary pool: https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+Both returns are separate rolling 24-hour readings for the same pool.
+Musk's earlier Chinese-language post  https://x.com/elonmusk/status/2119629310969467053
+Community quote post with the contract  https://x.com/baofu5851/status/2120135069570666667
+Flap contract page  https://flap.sh/bnb/0x9665f094d862f4d5c221843e019b463d3c607777
+
+----------------------------------------
+4. Pump.fun announces a $1M perps trading competition
+
+The two-week contest starts at 00:00 Beijing time on Nov 21. The ten eligible traders with the highest positive P&L share $1 million in USDC prizes.
+
+Pump.fun announced the contest at 01:22. Registration is in the app, with eligibility and jurisdiction restrictions. First prize is $500,000. PUMP is the platform's existing Solana token, and the card tracks its PUMP/USDC spot pool.
+
+Pump.fun contest announcement  https://x.com/Pumpfun/status/2123104471966503040
+Prize structure and USDC payouts  https://x.com/Pumpfun/status/2123104497841102959
+Registration and regional restrictions  https://x.com/Pumpfun/status/2123104484352286857
+
+PUMP | Solana
+MCap $1.18B | Pool 24h vol $3.00M | Pool liquidity $18.11M
+CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn
+Ave: https://ave.ai/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn-solana
+Primary pool: https://dexscreener.com/solana/2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd
+No mint or freeze authority is set on-chain. The contest pays prizes in USDC.
+Pump.fun's official token page  https://pump.fun/pump-token
+
+----------------------------------------
+5. JAGENT's primary pool tops $4M in liquidity
+
+The JAGER team said liquidity passed $4 million at 10:47. A BNB Chain block at 10:51 showed about 2.025 million USDT in the JAGENT/USDT pool.
+
+The team reported 650,000 mint shares the previous evening and updated the same BSC token's liquidity this morning. At 11:10, the PancakeSwap pool had $4.03 million in liquidity and about $1.90 million in rolling 24-hour volume.
+
+JAGER's liquidity update  https://x.com/jagerbnb_/status/2123246671664718031
+JAGER's mint share count  https://x.com/jagerbnb_/status/2123044892637323395
+Block used to read the pool balance  https://bscscan.com/block/134426410
+
+JAGENT | BSC
+MCap $8.78M | Pool 24h vol $1.90M | Pool liquidity $4.03M
+CA: 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave: https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+Primary pool: https://dexscreener.com/bsc/0xE6efCdEf2b720d1eca2b69eDB7ef357725680BEa
+GoPlus shows the contract can mint, with a 1% buy tax and 2% sell tax. A successful swap was verified in the same pool.
+JAGER shares the full contract  https://x.com/jagerbnb_/status/2121993489970033086
+JAGENT/USDT pool  https://bscscan.com/address/0xe6efcdef2b720d1eca2b69edb7ef357725680bea
+Sample swap receipt from the primary pool  https://bscscan.com/tx/0xfd8538ab10822c1d896ae37ec77a3978be40a9568165428a51cb48b2078bbbd7
+
+Web edition
+https://daily.ave.ai/2026-11-19-am/en/
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

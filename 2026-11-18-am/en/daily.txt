@@ -1,0 +1,170 @@
+﻿[Ave Market Brief | Morning | Nov 18, 2026]
+
+Binance Spot at 09:27 (UTC+8) | USDT quotes | Rolling 24-hour change
+BTC  64,539.50 USDT  -0.21%
+ETH  1,811.57 USDT  -0.34%
+BNB  593.91 USDT  +0.38%
+SOL  74.54 USDT  +3.93%
+
+On Binance Spot at 09:27 Beijing time, BTC traded at 64,539.50 USDT, down 0.21% over 24 hours, while SOL was up 3.93%. Nvidia reported fiscal Q3 2027 revenue of $115.8 billion, up 103% year over year.
+Binance Spot quotes  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+Nvidia earnings release  https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027
+Four-chain DEX volume  https://defillama.com/dexs
+
+On-chain activity | DefiLlama DEX volume for Nov 17 UTC, vs. the prior UTC day
+Solana  $702.63M  -52.52%
+Ethereum  $1,143.11M  -26.24%
+Base  $997.21M  -6.70%
+BSC  $335.59M  -64.97%
+
+Volume is for the primary pool. Pools under 24 hours old show volume since launch.
+Story times are Beijing time (UTC+8) unless specified.
+
+----------------------------------------
+1. Jensen Huang discusses a return as JACKET spikes
+
+At 00:18 Beijing time on Nov 18, Jensen Huang said on X he would return as Nvidia CEO if the board considered it in the interests of the company and other stakeholders. Members of the BSC JACKET community then posted the token's contract in replies and quote posts. Nvidia board chair Harvey Jones said on the subsequent earnings call that the board did not intend to reinstate Huang.
+
+JACKET's primary PancakeSwap pool was already rising before the post. Its 23:00 hourly candle on Nov 17 gained about 36%, from $0.00072 to $0.00098. Between 00:25 and 00:30 on Nov 18, the pool touched roughly $0.00257, about 256% above the 23:00 open, before pulling back. At 10:03, the same pool was up about 39% over the rolling 24-hour window and had traded roughly $1.25 million.
+
+Jensen Huang's statement on X  https://x.com/JensenHuang/status/2122726005219737649
+Community quote post with the contract  https://x.com/iikiiik/status/2122728466311524664
+Leather-jacket joke in reply to Huang  https://x.com/juisXdaddy/status/2122728441959317509
+Nvidia earnings call excerpt  https://www.yahoo.com/news/videos/nvidia-board-does-not-intend-222742757.html
+JACKET community site and contract  https://jacket.network/
+Primary PancakeSwap pool chart  https://www.geckoterminal.com/bsc/pools/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+JACKET | BSC
+MCap $1.22M | Pool 24h vol $1.25M | Pool liquidity $148.06K
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+----------------------------------------
+2. Ship 42 inspires a Solana fan token
+
+Katia Karpenko posted the short film Ship 42 on X on Nov 15. Musk shared the video yesterday afternoon with the caption “Starship 42.” At 09:09 this morning, a separate community account, KatiaMemeX, quoted his post and published its own Solana contract.
+
+The community made a browser game around the film's character, letting players launch a rocket and catch its booster. The site describes KATIA as an unofficial fan token. Its primary pool opened this morning and had traded about $622,600 by the snapshot.
+
+Short film by Katia Karpenko  https://x.com/KatiaEarth/status/2121914568624820663
+Musk's video post  https://x.com/elonmusk/status/2122576221846253837
+Community post with the Solana contract  https://x.com/KatiaMemeX/status/2122859688551498129
+Community browser game  https://katiasol.fun/
+
+KATIA | Solana
+MCap $885.98K | Since launch $622.64K | Pool liquidity $69.03K
+CA: 5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump
+Ave: https://ave.ai/token/5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump-solana
+Primary pool: https://dexscreener.com/solana/hwpngws3mk3ar8ncapxzqlzqkpylcqaegfrqryexvcoj
+
+----------------------------------------
+3. Vice City Index outlines TTWO rewards
+
+Two Solana projects borrowed the BAWSAQ name from GTA's fictional stock market yesterday. One of them, Vice City Index, said today it plans to use 20% of its BAWSAQ creator rewards to buy TTWO on Solana and distribute it to BAWSAQ holders every five minutes. TTWO is tokenized Take-Two stock issued by Backpack Securities. At 08:45 the team was still previewing a rewards tracker, and at 09:17 it outlined a future peer-to-peer trading platform.
+
+The Miami Heat unveiled a Vice City-themed court for their game against the Milwaukee Bucks on Nov 19 Beijing time. Over the same reporting window, the primary pool for GTA6CAT (GATO), an Ethereum community token inspired by a cat from the game, was down about 96% over 24 hours on roughly $3.08 million in volume.
+
+Vice City Index's BAWSAQ contract  https://x.com/bawsaqfund/status/2122441099293962589
+TTWO contract and distribution plan  https://x.com/bawsaqfund/status/2122816738911752443
+Rewards tracker update  https://x.com/bawsaqfund/status/2122853787392266379
+Proposed peer-to-peer trading platform  https://x.com/bawsaqfund/status/2122861691092500709
+Backpack tokenized stock directory  https://wallet.backpack.exchange/tokenized-stocks/assets
+Miami Heat court reveal  https://x.com/MiamiHEAT/status/2122755760577024318
+Miami Heat and Rockstar event announcement  https://www.nba.com/heat/news/miami-heat-and-rockstar-games-bring-a-night-in-vice-city-to-kaseya-center
+Ethereum GTA6CAT community and contract  https://x.com/gatothecat9/status/2121954720894074880
+
+BAWSAQ | Solana
+MCap $598.63K | Pool 24h vol $2.25M | Pool liquidity $69.66K
+CA: 4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump
+Ave: https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana
+Primary pool: https://dexscreener.com/solana/dqnoijies9krpjuiuclexicwh8jcrofl3zzuhgdl55kr
+
+TTWO | Solana
+On-chain token MCap $5.57M | Pool 24h vol $3.18M | Pool liquidity $711.64K
+CA: TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo
+Ave: https://ave.ai/token/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo-solana
+Primary pool: https://www.geckoterminal.com/solana/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL
+Mint and freeze authorities remain active. Other contract risk data was unavailable.
+
+GTA6CAT (GATO) | Ethereum
+MCap $613.73K | Pool 24h vol $3.08M | Pool liquidity $64.88K
+CA: 0xab54a27a4b41957beb30d5eabd2cfad559081a87
+Ave: https://ave.ai/token/0xab54a27a4b41957beb30d5eabd2cfad559081a87-eth
+Primary pool: https://dexscreener.com/ethereum/0xc0d2b80f120eb9e4936c8a5d0e9171736470d3aadf34a17bd95d872904a4378e
+No data was available on whether holders can sell their full position.
+
+----------------------------------------
+4. GANG launches graduation rewards
+
+At 22:53 last night, BSC token launchpad GANG introduced graduation rewards. Creators can fund a reward pool when launching a token. On graduation, the final qualifying buys share the rewards in proportion to what they spent, and the last qualifying buy earns a bonus. Buyers have 180 days after graduation to claim rewards for all their eligible buys at once.
+
+GANG graduation rewards announcement  https://x.com/gangdotfun/status/2122704803092742188
+Claim rules  https://x.com/gangdotfun/status/2122704810185212244
+
+GANG | BSC
+MCap $2.60M | Pool 24h vol $346.84K | Pool liquidity $218.79K
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+Primary pool: https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+----------------------------------------
+5. Utila adds two Kamino USDC vaults
+
+Kamino announced early this morning that Utila has integrated the RockawayX RWA USDC and Allez USDC vaults on Solana. Utila's institutional clients can deposit USDC from their own wallets under their existing approval policies. Kamino said the integration serves a client base of more than 400 institutions. KMNO is Kamino's existing governance token.
+
+Utila product announcement  https://utila.io/blog/utila-kamino-rwa-yield-solana
+Kamino launch announcement  https://x.com/kamino/status/2122727464971698652
+Vaults and wallet approval policies  https://x.com/kamino/status/2122727483988726043
+
+KMNO | Solana
+MCap $156.42M | Pool 24h vol $5.94M | Pool liquidity $1.60M
+CA: KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS
+Ave: https://ave.ai/token/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS-solana
+Primary pool: https://dexscreener.com/solana/3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk
+Contract risk data was unavailable for this edition.
+
+----------------------------------------
+6. Venice adds Astra, Sol and Kling Image
+
+At 06:14 this morning, Venice announced availability of GPT-6.2 Astra and Sol. At 08:23, it added Kling Image 4.0, which can combine up to 10 references into one 4K image. Venice says all three models can be used anonymously. VVV is the Venice ecosystem token on Base.
+
+Venice text model announcement  https://x.com/AskVenice/status/2122815571658158468
+Kling Image 4.0 announcement  https://x.com/AskVenice/status/2122848048649031796
+
+VVV | Base
+MCap $1.03B | Pool 24h vol $872.42K | Pool liquidity $6.63M
+CA: 0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf
+Ave: https://ave.ai/token/0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf-base
+Primary pool: https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce
+The contract still allows new tokens to be minted.
+
+----------------------------------------
+7. Two BSC tokens tied to a meme diverge
+
+A community post paired a lyric from Why Panic? with Yi He's remark that she was not worried about her spot holdings. As of 09:39 this morning, the tokens had diverged. Over the trailing 24 hours, Why Panic? rose about 25% on roughly $690,000 in primary-pool volume. No Fear in Spot fell about 76% on roughly $150,000. The English names are display translations.
+
+Yi He's original post  https://x.com/heyibinance/status/2122215536314749018
+Community post pairing the lyric and quote  https://x.com/NiaoShen988/status/2122340277776183652
+Why Panic? token page on Flap  https://flap.sh/bnb/0x1501ee216eed4470ae89d0ae6310954c1e617777
+No Fear in Spot token page on Flap  https://flap.sh/bnb/0x09127ecb8b7345b04a8b07f3933c53f636197777
+
+Why Panic? (慌啥子嘛) | BSC
+MCap $869.75K | Pool 24h vol $687.87K | Pool liquidity $88.43K
+CA: 0x1501ee216eed4470ae89d0ae6310954c1e617777
+Ave: https://ave.ai/token/0x1501ee216eed4470ae89d0ae6310954c1e617777-bsc
+Primary pool: https://dexscreener.com/bsc/0xca61cc9b08e22ad70167e6aa2308e310ff78b666
+Buy tax: 0.99%. Sell tax: 0.99%.
+
+No Fear in Spot (现货不怕) | BSC
+MCap $29.92K | Pool 24h vol $152.36K | Pool liquidity $16.54K
+CA: 0x09127ecb8b7345b04a8b07f3933c53f636197777
+Ave: https://ave.ai/token/0x09127ecb8b7345b04a8b07f3933c53f636197777-bsc
+Primary pool: https://dexscreener.com/bsc/0x9a93b04878def5430cf5bf28b95250be13896f48
+Buy tax: 0%. Sell tax: 1%.
+
+Web edition
+https://daily.ave.ai/2026-11-18-am/en/
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

@@ -1,0 +1,136 @@
+﻿[Ave Market Brief | Morning | Nov 20, 2026]
+
+Binance Spot at 10:00 Beijing time (UTC+8) | USDT quotes and rolling 24-hour changes
+BTC  61,597.24 USDT  -1.90%
+ETH  1,736.34 USDT  -2.28%
+BNB  573.17 USDT  -1.49%
+SOL  72.13 USDT  -1.80%
+
+BTC was down 1.90% over 24 hours at the 10:00 Beijing snapshot. SOL and BNB also traded lower. The on-chain figures use the full UTC day of Nov 19.
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+DefiLlama DEX volume  https://defillama.com/dexs
+
+On-chain activity | Nov 19 UTC DEX volume vs. the previous UTC day
+Solana  $981.93M  -45.91%
+BSC  $820.09M  -1.84%
+Base  $1.22B  +23.19%
+Ethereum  $1.66B  +14.64%
+
+Volumes are for the listed pool. Since launch means since that pool opened.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. New FIONA pool opens after zoo confirms hippo's death
+
+At 04:52, Cincinnati Zoo confirmed that Fiona died after swallowing a knitted hat. The hippo had become famous after surviving a premature birth. Fiona lived at the same zoo as Harambe, and community posts brought up both animals.
+
+The primary PumpSwap pool for Solana's FIONA opened about 37 seconds after the zoo posted on X. The token's original bonding curve had been live since Nov 18. The new pool traded about $6.69 million by the morning snapshot.
+
+Cincinnati Zoo's announcement  https://x.com/CincinnatiZoo/status/2123519903286341723
+Community post with the full FIONA contract  https://x.com/meme_opportunit/status/2123583053708583186
+
+FIONA | SOL
+MCap $1.74M | Since launch $6.69M | Pool liquidity $115.43K
+CA: B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump
+Ave: https://ave.ai/token/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump-solana
+Primary pool: https://dexscreener.com/solana/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB
+No mint or freeze authority is set on-chain.
+
+----------------------------------------
+2. KFC briefly switches to a Nihao Cat avatar
+
+The Nihao Cat community was making avatars for users last night. At 01:48, a Pump.fun ecosystem account shared a screenshot showing KFC's account using the cat in a fried-chicken bucket hat and asking how the new avatar looked.
+
+At 02:44, KFC said a deal was a deal and that it was back to regular programming. The Nihao Cat account quote-posted the update. The mihao contract circulating in the community was the same Solana address tracked last night. Its primary pool traded about $7.21 million over the rolling 24 hours.
+
+Screenshot shared by the Pump.fun ecosystem account  https://x.com/PumpfunEco/status/2123473537990295685
+KFC says it is back to regular programming  https://x.com/kfc/status/2123487658748047843
+Nihao Cat's quote-post  https://x.com/iAmNihaoCat/status/2123487944753451283
+Community post with the same mihao contract  https://x.com/I4NFTS/status/2123503989975368025
+
+mihao | SOL
+MCap $7.18M | Pool 24h vol $7.21M | Pool liquidity $326.25K
+CA: 4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump
+Ave: https://ave.ai/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump-solana
+Primary pool: https://dexscreener.com/solana/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz
+No mint or freeze authority is set on-chain.
+
+----------------------------------------
+3. Roaring Kitty posts Cat Mario. The GMEx pool trades $4.27M
+
+At 00:30, Roaring Kitty posted an image with no caption: Mario in a yellow catsuit, against a red background in a gold frame. Solana's primary CATMARIO pool opened seconds later. The token's on-chain metadata links to the image.
+
+The primary pool is quoted in GMEx, a token that tracks GameStop shares. It traded about $4.27 million since opening, with about $29,800 in liquidity and $23,500 in volume over the most recent hour. The same contract also has a smaller SOL-quoted pool.
+
+Roaring Kitty's original image  https://x.com/TheRoaringKitty/status/2123453877211246666
+CATMARIO page for the exact contract  https://solana.pump.fun/coin/Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump
+GMEx issuer's product page  https://assets.backed.fi/products/gamestop-xstock
+
+CATMARIO | SOL
+MCap $90.64K | Since launch $4.27M | Pool liquidity $29.81K
+CA: Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump
+Ave: https://ave.ai/token/Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump-solana
+Primary pool: https://dexscreener.com/solana/E1Vu4cTTaPn56hrzdS2UjK1dXVCi5awmM13J2ZY6ksvY
+No mint or freeze authority is set on-chain.
+
+----------------------------------------
+4. GTA VI actor confirms her role as Mandy
+
+After GTA VI launched, Lexie Shoaibi said on Instagram that she voiced Mandy and performed the character's motion capture. Rockstar's credits also list Shoaibi as Mandy.
+
+The Solana community token MANDY borrows the character's name. Its website posts the full contract and describes it as an unofficial meme token. Its primary PumpSwap pool opened at 04:40 and traded about $593,000 by the morning snapshot.
+
+Rockstar's credits  https://www.rockstargames.com/VI/credits
+Lexie Shoaibi's video  https://www.instagram.com/lexieshoaibi/reel/Df7j-caMesq/
+Public repost of Shoaibi's video  https://x.com/GTAVI_Countdown/status/2123473441680707737
+MANDY's community site and full contract  https://www.mandycoin.cc/
+
+MANDY | SOL
+MCap $1.30M | Since launch $592.77K | Pool liquidity $81.91K
+CA: GQngHP8P6s45MxWnU7JsocfV2HjPQdJZmCEAYKpBpump
+Ave: https://ave.ai/token/GQngHP8P6s45MxWnU7JsocfV2HjPQdJZmCEAYKpBpump-solana
+Primary pool: https://dexscreener.com/solana/6vHxZ8NQUxfGiiXy7erhZLRJBAmLtgCsD7mZbaRdoUJy
+No mint or freeze authority is set on-chain.
+
+----------------------------------------
+5. Lucky Sheep asks for chants for in-person events
+
+Lucky Sheep's BSC pool opened at 18:52 last night. Its community account asked for slogans at 22:54, then followed up at 07:50 this morning asking for chants suited to public outreach, community talks and dinners. The same account previously posted the full contract.
+
+The primary PancakeSwap pool has traded about $839,100 since opening and holds about $173,800 in liquidity. Flap lists a 3% buy tax and a 3% sell tax.
+
+Last night's call for slogans  https://x.com/LuckySheep2027/status/2123429737792233928
+This morning's follow-up  https://x.com/LuckySheep2027/status/2123564651107770806
+The same account posts the full contract  https://x.com/LuckySheep2027/status/2123450970571260039
+Flap's launch page and contract taxes  https://flap.sh/bnb/0x72eff1574f9042adaea5a9832a182735fcd97777
+
+Lucky Sheep (幸运羊) | BSC
+MCap $2.01M | Since launch $839.14K | Pool liquidity $173.81K
+CA: 0x72eff1574f9042adaea5a9832a182735fcd97777
+Ave: https://ave.ai/token/0x72eff1574f9042adaea5a9832a182735fcd97777-bsc
+Primary pool: https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+Flap and GoPlus both show a 3% buy tax and a 3% sell tax.
+
+----------------------------------------
+BSC Watch | Made in China falls in the same pool
+
+From 17:44 last night to 10:00 this morning, the price in the same PancakeSwap pool fell from $0.00007549 to $0.00001403, a decline of about 81%. Pool liquidity fell from about $25,000 to $10,600. The pool traded about $12,200 over the most recent six hours.
+
+Last night's brief and pool snapshot  https://daily.ave.ai/2026-11-19-pm/
+The same Made in China trading pool  https://dexscreener.com/bsc/0x475890860eF964400Bd9C301F4a2a6631c878ba4
+
+Made in China (中国制造) | BSC
+MCap $14.03K | Since launch $682.28K | Pool liquidity $10.64K
+CA: 0xc8ad89c77fc11be3b00176ace2895df9ed447777
+Ave: https://ave.ai/token/0xc8ad89c77fc11be3b00176ace2895df9ed447777-bsc
+Primary pool: https://dexscreener.com/bsc/0x475890860eF964400Bd9C301F4a2a6631c878ba4
+This card tracks the same BSC pool as last night's brief.
+
+Web edition
+https://daily.ave.ai/2026-11-20-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

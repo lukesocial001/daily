@@ -1,0 +1,153 @@
+﻿[Ave Market Brief | Morning | Nov 27, 2026]
+
+Musk discussed giving away SpaceX shares each year. Two BSC tokens linked to the theme moved in opposite directions. Flap completed its sixth buyback, and Solana saw a new KAI pool, a Paircoin proposal and the launch of SEAL’s trading terminal.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  61,286.29 USDT  +0.78%
+ETH  1,717.62 USDT  +0.99%
+BNB  560.32 USDT  +0.50%
+SOL  72.24 USDT  +1.55%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 26 UTC DEX volume vs. the prior day
+BSC  $520.40M  -33.90%
+Solana  $433.18M  -71.33%
+Ethereum  $1.02B  -26.87%
+Base  $938.48M  -23.76%
+
+Volume is measured since opening for new pools and over a rolling 24 hours for older pools unless otherwise noted.
+English renderings of Chinese token names are display labels.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. Musk Talks Annual SpaceX Gifts
+
+Musk said in an X reply that he plans to give U.S. children another SpaceX share each year. The Tesla Owners Silicon Valley account quoted the reply and called him Santa again. Elonmas, the Solana meme in last night’s brief, traded $1.9172 million in the same SOL pool since opening. Market cap was about $61,600.
+
+BSC’s SpaceXCoin (DDE) rose 759.43% in the same SPCXB pool since last night’s snapshot, from $0.0002618 to $0.002250. It traded $425,500 in the latest hour. Pool reserves show its price in SPCXB was already about 187% higher when Musk posted. SpaceXLife (FB8), a separate BSC contract, fell 36.29% in its own SPCXB pool and traded $15,500 in the latest hour.
+
+Musk’s post  https://x.com/elonmusk/status/2126064597039997254
+Tesla Owners’ quote-post  https://x.com/teslaownersSV/status/2126069583455121871
+Last night’s Ave brief (Chinese)  https://daily.ave.ai/2026-11-26-pm/
+Same Elonmas pool  https://dexscreener.com/solana/3hzez3ezzsdtzat12pqmzwii8ury9rknjqumsjqywyt7
+Same SpaceXCoin pool  https://dexscreener.com/bsc/0x88011d9107c6a8118afb0a1e7ff4f376f988b846
+Same SpaceXLife pool  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+Elonmas listed pool  https://dexscreener.com/solana/3hzez3ezzsdtzat12pqmzwii8ury9rknjqumsjqywyt7
+SpaceXCoin listed pool  https://dexscreener.com/bsc/0x88011d9107c6a8118afb0a1e7ff4f376f988b846
+SpaceXLife listed pool  https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+
+Elonmas | SOL
+MCap $61.60K | Since launch $1.92M | Liquidity $19.06K | 24h change Unavailable
+CA: 6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump
+Ave: https://ave.ai/token/6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump-solana
+Primary pool: https://dexscreener.com/solana/3hzez3ezzsdtzat12pqmzwii8ury9rknjqumsjqywyt7
+Low pool liquidity
+Same PumpSwap SOL pool as last night.
+
+SpaceXCoin | BSC
+MCap $2.25M | Since launch $4.72M | Liquidity $152.34K | 24h change Unavailable
+CA: 0xdde27483de8c958e4d2657d64eb7551717457777
+Ave: https://ave.ai/token/0xdde27483de8c958e4d2657d64eb7551717457777-bsc
+Primary pool: https://dexscreener.com/bsc/0x88011d9107c6a8118afb0a1e7ff4f376f988b846
+Observation
+Same SPCXB pool. The rally started before Musk’s post.
+
+SpaceXLife | BSC
+MCap $49.06K | Since launch $1.63M | Liquidity $21.16K | 24h change Unavailable
+CA: 0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777
+Ave: https://ave.ai/token/0xfb8b99ff90a33a6d81b0212f0ac80e9339e17777-bsc
+Primary pool: https://dexscreener.com/bsc/0xcc95ff26660e9b3bd9b44676d5d46c216a3b5c1b
+Observation
+The same FB8 SPCXB pool as last night.
+
+----------------------------------------
+2. Flap Completes Sixth ANT Buyback
+
+Flap announced ANT as the target for its sixth buyback and said it allocated $10,000. All 12 swaps settled in the same ANT/ANTB pool. The receipts show total spending of about 150.52 ANTB in exchange for 42.9748 million ANT.
+
+ANT was the asset repurchased and ANTB was the quote asset. The pool traded about $329,000 over 24 hours and held about $52,800 in liquidity.
+
+Flap’s announcement and all 12 transactions  https://x.com/flap_eco/status/2125997917790240935
+First transaction on BscScan  https://bscscan.com/tx/0xf2ca58e340767096459c2c9e01ea9480a2aa8481b9f6a4fa46120a9baf658536
+ANT/ANTB main pool  https://dexscreener.com/bsc/0x8d6aa5eb54e6fd52b7cbf1ceaffbcaa636d0cfc6
+ANT listed pool  https://dexscreener.com/bsc/0x8d6aa5eb54e6fd52b7cbf1ceaffbcaa636d0cfc6
+
+ANT | BSC
+MCap $222.77K | Pool 24h vol $328.96K | Liquidity $52.83K | 24h change -54.23%
+CA: 0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave: https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x8d6aa5eb54e6fd52b7cbf1ceaffbcaa636d0cfc6
+GoPlus check incomplete
+The ANT contract cited by Flap, quoted in ANTB.
+
+----------------------------------------
+3. Kai Ken Opens a Solana Pool
+
+The Solana project Kai Ken (KAI) depicts Japan’s brindle Kai Ken dog as a ronin. The project opened a SOL pool this morning and later shared the pool link.
+
+The pool traded $2.8652 million since opening and $1.726 million in the latest hour. Liquidity stood at about $126,400. The project materials document the character and the launch. A separate catalyst for the volume has yet to surface.
+
+KAI website  https://kaikensol.fun
+Launch page  https://pump.fun/coin/G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump
+Project post confirming the pool  https://x.com/KaiKenMemeX/status/2126117444997816693
+KAI main pool  https://dexscreener.com/solana/fq86n5mg3xwdjzgsrbrkrytxd4ftdpvkypzx53rfhpfp
+KAI listed pool  https://dexscreener.com/solana/fq86n5mg3xwdjzgsrbrkrytxd4ftdpvkypzx53rfhpfp
+
+KAI | SOL
+MCap $2.82M | Since launch $2.87M | Liquidity $126.44K | 24h change Unavailable
+CA: G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump
+Ave: https://ave.ai/token/G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump-solana
+Primary pool: https://dexscreener.com/solana/fq86n5mg3xwdjzgsrbrkrytxd4ftdpvkypzx53rfhpfp
+KAI’s newly opened SOL pool.
+
+----------------------------------------
+4. Paircoin Proposes Inu Token Pairs
+
+Last night, @pacothedev proposed using Paircoin (PAIR) as the quote asset for future Inu tokens. The Pump.fun launch page says eligible holders receive all creator rewards. The page listed zero paired tokens at the time of review.
+
+The SOL pool traded $2.6119 million since opening and $183,300 over the latest six hours. Liquidity was about $15,700.
+
+Original community post  https://x.com/pacothedev/status/2125941964868649205
+Launch page  https://pump.fun/coin/32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump
+PAIR main pool  https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym
+Paircoin listed pool  https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym
+
+Paircoin | SOL
+MCap $40.65K | Since launch $2.61M | Liquidity $15.66K | 24h change Unavailable
+CA: 32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump
+Ave: https://ave.ai/token/32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump-solana
+Primary pool: https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym
+GoPlus check incomplete
+Low pool liquidity
+Main SOL pool on PumpSwap.
+
+----------------------------------------
+5. SEAL Launches a Trading Terminal
+
+SEAL launched a Solana spot trading terminal last night. The link in its announcement included the full ARMY contract address. The product page says the terminal uses private balances and that swaps remain public on-chain.
+
+ARMY still trades in the SOL pool that opened on Nov 13. The pool traded $668,300 over 24 hours and held about $36,100 in liquidity.
+
+SEAL announcement  https://x.com/sealdotarmy/status/2125947399797698913
+Trading terminal  https://seal.army/ops/terminal/?t=ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh
+ARMY main pool  https://dexscreener.com/solana/9a3sxwt6czcxsjn2fajcszdnu7rbomm3fxqvfvou8qta
+ARMY listed pool  https://dexscreener.com/solana/9a3sxwt6czcxsjn2fajcszdnu7rbomm3fxqvfvou8qta
+
+ARMY | SOL
+MCap $131.90K | Pool 24h vol $668.30K | Liquidity $36.10K | 24h change +171.00%
+CA: ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh
+Ave: https://ave.ai/token/ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh-solana
+Primary pool: https://dexscreener.com/solana/9a3sxwt6czcxsjn2fajcszdnu7rbomm3fxqvfvou8qta
+GoPlus check incomplete
+ARMY contract included in SEAL’s announcement link.
+
+Web edition
+https://daily.ave.ai/2026-11-27-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

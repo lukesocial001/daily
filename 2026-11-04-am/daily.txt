@@ -1,0 +1,85 @@
+﻿【Ave 行情快报 · 早报 11/04】
+
+大盘行情（24h涨跌）
+BTC  $76,730.71  -0.32%
+ETH  $2,259.60  +0.09%
+BNB  $691.46  -0.92%
+SOL  $91.56  -0.69%
+
+链上温度（24h DEX成交）
+Solana  $1.87B  +1.13%
+BSC  $879.28M  +13.80%
+Base  $869.56M  -47.45%
+Ethereum  $1.86B  -7.14%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━━━━━
+① 中文社区延续建设梗
+
+共建围绕建设口号展开社区叙事，币安魂预告晚间直播；火龙果主池交易延续。
+
+币安魂｜BSC
+市值 $449.68K · 主池24h成交 $1.04M
+CA：0x58dc8085b2518c4c1c543b116caec08e1b527777
+Ave：https://ave.ai/token/0x58dc8085b2518c4c1c543b116caec08e1b527777-bsc
+
+共建｜BSC
+市值 $178.38K · 主池成立以来 $297.08K
+CA：0x26752e97156af5be25e16b43fa91fb24adaf7777
+Ave：https://ave.ai/token/0x26752e97156af5be25e16b43fa91fb24adaf7777-bsc
+
+火龙果｜BSC
+市值 $916.96K · 主池24h成交 $1.08M
+CA：0xcef087962544b5c08bf2d03c065d813b02507777
+Ave：https://ave.ai/token/0xcef087962544b5c08bf2d03c065d813b02507777-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+② 代理社区推进新玩法
+
+AGC公布挖矿减半前进度，JAGENT更新Boss挑战的手动攻击与身份卡规则。
+
+AGC｜BSC
+市值 $146.00K · 主池24h成交 $628.96K
+CA：0x63dea5acdbe1f27c968907d08610a5f0a0284ba6
+Ave：https://ave.ai/token/0x63dea5acdbe1f27c968907d08610a5f0a0284ba6-bsc
+
+JAGENT｜BSC
+市值 $3.99M · 主池24h成交 $1.23M
+CA：0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave：https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+③ 犬类二创延续传播
+
+AMD借科技股财报讨论玩缩写梗，CHOO更新救援犬社区的美术评选；两支狗系Meme各有新动态。
+
+AMD｜SOL
+市值 $1.70M · 主池成立以来 $8.72M
+CA：DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump
+Ave：https://ave.ai/token/DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump-solana
+
+CHOO｜SOL
+市值 $3.27M · 主池24h成交 $996.82K
+CA：EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump
+Ave：https://ave.ai/token/EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+④ 游戏猫延续社区传播
+
+GATO社区以游戏中的Leonida为背景继续发布猫咪二创，主池交易延续。
+
+GATO｜SOL
+市值 $11.00M · 主池24h成交 $2.97M
+CA：HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+
+来 Ave 交易 BSC
+下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+每天上午10点、下午6点推送交易情报
+ave.ai
+
+内容仅供参考，不构成投资建议

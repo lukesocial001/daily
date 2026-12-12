@@ -1,0 +1,70 @@
+【Ave 早报 · 10-29】
+
+BTC $79,991.72 -1.08%  ETH $2,307.08 -1.99%  BNB $747.28 +0.43%  SOL $99.62 -1.94%
+链上温度（24h DEX 成交）：Solana $1.63B +2.72%  BSC $949.09M +2.58%  Base $1.06B +19.97%  Ethereum $1.64B +42.97%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# Agent加入回购配置
+GANG 开发者宣布更新部署工具，可在发币时设置税收自动回购销毁比例；项目账号同步转发，并更新代币销毁进展。
+GANG（BSC）
+市值 $5.74M · 主池24h成交 $3.22M
+CA：`0x0c6302401aa5325c2e36f170f52c00b1d220b405`
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+# 股票配对带出新梗
+Float 上线股票代币配对玩法，CPU 转入该平台重启；社区借“漂浮便便”双关创作 FLOATER，并出现 Pump.fun 衍生版。
+CPU（SOL）
+市值 $203.68K · 主池成立以来 $508.26K
+CA：`5JbRYEz844bwnKbGx4dRHhrJ6zjrJ194CKdDXtzwgaXo`
+Ave：https://ave.ai/token/5JbRYEz844bwnKbGx4dRHhrJ6zjrJ194CKdDXtzwgaXo-solana
+FLOATER（SOL）
+市值 $234.70K · 主池成立以来 $703.18K
+CA：`J7cqsaTuXUavwA3sp238tSpartUfYwDrJAaHuDvypump`
+Ave：https://ave.ai/token/J7cqsaTuXUavwA3sp238tSpartUfYwDrJAaHuDvypump-solana
+
+# 猫系梗图延续
+GATO 今晨继续发布游戏猫角色图文；paws 沿用猫咪催促离场的表情包，本期主池成交活跃，两条猫系题材各自延续。
+GATO（SOL）
+市值 $5.06M · 主池24h成交 $902.14K
+CA：`HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump`
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+paws（SOL）
+市值 $522.40K · 主池24h成交 $1.71M
+CA：`Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump`
+Ave：https://ave.ai/token/Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump-solana
+
+# 雪球回购话题延续
+超级雪球社区围绕交易税回购销毁展开传播，凌晨继续发布机制说明，早间链上成交延续。
+超级雪球（BSC）
+市值 $228.10K · 主池成立以来 $290.59K
+CA：`0xa6ae5b2e2e4c5b679ec050969ab7e95205357777`
+Ave：https://ave.ai/token/0xa6ae5b2e2e4c5b679ec050969ab7e95205357777-bsc
+
+# 年年与Kimchi跟踪
+年年社区引导关注新账号，今晨继续发布儿童教育主题内容；Kimchi 延续人物话题，主池保持成交，盘面仍在回调。
+年年（BSC）
+市值 $3.29M · 主池24h成交 $334.35K
+CA：`0xf4d5765e448774ed9482870420da7c3c4c787777`
+Ave：https://ave.ai/token/0xf4d5765e448774ed9482870420da7c3c4c787777-bsc
+Kimchi · Aura Final Boss（SOL）
+市值 $6.06M · 主池24h成交 $370.30K
+CA：`CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump`
+Ave：https://ave.ai/token/CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump-solana
+
+# 金毛犬纪念题材
+金毛犬 Tucker 主人的纪念书与公益募款话题延续，Solana 社区今晨公布同名纪念币，围绕爱宠纪念展开传播。
+Tucker（SOL）
+市值 $79.53K · 主池成立以来 $1.17M
+CA：`677RzFgXjLpApyHAtzjd9sTjiJNGCxrRVvYb1TwWp5qJ`
+Ave：https://ave.ai/token/677RzFgXjLpApyHAtzjd9sTjiJNGCxrRVvYb1TwWp5qJ-solana
+
+# 万圣节南瓜梗
+万圣节临近，社区将特朗普形象做成南瓜角色，今晨发布节日二创图，相关 Solana 代币延续节日梗交易。
+TRUMPKIN（SOL）
+市值 $250.53K · 主池成立以来 $508.06K
+CA：`BLAytV5xTVEkYJYS1RoFR5Ypgm3JZ44CvVdZHTExpump`
+Ave：https://ave.ai/token/BLAytV5xTVEkYJYS1RoFR5Ypgm3JZ44CvVdZHTExpump-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

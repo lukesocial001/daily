@@ -1,0 +1,149 @@
+﻿[Ave Market Brief | Morning | Dec 1, 2026]
+
+Binance Wallet added trading card packs. Fortnite teased Infinite for December 5 and separate community pools drew volume on Ethereum and Solana. The issue also follows the new Solana PORK pool, last night’s LONGCAT launch on Elysium, and DUCK’s latest payment.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  59,601.23 USDT  -0.55%
+ETH  1,667.86 USDT  +0.88%
+BNB  554.55 USDT  +0.06%
+SOL  72.68 USDT  +2.08%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 30 UTC DEX volume vs. the prior day
+BSC  $517.01M  -26.89%
+Solana  $512.74M  -46.31%
+Ethereum  $1.36B  +63.08%
+Base  $985.37M  +14.47%
+
+Volume is measured since opening for new pools and over a rolling 24 hours for older pools.
+
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. Trading Card Packs Reach Binance Wallet
+
+Binance Wallet said at 23:01 Beijing time that Renaiss trading card packs were available in the wallet and that tokens built around Flap’s TCG Vault could be traded through Meme Rush. Flap says the vault converts trading fees to USDT. Each 128 USDT creates one credit for eligible holders, and burning one credit opens one pack. Trading Card Coin’s dashboard links the exact mint to the vault and showed 76 pack openings. Its WBNB pool traded $2.68M since opening. The separate Pikachu token opened its WBNB pool at 23:11. Flap lists separate vaults for TCC and Pikachu under the same factory. Pikachu’s pool traded $1.20M since opening. A same-name USDT pool uses a separate contract and traded about 108.07M USDT from opening through the reviewed block. One address was the swap recipient for 99.9997% of turnover. The 12 largest sampled swaps had 12 different transaction initiators.
+
+Binance Wallet announcement  https://x.com/BinanceWallet/status/2127417815372308673
+Flap vault rules  https://x.com/flapdotsh/status/2127416634843578869
+Renaiss confirmation  https://x.com/renaissxyz/status/2127418991497142460
+TCC dashboard  https://www.tcc.online/
+TCC post linking the exact vault  https://x.com/tradingcardbnb/status/2127441204799496606
+Example swap from the separate same-name pool  https://bscscan.com/tx/0x3935a3a748fed6de6424a2a7251b4fe10299b950d3fb782821c0a8d7b654fce7
+Pikachu launch and vault record  https://flap.sh/bnb/0xeb88d8e07f867d0da7fcf0701184811560317777
+Pikachu community launch post  https://x.com/IshowFinence/status/2127420293820068230
+TCC primary pool  https://dexscreener.com/bsc/0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+Pikachu primary pool  https://dexscreener.com/bsc/0x058E8484986Aace99a73935A89F995F06a2D5A71
+
+TCC | BSC
+MCap $1.29M | Since launch $2.68M | Liquidity $101.75K | 24h change Unavailable
+CA: 0x5dca35e149721d7fa598fdb6f239f5e3e4227777
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+Primary pool: https://dexscreener.com/bsc/0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+
+Pikachu | BSC
+MCap $166.23K | Since launch $1.20M | Liquidity $36.66K | 24h change Unavailable
+CA: 0xeb88d8e07f867d0da7fcf0701184811560317777
+Ave: https://ave.ai/token/0xeb88d8e07f867d0da7fcf0701184811560317777-bsc
+Primary pool: https://dexscreener.com/bsc/0x058E8484986Aace99a73935A89F995F06a2D5A71
+
+----------------------------------------
+2. Fortnite Posts an Infinite Teaser
+
+At 22:03 Beijing time, Fortnite leaker HYPEX posted an image naming Fortnite Infinite. The Solana INFINITE launch links back to that leak, and its main SOL pool opened at 22:04. Fortnite later teased Infinite for Dec 5 and shared its PORTALS page overnight. The Solana INFINITE pool traded $4.28M since launch. The separate Ethereum Fortnite2/ETH pool traded $2.27M. The publisher’s posts concern the game.
+
+Fortnite’s official teaser  https://x.com/Fortnite/status/2127432415358636367
+Fortnite PORTALS  https://portals.fortnite.com/
+HYPEX leak  https://x.com/HYPEX/status/2127403139729121360
+Post linked in Solana launch metadata  https://x.com/jerzadev/status/2127403240392134854
+Ethereum pool initialization  https://etherscan.io/tx/0x2f82ab70a3220059108ca958ec5979c62fb5ec8eacb043a69c1fe4767abb2c24
+Fortnite2 primary pool  https://www.geckoterminal.com/eth/pools/0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc
+INFINITE primary pool  https://dexscreener.com/solana/D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt
+
+Fortnite2 | ETH
+MCap $10.26M | Since launch $2.27M | Liquidity $260.17K | 24h change Unavailable
+CA: 0x500d648ff468178111a40ed71e3263b50eac2d14
+Ave: https://ave.ai/token/0x500d648ff468178111a40ed71e3263b50eac2d14-eth
+Primary pool: https://www.geckoterminal.com/eth/pools/0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc
+
+INFINITE | SOL
+MCap $524.75K | Since launch $4.28M | Liquidity $63.93K | 24h change Unavailable
+CA: daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or
+Ave: https://ave.ai/token/daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or-solana
+Primary pool: https://dexscreener.com/solana/D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt
+
+----------------------------------------
+3. Pauly Launches PORK on Solana
+
+Pauly said this morning that he would lead his Solana PORK project and published the new mint in a follow-up post. Its SOL pool opened at 08:04 Beijing time and traded $1.45M since launch. Pauly said he had been involved with the earlier Ethereum PORK community. The Ethereum and Solana tokens have separate contracts and pools.
+
+Pauly’s post with the mint  https://x.com/Pauly1000x/status/2127556848597549403
+pork primary pool  https://dexscreener.com/solana/HjRTDG5CDZHFA4xb6KWx6sCKWXHuPwZ7QEH4kcdcSzdz
+
+pork | SOL
+MCap $70.20K | Since launch $1.45M | Liquidity $20.10K | 24h change Unavailable
+CA: 5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump
+Ave: https://ave.ai/token/5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump-solana
+Primary pool: https://dexscreener.com/solana/HjRTDG5CDZHFA4xb6KWx6sCKWXHuPwZ7QEH4kcdcSzdz
+
+----------------------------------------
+4. The Longcat Meme Reaches Elysium
+
+The Longcat meme got an Elysium token through Montra. Its HYPE pool opened at 20:41 Beijing time, and the community posted the same contract as the Montra launch record shortly afterward. The pool traded $1.08M since launch, and the price fell about 29% over six hours.
+
+Community post with the contract  https://x.com/thelongcatmeme/status/2127385747938508964
+Montra launch record  https://api.montramarkets.xyz/api/tokens/0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6
+LONGCAT primary pool  https://www.geckoterminal.com/elysium/pools/0xea5ce625c5dc4d657755d526ca8ef16936ca1ba13d60cfe653c38048631f35f7
+
+LONGCAT | Elysium
+MCap $311.72K | Since launch $1.08M | Liquidity $57.20K | 24h change Unavailable
+CA: 0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6
+Ave: https://ave.ai/token/0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6-elysium
+Primary pool: https://www.geckoterminal.com/elysium/pools/0xea5ce625c5dc4d657755d526ca8ef16936ca1ba13d60cfe653c38048631f35f7
+GoPlus check incomplete
+
+----------------------------------------
+5. Winston Plunges After Its Debut
+
+The project created a Solana meme token featuring a kitten named Winston. The project site lists the exact mint, and the community account later linked to its SOL pool. The pool opened at 06:53 Beijing time and traded $1.36M since launch. Winston fell about 98% from the first-draft snapshot, leaving about $1,722 in pool liquidity.
+
+Project site and mint  https://winstoncat.site/
+Community post linking the pool  https://x.com/winstoncatcoin/status/2127545751756775702
+Winston primary pool  https://dexscreener.com/solana/4iUAv4Pkic2HbrCVvPJBaVkirFFYEQE7fdnNzuXAxpP9
+
+Winston | SOL
+MCap $1.51K | Since launch $1.36M | Liquidity $1.72K | 24h change Unavailable
+CA: 7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump
+Ave: https://ave.ai/token/7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump-solana
+Primary pool: https://dexscreener.com/solana/4iUAv4Pkic2HbrCVvPJBaVkirFFYEQE7fdnNzuXAxpP9
+Observation
+Low pool liquidity
+
+----------------------------------------
+6. DUCK’s 20th Payment Clears
+
+DUCK announced order 20 this morning. Its treasury sent 35.35 USDC on-chain with a SP3ND order reference. DUCK said 100 ducks were intended for Cloudflare’s headquarters and that the first 20 orders totaled 28,000 ducks. SP3ND confirmed over $10,000 in purchases through its service. Delivery remains unconfirmed.
+
+DUCK order 20  https://x.com/rubberduckfam/status/2127569944975962174
+On-chain payment  https://solscan.io/tx/2zD7ip1PjSfam2QSPkDkohWdFREVgkh83d3gaSFFNfEKjYrUoWRaEfuFd1Yxe1gKx5L5PxswjWRLFT7iqmDuMoCp
+SP3ND confirmation  https://x.com/SP3NDdotshop/status/2127539814505345323
+DUCK primary pool  https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+
+DUCK | SOL
+MCap $58.87K | Since launch $1.43M | Liquidity $18.82K | 24h change Unavailable
+CA: 7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump
+Ave: https://ave.ai/token/7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump-solana
+Primary pool: https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+Observation
+Low pool liquidity
+
+Web edition
+https://daily.ave.ai/2026-12-01-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

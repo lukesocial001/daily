@@ -1,0 +1,121 @@
+【Ave 晚报 · 12-09】
+
+BTC $48,370.35 +1.03%  ETH $1,440.59 -0.66%  BNB $449.07 -0.53%  SOL $60.41 +0.67%
+链上温度（24h DEX 成交）：Solana $535.75M -62.71%  BSC $614.88M -26.34%  Base $888.49M -12.26%  Ethereum $1.48B -29.52%
+新池成交按成立以来统计，其余为滚动 24 小时。
+
+# Rubin 回了一个 ®，社区接梗发币
+比特币开发者 Jeremy Rubin 下午提出 RegScript，设想用一套面向后量子需求的新脚本语言替代 Bitcoin Script。有人问用哪个表情表示支持，他回了一个 ®。社区发币时把接梗帖链接写进 Solana 代币元数据。®/WBTC 池 14:19 开出，不到三小时累计成交约 98.26 万美元。RegScript 目前仍是提案。
+RegScript 提案  https://jeremyrubin.github.io/regscript/index.html
+Rubin 回复  https://x.com/JeremyRubin/status/2130546412215738430
+代币元数据引用的接梗帖  https://x.com/grok12_john/status/2130546693581971928
+®（SOL）
+市值 $103.09K · 主池成立以来 $982.62K · 流动性 $28.52K · 24h涨跌 暂缺
+行情池：BjpwcdfcUrr6M1kqfLvcoRRYsJ1R9WrEUMrZd6GKCyNu
+CA：`Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump`
+Ave：https://ave.ai/token/Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump-solana
+
+# CLAWDE 把合约放进猫粮包装图
+CLAWDE 账号下午在 X 发了一张猫粮包装图，把完整合约地址放在条码位置。Robinhood Chain 的 Long.xyz 此前已开出 CLAWDE/ANT 主池，累计成交约 271 万美元，近 6 小时成交约 145 万美元。
+CLAWDE 原帖  https://x.com/clawdecat/status/2130523890988564517
+项目主页与合约  https://www.clawde.cat/
+CLAWDE（Robinhood）
+市值 $2.03M · 主池成立以来 $2.71M · 流动性 $402.32K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0x2843b33f042108d22423760e183522b9832a06ac0ffa6a27e60626e4c00a4bc8
+CA：`0x9fae5c14252275bea63cb5bcaac9793cd87c1e18`
+Ave：https://ave.ai/token/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18-robinhood
+
+# BITCAT 预告游戏与奖池
+BITCAT 下午预告社区网页游戏 BITCAT WIZARD，计划今晚约 21 点（北京时间）上线，公布的前三名奖金合计 3,500 USDC。Solana 主池今天早上开出，累计成交约 139 万美元。游戏开放和奖金发放待核。
+游戏预告  https://x.com/dyorbitcat/status/2130556994591637753
+BITCAT（SOL）
+市值 $383.34K · 主池成立以来 $1.39M · 流动性 $42.72K · 24h涨跌 暂缺
+行情池：SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8
+CA：`EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
+Ave：https://ave.ai/token/EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump-solana
+
+# 马斯克转发特斯拉更新，BSC 社区接梗
+马斯克 16:25 转发特斯拉的圣诞软件更新。BSC 上的 Merry Christmas 是社区币，Flap 代币页附有马斯克转发帖的链接。其 WBNB 主池 16:41 开出，累计成交约 6.86 万美元，流动性约 3.61 万美元。
+特斯拉原帖  https://x.com/Tesla/status/2130392430231093463
+马斯克转发  https://x.com/elonmusk/status/2130579650699268208
+Flap 代币页  https://flap.sh/bnb/0x4bc7b705eda92c61e161e0b42650e33579de7777
+Merry Christmas（BSC）
+市值 $224.79K · 主池成立以来 $68.63K · 流动性 $36.11K · 24h涨跌 暂缺
+行情池：0x8c55a930501C8332cb37C5bBB2db2Fd22b905Dfb
+CA：`0x4bc7b705eda92c61e161e0b42650e33579de7777`
+Ave：https://ave.ai/token/0x4bc7b705eda92c61e161e0b42650e33579de7777-bsc
+
+# 0xPAD 两笔买单触发锁仓补贴
+下午两笔交易共花费 0.55 BNB 买入 0xPAD。链上记录显示，金库为买方合计发放 0.0165 BNB 补贴，买入的约 277.58 万枚代币锁仓 24 小时。WBNB 主池开池以来成交约 41.20 万美元。
+项目说明  https://x.com/0x_pad/status/2130558828760727881
+第一笔交易  https://bscscan.com/tx/0x5c1a0e66bc5755a380237bd2ddddb177a9d5b244670938c5680b30367369e0d1
+第二笔交易  https://bscscan.com/tx/0x073013145a8d76156dd3d0214f5bce867e3916937b8f966f38e384a7fb76206c
+0xPAD（BSC）
+市值 $34.05K · 主池成立以来 $411.96K · 流动性 $31.96K · 24h涨跌 暂缺
+GoPlus 检出风险
+GoPlus · external_call
+行情池：0xb7d5526Bda86e87985D8356620A455098CD9fe04
+CA：`0xcd823370d9f1c05d78ff2e68fde5404695417777`
+Ave：https://ave.ai/token/0xcd823370d9f1c05d78ff2e68fde5404695417777-bsc
+
+# SOTTO 公布 12 月 2 日的跨链演示
+SOTTO 下午发帖，公开 12 月 2 日从 Elysium 到 HyperEVM 的一笔演示交易。Elysium 端发出 5 USDC，HyperEVM 端收到 4.970328 USDC，两端链上交易均可查。SOTTO 代币在 Elysium 主池开池以来成交约 27.77 万美元。
+演示原帖  https://x.com/Sotto_Privacy/status/2130562087680430142
+Elysium 交易  https://elysium.kinetiq.xyz/tx/0x3a34881142db16c1bb0d06fcfde2e6fe5f65dec7af039a374ef29a9b85dae0cf
+HyperEVM 交易  https://hyperevmscan.io/tx/0xc6783b824e94b0f01efda128f28a23b0e4151c7aa8d62f6130f97fdccdbd0f4d
+项目主页  https://sottoprivacy.xyz/
+SOTTO（Elysium）
+市值 $68.45K · 主池成立以来 $277.69K · 流动性 $29.26K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xdbe306fecab084398faa2da6bfbe0d19c557ad682aad20e3cc133da41d271778
+CA：`0x4af512645a5468aa89652e993ee4c9ba62739012`
+Ave：https://ave.ai/token/0x4af512645a5468aa89652e993ee4c9ba62739012-elysium
+
+# LIANG 新提 31.12 SOL，纪念活动在筹备
+早报后，Solana 上的 LIANG 同一主池新增三笔创作者费提领，合计 31.12 SOL 转入项目归集地址。这三笔只核实到项目钱包。项目另称累计捐出逾 1.5 万美元，受助方到账仍待独立凭证。UCA 已公布 12 月 12 日 Jacky Day 多城活动，孙宇晨称其团队已联系志愿者，参与安排待公布。BSC 早报原 ALM 池近 6 小时成交约 73.21 万美元。下午新开的独立 ALM/USDT 同名池累计成交约 204 万美元，两池分开统计。
+LIANG 项目进展  https://x.com/Gl1tc8/status/2130566645836034073
+项目公开捐款记录  https://justiceforliang.xyz/
+孙宇晨原帖  https://x.com/justinsuntron/status/2130559745094476225
+UCA 活动公告  https://ucausa.org/national-rally
+独立 ALM/USDT 新池  https://dexscreener.com/bsc/0xE658867237b6eb4c2c1A7A75075c6C40cec7d3ae
+创作者费交易 1  https://solscan.io/tx/3j5PCe8fx5YWiovjT3gJTxuPWR2YsJCwVsWNNw2Aew8YQMgcNpz21UrtHPmnokuKEHKqGXfjEuxrv7LHxtm2Uzuq
+创作者费交易 2  https://solscan.io/tx/3TPoBGmEzCPtbVXibk8UtNDzSpx4Y9a2ZkLAy3rYTyRNzyGpobr5sCnCV1AMGntsRaJtxmtNLNSUEeJ2XV5NRCz3
+创作者费交易 3  https://solscan.io/tx/4Tn5RpBbARHyZ5BEbudENo6J7UV5Mqih4z73mdEcbXGnSjDVBh6jMoctrgnvN1sesS7qaDPNrcStBRNUzCt8h7V3
+LIANG（SOL）
+市值 $230.38K · 主池24h成交 $932.05K · 流动性 $36.98K · 24h涨跌 -39.52%
+GoPlus 检测信息不完整
+行情池：J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA：`h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave：https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+ALM（BSC）
+市值 $1.66M · 主池24h成交 $4.21M · 流动性 $140.71K · 24h涨跌 +57.28%
+行情池：0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA：`0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave：https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+
+# LIZ 总供应较早报再减 17.94 万枚
+下午同一合约的链上总供应约 1,940.78 万枚，比早报再少约 17.94 万枚，较初铸的 2,090 万枚少约 7.14%。LIZ 原池开出以来累计成交约 74.05 万美元。
+项目更新  https://x.com/Lizardcoin_ETH/status/2130580227889770927
+合约总供应  https://etherscan.io/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f
+LIZ（ETH）
+市值 $305.36K · 主池成立以来 $740.52K · 流动性 $41.71K · 24h涨跌 暂缺
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# Scarab 销毁地址余额升到 20.05%
+Scarab 下午称其机器人可以自动补燃料费，并在服务故障时切换线路。同一 BSC 合约的销毁地址余额由早报约 1.887 亿枚升至约 2.005 亿枚，占 20.05%。合约总供应仍为 10 亿枚。
+项目更新  https://x.com/ScarabMeme/status/2130575684242473315
+链上销毁地址持仓  https://bscscan.com/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777?a=0x000000000000000000000000000000000000dead
+
+【早报补充｜OBELISK】早报引用了项目关于团队金库上线的公告。下午核对早报合约对应的 .site 站点，其公开的前端配置把交易功能设为关闭，也未列出金库工厂或实现合约。目前能核实的是代币主池可交易，金库能否实际执行仍待链上交易确认。
+站点公开配置 https://obeliskvault.site/config.js
+Scarab（BSC）
+市值 $112.68K · 主池24h成交 $356.34K · 流动性 $30.53K · 24h涨跌 +190.00%
+行情池：0x721548d23F766a38800dD147e5289327cc6F825A
+CA：`0x792a8226cfba102a5262fc4c5f31b1aa47fe7777`
+Ave：https://ave.ai/token/0x792a8226cfba102a5262fc4c5f31b1aa47fe7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

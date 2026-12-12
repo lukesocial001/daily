@@ -1,0 +1,184 @@
+﻿【Ave 行情快报 · 11/23 晚报】
+
+大盘行情｜北京时间 18:07 · 币安现货，滚动 24 小时
+BTC  61,388.05 USDT  +0.53%
+ETH  1,723.28 USDT  +0.50%
+BNB  556.58 USDT  +0.33%
+SOL  72.47 USDT  +2.65%
+
+主池成品快照｜北京时间 18:07。正文另标盘中历史读数。
+
+
+币安人生模拟开出多个池
+
+15:00，币安华语发布「三亿分之一」人生模拟器。游戏用虚构身份和虚拟资金演绎剧情，随后几枚独立 BSC 社区币在 Flap 发行页引用活动帖。15:02:05 先开出 WBNB 池，15:14:44 另一枚合约开出 USDT 池。
+
+17:20，成交较大的 USDT 池累计成交 304.39 万美元，滚动一小时价格跌 98.41%。17:15 至 17:20，按美元计的池深从 12.16 万降至 4.95 万美元。
+
+刷新时，USDT 池累计成交 357.22 万美元、流动性继续降至 2.22 万美元。WBNB 池累计成交 46.56 万美元，两张卡各自对应完整合约。
+
+币安华语活动原帖  https://x.com/binancezh/status/2124759856142037269
+币安游戏页  https://www.binance.com/zh-CN/mk-campaign/one-in-300m
+USDT 盘发行页  https://flap.sh/bnb/0x408d4538871bfd0023f69729633e0100fc7f7777
+WBNB 盘发行页  https://flap.sh/bnb/0x255184747a740a71bb732ee0fb180b27ec2d7777
+
+币安人生模拟（USDT）｜BSC
+市值 $56.24K｜主池成立以来 $3.57M｜流动性 $22.23K
+CA  0x408d4538871bfd0023f69729633e0100fc7f7777
+Ave  https://ave.ai/token/0x408d4538871bfd0023f69729633e0100fc7f7777-bsc
+交易池  https://dexscreener.com/bsc/0x2F6C0C27546212BbdbC9B97e58a57b681cE8Bb38
+行情  DEX Screener exact pair
+GoPlus 检测信息不完整
+
+币安人生模拟（WBNB）｜BSC
+市值 $37.76K｜主池成立以来 $465.61K｜流动性 $17.09K
+CA  0x255184747a740a71bb732ee0fb180b27ec2d7777
+Ave  https://ave.ai/token/0x255184747a740a71bb732ee0fb180b27ec2d7777-bsc
+交易池  https://dexscreener.com/bsc/0x3B56B0a60886af7cbcCDD18477D3cE780Db6e869
+行情  DEX Screener exact pair
+池内流动性偏低
+
+Fly 两笔销毁落链
+
+Fly 在上午以「连墙上的苍蝇都能红」做梗，首帖公开了 CA。13:29，链上成功销毁约 339.91 万枚主币 Fly。14:41，同一授权地址成功销毁约 1 亿枚配对子币 Flywheel。
+
+主币的 SOL 池开池以来成交 186.13 万美元，刷新时最近一小时成交 2.50 万美元。
+
+项目首帖与完整合约  https://x.com/JustFlyOnAWall/status/2124698236120391731
+主币销毁交易  https://solscan.io/tx/3XvCfkiAzDULbSTJPL8pX43FJYCdHBAXvWQ6YU1pJ9DdutngtnJ2GEjytaenG6MvWCTABUoSZTfXxrFMma2doikq
+Flywheel 销毁交易  https://solscan.io/tx/24kwHNZrtUQF3F1rMP438KkxW6hSiP3baEGdJxiLY1cxs5aT6Cooz5v2RjuL1MbfmppuhdNoYYvhrRyutZwYsNY8
+
+Fly｜SOL
+市值 $199.11K｜主池成立以来 $1.86M｜流动性 $34.63K
+CA  84tAcSK5L9kuQEVM8C8vMHXnfdA83nGBT2nYfSbPUcAc
+Ave  https://ave.ai/token/84tAcSK5L9kuQEVM8C8vMHXnfdA83nGBT2nYfSbPUcAc-solana
+交易池  https://dexscreener.com/solana/Hf9GzCEiZRixeXb3fa1q4YnmdWeNaVvKKutG5PcykqKr
+行情  DEX Screener exact pair
+
+社区开出 Milo 同名池
+
+14:00，Solana 官方账号发帖，引向展示 AI 交易工具 Milo 的开发者站。14:04，有用户引用官方帖讨论 Milo。本期所列社区币的池资料引用该用户帖，14:15:29 开出 SOL 池。
+
+所列池累计成交 47.24 万美元，刷新时流动性 0.63 万美元。社区回复中另有其他同名地址。
+
+Solana 原帖  https://x.com/solana/status/2124744758434075037
+开发者站  https://solana.ai/
+社区引用帖  https://x.com/prottlegang11/status/2124745774634295758
+
+Milo｜SOL
+市值 $9.93K｜主池成立以来 $472.40K｜流动性 $6.30K
+CA  Cz1bmoA8PW2p8iS5ugxYzhAM1QQg6bRyNp6CmrKui2hL
+Ave  https://ave.ai/token/Cz1bmoA8PW2p8iS5ugxYzhAM1QQg6bRyNp6CmrKui2hL-solana
+交易池  https://dexscreener.com/solana/BqKXfD6nWzZKhPz6pRQcShyW2SGMBctxyTCYHEK3MnKH
+行情  DEX Screener exact pair
+池内流动性偏低
+
+观察｜CM 借 CZ 动图
+
+15:21:25，CZ 在一条讨论市场情绪的帖子下回复一张战士动图。15:22:19，BSC 的 CM/WBNB 池打开。Flap 发行页引用该回复，回复内容只有同帖互动与动图。
+
+该池累计成交 106.01 万美元，刷新时近一小时成交 2.67 万美元、流动性 1.69 万美元。
+
+讨论原帖  https://x.com/mrpunkdoteth/status/2124712866016325822
+CZ 动图回复  https://x.com/cz_binance/status/2124765246002958411
+CM 精确发行页  https://flap.sh/bnb/0xbf96906300e7e3500b617dcee82bdd56adfc7777
+
+CM｜BSC
+市值 $34.57K｜主池成立以来 $1.06M｜流动性 $16.90K
+CA  0xbf96906300e7e3500b617dcee82bdd56adfc7777
+Ave  https://ave.ai/token/0xbf96906300e7e3500b617dcee82bdd56adfc7777-bsc
+交易池  https://dexscreener.com/bsc/0xc86373bbe8244cd987902a7f259b201cfac06d13
+行情  DEX Screener exact pair
+观察
+池内流动性偏低
+
+续报｜hCAT 开出独立池
+
+10:45 有社区帖提出在 Raydium 发射隐私猫，10:52 这枚 hCAT 开出独立 hSOL 池，11:51 项目账号公开完整合约。它与早报 cCAT 各有合约。Minelius 则在午后演示通过 Privacy Rings 分发创作者手续费，同合约已能在 CoinGecko 查询。
+
+截至 17:14–17:16，早报 06:32 池的 ZOL 约跌 75%，流动性由 2.28 万降至约 1 万美元。06:33 池的 ZOL 涨约 13%，两次滚动一小时成交由 9.28 万降至 1.31 万美元。
+
+成品刷新时，hCAT 开池以来成交 46.79 万美元。06:32 池较早报下跌约 75%，06:33 池较早报上涨约 34%，后者近一小时成交 1.89 万美元。
+
+hCAT 发射前社区帖  https://x.com/jxswal/status/2124695704161673528
+hCAT 完整合约原帖  https://x.com/hCAT_rings/status/2124712475824157098
+Minelius 隐私手续费演示  https://x.com/MineliusPad/status/2124745061594505405
+CoinGecko 精确币页  https://www.coingecko.com/en/coins/minelius
+本日早报  https://daily.ave.ai/2026-11-23-am/
+
+hCAT｜SOL
+市值 $113.87K｜主池成立以来 $467.90K｜流动性 $23.71K
+CA  2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh
+Ave  https://ave.ai/token/2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh-solana
+交易池  https://dexscreener.com/solana/J57k53g3MhHn9kcT6ZTn7UbGbLDDwGwB29N3h5Qd7uwm
+行情  DEX Screener exact pair
+观察
+
+ZOL（06:32 池）｜SOL
+市值 $13.77K｜主池成立以来 $1.98M｜流动性 $9.80K
+CA  3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump
+Ave  https://ave.ai/token/3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump-solana
+交易池  https://www.geckoterminal.com/solana/pools/CX8km6AYJwvzfnjHwYVxc51V8LGvJc1kiXefiLK1UYXd
+行情  GeckoTerminal exact pool API
+观察
+池内流动性偏低
+
+ZOL（06:33 池）｜SOL
+市值 $210.30K｜主池成立以来 $1.92M｜流动性 $32.47K
+CA  AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5
+Ave  https://ave.ai/token/AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5-solana
+交易池  https://dexscreener.com/solana/GoqdZQCt24c3WHLeuiz1dD1Lh38fzWLuZmdyxVk5i1a3
+行情  DEX Screener exact pair
+观察
+
+续报｜GTA 两原池分化
+
+早报至 17:15，BSC 大胆币的 wTTWOx 原池价格跌约 55%。到 17:14，旧 Solana DCTY 的 TTWO 原池较早报反弹约 8% 至 0.002506 美元，滚动 24 小时成交从 116.72 万降至 83.48 万美元。
+
+成品刷新时，大胆币最新流动性为 1.77 万美元，币价较早报下跌约 55.2%。Solana DCTY 报 0.002488 美元，较早报上涨约 7.4%，原池滚动 24 小时成交 82.54 万美元。
+
+本日早报  https://daily.ave.ai/2026-11-23-am/
+上周五投研周报  https://daily.ave.ai/2026-11-20-weekly/
+
+大胆币｜BSC
+市值 暂缺｜主池成立以来 $1.50M｜流动性 $17.69K
+CA  0xaddab8a73b6cbc5272ebf37af159b666cdd37777
+Ave  https://ave.ai/token/0xaddab8a73b6cbc5272ebf37af159b666cdd37777-bsc
+交易池  https://www.geckoterminal.com/bsc/pools/0xd3bf00160c4884dc0243658e98da6558d955fc84
+行情  GeckoTerminal exact pool API
+观察
+池内流动性偏低
+
+DCTY｜SOL
+市值 $2.35M｜主池24h成交 $825.38K｜流动性 $231.24K
+CA  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
+Ave  https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana
+交易池  https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+行情  DEX Screener exact pair
+观察
+
+早报其他标的｜北京时间 17:14–17:16 同池对照
+cCAT｜较早报跌约 29%，池内流动性由 6.07 万降至 5.41 万美元。 https://www.geckoterminal.com/solana/pools/39JthKyGRUWvpHcD5Q9ebtXnzd4QXsT7uiKgPGLzAcDF
+FSDV15｜较早报涨约 1%，滚动一小时成交由 11.18 万降至 4.31 万美元。尚待 CoinGecko 收录结果。 https://dexscreener.com/solana/DXVpx5PnefCiLVMucmUxrX2x7MgSDMTggmQgiRA2zV6W
+羊羊｜原池较早报涨约 2%。 https://dexscreener.com/bsc/0xA659C9431213A48f0f56661D979F92d46Be059BE
+幸运羊｜原池较早报跌约 2%，滚动 24 小时成交由 9.12 万升至 13.86 万美元。 https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+以太坊 FIONA｜同池较早报涨约 27%，最近六小时成交降至 55.37 万美元。 https://www.geckoterminal.com/eth/pools/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+
+四链 DEX 成交｜11/22 UTC 日，较前日
+BSC  51.66 亿美元  +432.25%
+Solana  4.30 亿美元  -68.03%
+Ethereum  9.02 亿美元  -48.33%
+Base  9.66 亿美元  -24.95%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-23-pm/
+
+🧭 Ave「当下主线」已上线
+👉 打开主线广场：https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

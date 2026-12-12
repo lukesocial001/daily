@@ -1,0 +1,104 @@
+【Ave 晚报 · 12-08】
+
+BTC $47,543.22 -1.14%  ETH $1,443.84 -3.97%  BNB $449.28 -3.12%  SOL $60.07 -4.33%
+链上温度（24h DEX 成交）：Solana $761.07M -36.65%  BSC $834.75M +17.03%  Base $1.01B +3.09%  Ethereum $2.10B +48.90%
+新池成交按成立以来统计，其余为滚动 24 小时。
+
+# 梁杰财家属捐助获新回应
+币安创办人 CZ 表示已通过律师向梁杰财家属捐出 2 万美元。马斯克在 CZ 首条帖下回复说，他也会捐。Four.meme 表示正与 Binance Charity 洽谈，计划把当月收入捐给家属。BSC 上借用这一事件的 Asian Lives Matter（ALM）有多只同名盘。本期跟踪的既有主池近 6 小时成交 640.81 万美元，流动性 11.77 万美元。尚无证据显示该池交易所得流向梁杰财家属。
+CZ 捐助更新  https://x.com/cz_binance/status/2130202285020192879
+马斯克回复  https://x.com/elonmusk/status/2130178708506132830
+Four.meme 原帖  https://x.com/Four_FORM_/status/2130185237032513872
+事件背景  https://taaf.org/news/taaf-statement-on-the-passing-of-jie-cai-jacky-liang
+ALM（BSC）
+市值 $1.17M · 主池24h成交 $6.61M · 流动性 $117.67K · 24h涨跌 +2766.00%
+行情池：0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA：`0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave：https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+
+# 奖励视频接出绿白胶囊币
+Pump.fun 发视频称，当天有 191 人从 Callout Rewards 各获得逾 1,000 美元。联创 alon 转发约 6 分钟后，Solana 上一个社区币用视频首帧的绿白胶囊做头像，币名 Pump Fun Pilly，交易简称 PFP。PFP 的代币资料指向这条转发，平台原帖未列出该合约。该池开池以来成交 121.51 万美元。
+Pump.fun 奖励视频  https://x.com/Pumpfun/status/2130123801958715544
+alon 转发  https://x.com/a1lon9/status/2130216445627797587
+PFP（SOL）
+市值 $103.18K · 主池成立以来 $1.22M · 流动性 $23.25K · 24h涨跌 暂缺
+行情池：8pvS7kRQAPENMWio3dLCrJ4K31Uyzpt7SC3fsy2hE2tp
+CA：`HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
+Ave：https://ave.ai/token/HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump-solana
+
+# Blip 开放比特币充值
+继早报追踪的发射台之后，Blip 下午宣布开放 BTC 充值。按项目介绍，从外部钱包转入的 BTC 会换成 SOL，进入 Blip 钱包供卡消费。同一 BLIP/WBTC 池的滚动 24 小时成交，早报读数为 76.84 万美元，晚间读数为 50.88 万美元。
+Blip 充值公告  https://x.com/Blip_Cards/status/2130232863664591068
+BLIP（SOL）
+市值 $237.27K · 主池24h成交 $508.84K · 流动性 $45.76K · 24h涨跌 -50.82%
+行情池：2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA：`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave：https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# Isobath 开放抵押借贷
+Isobath 宣布结束测试，在 Elysium 开放用 kHYPE 作抵押借 USDC。借出资金上限为 5,000 USDC，抵押品总价值上限为 5,000 美元，最高借款额为抵押价值的 70%。项目称，扩大额度要等审计。本报道窗口内该借贷合约未见借款事件。关联代币 ISOB 主池近 24 小时成交 17.69 万美元。
+Isobath 上线公告  https://x.com/useisobath/status/2130213379197247531
+操作指引  https://x.com/useisobath/status/2130226500670828779
+借贷合约  https://elysium.kinetiq.xyz/address/0x6e531436699f910492dd5fb7d490041b42dcc00a
+ISOB（Elysium）
+市值 $227.58K · 主池24h成交 $176.94K · 流动性 $37.73K · 24h涨跌 -24.31%
+GoPlus 检测信息不完整
+行情池：0xe4ede7726d4a0c3e5ccbd3e7350e0e7144345487dfc5db4f62a7b6a85a105d9a
+CA：`0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43`
+Ave：https://ave.ai/token/0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43-elysium
+
+# TCC 开包与卡包盘面
+TCC 下午发帖称金库累计铸出 816 包，距 1,000 包还差 184。官网晚些时候显示，金库已为 830 包备好资金，共开了 439 包，与早上读数相同。TCC 主池近 6 小时成交 9.13 万美元。早报另行追踪的 4GACHA 沿用已确认的合约，原池近 6 小时成交 11.23 万美元，价格跌 14.98%。
+TCC 进度原帖  https://x.com/tradingcardbnb/status/2130188669843648517
+TCC 官网统计  https://www.tcc.online/api/pulls
+Four.meme 代币页  https://four.meme/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff
+TCC（BSC）
+市值 $538.29K · 主池24h成交 $199.10K · 流动性 $63.31K · 24h涨跌 -23.87%
+行情池：0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+4GACHA（BSC）
+市值 $120.22K · 主池成立以来 $1.15M · 流动性 $32.75K · 24h涨跌 暂缺
+观察
+行情池：0xD3fdD7353793Eb18349376F7eBD90efA329aCe21
+CA：`0x274d884deb465da1edc0f9fa6fa01cebeda6ffff`
+Ave：https://ave.ai/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff-bsc
+
+# Quanthereum 预告钱包
+早报跟踪的 Quanthereum 下午预告独立钱包，称恢复短语保存在设备上，金库操作所需的两种签名也在设备上完成。项目仍处于未经审计的测试阶段。QTH/ETH 原池自开池以来成交 11.44 万美元。
+钱包预告  https://x.com/Quanthereum_/status/2130159714868814031
+项目补充  https://x.com/Quanthereum_/status/2130159718777962712
+QTH（ETH）
+市值 $102.68K · 主池成立以来 $114.36K · 流动性 $64.88K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xd7d5825b6af08eac578e8a43f6ec236782d6d3202bf0acd67cd7092e0aabcdd8
+CA：`0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51`
+Ave：https://ave.ai/token/0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51-eth
+
+# Clanker 澄清 COOL 来源
+Clanker 的 toady_hawk 澄清，COOL 由看到 Coinbase Wallet 文档的第三方在 Base 独立部署。早报所跟踪的 Base 原池近 6 小时价格跌 62.69%，流动性从早报的约 6.16 万降至 2.16 万美元。
+Clanker 相关回复  https://x.com/toady_hawk/status/2130116790713819539
+部署记录  https://cool-agent-launch.pages.dev/steps.json
+COOL（Base）
+市值 $22.52K · 主池成立以来 $407.50K · 流动性 $21.61K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xee9081dccbb2bc8c79e64efd6a14cd786cf18348bf35ed2e7380ed5dc2bfc641
+CA：`0x2a6d42eea6e026d033b4b1da7672738eba39e147`
+Ave：https://ave.ai/token/0x2a6d42eea6e026d033b4b1da7672738eba39e147-base
+
+# Base 新池 human inu
+human inu（HI）今天午前在 Base 开池，成立以来成交 378.04 万美元，流动性 12.58 万美元。暂未找到能够解释这轮成交的可核实原帖。
+Base 发币交易  https://base.blockscout.com/tx/0xb977775e50aa8ef98dc9669929acbe02668dd204de5391fdbde1c547ca31ccc0
+
+早报跟踪｜下午暂未核到 ICE 或 POCKET 新一笔回购的执行回执。
+HI（Base）
+市值 $2.80M · 主池成立以来 $3.78M · 流动性 $125.77K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0xb7d105e1e1438a15080cfc48c983bc30a7ccfd77ce9da37c9a877466af3e713e
+CA：`0x796a6a0e415e8e4e1d8524938cf935109fb00ef7`
+Ave：https://ave.ai/token/0x796a6a0e415e8e4e1d8524938cf935109fb00ef7-base
+
+内容仅供参考，不构成投资建议 · ave.ai

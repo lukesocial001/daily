@@ -1,0 +1,104 @@
+【Ave Evening Brief · 12-08】
+
+BTC $47,543.22 -1.14%  ETH $1,443.84 -3.97%  BNB $449.28 -3.12%  SOL $60.07 -4.33%
+DEX volume (24h): Solana $761.07M -36.65%  BSC $834.75M +17.03%  Base $1.01B +3.09%  Ethereum $2.10B +48.90%
+Card figures follow the stated pool and time window.
+
+# CZ reports donation to Jacky Liang's family
+Binance co-founder CZ said he donated $20,000 to Jacky Liang’s family through a lawyer. Elon Musk replied to CZ’s initial post that he would also donate. Four.meme said it was in talks with Binance Charity about donating this month’s revenue. Several BSC tokens use the Asian Lives Matter (ALM) name. The existing pool tracked here traded $6.41M in six hours and held $117.67K in liquidity. There is no verified evidence that this pool’s trading proceeds went to Liang’s family.
+CZ’s donation update  https://x.com/cz_binance/status/2130202285020192879
+Musk’s reply  https://x.com/elonmusk/status/2130178708506132830
+Four.meme’s statement  https://x.com/Four_FORM_/status/2130185237032513872
+Background on Jacky Liang  https://taaf.org/news/taaf-statement-on-the-passing-of-jie-cai-jacky-liang
+ALM (BSC)
+MCap $1.17M · Pool 24h vol $6.61M · Liquidity $117.67K · 24h change +2766.00%
+Pool: 0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA: `0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave: https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+
+# Pump.fun video inspires a capsule token
+Pump.fun said 191 people each earned more than $1,000 from Callout Rewards that day. About six minutes after co-founder alon reposted its video, a pool opened for Pump Fun Pilly (PFP), a Solana community token whose avatar uses the video’s green-and-white capsule. Its metadata points to the repost. Pump.fun’s original post did not list the contract. The pool traded $1.22M since launch.
+Pump.fun’s rewards video  https://x.com/Pumpfun/status/2130123801958715544
+alon’s repost  https://x.com/a1lon9/status/2130216445627797587
+PFP (SOL)
+MCap $103.18K · Since launch $1.22M · Liquidity $23.25K · 24h change Unavailable
+Pool: 8pvS7kRQAPENMWio3dLCrJ4K31Uyzpt7SC3fsy2hE2tp
+CA: `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
+Ave: https://ave.ai/token/HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump-solana
+
+# Blip launches BTC top-ups
+After the launchpad covered in the morning brief, Blip announced BTC top-ups. It says BTC sent from an external wallet is converted to SOL in the Blip wallet for card spending. Rolling 24-hour volume in the same BLIP/WBTC pool was $768.38K at the morning reading and $508.84K at the evening reading.
+Blip’s BTC top-up announcement  https://x.com/Blip_Cards/status/2130232863664591068
+BLIP (SOL)
+MCap $237.27K · Pool 24h vol $508.84K · Liquidity $45.76K · 24h change -50.82%
+Pool: 2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA: `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave: https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# Isobath opens kHYPE-backed borrowing
+Isobath ended testing and opened an Elysium market where users can borrow USDC against kHYPE. The market caps funds available to lend at 5,000 USDC and total collateral value at $5,000, with a 70% maximum loan-to-value ratio. The project says higher caps will follow an audit. The lending contract emitted no borrow events in the reporting window. The ISOB token pool traded $176.94K over 24 hours.
+Isobath’s launch announcement  https://x.com/useisobath/status/2130213379197247531
+Isobath’s walkthrough  https://x.com/useisobath/status/2130226500670828779
+Lending contract  https://elysium.kinetiq.xyz/address/0x6e531436699f910492dd5fb7d490041b42dcc00a
+ISOB (Elysium)
+MCap $227.58K · Pool 24h vol $176.94K · Liquidity $37.73K · 24h change -24.31%
+GoPlus check incomplete
+Pool: 0xe4ede7726d4a0c3e5ccbd3e7350e0e7144345487dfc5db4f62a7b6a85a105d9a
+CA: `0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43`
+Ave: https://ave.ai/token/0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43-elysium
+
+# TCC pack count and 4GACHA follow-up
+TCC said its vault had minted 816 packs, leaving 184 to reach 1,000. Its dashboard later showed funding for 830 packs and 439 opened, unchanged from the morning. The TCC pool traded $91.28K over six hours. In the separate 4GACHA story, the exact pool tracked this morning traded $112.30K over six hours, with the token down 14.98%.
+TCC’s progress update  https://x.com/tradingcardbnb/status/2130188669843648517
+TCC’s dashboard data  https://www.tcc.online/api/pulls
+Four.meme’s token listing  https://four.meme/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff
+TCC (BSC)
+MCap $538.29K · Pool 24h vol $199.10K · Liquidity $63.31K · 24h change -23.87%
+Pool: 0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA: `0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+4GACHA (BSC)
+MCap $120.22K · Since launch $1.15M · Liquidity $32.75K · 24h change Unavailable
+Observation
+Pool: 0xD3fdD7353793Eb18349376F7eBD90efA329aCe21
+CA: `0x274d884deb465da1edc0f9fa6fa01cebeda6ffff`
+Ave: https://ave.ai/token/0x274d884deb465da1edc0f9fa6fa01cebeda6ffff-bsc
+
+# Quanthereum previews a standalone wallet
+Quanthereum, covered this morning, previewed a standalone wallet. It says users’ recovery phrases will stay on-device and both signatures for vault operations will be generated locally. The project remains in unaudited beta. The same QTH/ETH pool traded $114.36K since launch.
+Wallet preview  https://x.com/Quanthereum_/status/2130159714868814031
+Project follow-up  https://x.com/Quanthereum_/status/2130159718777962712
+QTH (ETH)
+MCap $102.68K · Since launch $114.36K · Liquidity $64.88K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0xd7d5825b6af08eac578e8a43f6ec236782d6d3202bf0acd67cd7092e0aabcdd8
+CA: `0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51`
+Ave: https://ave.ai/token/0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51-eth
+
+# Clanker clarifies the origin of COOL
+Clanker’s toady_hawk said a third party deployed COOL on Base after seeing the Coinbase Wallet docs. The same Base pool was down 62.69% over six hours, and liquidity fell from about $61.6K in the morning to $21.61K.
+Clanker reply  https://x.com/toady_hawk/status/2130116790713819539
+Deployment log  https://cool-agent-launch.pages.dev/steps.json
+COOL (Base)
+MCap $22.52K · Since launch $407.50K · Liquidity $21.61K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0xee9081dccbb2bc8c79e64efd6a14cd786cf18348bf35ed2e7380ed5dc2bfc641
+CA: `0x2a6d42eea6e026d033b4b1da7672738eba39e147`
+Ave: https://ave.ai/token/0x2a6d42eea6e026d033b4b1da7672738eba39e147-base
+
+# human inu opens a Base pool
+human inu (HI) opened a Base pool before noon Beijing time, drawing $3.78M in volume since launch and holding $125.77K in liquidity. No attributable catalyst has been verified.
+Base deployment transaction  https://base.blockscout.com/tx/0xb977775e50aa8ef98dc9669929acbe02668dd204de5391fdbde1c547ca31ccc0
+
+Morning follow-up: no new ICE or POCKET buyback execution was confirmed in the afternoon window.
+HI (Base)
+MCap $2.80M · Since launch $3.78M · Liquidity $125.77K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0xb7d105e1e1438a15080cfc48c983bc30a7ccfd77ce9da37c9a877466af3e713e
+CA: `0x796a6a0e415e8e4e1d8524938cf935109fb00ef7`
+Ave: https://ave.ai/token/0x796a6a0e415e8e4e1d8524938cf935109fb00ef7-base
+
+For information only. Not investment advice. · ave.ai

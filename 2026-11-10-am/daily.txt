@@ -1,0 +1,94 @@
+﻿【Ave 行情快报 · 早报 11/10】
+
+大盘行情（24h涨跌）
+BTC  $74,985.26  -0.35%
+ETH  $2,124.25  -1.01%
+BNB  $690.39  +0.21%
+SOL  $86.07  -2.15%
+
+链上温度（前一完整UTC日 DEX成交及较前日变化）
+Solana  $800.73M  -23.26%
+BSC  $1.01B  +27.36%
+Base  $1.24B  +63.97%
+Ethereum  $2.00B  +75.69%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━
+一、牛逼接上发射台叙事
+
+马斯克昨日在X写下“Chinese X is 牛逼”，同名中文梗继续交易。与本期CA绑定的Awesome官网把牛逼列为BNB Chain发射台主币，介绍了Bull Run设计：选择该手续费类型的新币，拟用创作者手续费买入并销毁牛逼。项目今晨再次发布这一CA，叙事由中文口头禅延伸到创作者发币玩法。
+
+牛逼｜BSC
+市值 $5.22M｜主池成立以来 $16.71M
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+
+
+━━━━━━━━━━━━━━━━
+二、Elysium开荒
+
+Kinetiq为Hyperliquid构建的二层链Elysium昨夜主网上线，以HYPE支付Gas。官方生态页已收录交易与发币平台BOXA，今晨项目宣布创作者排行榜上线，并称创作者可从交易中获得HYPE。同链HYPEPE走Pepe贴纸角色路线，ETHEL以猫梗配合主网上线发图，SHOKU则是Montra上的Shoku Mode新币。
+
+BOXA｜Elysium · 观察
+交易与发币平台，今晨上线创作者排行榜。
+CA：0xa3c1d6a8648df3978a38ce1478fbc284c75d95d7
+
+HYPEPE｜Elysium · 观察
+Pepe贴纸角色，今晨发布带CA介绍帖。
+CA：0x5dcfb191f0cdb853bac3a6a4385e160e779e377f
+
+ETHEL｜Elysium · 观察
+猫梗社区，今晨围绕新链主网上线发图。
+CA：0x866be81dc10971983737c6deea0c6d4294ae1ca6
+
+SHOKU｜Elysium · 观察
+Montra上的Shoku Mode新币。
+CA：0x405caa914fd1c1408ea526c90a6cfd429ee57ebe
+
+
+━━━━━━━━━━━━━━━━
+三、侠盗猎车进入预载日
+
+Rockstar官网把今天列为GTA VI预载日，正式发售定在11月19日。GATO取材于游戏预告片里便利店ATM上的猫，项目继续用猫角色视频传播；Leonida借用游戏中的虚构州名，昨日展示了SUNSET HEAT二维多人街头涂鸦游戏，画面中玩家在同一座城市用彩弹枪互动，目前仍在开发、尚未上线。两者是围绕游戏做梗和二创的社区项目。
+
+GATO｜SOL
+市值 $10.75M｜主池24h成交 $1.60M
+CA：HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+
+Leonida｜SOL
+市值 $213.12K｜主池24h成交 $132.81K
+CA：BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump
+Ave：https://ave.ai/token/BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump-solana
+
+
+━━━━━━━━━━━━━━━━
+四、AI歌姬首轮开奖
+
+Claudia是可供用户二创音乐视频的AI歌姬。今晨，创作者anabology公布首轮比赛获奖者，随后宣布向两位参赛者追加奖金，并提醒第二轮仍在征稿。参与者可用官网的人物素材和工具制作MV，同名Solana粉丝币延续虚拟偶像与内容创作题材。
+
+CLAUDIA｜SOL
+市值 $7.04M｜主池24h成交 $1.38M
+CA：2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM
+Ave：https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+
+
+━━━━━━━━━━━━━━━━
+五、戴帽狗开始打工
+
+DogWifJob把“戴帽子的狗”改成“有工作的狗”：同一只柴犬不断换工种，官网也做成复古办公桌和工资单的样子。昨夜到今晨，账号连续发布清街、救猫和当新闻秘书的图梗，最新一张让柴犬站上发布会讲台，台词是“这些指控毫无依据”。职业连载是这个币的具体梗。
+
+JOB｜SOL
+市值 $3.87M｜主池24h成交 $1.29M
+CA：9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump
+Ave：https://ave.ai/token/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump-solana
+
+━━━━━━━━━━━━━━━━
+📲 网页版：直达 Ave，一键复制 CA
+https://ave-daily.pages.dev/2026-11-10-am/
+
+每天上午10点、下午6点推送交易情报
+来 Ave 交易：ave.ai
+来 Ave 打金狗。
+内容仅供参考，不构成投资建议

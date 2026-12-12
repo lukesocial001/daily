@@ -1,0 +1,85 @@
+【Ave Evening Brief · 12-02】
+
+BTC $59,658.20 -2.41%  ETH $1,667.61 -2.36%  BNB $564.20 -0.20%  SOL $72.37 -1.46%
+DEX volume (24h): BSC $878.63M -2.14%  Solana $715.86M -42.22%  Ethereum $1.32B -2.90%  Base $1.09B +3.11%
+Card figures follow the stated pool and time window.
+
+# One Swap Takes 1.37M USDT From a Nina Namesake Pool
+The BSC Nina namesake pool held about 0.005 USDT after the 1.37M USDT swap. The initiating wallet is unidentified.
+
+# Jellykit Developer Plans to Claim Creator Fees
+A third party launched the Solana token. Jellykit's developer posted its mint and said he plans to claim fees but does not endorse it.
+Jellykit (SOL)
+MCap $797.81K · Since launch $1.47M · Liquidity $68.65K · 24h change Unavailable
+Pool: uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU
+CA: `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
+Ave: https://ave.ai/token/As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump-solana
+
+# Binance Schedules Native MON Listing
+Binance scheduled native MON trading. DEX Screener shows $96.18M since open for a separate BSC namesake pool.
+
+# BSC Warren Falls 98% in an Hour
+BSC Warren borrows from Buffett's 2020 hypothetical currency. Its pool traded $1.77M since opening, with price down about 98% in an hour. BSC pool liquidity was under $10K.
+Warren (BSC)
+MCap $2.39K · Since launch $1.77M · Liquidity $4.56K · 24h change Unavailable
+Low pool liquidity
+Pool: 0x7e1df3170a785c1c6463e57035598afca32820b4
+CA: `0xd00c5cc20308d9142305d168d96be4ce8bdc7777`
+Ave: https://ave.ai/token/0xd00c5cc20308d9142305d168d96be4ce8bdc7777-bsc
+Warren (SOL)
+MCap $924.61K · Since launch $1.65M · Liquidity $117.45K · 24h change Unavailable
+Observation
+Pool: HkPnLFyrPhFWyC1XTuaEEPMY7n4gDtu4zKDNsZc3Gjv7
+CA: `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+Ave: https://ave.ai/token/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4-solana
+BUFFETT (SOL)
+MCap Unavailable · Since launch $5.85M · Liquidity $24.24K · 24h change Unavailable
+Observation
+Circulating market cap unavailable
+Pool: HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j
+CA: `GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump`
+Ave: https://ave.ai/token/GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump-solana
+
+# Elysium Community Launches DAMON
+The movie-inspired DAMON pool traded about $429K since opening. LONGCAT's main pool traded $1.40M in 24h and fell about 11% in 6h.
+DAMON (Elysium)
+MCap $15.88K · Since launch $428.73K · Liquidity $10.54K · 24h change Unavailable
+GoPlus check incomplete
+Low pool liquidity
+Pool: 0x20aafc6c102a5eb465456a046597abe89a96f3f1a5a12a774735e61211e5a5b7
+CA: `0x03c83246ed54c5ae88ff59f666d878284cf6408c`
+Ave: https://ave.ai/token/0x03c83246ed54c5ae88ff59f666d878284cf6408c-elysium
+LONGCAT (Elysium)
+MCap $758.58K · Pool 24h vol $1.40M · Liquidity $90.71K · 24h change -31.62%
+Observation
+GoPlus check incomplete
+Pool: 0xea5ce625c5dc4d657755d526ca8ef16936ca1ba13d60cfe653c38048631f35f7
+CA: `0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6`
+Ave: https://ave.ai/token/0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6-elysium
+
+# Fans Turn Fictional AI Host LAURA Into a Token
+The fan site posts a simulated stream and the Solana token's mint. Its PumpSwap pool traded about $1.09M since opening.
+LAURA (SOL)
+MCap $240.05K · Since launch $1.09M · Liquidity $35.86K · 24h change Unavailable
+Pool: GLAPp3siaYpoHSuQmseDhRr6qevJUcC5M3mx6jMr2fMe
+CA: `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
+Ave: https://ave.ai/token/7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump-solana
+
+# Offcut Lets Creators Use Their Own AI Agents
+Creators can connect agents to send ideas and scripts to Offcut for rendering. A separate video tool accepts OFFCUT.
+OFFCUT (SOL)
+MCap $76.00K · Since launch $931.60K · Liquidity $20.16K · 24h change Unavailable
+GoPlus check incomplete
+Pool: HLgsW76RuTX6LcMCGao8oKfk4HiyErgAYT2cmCyeWxXP
+CA: `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+Ave: https://ave.ai/token/Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump-solana
+
+# TCC's Vault Pulls Its Third A-Tier Card
+Pack openings rose from 192 to 253. The latest A-tier pull was a PSA 10 Eevee & Snorlax-GX. The original pool rebounded 2% in 1h.
+TCC (BSC)
+MCap $457.98K · Pool 24h vol $1.06M · Liquidity $62.84K · 24h change -72.92%
+Pool: 0x84d0a51b5aced91014c1e09e488c0bf908ef420c
+CA: `0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+For information only. Not investment advice. · ave.ai

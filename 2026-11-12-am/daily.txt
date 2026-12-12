@@ -1,0 +1,148 @@
+﻿【Ave 行情快报 · 早报 11/12】
+行情快照 09:58（北京时间）
+
+大盘行情（24h涨跌）
+BTC  $73,665.45  +0.07%
+ETH  $2,049.84  -0.21%
+BNB  $678.04  -0.45%
+SOL  $83.06  -0.25%
+
+链上温度（11/11 UTC 日 DEX 成交及较前日变化）
+Solana  $940.30M  -29.78%
+BSC  $880.05M  +2.19%
+Base  $1.00B  -9.15%
+Ethereum  $1.50B  -24.99%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━
+一、Saxon 自述发了 Max
+
+救助机构 Happy Hearts Dog Rescue 在 X 回顾，马斯克之子 Saxon Musk 于 2021 年同时领养了 Max 和 Rex。今晨，@ChainChomp131 在被问能否自己发币时回复说刚发了，随后贴出 Pump.fun 链接，指向本期交易卡上的 Solana Max。创建交易记录的发行钱包为 4cEy…ozer，钱包归属仍待佐证。项目号 7:23 发了白狗穿太空服的图，8:21 又发了骑士版。
+
+Max｜SOL
+市值 $3.11M｜主池成立以来成交 $50.87M｜主池流动性 $219.39K
+CA：5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump
+Ave：https://ave.ai/token/5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump-solana
+
+Saxon 的 X 回复留存  https://search.yahoo.co.jp/realtime/search/tweet/2120623777105289639?detail=1
+回复所指的 Pump.fun 动态  https://pump.fun/c/fd89bdfc-7bb4-4fcc-bc10-6a62f70dd0d5/Nhashem1111
+救助机构的领养原帖  https://x.com/happyheartsdog/status/2120653998071890206
+Solana 创建交易  https://explorer.solana.com/tx/3UNJVf327i5MBiUqWB75Bi8kXTFvvsVWc3SmxnTWXVHu9AK15qEVQrfiHSH76N2ahCMGRHJ8wiWDRHAn2Uzn3Yap
+Max 项目账号发布太空服图  https://x.com/_maxcoin/status/2120658622636265970
+Max 项目账号发布骑士图  https://x.com/_maxcoin/status/2120673335575269477
+
+━━━━━━━━━━━━━━━━
+二、伯尼梗变成三格漫画
+
+凌晨 2:22，马斯克发帖写「Bernie is the meme」，配了《辛普森一家》的老人梗图。4:01，Solana 上 BURNIE 的戏仿账号转引该帖，配上从车轮、汽车画到数据中心的三格漫画，拿反技术的口号做笑点。
+
+BURNIE｜SOL
+市值 $817.72K｜主池24h成交 $2.17M｜主池流动性 $173.87K
+CA：CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump
+Ave：https://ave.ai/token/CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump-solana
+
+马斯克发布伯尼梗图  https://x.com/elonmusk/status/2120582866413514912
+BURNIE 戏仿账号转引并发布漫画  https://x.com/BurnieSendersX/status/2120607810178396553
+
+━━━━━━━━━━━━━━━━
+三、羊了个羊开出同名币
+
+《羊了个羊》当年靠难过的第二关刷屏。昨晚 21:00，BSC 的同名社区币 YLY 在 Flap 发行。发射页配了白卷毛、黑脸的卡通羊，引用一条讨论原游戏团队收入的旧帖。今早主池仍有成交。
+
+羊了个羊（YLY）｜BSC
+市值 $327.64K｜主池成立以来成交 $1.08M｜主池流动性 $65.87K
+CA：0x42c76d2665f97343469b1d22ce504dccabd97777
+Ave：https://ave.ai/token/0x42c76d2665f97343469b1d22ce504dccabd97777-bsc
+本次 GoPlus 回传买卖税各 3%。
+
+Flap 精确合约发行页  https://flap.sh/bnb/0x42c76d2665f97343469b1d22ce504dccabd97777
+红鱼关于原游戏的旧帖  https://x.com/HYhongyu8/status/2118578625184415903
+简游游戏官网  https://easygame2021.com/
+
+━━━━━━━━━━━━━━━━
+四、发币时选手续费去向
+
+REVVY 凌晨 00:12 宣布在 Base 上线。发币人可在创建代币时选择 Programs，为部分交易费指定规则。Clanker 随后转引并说明该工具基于其 v5 合约。上线原帖附有 REVVY 的 Base 合约。
+
+REVVY｜Base
+市值 $203.03K｜主池成立以来成交 $1.25M｜主池流动性 $52.88K
+CA：0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc
+Ave：https://ave.ai/token/0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc-base
+GoPlus 本次未返回完整安全字段。
+
+REVVY 在 Base 上线  https://x.com/tryrevvy/status/2120550338667417910
+Clanker 确认 REVVY 使用其 v5 合约  https://x.com/clanker_world/status/2120577205252100411
+
+━━━━━━━━━━━━━━━━
+五、开源项目引荐案开市
+
+昨晚 23:08，Slop Cash 在 Umia 开启首个决策市场，提议从金库拨 200 万 SLOP 做项目引荐。按提案，被引入的项目向开源贡献者实际付款后，介绍人才有资格拿奖励，创始人排除在外。市场今晚 23:00 截止，拨款取决于市场结果。
+
+SLOP｜Robinhood
+市值 $1.54M｜主池24h成交 $237.31K｜主池流动性 $204.73K
+CA：0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae
+Ave：https://ave.ai/token/0xfeb4e36fa4a2a494ff25ae4a63491e4c584a67ae-robinhood
+Robinhood Chain 暂无 GoPlus 安全数据。
+
+Slop Cash 开启首个决策市场  https://x.com/SlopCash/status/2120534153523339724
+Umia 公布提案截止时间  https://x.com/umia_finance/status/2120535180049785187
+
+━━━━━━━━━━━━━━━━
+六、BSC观察标的
+
+牛逼项目账号昨夜重贴合约，随后分享 Awesomechain 的 GitHub 主页，称是为了保持透明。SAFU 发了一张新图，Wojak 坐在火里喝咖啡，图上写着「Funds Are SAFU」。Binance Wallet 昨日新增 GANG 的 DApp。GANG 随后发布代理工具，用户可让代理分析、观察和预览，再自行确认，也可查看代理仓位和在本地留证。昨夜，官号提醒周五项目报名即将截止。今晨，它又询问社区是否直接用代理调用平台功能。GM 用 CZ 表情包玩币圈的「早安」梗，中国人能飞社区用火箭升空图演绎「能飞」口号。这两币今晨主池滚动成交均低于昨报。
+
+牛逼｜BSC
+市值 $1.60M｜主池24h成交 $1.28M｜主池流动性 $166.24K
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+昨夜重贴 CA，随后分享 Awesomechain 的 GitHub 主页。
+
+GM｜BSC
+市值 $2.78M｜主池24h成交 $617.04K｜主池流动性 $238.06K
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+用 CZ 表情包玩币圈的「早安」梗，今晨主池滚动成交较昨报回落。
+
+SAFU｜BSC
+市值 $702.22K｜主池24h成交 $208.69K｜主池流动性 $116.81K
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+昨晚新图让 Wojak 在火里喝咖啡，配字「Funds Are SAFU」。 GoPlus 本次未返回完整安全字段。
+
+GANG｜BSC
+市值 $4.00M｜主池24h成交 $1.48M｜主池流动性 $282.70K
+CA：0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+推出代理分析、仓位查看和本地留证工具，昨夜提醒周五项目报名快截止。
+
+中国人能飞｜BSC
+市值 $1.47M｜主池24h成交 $124.94K｜主池流动性 $176.77K
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+用火箭升空图演绎「能飞」口号，今晨主池滚动成交较昨报回落。
+
+牛逼 原帖 11/11 23:06  https://x.com/nuibipad/status/2120533636332085566
+牛逼 原帖 11/11 23:48  https://x.com/nuibipad/status/2120544297363582981
+GM 梗源 09/30 03:57  https://x.com/cz_binance/status/2105024133566468288
+GM 梗源 11/09 21:24  https://x.com/bananas66666/status/2119783214814302417
+SAFU 原帖 11/11 21:21  https://x.com/FundsAre_Safu/status/2120507207242359171
+SAFU 原帖 11/12 06:42  https://x.com/FundsAre_Safu/status/2120648460567511256
+GANG 原帖 11/11 14:17  https://x.com/BinanceWallet/status/2120400578694304195
+GANG 原帖 11/11 15:43  https://x.com/gangdotfun/status/2120422200444653984
+GANG 原帖 11/11 20:14  https://x.com/gangdotfun/status/2120490319708131654
+GANG 原帖 11/12 07:40  https://x.com/gangdotfun/status/2120662858983751685
+中国人能飞 梗源 09/21 15:40  https://x.com/Ayash71435569/status/2101939549652045915
+中国人能飞 梗源 09/28 17:49  https://x.com/Chinesefly_BNB/status/2104508734710120759
+
+📲 网页版 · 直达 Ave，一键复制 CA
+https://ave-daily.pages.dev/2026-11-12-am/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

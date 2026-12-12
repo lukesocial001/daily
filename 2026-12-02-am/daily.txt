@@ -1,0 +1,66 @@
+【Ave 早报 · 12-02】
+
+BTC $59,668.19 +0.09%  ETH $1,659.42 -0.38%  BNB $564.74 +1.81%  SOL $72.16 -0.67%
+链上温度（24h DEX 成交）：BSC $860.45M -4.17%  Solana $554.97M -55.20%  Ethereum $1.31B -3.86%  Base $1.09B +3.10%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# 巴菲特去世，三链出现相关社区币
+伯克希尔确认巴菲特去世。Solana BUFFETT/BRK.Bx 新池累计成交约 529 万美元，BSC 和 Elysium 也出现相关社区币。
+BUFFETT（SOL）
+市值 暂缺 · 主池成立以来 $5.29M · 流动性 $49.30K · 24h涨跌 暂缺
+流通市值暂缺
+行情池：HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j
+CA：`GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump`
+Ave：https://ave.ai/token/GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump-solana
+股神（BSC）
+市值 暂缺 · 主池成立以来 $325.44K · 流动性 $34.36K · 24h涨跌 暂缺
+流通市值暂缺
+行情池：0xe6813212da8e0beec047088e7ed00cb4ea3cc4b4
+CA：`0x9c6fd75e859cab6c69041cdb52b2ef1ced217777`
+Ave：https://ave.ai/token/0x9c6fd75e859cab6c69041cdb52b2ef1ced217777-bsc
+BUFFETTCOIN（Elysium）
+市值 $431.68K · 主池成立以来 $672.35K · 流动性 $67.18K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：0x9406f9ad3c224b8ec396f075b1c014363ef9e550d9ac0b814960f150bc26dc40
+CA：`0xee380fe6b7ad12b115fca0c27096fa89cfdc964c`
+Ave：https://ave.ai/token/0xee380fe6b7ad12b115fca0c27096fa89cfdc964c-elysium
+
+# Nina Rong 宣布卸任
+Nina Rong 宣布卸任 BNB Chain 执行董事。BSC 同名 USDT 池累计成交约 1.3 亿美元，单一地址持有约 79% 总供应量。
+
+# Groktimus 直播打《暗黑 IV》
+Groktimus 直播打《暗黑破坏神 IV》。以太坊同名社区币主池近 6 小时涨约 92%。
+GROKTIMUS（ETH）
+市值 $13.27M · 主池24h成交 $1.37M · 流动性 $295.63K · 24h涨跌 +3221.00%
+行情池：0x63da3950dc9abe4223e3518f514d520dfb1e5ff70836365bc3869e4c9bcc7793
+CA：`0x163dc10445f9c5187c7ddf1c16c7a27c99d08001`
+Ave：https://ave.ai/token/0x163dc10445f9c5187c7ddf1c16c7a27c99d08001-eth
+
+# Offcut 回购并销毁代币
+Offcut 推出 AI 角色发币工具。链上一笔交易买入并销毁约 14,602 枚 OFFCUT。
+OFFCUT（SOL）
+市值 $68.92K · 主池成立以来 $831.20K · 流动性 $18.95K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：HLgsW76RuTX6LcMCGao8oKfk4HiyErgAYT2cmCyeWxXP
+CA：`Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+Ave：https://ave.ai/token/Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump-solana
+
+# ONE 发射台澄清平台不发币
+ONE 发射台上线预留合约功能，并明确不会发平台币。BSC 同名社区币昨晚已独立开池。
+ONE（BSC）
+市值 $77.81K · 主池成立以来 $927.40K · 流动性 $47.70K · 24h涨跌 暂缺
+GoPlus 检出风险
+GoPlus · external_call
+行情池：0xbea97cdabe13d514e05e2c0849e962ff5c8a9e88
+CA：`0xf44bf26baa71922dabbb7ba92fdfad191de47777`
+Ave：https://ave.ai/token/0xf44bf26baa71922dabbb7ba92fdfad191de47777-bsc
+
+# TCC 抽出第二张 A 档
+TCC 开包由 110 次增至 192 次，抽出第二张 A 档卡。同一 WBNB 池近 6 小时跌约 59%。
+TCC（BSC）
+市值 $494.14K · 主池24h成交 $1.18M · 流动性 $64.77K · 24h涨跌 -59.80%
+行情池：0x84d0a51b5aced91014c1e09e488c0bf908ef420c
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

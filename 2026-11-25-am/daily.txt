@@ -1,0 +1,165 @@
+﻿【Ave 行情快报 · 11/25 早报】
+
+大盘行情｜币安现货，滚动 24 小时
+BTC  59,117.97 USDT  -1.83%
+ETH  1,651.78 USDT  -2.27%
+BNB  540.39 USDT  -1.88%
+SOL  68.62 USDT  -3.42%
+
+JIMMY 的论坛梗延伸到 4CHAN
+
+05:53，@Bud41_ 提到 JIMMY 的热度，随后提议做一枚以 4chan 论坛本身为主题的币。所列 4CHAN 的发行元数据引用这条帖子。06:00 开出的 SOL 主池累计成交 172.83 万美元，近一小时成交 12.77 万美元。
+
+社区原帖  https://x.com/Bud41_/status/2125347102137938117
+发行元数据  https://j7m.io/metadata/736d6a0d49f9409e.json
+Pump 合约页  https://aag.preview.pump.fun/coin/DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump
+
+4CHAN｜SOL
+市值 $417.90K｜主池成立以来 $1.73M｜流动性 $49.49K
+CA  DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump
+Ave  https://ave.ai/token/DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump-solana
+交易池  https://dexscreener.com/solana/Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H
+发行元数据引用社区原帖
+
+CZ 转旧照，社区把照片里的手势做成 b
+
+昨晚 21:17，CZ 引用前币安 CFO Wei 发的 2019 年合影，回应自己与 SBF 接触次数的说法。21:25，@chinh132hn 把照片里的手势和 CZ 的「4」梗类比。Flap 的发行页同时引用两帖，该币在 21:25:33 铸出，WBNB 池在 21:25:58 首次注入流动性。
+所列 WBNB 池开池以来成交 175.88 万美元，近 6 小时成交 10.79 万美元。
+
+CZ 原帖  https://x.com/cz_binance/status/2125217281349472651
+社区手势帖  https://x.com/chinh132hn/status/2125219248993964090
+Flap 发行页  https://flap.sh/bnb/0xc7459ba9ecef1ff4adfc613a2cd52bb2f0da7777
+
+b｜BSC
+市值 $121.96K｜主池成立以来 $1.76M｜流动性 $31.75K
+CA  0xc7459ba9ecef1ff4adfc613a2cd52bb2f0da7777
+Ave  https://ave.ai/token/0xc7459ba9ecef1ff4adfc613a2cd52bb2f0da7777-bsc
+交易池  https://dexscreener.com/bsc/0xdb47421612bb3fbad7829569e9a3db33fee0b2ff
+Flap WBNB 池，发行页引用 CZ 和社区两帖
+
+白宫火鸡赦免仪式后，Solana 出现两个社区盘
+
+今晨 03:00，白宫举行感恩节火鸡赦免仪式，Freedom 和 Feathers 均获赦免。Solana 的 FREEDOM 池引用社区发币帖，03:19 开池。FNF 取两个名字，池资料关联仪式片段的转帖，03:30 开池。
+两池开池以来分别成交 53.75 万美元 和 37.23 万美元，价格较开盘分别跌 91.96%和跌 90.20%。流动性分别约 2,402 美元 和 2,606 美元。
+
+白宫专题  https://www.whitehouse.gov/thanksgiving/
+FREEDOM 关联帖  https://x.com/lebombjam/status/2125306705915318692
+FNF 关联帖  https://x.com/MarioNawfal/status/2125310625773744481
+
+FREEDOM｜SOL
+市值 $2.36K｜主池成立以来 $537.46K｜流动性 $2.40K
+CA  FDNc812jkHdhkdeRNaLMVwyihHMLR6ztTmRfxG7opump
+Ave  https://ave.ai/token/FDNc812jkHdhkdeRNaLMVwyihHMLR6ztTmRfxG7opump-solana
+交易池  https://dexscreener.com/solana/Essrx48ewarXeper1iTL9hQwLKr8HMj1iqsYjy4r4fMF
+池内流动性偏低
+该池流动性低，较开盘跌约 90%
+
+FNF｜SOL
+市值 $2.70K｜主池成立以来 $372.27K｜流动性 $2.61K
+CA  HXRGEqVsVsU1tX6KEXx2iFrKFH3yJGkX9duY5indCU8w
+Ave  https://ave.ai/token/HXRGEqVsVsU1tX6KEXx2iFrKFH3yJGkX9duY5indCU8w-solana
+交易池  https://dexscreener.com/solana/69JtnoXGMBhxnVHg6pwQxasqJgEngquggFVuAdyV9hY3
+池内流动性偏低
+独立 Solana 合约，流动性低
+
+BSC 两只蚂蚁各有动作，Flap 回购，Four.Meme 回购加空投
+
+昨天晚报截稿后，Flap 公布第四轮 ANT 回购。17:50 至 17:56，同一钱包在 BSC 的 ANT/ANTB 池分八笔买入约 1,630 万枚，八笔均执行成功。
+Four.Meme 生态的另一枚「蚂蚁」也公布更新。18:37 花 4.83 ANTB，经两个池净买入约 65.49 万枚。18:21 的另一笔交易向 22 个地址分发约 699.09 万枚。两个独立合约各自所列主池的近 24 小时成交分别为 47.48 万美元 和 49.74 万美元。
+
+Flap 公告  https://x.com/flap_eco/status/2125168682599162124
+Flap 回购回执示例  https://bscscan.com/tx/0xfb664ee6212d46b96f57bdbc47260b1b7d02faf46e3f98635f983c33d7d1ed18
+Four.Meme 生态公告  https://x.com/four_meme_Fora/status/2125180330718196139
+回购交易  https://bscscan.com/tx/0x7f08c145b7bc5d0612aca4264724aa20416f7feabdba1c20dd04d6cd1da2e528
+空投交易  https://bscscan.com/tx/0x75afc2238875758ac16044be41f9783863f4479dec2bd73a6c74705081552bcf
+
+ANT（Flap）｜BSC
+市值 $570.52K｜主池24h成交 $474.78K｜流动性 $79.99K
+CA  0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave  https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+交易池  https://dexscreener.com/bsc/0x8d6aA5Eb54e6fD52B7cBf1CEaffbCAa636D0cfc6
+GoPlus 检测信息不完整
+第四轮八笔交易所用 ANT/ANTB 池
+
+蚂蚁（Four.Meme）｜BSC
+市值 $241.26K｜主池24h成交 $497.36K｜流动性 $49.68K
+CA  0x523611ed006ef9b16f3315e36ea427fceb36ffff
+Ave  https://ave.ai/token/0x523611ed006ef9b16f3315e36ea427fceb36ffff-bsc
+交易池  https://dexscreener.com/bsc/0x243de50DDBf4762dD13e106790a3ceDC3886093E
+GoPlus 检测信息不完整
+独立完整 CA，此卡使用 ANTB 主池
+
+DOGEBALL 的部署钱包为旧币新开一个池
+
+昨晚 22:38，10 月部署 DOGEBALL 的同一个钱包为这枚以太坊旧币建立 Uniswap v4 池，把约 9.10 亿枚 DOGEBALL 单边放进初始仓位。
+新池累计成交 152.02 万美元。早盘两次复查显示该池一小时跌逾 90%，出刊前同池近一小时涨 163%，市值约 15.01 万美元。两个涨跌对应不同的一小时窗口。
+
+新池创建及仓位交易  https://eth.blockscout.com/tx/0x7914c14ccdaa032e262b2c617d3fdea732b237cb22fa2a23fbcdecb41e59808f
+10 月代币部署交易  https://eth.blockscout.com/tx/0xe5086b52b82c6c68425a6f78b54f89700095cba334b54b192b31ae1583bd9cfc
+
+DOGEBALL｜ETH
+市值 $150.11K｜主池成立以来 $1.52M｜流动性 $27.24K
+CA  0xba41ff65fd0a19aa75dd4e6a04e9d3c15acab887
+Ave  https://ave.ai/token/0xba41ff65fd0a19aa75dd4e6a04e9d3c15acab887-eth
+交易池  https://dexscreener.com/ethereum/0x922ee8ad1c00e86f7d67be1fd8ae5b11f1c4b1695fb5522c67b0f7512e382ddd
+GoPlus 检测信息不完整
+10 月合约原部署钱包昨夜新开 Uniswap v4 池
+
+Solana 观察｜WIKI 借维基百科做梗，捐款去向待核
+
+08:05，Solana 的 WIKI 推广者发帖称拟把 Pump 创作者奖励通过 Donate.gg 捐出。08:14，关联该帖的 SOL 池开出，累计成交 119.95 万美元。
+Donate.gg 有一页以维基媒体基金会为受益方的募捐活动，页面未列这枚币的完整合约，也未显示已到账款项。
+
+推广原帖  https://x.com/esotericpigeon/status/2125380273084989623
+Donate.gg 募捐页  https://www.donate.gg/campaigns/giveback-to-wikipedia
+
+WIKI｜SOL
+市值 $68.75K｜主池成立以来 $1.20M｜流动性 $19.06K
+CA  E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump
+Ave  https://ave.ai/token/E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump-solana
+交易池  https://dexscreener.com/solana/B6UE1U4u8Sf7hMPwkmT4tvxxz1JzVFsKgWEwuFTNRK9t
+观察
+池内流动性偏低
+未确认与 Donate.gg 募捐页绑定
+
+BSC 观察｜JACKET 以老盘为主，同名新盘短线更活跃
+
+JACKET 以市值较高的 BSC NVDAB 老盘为主。该合约市值 145.13 万美元，所列池近 24 小时成交 72.61 万美元，近一小时成交 1.12 万美元。
+另一枚同名的 USDT 新合约市值 121.11 万美元，所列池同期成交 32.00 万美元，价格跌 10.09%。新盘早盘一度上涨，出刊前一小时已回落。
+
+昨天晚报  https://daily.ave.ai/2026-11-24-pm/
+
+JACKET（NVDAB 老盘）｜BSC
+市值 $1.45M｜主池24h成交 $726.08K｜流动性 $164.43K
+CA  0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave  https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+交易池  https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+观察
+JACKET 本题主标的，NVDAB 报价，所核同名合约中市值较高
+
+JACKET（USDT 新盘）｜BSC
+市值 $1.21M｜主池24h成交 $11.31M｜流动性 $269.59K
+CA  0x1535daf85e77363c6a9101dd7bc3ccec1bf97777
+Ave  https://ave.ai/token/0x1535daf85e77363c6a9101dd7bc3ccec1bf97777-bsc
+交易池  https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+观察
+USDT 报价的独立同名合约，保留作短线成交对照
+
+四链 DEX 成交｜11/24 UTC 日，较前日
+BSC  8.82 亿美元  -31.36%
+Solana  6.99 亿美元  -61.27%
+Ethereum  13.83 亿美元  -21.33%
+Base  10.72 亿美元  -11.27%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-25-am/
+
+🧭 Ave「当下主线」已上线
+👉 打开主线广场：https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

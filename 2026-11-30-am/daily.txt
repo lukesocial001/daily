@@ -1,0 +1,113 @@
+﻿【Ave 行情快报 · 11/30 早报】
+
+BTC 报 59,838.50 USDT，近 24 小时涨 1.09%。 ETH 报 1,649.22 USDT，近 24 小时涨 0.56%。 BNB 报 552.86 USDT，近 24 小时涨 0.29%。 SOL 报 71.04 USDT，近 24 小时涨 0.95%。
+
+① 马斯克计划直播用 Groktimus 玩《暗黑破坏神 IV》
+凌晨 01:51，马斯克回复玩家 rob2628，说会拿 Groktimus 的早期版本直播试打 Trample 流派。他说系统通过画面读取游戏、用键鼠操作，直播时间尚未公布。Solana 社区随后贴出 GROKTIMUS 的 SOL 池。本期跟踪的是已核同名盘里市值最高的这枚。06:22 开池以来成交 95.04 万美元，近 1 小时成交 3.87 万美元。
+马斯克回复 https://x.com/elonmusk/status/2127098052616016315
+社区贴出所选交易池 https://x.com/GroktimusMeme/status/2127186214134681971
+同池行情 https://dexscreener.com/solana/2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf
+
+② Flap 把 FMUSK 指数接进发射台，ELON6900 开出指数报价池
+昨晚 Flap 公布 FMUSK 指数为发射台报价资产。指数包含代币化 SpaceX 和特斯拉各 40%，外加 DOGE、Marscoin 各 10%。约一分钟后，ELON6900 的 FMUSK 池开出，累计成交 116.86 万美元，近 1 小时成交 7.88 万美元。
+Flap 原公告 https://x.com/flapdotsh/status/2127028427366731870
+指数成分 https://x.com/webhogwatrs/status/2127104160000827631
+ELON6900 发行页 https://flap.sh/bnb/0x2a7d54a1c7629f0b632d66cd503757d28c9c7777
+同池行情 https://www.geckoterminal.com/bsc/pools/0x7e89454938a2f47ac273932f9dc2c7461eff93b2
+
+③ Fortnite2 炒的是续作传闻，Epic 公布的是现有章节终章
+《Fortnite 2》短片在社媒流传，有人转发后问为什么还没人发币，Solana 的 Fortnite2 发行页链接了这一转发。Epic 官网公布的安排是 12 月 5 日《Fortnite》现有章节的终章活动。Fortnite2 的 SOL 主池近 24 小时成交 199.66 万美元，近 1 小时跌 27.9%。
+社区转发 https://x.com/intelligentdog9/status/2126816540162970074
+币发行页 https://pump.fun/coin/Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw
+Epic 官方活动公告 https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5
+同池行情 https://dexscreener.com/solana/14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9
+
+④ Sol Bro 旧论坛梗图被重新翻出来
+凌晨 04:03，@early404 翻出两条旧论坛帖子里的 Sol Bro 梗图，提议重新拿这个角色做梗。SOLBRO 池资料回链这条帖子与其中一份论坛存档。04:37 开出的 SOL 主池累计成交 161.06 万美元，近 1 小时跌 23.4%，成交 9.94 万美元。
+社区原帖 https://x.com/early404/status/2127131472934863020
+旧论坛存档 https://warosu.org/biz/thread/53062830#p53062830
+同池行情 https://dexscreener.com/solana/APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac
+
+⑤ Elysium 周末成交回升，Montra 面板记录两天销毁约 431 万枚
+按完整 UTC 自然日，Elysium 的 DEX 成交由 11/28 的约 4,858 万美元升至 11/29 的约 7,751 万美元。Montra 官方回购面板显示，两天自动回购后累计销毁约 431 万枚 MONTRA。MONTRA/KNTQ 原池近 24 小时涨 45.8%，成交 150.22 万美元，低于周五下午同池约 193.90 万美元的读数。Montra 周末公告称，空投暂未开放领取。
+Elysium DEX 完整日 https://defillama.com/dexs/chain/elysium
+项目回购销毁面板 https://api.montramarkets.xyz/api/buyback
+空投状态 https://x.com/MontraXYZ/status/2126752950609727531
+同池行情 https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+
+⑥ 续报｜Flap 第七轮买的是另一只「蚂蚁」
+周五晚间，Flap 第七轮在同一个 ANTB 池做完 12 笔回购，共用约 150.62 ANTB 买回约 1,702.06 万枚「蚂蚁」。第七轮公告在周六凌晨发出，本轮标的与上期第六轮的 ANT 分属两枚合约。第七轮标的原池近 24 小时成交 18.76 万美元。
+第七轮公告与交易链接 https://x.com/flap_eco/status/2126389706976039068
+同池行情 https://dexscreener.com/bsc/0x2000049628c28ed6cbddd840bf73ba00be588421
+
+⑦ BSC 观察｜「牛逼」原池成交较上周五放大
+「牛逼」SPCXB 原主池近 24 小时涨 79.8%，成交 47.78 万美元，上周五午后同池的滚动 24 小时成交约 11.85 万美元。发行页沿用马斯克 11 月 9 日的原梗，暂未发现与本轮上涨直接相关的新发言。
+精确合约发行页 https://flap.sh/bnb/0x9665f094d862f4d5c221843e019b463d3c607777
+梗源原帖 https://x.com/elonmusk/status/2119629310969467053
+同池行情 https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+
+本期交易卡
+
+GROKTIMUS｜SOL
+市值 $505.82K｜主池成立以来 $950.44K｜流动性 $51.38K
+CA  569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump
+Ave  https://ave.ai/token/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump-solana
+主池  https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf
+
+ELON6900｜BSC
+市值 暂缺｜主池成立以来 $1.17M｜流动性 $30.01K
+CA  0x2a7d54a1c7629f0b632d66cd503757d28c9c7777
+Ave  https://ave.ai/token/0x2a7d54a1c7629f0b632d66cd503757d28c9c7777-bsc
+主池  https://www.geckoterminal.com/bsc/pools/0x7e89454938a2f47ac273932f9dc2c7461eff93b2
+
+Fortnite2｜SOL
+市值 $509.30K｜主池24h成交 $2.00M｜流动性 $59.82K
+CA  Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw
+Ave  https://ave.ai/token/Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw-solana
+主池  https://dexscreener.com/solana/14dejfkupjarfbkzvj6kjzpslh2xxir8kyg6g2zn59r9
+
+SOLBRO｜SOL
+市值 $108.32K｜主池成立以来 $1.61M｜流动性 $24.73K
+CA  FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump
+Ave  https://ave.ai/token/FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump-solana
+主池  https://dexscreener.com/solana/apacfmgwzyfwtbykfwlc28fghxkzfht54lvuctbkktac
+
+MONTRA｜Elysium
+市值 $20.17M｜主池24h成交 $1.50M｜流动性 $947.13K
+CA  0x063f7cc5339f92a5fd7baf3d22233044fda1f327
+Ave  https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+主池  https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+GoPlus 检测信息不完整
+
+蚂蚁｜BSC
+市值 $756.73K｜主池24h成交 $187.55K｜流动性 $113.71K
+CA  0xa4ca4968126c7fa6227c682d27bff8d8bca87777
+Ave  https://ave.ai/token/0xa4ca4968126c7fa6227c682d27bff8d8bca87777-bsc
+主池  https://dexscreener.com/bsc/0x2000049628c28ed6cbddd840bf73ba00be588421
+观察
+第七轮回购标的，区别第六轮 ANT
+
+牛逼｜BSC
+市值 $969.44K｜主池24h成交 $477.76K｜流动性 $127.18K
+CA  0x9665f094d862f4d5c221843e019b463d3c607777
+Ave  https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+主池  https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+观察
+
+四链 DEX 成交｜11/29 UTC 日，较前日
+BSC  3.45 亿美元  -45.32%
+Solana  3.58 亿美元  -55.66%
+Ethereum  7.54 亿美元  -2.65%
+Base  7.41 亿美元  +10.79%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-30-am/
+
+🧭 Ave「当下主线」
+https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

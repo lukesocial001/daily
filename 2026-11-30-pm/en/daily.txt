@@ -1,0 +1,148 @@
+﻿[Ave Market Brief | Evening | Nov 30, 2026]
+
+On BSC, an early BRUH pool drawdown and a burst of trading around Meme Mode stood out. Solana communities posted a simulated AI ranking and paid for rubber-duck orders.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  59,494.67 USDT  +1.32%
+ETH  1,656.91 USDT  +1.93%
+BNB  552.80 USDT  +1.23%
+SOL  71.55 USDT  +2.55%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 29 UTC DEX volume vs. the prior day
+BSC  $345.45M  -45.32%
+Solana  $357.66M  -55.66%
+Ethereum  $754.37M  -2.65%
+Base  $740.82M  +10.79%
+
+Volume is measured since opening for new pools and over a rolling 24 hours for older pools.
+Learn Chinese to Fly is the English display name for 学中文能飞.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. One Address Drove 82% of BRUH’s Early Turnover
+
+The Bruhvengers (BRUH) opened a USDT pool on BSC at 12:51 Beijing time. A review of its on-chain swap logs put turnover in the first 3.5 hours at about 15.99M USDT. One address initiated 185 swaps accounting for roughly 82% of turnover. In one example, the address bought with 200,000 USDT and sold back for about 199,931 USDT 12 seconds later. The pool’s price fell 77% in the latest hour. An older Solana token with the same name uses a separate contract.
+
+200,000 USDT buy  https://bscscan.com/tx/0xc37363076c8be7660b1c54445d8d47da1fcb45d26663d7931f9c78d7e6bb53d8
+Sell 12 seconds later  https://bscscan.com/tx/0x5d1bfc5d642f9ffce222b74ac68ddf487ad464c1234255c68adfbd997b2548af
+Older Solana project website  https://bruhvengers.fun/
+BRUH primary pool  https://dexscreener.com/bsc/0x05ceDAed51241BB231BC17Ddcc5fB49D5DFD33Fe
+
+BRUH | BSC
+MCap $2.19M | Since launch $16.34M | Liquidity $152.05K | 24h change Unavailable
+CA: 0x09f7ecd5a310831666ac1d6d915e8edee536559b
+Ave: https://ave.ai/token/0x09f7ecd5a310831666ac1d6d915e8edee536559b-bsc
+Primary pool: https://dexscreener.com/bsc/0x05ceDAed51241BB231BC17Ddcc5fB49D5DFD33Fe
+Observation
+
+----------------------------------------
+2. Binance Wallet Teases Meme Mode
+
+At 15:01 Beijing time, Binance Wallet teased Meme Mode, an upcoming feature that puts discovery, following, trading and review in one place. Several BSC tokens quoted the announcement. One of the larger verified launches, Just a meme (MEME), opened its USDT pool at 15:42 and traded $777K since launch, with a market cap of about $5.68M. Its Flap launch page links directly to the teaser.
+
+Binance Wallet teaser  https://x.com/BinanceWallet/status/2127296846284623957
+MEME launch page  https://flap.sh/bnb/0xaee5736f4932e9406fed85f9dca4cd0eedaa7777
+MEME primary pool  https://dexscreener.com/bsc/0xaCbEB42B1112693855052c61E3DA5246C9806d89
+
+MEME | BSC
+MCap $5.68M | Since launch $776.90K | Liquidity $215.73K | 24h change Unavailable
+CA: 0xaee5736f4932e9406fed85f9dca4cd0eedaa7777
+Ave: https://ave.ai/token/0xaee5736f4932e9406fed85f9dca4cd0eedaa7777-bsc
+Primary pool: https://dexscreener.com/bsc/0xaCbEB42B1112693855052c61E3DA5246C9806d89
+
+----------------------------------------
+3. KarenBench Posts a Simulated AI Ranking
+
+At 10:27 Beijing time, the KarenBench community posted a chart jokingly scoring AI models on refusals, lectures and warnings. The chart was labeled “Simulated.” The project’s site turns the joke into an interactive park bench that wants to speak to a manager and quotes the same mint as the Solana pool. The SOL pool traded $2.09M over 24 hours.
+
+Community’s simulated chart  https://x.com/KarenBenchMeme/status/2127227889448079681
+Interactive site and contract  https://karenbench.art/
+KarenBench primary pool  https://dexscreener.com/solana/8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL
+
+KarenBench | SOL
+MCap $4.60M | Pool 24h vol $2.09M | Liquidity $166.97K | 24h change -6.72%
+CA: 6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump
+Ave: https://ave.ai/token/6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump-solana
+Primary pool: https://dexscreener.com/solana/8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL
+
+----------------------------------------
+4. DUCK Community Places Rubber Duck Orders
+
+Solana’s Rubber Duck Family community said it ordered 17,100 rubber ducks for SpaceX Starbase, X headquarters and NVIDIA in Santa Clara. Three confirmed Solana payments totaled 6,601.08 USDC, each with a separate SP3ND order reference. The quantities and destinations come from the project. Delivery has yet to be confirmed. The DUCK/SOL pool traded $945K since launch.
+
+First order and contract  https://x.com/rubberduckfam/status/2127276582242828325
+Second order announcement  https://x.com/rubberduckfam/status/2127297818947621193
+Third order announcement  https://x.com/rubberduckfam/status/2127312239606550645
+On-chain payment 1  https://solscan.io/tx/2RZYb87rtGL7R3rZJnUuvM6PRqZSDZWnksBBQ9iNKG3QXJJ4tnwjkCpmiz1MXH2qdhP73RgvpRejQ5waJx6gLDob
+On-chain payment 2  https://solscan.io/tx/4EKHDWQoPnG5g5zmvBG1ysmjXJt9voAvDg9F6qSXfqeJTDR4fHQhDP1eKpdAQNpHawBYhSeCHntH8D2hXVjYkoCd
+On-chain payment 3  https://solscan.io/tx/2JX3MD2JQ7gNJWEFAH5jS2uFrE4vKLZrBHYaFywzvL6CGvyNTj8dXnZRgxQmbRkLDfuRehc7m7hT3Kx6gWytXsVD
+DUCK primary pool  https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+
+DUCK | SOL
+MCap $102.81K | Since launch $945.05K | Liquidity $24.12K | 24h change Unavailable
+CA: 7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump
+Ave: https://ave.ai/token/7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump-solana
+Primary pool: https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+
+----------------------------------------
+5. A Space Joke Inspires a BSC Token
+
+CGTN quoted Pakistan’s ambassador to China joking that learning Chinese might take you to space. A BSC token called Learn Chinese to Fly (学中文能飞) links to the post on its Flap launch page. Its FXIon pool opened at 09:45 Beijing time, traded $293K since launch and recorded about $8K over the latest hour. It uses a separate contract from the earlier space-themed token tracked by Ave.
+
+CGTN’s original post  https://x.com/CGTNOfficial/status/2127216039427449025
+Flap launch page  https://flap.sh/bnb/0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777
+Learn Chinese to Fly primary pool  https://dexscreener.com/bsc/0xDBcF3DAb2fCB188e712d34fF4492A362CAf5397E
+
+Learn Chinese to Fly | BSC
+MCap $21.36K | Since launch $293.02K | Liquidity $13.11K | 24h change Unavailable
+CA: 0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777
+Ave: https://ave.ai/token/0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777-bsc
+Primary pool: https://dexscreener.com/bsc/0xDBcF3DAb2fCB188e712d34fF4492A362CAf5397E
+Low pool liquidity
+
+----------------------------------------
+6. GROKTIMUS Prepares a CoinGecko Request
+
+After the morning cutoff, the GROKTIMUS community said it was preparing a CoinGecko listing request and linked to the same SOL pool. The token rose from $0.0005059 to $0.001485, about 194% higher than the morning snapshot. Since-launch volume rose from $950.4K to $1.44M. The post did not confirm a filing or approval.
+
+Community post and exact pool  https://x.com/GroktimusMeme/status/2127218911020224561
+Morning edition  https://daily.ave.ai/2026-11-30-am/
+GROKTIMUS primary pool  https://dexscreener.com/solana/2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf
+
+GROKTIMUS | SOL
+MCap $1.49M | Since launch $1.44M | Liquidity $90.52K | 24h change Unavailable
+CA: 569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump
+Ave: https://ave.ai/token/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump-solana
+Primary pool: https://dexscreener.com/solana/2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf
+Observation
+
+----------------------------------------
+7. Elysium Sets a Recent Transaction High
+
+Elysium recorded 5.87M on-chain transactions on Sunday, about 2.4 times Saturday’s count and the highest full day in the official chart. The MONTRA dashboard’s automated burn counter rose by about 699.7K tokens from the morning. One checked transaction burned about 1,077.54 MONTRA after a buyback. The original MONTRA/KNTQ pool traded $1.43M over 24 hours.
+
+Elysium official transaction chart  https://elysium.kinetiq.xyz/stats
+Ecosystem post  https://x.com/0xOmnia/status/2127256721651388655
+MONTRA buyback dashboard  https://api.montramarkets.xyz/api/buyback
+One on-chain buyback and burn  https://elyscan.live/tx/0x4c35be70694bf75e875e9a06656f39489efe9d76ff46ae0f6e0ea8b7f7d4a5ad
+MONTRA primary pool  https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+
+MONTRA | Elysium
+MCap $21.42M | Pool 24h vol $1.43M | Liquidity $997.05K | 24h change +34.63%
+CA: 0x063f7cc5339f92a5fd7baf3d22233044fda1f327
+Ave: https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+Primary pool: https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+Observation
+GoPlus check incomplete
+
+Web edition
+https://daily.ave.ai/2026-11-30-pm/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

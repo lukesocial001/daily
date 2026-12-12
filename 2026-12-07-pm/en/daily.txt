@@ -1,0 +1,99 @@
+【Ave Evening Brief · 12-07】
+
+BTC $48,121.34 +7.85%  ETH $1,503.35 +6.87%  BNB $464.02 +4.76%  SOL $62.73 +5.43%
+DEX volume (24h): Solana $586.09M -73.71%  BSC $713.28M -41.11%  Base $982.25M -52.57%  Ethereum $1.41B -71.11%
+Card figures follow the stated pool and time window.
+
+# AMC CEO plans delisting letters
+AMC Theatres CEO Adam Aron said the company would write to 17 trading platforms, including Robinhood, to request the delisting of a token he called AMC: A Meme Coin. He said the company was not involved and did not endorse it. His post gave no contract address. Separately, a namesake MEME pool on Robinhood Chain traded $4.11M in 24 hours, including $4.09M over six hours.
+Adam Aron’s post  https://x.com/CEOAdam/status/2129787824014610545
+A Meme Coin (Robinhood)
+MCap $8.20M · Pool 24h vol $4.11M · Liquidity $1.22M · 24h change +116.00%
+GoPlus check incomplete
+Pool: 0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071
+CA: `0x385f4f8ae47651ce5f58f5265395a669f8281e18`
+Ave: https://ave.ai/token/0x385f4f8ae47651ce5f58f5265395a669f8281e18-robinhood
+
+# BSC's Mianmian gives back gains
+The BSC launch page for Mianmian links to an older community post about Duofu, a dog in a hat. Its USDT pool opened in the afternoon and traded $2.80M since launch, with $185.23K in liquidity. The price fell 67.93% in one hour.
+Community source  https://x.com/hhhhha7rka/status/2129380179818790981
+Exact launch page  https://flap.sh/bnb/0xb96ee179673c477e6b4656dfdecb3658b4257777
+面面 (BSC)
+MCap $4.11M · Since launch $2.80M · Liquidity $185.23K · 24h change Unavailable
+Pool: 0xa4267c210cAcF684b3D25296288E53aCB05a1ddf
+CA: `0xb96ee179673c477e6b4656dfdecb3658b4257777`
+Ave: https://ave.ai/token/0xb96ee179673c477e6b4656dfdecb3658b4257777-bsc
+
+# Longjing reaches BSC
+An X user said IShowSpeed and viewers chanted “Longjing” on stream. The BSC launch page links to that community post. The pool opened about two seconds after the post and traded $656.37K since launch, with $25.47K in liquidity.
+Community post  https://x.com/in927772/status/2129825653524762815
+Exact launch page  https://flap.sh/bnb/0x16d2577987bc16e06ac9c56566393a5ffb557777
+龙井 (BSC)
+MCap $79.36K · Since launch $656.37K · Liquidity $25.47K · 24h change Unavailable
+Pool: 0x4aC3A70bB6C1e819f8a832a52AD672c8e33eBAD0
+CA: `0x16d2577987bc16e06ac9c56566393a5ffb557777`
+Ave: https://ave.ai/token/0x16d2577987bc16e06ac9c56566393a5ffb557777-bsc
+
+# PumpFrog's uphill frog returns
+The PumpFrog community posted an image of a green frog pushing a large P uphill, then shared its Solana contract and continued the story in the afternoon. The main pool traded $1.35M since launch, with $97.82K in liquidity.
+Original meme  https://x.com/thepfrogz/status/2129758565510562053
+Contract announcement  https://x.com/thepfrogz/status/2129760925884502464
+Afternoon follow-up  https://x.com/thepfrogz/status/2129803472493318197
+PumpFrog (SOL)
+MCap $2.00M · Since launch $1.35M · Liquidity $97.82K · 24h change Unavailable
+Pool: 4jMyuPXzdcK9y2h3RZVNYLvyqvE1RighzCsbwQYVt6NR
+CA: `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+Ave: https://ave.ai/token/ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump-solana
+
+# Isobath opens a kHYPE lending beta
+Isobath opened an Elysium beta for borrowing USDC against kHYPE. The caps are 5,000 USDC in lending and $5,000 in collateral, with a maximum loan-to-value ratio of 70%. An initial 200 USDC deposit is visible on-chain. A borrowing transaction remains unverified.
+Market announcement  https://x.com/useisobath/status/2129853701074329873
+First deposit receipt  https://elysium.kinetiq.xyz/tx/0x03fb58677d0f6068da02e09e0fe2c481299da157134578edf126ab7d6284a49c
+Project’s deposit note  https://x.com/useisobath/status/2129855602524316120
+ISOB (Elysium)
+MCap $285.90K · Pool 24h vol $318.31K · Liquidity $45.11K · 24h change +83.02%
+GoPlus check incomplete
+Pool: 0xe4ede7726d4a0c3e5ccbd3e7350e0e7144345487dfc5db4f62a7b6a85a105d9a
+CA: `0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43`
+Ave: https://ave.ai/token/0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43-elysium
+
+# BLIP details card top-ups
+Blip says users can swap Solana tokens such as USDC and USDT into SOL through 0x in the app before topping up their card. CoinGecko listed the same mint tracked in the morning brief. The original pool rose 59.02% in six hours, with $280.20K in volume.
+Funding update  https://x.com/Blip_Cards/status/2129791127423193125
+CoinGecko listing  https://www.coingecko.com/en/coins/blip
+BLIP (SOL)
+MCap $477.12K · Since launch $3.03M · Liquidity $64.87K · 24h change Unavailable
+Observation
+Pool: 2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA: `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave: https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# TCC confirms Rayquaza pack 411
+TCC confirmed that the Japanese PSA 10 Rayquaza tracked in the morning brief came from pack 411. Its tracker rose from 436 to 437 total pulls, with one S-tier card. Binance Wallet also listed graded Pokémon card packs in its product update.
+TCC confirmation  https://x.com/tradingcardbnb/status/2129789666048008701
+Pull tracker  https://www.tcc.online/api/pulls
+Binance Wallet update  https://x.com/BinanceWallet/status/2129787768725471526
+TCC (BSC)
+MCap $713.50K · Pool 24h vol $170.48K · Liquidity $73.83K · 24h change +30.86%
+Observation
+Pool: 0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA: `0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave: https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+# LandSpace confirms its Zhuhai booth
+LandSpace announced its H11 W16 booth at the Zhuhai Airshow for Dec. 7–13. It gave no date for the next Zhuque-3 launch. The original 中国人能飞 pool traded $8.68K in six hours.
+LandSpace announcement  https://x.com/LandSpace_Tech/status/2129769559205048590
+中国人能飞 (BSC)
+MCap $480.22K · Pool 24h vol $45.60K · Liquidity $98.31K · 24h change -2.88%
+Observation
+Pool: 0x8650B97Cc260125119D8c6FBE7cCe69A2676eE49
+CA: `0x108876c3df3d893350e9b780563b3697aa3e7777`
+Ave: https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+# Risk: So Did Jesus leaves the watchlist
+The original Ethereum pool’s liquidity fell from about $281.5K in the morning brief to $1,505. Other addresses had already made large sales when a separate address sold about 964.8 million tokens in four swaps for 34.54 ETH. Wallet attribution and the full cause of the liquidity decline remain unverified. The token has been removed from the watchlist.
+One sale on-chain  https://etherscan.io/tx/0x3c2529890d79bae873d20842a2aed990e05345c8d63b318fce16c6fc53890920
+Second example  https://etherscan.io/tx/0x61f3ec69e5e16c73a224a557f052e7a7078afd20c4279ee90d26d30fa8843f79
+Original pool  https://www.geckoterminal.com/eth/pools/0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8
+
+For information only. Not investment advice. · ave.ai

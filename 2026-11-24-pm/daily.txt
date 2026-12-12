@@ -1,0 +1,97 @@
+﻿Ave 行情快报 · 11/24 晚报
+
+Solana 社区把黄仁勋复任梗画成撒钞票的「GPU 教父」。GROKIA 发了特斯拉主题 ASMR 短片，NOHR 把 AI 员工上班换币写成办公室段子。收稿前，Solana 老 ANSEM 原池近一小时成交 506.10 万美元，价格跌 48.46%。
+
+市场概览｜北京时间 17:32，BTC 报 60,030.00 USDT，近 24 小时跌 2.60%。ETH 报 1,687.15 USDT，近 24 小时跌 2.38%。BNB 报 548.60 USDT，近 24 小时跌 1.85%。SOL 报 70.92 USDT，近 24 小时跌 2.38%。主池行情以北京时间 17:33 为准，老 ANSEM 另取 17:36 收稿前快照。 币安现货 https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+
+① 黄仁勋复任梗延展出「GPU 教父」版
+
+11:55，Four.Meme 中文账号在 CZ 的黄仁勋复任评论下调侃，周末群聊一转眼就从「完了」切到了「回来了」。Solana 的 DONJENSEN 项目号上午公开完整合约，16:03 又发了黑色轿车里角色撒钞票的二创配图。其 SOL 原池开池以来成交 120.61 万美元。BSC 两枚 JACKET 分属不同合约，新 USDT 池近一小时成交 46.84 万美元，老 NVDAB 池为 8.23 万美元。 Four.Meme 回复 https://x.com/fourdotmemezh/status/2125075700281663953 · DONJENSEN 角色配图 https://x.com/donjensenx/status/2125138156630823169 · 合约原帖 https://x.com/donjensenx/status/2125059330374582284 · 项目页 https://donjensen.site/
+
+DONJENSEN · Solana / SOL
+市值 233.03 万美元，开池以来成交 120.61 万美元，流动性 11.07 万美元。
+CA  5LDowscYVD3a6ZS4m8gCqG5nU16eLTwRXhciFi1bpump
+Ave  https://ave.ai/token/5LDowscYVD3a6ZS4m8gCqG5nU16eLTwRXhciFi1bpump-solana
+交易池  https://dexscreener.com/solana/7v3yununayz6kwbaxjsd3txnk2wt92q18zjib677nnso
+新 JACKET · BSC / USDT
+市值 60.29 万美元，开池以来成交 631.26 万美元，流动性 17.26 万美元。
+CA  0x1535daf85e77363c6a9101dd7bc3ccec1bf97777
+Ave  https://ave.ai/token/0x1535daf85e77363c6a9101dd7bc3ccec1bf97777-bsc
+交易池  https://dexscreener.com/bsc/0x05b01bb64ae26d3aa84fdb6692c606ef5d8b9098
+老 JACKET · BSC / NVDAB
+市值 174.31 万美元，近 24 小时成交 474.18 万美元，流动性 18.39 万美元。
+CA  0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave  https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+交易池  https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+② GROKIA 发特斯拉主题短片
+
+GROKIA 项目号将带 Grok 字样的角色做成独立 AI 账号。它上午贴出 SOL 交易池后，14:13 又以角色口吻放出一段特斯拉主题的 ASMR 短片。SOL 原池开池以来成交 218.83 万美元，最近一小时成交 5.19 万美元。 角色短片 https://x.com/GrokiaMeme/status/2125110632836174296 · 项目号所贴交易池 https://x.com/GrokiaMeme/status/2125053801132646755 · 项目页 https://grokiasol.fun/
+
+GROKIA · Solana / SOL
+市值 298.18 万美元，开池以来成交 218.83 万美元，流动性 13.00 万美元。
+CA  3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump
+Ave  https://ave.ai/token/3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump-solana
+交易池  https://dexscreener.com/solana/cpfb8ptvj8uzu55nkj6sx4kmv6zve7j2t3c22mlgcvgg
+
+③ NOHR 的 AI 办公室新段子
+
+NOHR 走的是「全员 AI 员工」的办公室喜剧设定。16:37，项目号发新段子，写市场 AI 向财务 AI 表白，人事机器人提醒同事别在上班时间换币。稍早，Fourtis 上架公告账号也发文贴出同一枚 Solana 合约。NOHR 的 SOL 原池近 24 小时成交 139.66 万美元。 项目段子 https://x.com/nohrfun/status/2125146653669941308 · 项目页 https://nohr.fun/ · 上架公告帖 https://x.com/fourtislisting/status/2125145492313018597
+
+NOHR · Solana / SOL
+市值 348.12 万美元，近 24 小时成交 139.66 万美元，流动性 14.30 万美元。
+CA  Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump
+Ave  https://ave.ai/token/Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump-solana
+交易池  https://dexscreener.com/solana/fbqxu5ezpbbv4vktfd83qperygcotcvqzrtabsxhqs2m
+
+④ JIMMY 午间开 X 群，下午再发合约
+
+早报候补 JIMMY 用的是「惹毛了」的旧反应梗。11:26 项目号宣布开 X 群，16:00 又配图重发同一枚 Solana 合约。05:11 开盘的原池开池以来累计成交 237.28 万美元，最近一小时价格跌 22.03%。 项目开群帖 https://x.com/JimmyRustlesSOL/status/2125068540386639883 · 下午合约帖 https://x.com/JimmyRustlesSOL/status/2125137344001151429 · 项目引用的旧梗 https://x.com/JimmyRustlesSOL/status/2124990920072499212
+
+JIMMY · Solana / SOL
+市值 42.01 万美元，开池以来成交 237.28 万美元，流动性 5.24 万美元。
+CA  38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump
+Ave  https://ave.ai/token/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump-solana
+交易池  https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq
+
+⑤ Solana 观察｜老 ANSEM 原池放量急跌
+
+下午盘面冒出多个 ANSEM 同名合约，六月开盘的老版 The Black Bull 与今日新池分属独立合约。17:36，老版 SOL 原池近一小时成交 506.10 万美元，同窗价格急跌 48.46%。项目账号 17:10 曾发帖提到 ANSEM，盘面异动原因仍待查。 项目原帖 https://x.com/BlackBullSol/status/2125155081121411497 · 原池 https://dexscreener.com/solana/fnzky6x7entq1er3d225dqyt7ybfka4pskbmqhb8l3cc
+
+老 ANSEM（Black Bull）· Solana / SOL
+市值 1883.59 万美元，近 24 小时成交 539.23 万美元，流动性 73.96 万美元。
+CA  9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump
+Ave  https://ave.ai/token/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump-solana
+交易池  https://dexscreener.com/solana/fnzky6x7entq1er3d225dqyt7ybfka4pskbmqhb8l3cc
+
+⑥ BSC 观察｜Genius 开放 ANTB 报价
+
+Genius.fun 今日开放以 ANTB 报价发币。Ryan Myher 随后发文称自己买入了一枚这类报价币，但帖中未披露所买代币的完整合约。早报已刊的两枚蚂蚁各有独立 ANTB 原池，本次同池复查近 24 小时成交分别为 98.72 万美元和 70.94 万美元。 Genius 公告 https://x.com/GeniusTerminal/status/2125048451025220087 · Ryan Myher 原帖 https://x.com/ryanmyher/status/2125090386179952749
+
+Flap ANT · BSC / ANTB
+市值 69.04 万美元，近 24 小时成交 98.72 万美元，流动性 8.99 万美元。 GoPlus 全部卖出限制字段暂缺。
+CA  0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave  https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+交易池  https://dexscreener.com/bsc/0x8d6aa5eb54e6fd52b7cbf1ceaffbcaa636d0cfc6
+Four.Meme 蚂蚁 · BSC / ANTB
+市值 58.36 万美元，近 24 小时成交 70.94 万美元，流动性 7.83 万美元。 GoPlus 全部卖出限制字段暂缺。
+CA  0x523611ed006ef9b16f3315e36ea427fceb36ffff
+Ave  https://ave.ai/token/0x523611ed006ef9b16f3315e36ea427fceb36ffff-bsc
+交易池  https://dexscreener.com/bsc/0x243de50ddbf4762dd13e106790a3cedc3886093e
+
+⑦ Solana 观察｜AIRCOIN 接上加密募捐帖
+
+美国肺癌基金会（LCFA）14:00 发帖募集加密捐助，AIRCOIN 项目号随即引用，并于 15:07 贴出完整合约自称已募款。基金会有独立官网捐助入口，项目所报款项仍待基金会确认到账。AIRCOIN 原池开池以来成交 50.89 万美元，近一小时成交已回落至 1,452.70 美元。 基金会原帖 https://x.com/lcfamerica/status/2125107158824231049 · 基金会捐助页 https://lcfamerica.org/donate/cryptocurrency/ · 项目引用 https://x.com/AircoinPF/status/2125107991250678084 · 项目合约帖 https://x.com/AircoinPF/status/2125124220166570482
+
+AIRCOIN · Solana / SOL
+市值 5,203.00 美元，开池以来成交 50.89 万美元，流动性 4,203.11 美元。 低流动性。
+CA  ntHUtpTDBYpDknJUHhLRPbdN8GrR3p5PCyvTWwwpump
+Ave  https://ave.ai/token/ntHUtpTDBYpDknJUHhLRPbdN8GrR3p5PCyvTWwwpump-solana
+交易池  https://dexscreener.com/solana/hpjuxxqpqm336h5n2bzthkdz5eshg6zzzo38yysml9ec
+
+📲 本期网页版：https://daily.ave.ai/2026-11-24-pm/
+
+🧭 Ave「当下主线」 https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。

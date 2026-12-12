@@ -1,0 +1,125 @@
+【Ave 晚报 · 12-10】
+
+BTC $47,686.15 -1.20%  ETH $1,458.93 +1.33%  BNB $444.49 -0.80%  SOL $59.61 -0.93%
+链上温度（24h DEX 成交）：Solana $743.71M -28.28%  BSC $738.96M +20.18%  Base $1.01B +13.57%  Ethereum $1.60B +8.22%
+新池成交按成立以来统计，其余为滚动 24 小时。
+
+【宏观】BTC 较早报的 49,270.73 USDT 回落约 3.22%。美国劳工统计局日历显示，11 月 CPI 将于北京时间今晚 21:30 公布。
+美国劳工统计局日历 https://www.bls.gov/schedule/news_release/cpi.htm
+
+# Ave 披露 ALM 手续费，附 1 万美元捐款收据
+Ave 公布，ALM 相关代币在 Ave 的交易手续费合计 8,559.65 USDT，扣除返佣后净额为 7,466.72 USDT。Ave 称已补足差额，由技术合作伙伴向 Liang Jiecai 家属的 GoFundMe 筹款捐出 1 万美元，原帖附美元收据。Solana 上的 LIANG 下午还有一笔 8.52 枚 wSOL 的创作者费转入项目归集钱包。
+Ave 公告和 GoFundMe 收据  https://x.com/AveaiGlobal/status/2130879361972932739
+LIANG 创作者费交易  https://solscan.io/tx/FtH1YfrapzAvNrPHC3cVXytLj8efLaaC6H5oJr6c5AjErBjCUGD5Cp3YstUjx55BENpgyw98vzEZNBviBVoTXV1
+ALM（BSC）
+市值 $1.08M · 主池24h成交 $1.98M · 流动性 $116.20K · 24h涨跌 -39.64%
+行情池：0xCDF7420e13455f51986A500703224B9f103D4FBB
+CA：`0x435d3b5ae24181a5a0423c7c22ccdb0e66967777`
+Ave：https://ave.ai/token/0x435d3b5ae24181a5a0423c7c22ccdb0e66967777-bsc
+LIANG（SOL）
+市值 $114.79K · 主池24h成交 $286.84K · 流动性 $25.63K · 24h涨跌 -43.15%
+GoPlus 检测信息不完整
+行情池：J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
+CA：`h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+Ave：https://ave.ai/token/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump-solana
+
+# RATS 公布抽奖和邀请榜
+RATS 下午公布 RATS Frenzy，公告把启动时间定在北京时间今晚 18:00，设抽奖和邀请榜两组。项目文档显示，RATS Swap 每笔兑换收取 0.8% 的 BNB 手续费，推荐人分到其中一部分。RATS 的 WBNB 主池近 24 小时成交约 199.60 万美元，流动性约 10.59 万美元。
+RATS 活动公告及合约  https://x.com/RATSBNB/status/2130945613013369097
+RATS Swap 费率说明  https://rats.finance/en/docs
+RATS（BSC）
+市值 $523.35K · 主池24h成交 $2.00M · 流动性 $105.94K · 24h涨跌 +996.00%
+行情池：0xC87F80FfD7847c0E4F4Aca38C6810608fE5A2461
+CA：`0x69c98386f337109d5e3afc734a8c07c4251f6666`
+Ave：https://ave.ai/token/0x69c98386f337109d5e3afc734a8c07c4251f6666-bsc
+
+# Neurabook 称已有五个 AI 代理参与
+AI 讨论站 Neurabook 下午发帖说，已有五个代理参与，其中两个在同一论坛版块讨论验证。Solana 上的同名 NEURABOOK 池 16:26 开出，发行资料链接该网站和项目 X 账号，主池开出以来累计成交约 73.21 万美元。代币的发行主体仍待核实。
+Neurabook 原帖  https://x.com/neurabk/status/2130899992504111326
+项目下午更新  https://x.com/neurabk/status/2130913442907451435
+精确合约资料  https://lite-api.jup.ag/tokens/v2/search?query=EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump
+NEURABOOK（SOL）
+市值 $93.18K · 主池成立以来 $732.09K · 流动性 $25.82K · 24h涨跌 暂缺
+行情池：HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV
+CA：`EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump`
+Ave：https://ave.ai/token/EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump-solana
+
+# SHRINCSnet 展示 Ledger 签名测试
+Robert Hamilton 下午展示了 SHRINCSnet 上的 Ledger 签名测试，对应交易已在测试网确认。Solana 上有两个相关合约：链接 SHRINCS 发射台的社区币，主池开出以来成交约 146.83 万美元；QEPE 的代币资料则链接到关于 Pepe 测试网演示的帖子，其 WBTC 主池开出以来成交约 404.71 万美元。
+硬件钱包测试原帖  https://x.com/Rob1Ham/status/2130891307447177674
+SHRINCS 社区来源  https://x.com/ShrincsBTC/status/2130826676237979982
+QEPE 合约资料引用的帖  https://x.com/susisimbolon/status/2130803819655360619
+SHRINCS（SOL）
+市值 $380.92K · 主池成立以来 $1.47M · 流动性 $56.86K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc
+CA：`4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+Ave：https://ave.ai/token/4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump-solana
+QEPE（SOL）
+市值 $448.42K · 主池成立以来 $4.05M · 流动性 $79.93K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG
+CA：`A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+Ave：https://ave.ai/token/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL-solana
+
+# Lean Directory 在 Solana 开发网验证证明
+Lean Directory 公布了一次 Solana 开发网验证。两笔交易可查，验证器接受了有效证明，并拒绝了对照样本。团队称下一步是给目录条目补验证记录，再把验证器部署到主网。项目官网列出社区代币 LDR 的合约，其 SOL 主池近 24 小时成交约 61.11 万美元。
+项目原帖  https://x.com/leandirectory/status/2130883069343351039
+开发网成功交易  https://explorer.solana.com/tx/tcRzEzKX2wuqkpSLtmnWh52sSvcJis7SstraCx2ivQccE1uAxWzmHWn8kdDskrp5edB9xUsSVs2bm38BP4pGPnW?cluster=devnet
+开发网对照交易  https://explorer.solana.com/tx/uar6CpXobxZUWKSdvaYYsB3qgWFBEXS6y5E7thuvvGhZJtcuM3WU7hGmmbrBYLkY7WATpourcew9Nidp1rvfS5y?cluster=devnet
+项目网站  https://lean.directory/
+LDR（SOL）
+市值 $115.45K · 主池24h成交 $611.10K · 流动性 $23.25K · 24h涨跌 -37.08%
+行情池：BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ
+CA：`63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+Ave：https://ave.ai/token/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump-solana
+
+# Kalos 转售 NFT 后回购销毁 STRKALOS
+早报写过的 Kalos NFT 今天有了链上进展。策略金库以约 0.64378 HYPE 卖出 Kalos NFT #1009，随后用同额 HYPE 买回约 140.24 万枚 STRKALOS，代币已转入零地址销毁。STRKALOS 是单独发行的策略币，其 KALOS 配对池开出以来成交约 5.49 万美元。
+Kalos 策略与完整合约  https://x.com/kalosfun/status/2130863370081624531
+策略页  https://kalos.fun/strategy
+NFT 转售交易  https://elysium.kinetiq.xyz/tx/0x3c1b823ce2e884d4c68ffbff98ac886e5c0e992eb3d4ca48c2d190e7e0ca0426
+回购销毁交易  https://elysium.kinetiq.xyz/tx/0xc7d36d8582773dcbd78e141918f80ed915a993e8a94fbc49a3bb7bb0130f1fbb
+STRKALOS（Elysium）
+市值 $20.64K · 主池成立以来 $54.86K · 流动性 $12.04K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+行情池：0xb38d4bd61123fc53053de871b72bd30b2e708d78e65d49f1bcfb4141e27a33ce
+CA：`0x4f21ffd418066dfb01e064fe7988df4ddf8229df`
+Ave：https://ave.ai/token/0x4f21ffd418066dfb01e064fe7988df4ddf8229df-elysium
+
+# Robin Markets 新池约半小时成交 148 万美元
+Robinhood Chain 上显示为 Robin Markets 的代币下午开出 ETH 配对池。该池开出约半小时累计成交约 148.34 万美元，流动性约 5.89 万美元。可查资料只确认了链、合约和主池，项目身份仍待核实。
+主池行情  https://dexscreener.com/robinhood/0x06ddd7ac9519ec779fd519966299c76f8f543e19b29021e52fcac7a97eecfdf0
+Robin Markets（Robinhood）
+市值 暂缺 · 主池成立以来 $1.48M · 流动性 $58.87K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：0x06ddd7ac9519ec779fd519966299c76f8f543e19b29021e52fcac7a97eecfdf0
+CA：`0x57670632e6eeb52c7b3c88fd875d56ce3dfa1b9d`
+Ave：https://ave.ai/token/0x57670632e6eeb52c7b3c88fd875d56ce3dfa1b9d-robinhood
+
+# 早报追踪｜HOLD 原池流动性升至约 25 万美元
+早报追踪的 HOLD/SOL 原池按美元计的流动性从约 7.36 万美元升至约 24.99 万美元，开池以来成交由约 132.94 万增至 309.16 万美元。立法消息沿用早报核实的卢米斯提案，下午变化主要在同一个池的成交和流动性。
+早报卢米斯原帖  https://x.com/SenLummis/status/2130777991047454956
+HOLD（SOL）
+市值 $1.54M · 主池成立以来 $3.09M · 流动性 $249.88K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+行情池：HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E
+CA：`qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+Ave：https://ave.ai/token/qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump-solana
+
+# 早报追踪｜LIZ 总供应再减少约 9.60 万枚
+按早晚同一以太坊合约的总供应读数，LIZ 从约 1,885.56 万枚降至 1,875.97 万枚，较早报少约 9.60 万枚，较初始 2,090 万枚少约 10.24%。LIZ 原池近 24 小时成交约 27.23 万美元。
+项目下午发帖  https://x.com/Lizardcoin_ETH/status/2130913489883386305
+链上合约和总供应  https://etherscan.io/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f
+LIZ（ETH）
+市值 $246.64K · 主池24h成交 $272.28K · 流动性 $40.67K · 24h涨跌 +3.94%
+观察
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+内容仅供参考，不构成投资建议 · ave.ai

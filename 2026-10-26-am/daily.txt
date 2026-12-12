@@ -1,0 +1,57 @@
+【Ave 早报 · 10-26】
+
+BTC $79,693.47 -1.43%  ETH $2,308.67 -2.30%  BNB $738.19 -0.71%  SOL $100.96 -1.38%
+链上温度（24h DEX 成交）：Solana $1.35B -5.23%  BSC $698.53M -24.24%  Base $702.36M -12.69%  Ethereum $726.37M -20.04%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# Agent 生态扩散
+币安华语今晨继续讨论 Agent ID，GANG 主打面向 Agent 的发射平台，昨夜新增分享功能。
+相关币主池 24h 合计成交 $1.79M
+GANG（BSC）
+市值 $3.42M · 主池24h $1.79M
+CA：`0x0c6302401aa5325c2e36f170f52c00b1d220b405`
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+# 中文梗走势分化
+BSC 中文 Meme 延续交易：年年新增 CoinGecko 收录，牛币围绕富途支持 BNB 的旧消息发酵，中国人能飞则出现回撤。
+相关币主池 24h 合计成交 $10.33M
+年年（BSC）
+市值 $4.47M · 主池24h $642.76K
+CA：`0xf4d5765e448774ed9482870420da7c3c4c787777`
+Ave：https://ave.ai/token/0xf4d5765e448774ed9482870420da7c3c4c787777-bsc
+牛币（富途牛牛）（BSC）
+市值 $876.68K · 主池24h $9.45M
+CA：`0x8392aa54caa140d47db3ee902b52e069c7aa7777`
+Ave：https://ave.ai/token/0x8392aa54caa140d47db3ee902b52e069c7aa7777-bsc
+中国人能飞（BSC）
+市值 $1.73M · 主池24h $234.76K
+CA：`0x108876c3df3d893350e9b780563b3697aa3e7777`
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+# 股票权益争议成梗
+代币化股票的权益争议在 X 发酵，社区演绎出“Not My Stock”，Ethereum 社区随后推出同名 Meme。
+相关币主池 24h 合计成交 $395.67K
+NMS（ETH社区衍生版）（ETH）
+市值 $308.84K · 主池24h $395.67K
+CA：`0x9aadff27f671639468d8663b740f918f9f364ea7`
+Ave：https://ave.ai/token/0x9aadff27f671639468d8663b740f918f9f364ea7-eth
+
+# Carti 戴帽狗话题
+Carti 账号今晨发布戴帽狗图片，Solana 社区围绕戴帽狗梗展开讨论。经典 WIF 列作同类观察。
+相关币主池 24h 合计成交 $164.71K
+WIF · 同类观察（SOL）
+市值 $177.49M · 主池24h $164.71K
+CA：`EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm`
+Ave：https://ave.ai/token/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm-solana
+
+# 总统人物配对玩法
+Solana 上的总统主题项目发布政治人物币与主币的配对展示，把总统人物梗做成系列玩法。
+相关币主池 24h 合计成交 $2.12M
+PRESIDENT（SOL）
+市值 $231.07K · 主池24h $2.12M
+CA：`3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump`
+Ave：https://ave.ai/token/3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

@@ -1,0 +1,99 @@
+【Ave 晚报 · 12-07】
+
+BTC $48,121.34 +7.85%  ETH $1,503.35 +6.87%  BNB $464.02 +4.76%  SOL $62.73 +5.43%
+链上温度（24h DEX 成交）：Solana $586.09M -73.71%  BSC $713.28M -41.11%  Base $982.25M -52.57%  Ethereum $1.41B -71.11%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# AMC CEO 拟要求 17 家平台下架同名币
+AMC 院线 CEO Adam Aron 说，公司本周将发函给包括 Robinhood 在内的 17 家交易平台，要求下架他所称的「AMC: A Meme Coin」。他表示 AMC 未参与该币，也未为其背书。原帖没有列合约地址。另查到 Robinhood Chain 上一只同名 MEME 主池，近 24 小时成交 410.81 万美元，其中近 6 小时成交 408.70 万美元。
+Adam Aron 原帖  https://x.com/CEOAdam/status/2129787824014610545
+A Meme Coin（Robinhood）
+市值 $8.20M · 主池24h成交 $4.11M · 流动性 $1.22M · 24h涨跌 +116.00%
+GoPlus 检测信息不完整
+行情池：0x27ccf0a6d1ee74840220715bcca7d3b01e0d33aa30d0259b47ae1585b3f4c071
+CA：`0x385f4f8ae47651ce5f58f5265395a669f8281e18`
+Ave：https://ave.ai/token/0x385f4f8ae47651ce5f58f5265395a669f8281e18-robinhood
+
+# 戴帽狗多福旧梗走红，BSC「面面」冲高回落
+BSC「面面」的发行页引用了一条关于戴帽狗多福的社区帖。这只下午开出的 USDT 主池成立以来成交 279.50 万美元，流动性约 18.52 万美元，近 1 小时价格跌 67.93%。
+社区出处  https://x.com/hhhhha7rka/status/2129380179818790981
+精确发行页  https://flap.sh/bnb/0xb96ee179673c477e6b4656dfdecb3658b4257777
+面面（BSC）
+市值 $4.11M · 主池成立以来 $2.80M · 流动性 $185.23K · 24h涨跌 暂缺
+行情池：0xa4267c210cAcF684b3D25296288E53aCB05a1ddf
+CA：`0xb96ee179673c477e6b4656dfdecb3658b4257777`
+Ave：https://ave.ai/token/0xb96ee179673c477e6b4656dfdecb3658b4257777-bsc
+
+# 社区把「龙井」直播梗做成 BSC 新币
+有 X 用户发帖说，IShowSpeed（甲亢哥）在直播间喊「龙井」，观众也跟着喊。BSC 发行页引用了这条社区帖，主池约两秒后开出。成立以来成交 65.64 万美元，流动性约 2.55 万美元。
+社区传播帖  https://x.com/in927772/status/2129825653524762815
+精确发行页  https://flap.sh/bnb/0x16d2577987bc16e06ac9c56566393a5ffb557777
+龙井（BSC）
+市值 $79.36K · 主池成立以来 $656.37K · 流动性 $25.47K · 24h涨跌 暂缺
+行情池：0x4aC3A70bB6C1e819f8a832a52AD672c8e33eBAD0
+CA：`0x16d2577987bc16e06ac9c56566393a5ffb557777`
+Ave：https://ave.ai/token/0x16d2577987bc16e06ac9c56566393a5ffb557777-bsc
+
+# PumpFrog 下午续写推 P 青蛙
+PumpFrog 社区上午贴出一张绿蛙推着字母 P 上山的图，随后公布 Solana 合约，下午又发布了角色故事。主池成立以来成交 135.21 万美元，流动性约 9.78 万美元。
+梗图原帖  https://x.com/thepfrogz/status/2129758565510562053
+社区合约帖  https://x.com/thepfrogz/status/2129760925884502464
+下午故事续帖  https://x.com/thepfrogz/status/2129803472493318197
+PumpFrog（SOL）
+市值 $2.00M · 主池成立以来 $1.35M · 流动性 $97.82K · 24h涨跌 暂缺
+行情池：4jMyuPXzdcK9y2h3RZVNYLvyqvE1RighzCsbwQYVt6NR
+CA：`ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+Ave：https://ave.ai/token/ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump-solana
+
+# Isobath 开放 kHYPE 抵押借贷测试
+Isobath 在 Elysium 开放 kHYPE 抵押借 USDC 的测试市场。放贷池上限为 5,000 USDC，抵押额上限为 5,000 美元，最高借款比例为抵押品价值的 70%。链上已见首笔 200 USDC 存入借贷池，暂未核实有借款发生。
+测试市场公告  https://x.com/useisobath/status/2129853701074329873
+首笔存入回执  https://elysium.kinetiq.xyz/tx/0x03fb58677d0f6068da02e09e0fe2c481299da157134578edf126ab7d6284a49c
+项目存款说明  https://x.com/useisobath/status/2129855602524316120
+ISOB（Elysium）
+市值 $285.90K · 主池24h成交 $318.31K · 流动性 $45.11K · 24h涨跌 +83.02%
+GoPlus 检测信息不完整
+行情池：0xe4ede7726d4a0c3e5ccbd3e7350e0e7144345487dfc5db4f62a7b6a85a105d9a
+CA：`0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43`
+Ave：https://ave.ai/token/0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43-elysium
+
+# BLIP 公布充值步骤，原合约获收录
+Blip 称用户在应用内可通过 0x 将 USDC、USDT 等 Solana 上的代币换成 SOL，再给卡充值。CoinGecko 下午收录了早报跟踪的同一合约。BLIP 原池近 6 小时价格涨 59.02%，成交 28.02 万美元。
+Blip 充值说明  https://x.com/Blip_Cards/status/2129791127423193125
+CoinGecko 收录  https://www.coingecko.com/en/coins/blip
+BLIP（SOL）
+市值 $477.12K · 主池成立以来 $3.03M · 流动性 $64.87K · 24h涨跌 暂缺
+观察
+行情池：2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA：`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave：https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# TCC 首张 S 档裂空座开自第 411 包
+TCC 确认，早报跟踪的日版 PSA 10 裂空座开自第 411 包。项目看板总开包数由早报的 436 增至 437，S 档仍为 1 张。币安钱包也在当天的功能更新中列出了评级宝可梦卡包。
+项目编号确认  https://x.com/tradingcardbnb/status/2129789666048008701
+公开开包记录  https://www.tcc.online/api/pulls
+币安钱包更新  https://x.com/BinanceWallet/status/2129787768725471526
+TCC（BSC）
+市值 $713.50K · 主池24h成交 $170.48K · 流动性 $73.83K · 24h涨跌 +30.86%
+观察
+行情池：0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+# 「中国人能飞」追踪｜蓝箭公布珠海展位
+蓝箭航天公布珠海航展 H11 W16 展位，开放日期为 12 月 7 日至 13 日。公告没有给出朱雀三号下次发射的时间。「中国人能飞」原池近 6 小时成交约 8,682 美元。
+蓝箭原帖  https://x.com/LandSpace_Tech/status/2129769559205048590
+中国人能飞（BSC）
+市值 $480.22K · 主池24h成交 $45.60K · 流动性 $98.31K · 24h涨跌 -2.88%
+观察
+行情池：0x8650B97Cc260125119D8c6FBE7cCe69A2676eE49
+CA：`0x108876c3df3d893350e9b780563b3697aa3e7777`
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+# 早报风险追踪 · So Did Jesus 移出观察
+早报追踪的以太坊原池流动性由约 28.15 万美元降至约 1,505 美元。原池已有多个地址大额卖出。此后，另一地址四笔共卖出约 9.65 亿枚，换得 34.54 ETH。钱包归属和流动性下降的完整原因仍待确认，本期移出观察名单。
+链上成交之一  https://etherscan.io/tx/0x3c2529890d79bae873d20842a2aed990e05345c8d63b318fce16c6fc53890920
+链上成交之二  https://etherscan.io/tx/0x61f3ec69e5e16c73a224a557f052e7a7078afd20c4279ee90d26d30fa8843f79
+原池  https://www.geckoterminal.com/eth/pools/0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8
+
+内容仅供参考，不构成投资建议 · ave.ai

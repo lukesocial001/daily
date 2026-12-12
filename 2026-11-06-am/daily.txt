@@ -1,0 +1,88 @@
+﻿【Ave 行情快报 · 早报 11/06】
+
+大盘行情（24h涨跌）
+BTC  $76,000.00  -5.67%
+ETH  $2,236.95  -7.76%
+BNB  $694.48  -3.20%
+SOL  $90.02  -6.33%
+
+链上温度（24h DEX成交）
+Solana  $2.18B  -8.59%
+BSC  $1.05B  -3.35%
+Base  $1.85B  +31.54%
+Ethereum  $2.68B  +9.73%
+
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━━━━━
+① Flap直建池新玩法
+
+BSC的Corla接入Flap直建池方案，提供币安Agent ID专属铸造模式；今晨公布新社区币回购及持续扶持计划。
+
+CORLA 社区币｜BSC
+市值 $912.50K · 主池成立以来 $5.71M
+CA：0xba300df4c929eb137e266d17d1fe6db058837777
+Ave：https://ave.ai/token/0xba300df4c929eb137e266d17d1fe6db058837777-bsc
+
+━━━━━━━━━━━━━━━━━━━━
+② BSC经典梗跟踪
+
+GM与SAFU短线回升，中国人能飞窄幅震荡；BSC经典梗延续换手，近一日表现仍承压。
+
+GM（GREEN MORNING）｜BSC
+市值 $526.16K · 主池24h成交 $202.27K
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+
+中国人能飞｜BSC
+市值 $1.34M · 主池24h成交 $124.79K
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+SAFU｜BSC · 跟踪
+延续安全梗传播，短线价格回升。
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+
+━━━━━━━━━━━━━━━━━━━━
+③ 纽约效率梗发酵
+
+纽约市长发帖将DOGE改写为COGE，Solana社区随后推出同题材Meme，COGE COIN围绕政府效率话题展开传播。
+
+COGE COIN｜SOL
+市值 $2.50M · 主池成立以来 $1.43M
+CA：8UQdy5sHMVWUWSHeA5B3ZuuAVNumjSLPXdf19MXcpump
+Ave：https://ave.ai/token/8UQdy5sHMVWUWSHeA5B3ZuuAVNumjSLPXdf19MXcpump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+④ 语音智能带出新梗
+
+Solana的DESSA把语音AI话题改成社区梗，围绕“不读教材也能学会”与快速回答持续造梗，主池成交保持活跃。
+
+DESSA｜SOL
+市值 $34.94M · 主池24h成交 $4.90M
+CA：npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump
+Ave：https://ave.ai/token/npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+⑤ 猫狗社区二创延续
+
+Solana的GATO更新游戏猫二创，JOB发布心理咨询师题材短片；两个社区各自延展角色设定，主池继续换手。
+
+GATO｜SOL
+市值 $11.30M · 主池24h成交 $2.28M
+CA：HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+
+JOB｜SOL
+市值 $3.97M · 主池24h成交 $1.27M
+CA：9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump
+Ave：https://ave.ai/token/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump-solana
+
+━━━━━━━━━━━━━━━━━━━━
+
+来 Ave 交易：下单更快、数据更全：一键买入、防夹、金狗信号推送。来 Ave 打金狗。
+
+每天上午10点、下午6点推送交易情报
+ave.ai
+
+内容仅供参考，不构成投资建议

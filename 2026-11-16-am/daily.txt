@@ -1,0 +1,184 @@
+﻿【Ave 行情快报 · 11/16 早报】
+大盘行情截至 09:16 · 币卡行情 09:16–09:19，GM 于 10:27 更新（北京时间）
+
+大盘行情（Binance 现货，滚动 24 小时涨跌）
+BTC  $64,864.97  +3.22%
+ETH  $1,811.77  +4.62%
+BNB  $593.34  +3.65%
+SOL  $71.48  +3.37%
+
+BTC 周日曾跌至 62,006 美元，今早回到 64,800 美元上方。BTC、ETH、BNB、SOL 过去 24 小时均上涨。英伟达定于北京时间周三 05:20 披露财报，美联储将在周四 03:00 公布 10 月会议纪要。
+大盘现货报价  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+Binance BTC/USDT 15 分钟 K 线  https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=15m&startTime=1794585600000&endTime=1794791700000&limit=1000
+英伟达财报时间  https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873
+美联储 11 月日程  https://www.federalreserve.gov/newsevents/2026-November.htm
+
+链上温度（DefiLlama，11/15 UTC 日 DEX 成交，较前日）
+BSC  $466.21M  -65.52%
+Solana  $483.00M  -71.21%
+Ethereum  $1,994.28M  -20.00%
+Base  $1,098.78M  -27.30%
+数据来源  https://defillama.com/dexs
+
+币卡成交按所选主池统计。未满 24 小时的新池按成立以来统计。
+
+━━━━━━━━━━━━━━━━
+一、《游戏人生》周末连开三章
+
+GANG 的首款互动游戏《游戏人生》取材于 CZ 的回忆录，玩家可以在剧情中选择不同走法，解锁不同结局。游戏代币周五开池。团队称，第 3、4 章因交易税费达到门槛而提前开放，第 5 章在累计交易税达到 15 BNB 等值后解锁。团队周日凌晨披露，累计约 115.5 万枚 GANG 已转入销毁地址。今早 GANG 主池过去 24 小时成交逾 35 万美元，游戏代币主池的流动性约 1 万美元。
+首期玩法与税费分配  https://gang.fun/api/weekly/2026-11-13
+第 3、4 章解锁原帖  https://x.com/gamelifememe/status/2121286974040584474
+第 5 章解锁原帖  https://x.com/gamelifememe/status/2121626081317040395
+游戏团队公布 GANG 销毁量  https://x.com/gamelifememe/status/2121644532744040757
+
+GANG｜BSC
+市值 $2.65M｜主池24h成交 $354.38K｜主池流动性 $219.60K
+CA：0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+主池：https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+游戏人生｜BSC
+市值 $31.11K｜主池24h成交 $15.45K｜主池流动性 $10.22K
+CA：0xe9563df445e8625a28017333d757394f8fb8abcd
+Ave：https://ave.ai/token/0xe9563df445e8625a28017333d757394f8fb8abcd-bsc
+主池：https://dexscreener.com/bsc/0xda0fc0126a916c49920428bf8f0f545e4b1aae88
+主池流动性约 1 万美元。
+
+━━━━━━━━━━━━━━━━
+二、「请回黄仁勋」成了 Solana 新梗
+
+英伟达上周宣布黄仁勋卸任，由财务长 Colette Kress 暂代 CEO。随后一封公开信以「Bring Jensen Back」为口号，呼吁董事会请他复职。马斯克周六发帖说自己也会签名。今早，Solana 社区把这句口号做成了 BJB，主池约 05:10 开出。
+英伟达 CEO 交接公告  https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+联署公开信  https://standwithjensen.com/
+马斯克回应联署原帖  https://x.com/elonmusk/status/2121345211959804234
+BJB 社区介绍原帖  https://x.com/JensenBackSol/status/2122069861757227019
+BJB 交易池公告  https://x.com/JensenBackSol/status/2122076557913268662
+BJB 官网  https://bringjensenback.site/
+
+BJB｜Solana
+市值 $2.03M｜主池成立以来成交 $1.27M｜主池流动性 $103.93K
+CA：CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump
+Ave：https://ave.ai/token/CHuLmJXz8F3YXUyv984PRxeECfSvqD5MZ3W1FoDmpump-solana
+主池：https://dexscreener.com/solana/8184mbydwzxdzswsnvdxcdvbffqqjnzqukm1qa5ll17k
+
+━━━━━━━━━━━━━━━━
+三、GTA VI 的粉色鳄鱼有了同名币
+
+《GTA VI》将于 11 月 19 日发售。上周五晚，DiscussingFilm 放出了游戏内动画《Macca & Friends》的预告。戴墨镜的粉色短吻鳄 Macca 和湿地伙伴在虚构州 Leonida 冒险，动画将在发售日登陆游戏内电视台 WEAZEL。以太坊社区把 Macca 做成同名币，并在置顶帖公布合约。取材于发售预告中粉色特技飞机的 DacityCoin 今早也仍在交易。
+Rockstar 发售时间  https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s
+DiscussingFilm 预告原帖  https://x.com/DiscussingFilm/status/2121241786525810907
+Macca 社区合约帖  https://x.com/MaccaGatorMeme/status/2121658774436114756
+DacityCoin 社区合约帖  https://x.com/audacityeth_x/status/2120175546978177352
+
+Macca｜ETH
+市值 $16.71M｜主池24h成交 $1.76M｜主池流动性 $346.46K
+CA：0x37f5dad784304ac1911b95046134c1b74e4d72a9
+Ave：https://ave.ai/token/0x37f5dad784304ac1911b95046134c1b74e4d72a9-eth
+主池：https://dexscreener.com/ethereum/0xc8348da228ba2b0940f2e569a15270927ee05307e0bcf65e19702c3cbede270a
+
+DacityCoin（AudaCity）｜ETH
+市值 $15.65M｜主池24h成交 $1.06M｜主池流动性 $335.26K
+CA：0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2
+Ave：https://ave.ai/token/0xc4700ae5a5e6cd6b70e7190a0458e568089e98e2-eth
+主池：https://dexscreener.com/ethereum/0x03310c366360cc330652b7a56cea1785546a7e30023652fe5e1313211bdcccbd
+
+━━━━━━━━━━━━━━━━
+四、StarsAI 增设 Supreme 铸造档
+
+BSC 上的 StarsAI 周六为其 Agent 项目推出 Supreme 铸造档，共 160 万份，每份 0.001 BNB。团队周日晚称，第四轮销毁约 597.6 万枚 StarsAI，累计约 4,292.9 万枚。今早主池过去 24 小时成交约 104 万美元，价格同期上涨约 175%，过去 6 小时上涨约 3%。
+StarsAI 公布 Supreme 档  https://x.com/StarsAI_BSC/status/2121365387040395558
+StarsAI 披露第 4 轮销毁  https://x.com/StarsAI_BSC/status/2121939098537710037
+StarsAI 官网  https://starsagent.org/
+
+StarsAI｜BSC
+市值 $2.16M｜主池24h成交 $1.04M｜主池流动性 $368.03K
+CA：0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039
+Ave：https://ave.ai/token/0x81c3ab2c7ee773af2ac823b8cef3c430ef11f039-bsc
+主池：https://dexscreener.com/bsc/0x38fbdd5ce58a73de08e670ad114b2a78c4298956
+
+━━━━━━━━━━━━━━━━
+五、Socks 虚拟卡增加入金资产
+
+Socks 周日下午宣布虚拟卡上线，称用户可以用支持的 Solana 资产给卡充值。团队今早称，充值支持范围扩展到更多代币化股票、现实资产代币和 Meme 币。实体卡仍在测试。Socks 代币主池同日下午开出，至今早累计成交约 213 万美元，流动性约 2.9 万美元。
+Socks 虚拟卡上线  https://x.com/SocksDotFun/status/2121895197793493385
+Socks 扩充资产范围  https://x.com/SocksDotFun/status/2122113416982659100
+Socks 实体卡测试  https://x.com/SocksDotFun/status/2122097814398443586
+Socks 官网及合约  https://www.thesocks.fun/
+
+Socks｜Solana
+市值 $139.06K｜主池成立以来成交 $2.13M｜主池流动性 $29.32K
+CA：FS1pBmZKp2Qw1atC64GoLamHstECAos9ot8bGPgDpump
+Ave：https://ave.ai/token/FS1pBmZKp2Qw1atC64GoLamHstECAos9ot8bGPgDpump-solana
+主池：https://dexscreener.com/solana/agqolmpxk7etjy74tnyepqksqqyttscrmmvgyqrkajk3
+
+━━━━━━━━━━━━━━━━
+六、Venice 延续视频生成折扣
+
+Base 上的 AI 应用 Venice 今早展示了一支创作者用 Seedance 2.5 制作的篝火短片。联合创始人 Jesse Proudman 随后称，Venice Studio 的视频模型折扣会继续。VVV 主池过去 24 小时成交约 131 万美元。
+Venice 短片原帖  https://x.com/AskVenice/status/2122024816265826808
+Jesse Proudman 谈折扣  https://x.com/jesseproudman/status/2122111151240868165
+Venice 更新日志  https://docs.venice.ai/changelog
+
+VVV｜Base
+市值 $978.68M｜主池24h成交 $1.31M｜主池流动性 $6.48M
+CA：0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf
+Ave：https://ave.ai/token/0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf-base
+主池：https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce
+合约保留增发权限。
+
+━━━━━━━━━━━━━━━━
+七、BSC 观察
+
+取材于黄仁勋黑皮衣的 Jacket，过去 24 小时上涨约 25%，最近 6 小时回落约 24%。主池过去 24 小时成交约 110 万美元。
+Jacket｜BSC
+市值 $1.50M｜主池24h成交 $1.10M｜主池流动性 $161.67K
+CA：0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave：https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+主池：https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+英伟达交接公告  https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+何一的皮衣帖  https://x.com/heyibinance/status/2121138486891942184
+
+取材于「Chinese X is 牛逼」的社区币，主池过去 24 小时成交约 20.5 万美元，上期为约 100 万美元。价格过去 24 小时上涨约 15%，最近 6 小时回落约 10%。
+牛逼｜BSC
+市值 $1.07M｜主池24h成交 $205.03K｜主池流动性 $132.04K
+CA：0x9665f094d862f4d5c221843e019b463d3c607777
+Ave：https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+主池：https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+「牛逼」社区原帖  https://x.com/0xwoou9698/status/2121043167164465428
+
+SAFU 取材于老梗「Funds are SAFU」。社区近日做了《Binance Constitution》短片，今早又发帖邀请成员参与建设。主池过去 24 小时成交约 41.5 万美元，今早的社区帖子浏览量约 530 次。
+SAFU｜BSC
+市值 $801.66K｜主池24h成交 $415.28K｜主池流动性 $116.10K
+CA：0xdd806e436dda5588bf54061c11590c77ddc87777
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+主池：https://dexscreener.com/bsc/0x13b86fcf85c9c8f5c36593822d216b8893c25450
+SAFU 今晨社区帖  https://x.com/FundsAre_Safu/status/2122059360893583782
+短片原帖  https://x.com/FundsAre_Safu/status/2121016255989551611
+
+「登箭牌」征集计划把参与者的头像拼成火箭涂装「中国人能飞」。发射日期尚未公布。主池过去 24 小时成交约 6.1 万美元。
+中国人能飞｜BSC
+市值 $1.21M｜主池24h成交 $60.80K｜主池流动性 $159.07K
+CA：0x108876c3df3d893350e9b780563b3697aa3e7777
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+主池：https://dexscreener.com/bsc/0x8650b97cc260125119d8c6fbe7cce69a2676ee49
+「登箭牌」征集转帖  https://x.com/Ayash71435569/status/2101939549652045915
+
+取材于 CZ 绿脸图的 GM，今早 10:27 市值约 172 万美元，GM/BNCB 主池过去 24 小时成交约 41.5 万美元。
+GM（GREEN MORNING）｜BSC
+市值 $1.72M｜主池24h成交 $415.03K｜主池流动性 $173.27K
+CA：0x13920fe6467e9e3c852b8d365a036c995f0f7777
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+主池：https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9
+CZ 的绿脸原帖  https://x.com/cz_binance/status/2105024133566468288
+CoinGecko 上的 Green Morning  https://www.coingecko.com/en/coins/green-morning
+
+📲 本期网页版
+https://daily.ave.ai/2026-11-16-am/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

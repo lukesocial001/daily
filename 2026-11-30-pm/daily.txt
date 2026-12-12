@@ -1,0 +1,112 @@
+﻿【Ave 行情快报 · 11/30 晚报】
+
+BTC 报 59,494.67 USDT，近 24 小时涨 1.32%。ETH 报 1,656.91 USDT，涨 1.93%。BNB 报 552.80 USDT，涨 1.23%。SOL 报 71.55 USDT，涨 2.55%。
+
+① BRUH 开池后约 3.5 小时内，单一地址占约 82% 成交
+12:51，BSC 的 The Bruhvengers（BRUH）开出 USDT 池。逐笔复算，该池开出后约 3.5 小时内成交 1,599 万 USDT，进一步核对交易发起地址，约 82% 来自同一地址发起的 185 笔兑换。两笔大额交易显示，该地址先用 20 万 USDT 买入，12 秒后卖回约 199,931 USDT。出刊前该池近 1 小时跌约 77%。Solana 的同名老盘是另一份合约。
+20 万 USDT 买入 https://bscscan.com/tx/0xc37363076c8be7660b1c54445d8d47da1fcb45d26663d7931f9c78d7e6bb53d8
+12 秒后卖出 https://bscscan.com/tx/0x5d1bfc5d642f9ffce222b74ac68ddf487ad464c1234255c68adfbd997b2548af
+Solana 同名老项目 https://bruhvengers.fun/
+
+② 币安钱包预告 Meme Mode，BSC 社区新币接梗
+15:01，币安钱包预告 Meme Mode，将发现、跟单、交易和复盘放在同一个入口，原帖写的是「即将推出」。BSC 上多枚币随后接用该帖。已核相关新盘里，市值较高的「Just a meme」（MEME）在 15:42 开出 USDT 池，累计成交 77.69 万美元，市值约 568 万美元。Flap 发行页直接引用该预告。
+币安钱包原帖 https://x.com/BinanceWallet/status/2127296846284623957
+MEME 发行页 https://flap.sh/bnb/0xaee5736f4932e9406fed85f9dca4cd0eedaa7777
+
+③ KarenBench 把「我要找经理」做成 AI 排行梗
+10:27，KarenBench 社区发出一张模型排行图，把 AI 拒答、说教和堆提示的表现戏称为「Karen 分数」。图上标注了 Simulated。项目还把这个梗做成了不会让人坐、只想找经理的互动公园长椅，站内公布的合约与 Solana 主池一致。该 SOL 池近 24 小时成交 208.84 万美元。
+社区发布的模拟图 https://x.com/KarenBenchMeme/status/2127227889448079681
+互动网站和完整合约 https://karenbench.art/
+
+④ DUCK 社区下单买橡皮鸭，三笔链上支付合计 6,601.08 USDC
+Solana 的 Rubber Duck Family 社区称，计划把 1.71 万只橡皮鸭寄往 SpaceX 星基地、X 总部和 NVIDIA 圣克拉拉总部。链上三笔付款均成功，共 6,601.08 USDC，每笔附有不同的 SP3ND 订单编号。数量和目的地来自项目公告，送达仍待确认。对应 DUCK 的 SOL 主池开池以来成交 94.51 万美元。
+项目第一笔公告及完整 CA https://x.com/rubberduckfam/status/2127276582242828325
+项目第二笔公告 https://x.com/rubberduckfam/status/2127297818947621193
+项目第三笔公告 https://x.com/rubberduckfam/status/2127312239606550645
+链上付款 1 https://solscan.io/tx/2RZYb87rtGL7R3rZJnUuvM6PRqZSDZWnksBBQ9iNKG3QXJJ4tnwjkCpmiz1MXH2qdhP73RgvpRejQ5waJx6gLDob
+链上付款 2 https://solscan.io/tx/4EKHDWQoPnG5g5zmvBG1ysmjXJt9voAvDg9F6qSXfqeJTDR4fHQhDP1eKpdAQNpHawBYhSeCHntH8D2hXVjYkoCd
+链上付款 3 https://solscan.io/tx/2JX3MD2JQ7gNJWEFAH5jS2uFrE4vKLZrBHYaFywzvL6CGvyNTj8dXnZRgxQmbRkLDfuRehc7m7hT3Kx6gWytXsVD
+
+⑤ 驻华大使的太空玩笑被接成「学中文能飞」
+今早 CGTN 转述巴基斯坦驻华大使的一句玩笑：学中文，说不定能上太空。Flap 发行页把这条原帖接成 BSC 的「学中文能飞」；FXIon 池 09:45 开出，累计成交 29.30 万美元，近 1 小时成交约 0.84 万美元。它和此前跟踪的「中国人能飞」是两个合约。
+CGTN 原帖 https://x.com/CGTNOfficial/status/2127216039427449025
+Flap 发行页 https://flap.sh/bnb/0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777
+
+⑥ 早报追踪｜GROKTIMUS 社区准备申请 CoinGecko 收录
+GROKTIMUS 社区在早报截稿后发帖，称正准备向 CoinGecko 提交收录申请，并贴出早报所列的同一 SOL 池。原池币价从早报的 0.0005059 美元升到 0.001485 美元，涨约 194%，开池累计成交从 95.04 万增至 144.04 万美元。帖中还没有确认申请已提交或获批。
+社区原帖及同池链接 https://x.com/GroktimusMeme/status/2127218911020224561
+早报原文 https://daily.ave.ai/2026-11-30-am/
+
+⑦ Elysium 周日链上交易破近期纪录，MONTRA 继续回购销毁
+生态方午间公布，Elysium 周日链上交易 586.78 万笔，约为周六的 2.4 倍，是官网统计图中完整日的新高。MONTRA 官方面板的自动销毁计数较早报增加约 69.97 万枚，抽查其中一笔交易，约 1,077.54 枚 MONTRA 随回购销毁。MONTRA/KNTQ 原池近 24 小时成交 142.64 万美元。
+Elysium 官方交易统计 https://elysium.kinetiq.xyz/stats
+生态方披露 https://x.com/0xOmnia/status/2127256721651388655
+MONTRA 回购面板 https://api.montramarkets.xyz/api/buyback
+一笔回购与销毁 https://elyscan.live/tx/0x4c35be70694bf75e875e9a06656f39489efe9d76ff46ae0f6e0ea8b7f7d4a5ad
+
+本期交易卡
+
+BRUH｜BSC
+市值 $2.19M｜主池成立以来 $16.34M｜流动性 $152.05K
+CA  0x09f7ecd5a310831666ac1d6d915e8edee536559b
+Ave  https://ave.ai/token/0x09f7ecd5a310831666ac1d6d915e8edee536559b-bsc
+主池  https://dexscreener.com/bsc/0x05ceDAed51241BB231BC17Ddcc5fB49D5DFD33Fe
+观察
+
+MEME｜BSC
+市值 $5.68M｜主池成立以来 $776.90K｜流动性 $215.73K
+CA  0xaee5736f4932e9406fed85f9dca4cd0eedaa7777
+Ave  https://ave.ai/token/0xaee5736f4932e9406fed85f9dca4cd0eedaa7777-bsc
+主池  https://dexscreener.com/bsc/0xaCbEB42B1112693855052c61E3DA5246C9806d89
+
+KarenBench｜SOL
+市值 $4.60M｜主池24h成交 $2.09M｜流动性 $166.97K
+CA  6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump
+Ave  https://ave.ai/token/6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump-solana
+主池  https://dexscreener.com/solana/8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL
+
+DUCK｜SOL
+市值 $102.81K｜主池成立以来 $945.05K｜流动性 $24.12K
+CA  7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump
+Ave  https://ave.ai/token/7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump-solana
+主池  https://dexscreener.com/solana/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23
+
+学中文能飞｜BSC
+市值 $21.36K｜主池成立以来 $293.02K｜流动性 $13.11K
+CA  0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777
+Ave  https://ave.ai/token/0xfd6a486ab124fa0a851d1fe2ec95a57ae6e37777-bsc
+主池  https://dexscreener.com/bsc/0xDBcF3DAb2fCB188e712d34fF4492A362CAf5397E
+池内流动性偏低
+
+GROKTIMUS｜SOL
+市值 $1.49M｜主池成立以来 $1.44M｜流动性 $90.52K
+CA  569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump
+Ave  https://ave.ai/token/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump-solana
+主池  https://dexscreener.com/solana/2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf
+观察
+
+MONTRA｜Elysium
+市值 $21.42M｜主池24h成交 $1.43M｜流动性 $997.05K
+CA  0x063f7cc5339f92a5fd7baf3d22233044fda1f327
+Ave  https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+主池  https://www.geckoterminal.com/elysium/pools/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+观察
+GoPlus 检测信息不完整
+
+四链 DEX 成交｜11/29 UTC 日，较前日
+BSC  3.45 亿美元  -45.32%
+Solana  3.58 亿美元  -55.66%
+Ethereum  7.54 亿美元  -2.65%
+Base  7.41 亿美元  +10.79%
+
+📲 本期网页版：https://daily.ave.ai/2026-11-30-pm/
+
+🧭 Ave「当下主线」
+https://daily.ave.ai/#home
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

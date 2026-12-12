@@ -1,0 +1,43 @@
+【Ave 早报 · 10-23】
+
+BTC $81,476.06 -2.49%  ETH $2,394.23 -2.40%  BNB $734.00 -1.47%  SOL $104.17 -1.94%
+链上温度（24h DEX 成交）：Solana $2.12B -6.72%  BSC $970.19M -4.95%  Base $656.07M -32.47%  Ethereum $1.22B -4.91%
+
+# BSC 行情观察
+看 BSC 行情先看这几个大标的：GSTOCK、旺柴、GM 近几小时企稳回升，旺柴等海外大户带队的盘子仍是 BSC 风向标。
+相关币 24h 合计成交 $2.80M
+GSTOCK（BSC）`0xcafdbce93477261db8250e42bdae6e66733f9e20`
+旺柴（BSC）`0x14f6a94909c407854390aa2d2462a3095d317777`
+GM（BSC）`0x13920fe6467e9e3c852b8d365a036c995f0f7777`
+
+# 中文梗年年领涨
+BSC 中文梗继续活跃：年年隔夜两轮放量领涨，中国人能飞的火箭涂装征集已截止，何一深夜长文谈币安广场。
+相关币 24h 合计成交 $2.04M
+年年（BSC）`0xf4d5765e448774ed9482870420da7c3c4c787777`
+中国人能飞（BSC）`0x108876c3df3d893350e9b780563b3697aa3e7777`
+重生之我在币安广场赚100亿（BSC）`0x9d6a67a8f2757bdb538ef43a2143e387eec67777`
+
+# 金 chi 海报风波
+据报道，交易员 Kimchi 的账号发出带二维码的发币海报，新币冲高后原帖被删、币价回落，被盗一说未获证实。
+相关币 24h 合计成交 $18.91M
+Kimchi（SOL）`CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump`
+KIMCHINU（SOL）`BbaZXnPRUWYfvuhNWwK25vzhWd5PRwDJ5N47nJtgpump`
+
+# 麦肋排牛市梗回潮
+麦当劳美国营销高管发帖宣布 McRib 回归，顺带提到币圈「麦肋排牛市指标」老梗，Solana 同名币交易随即升温。
+相关币 24h 合计成交 $4.55M
+McRib（SOL）`8idEA8QovsZJka6d9Z35fejE5MbL37BJxvw5k5r6pump`
+
+# 基因战犬出圈
+Ben Lamm 与 Palmer Luckey 构想的基因军犬公司走出隐身，Solana 随即涌现以公司名命名的 WRHND 等代币。
+相关币 24h 合计成交 $3.33M
+WRHND（SOL）`DcE6Ju47VkoeaFBjPsfkzwztDGH5itFKUgfeAbEHfeYJ`
+
+# GTA 虚构币上链
+GTA 新作预告片里的虚构币 Dacity 被搬上 Solana，同名主币近期放量，多个版本互争正统，均非官方。
+相关币 24h 合计成交 $4.89M
+Dacity（SOL）`nxPqZ4F7ux8Vph5NFu25rEP6Kx9Gr1U6Fmj36Rjpump`
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

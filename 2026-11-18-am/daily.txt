@@ -1,0 +1,172 @@
+﻿【Ave 行情快报 · 11/18 早报】
+
+大盘行情｜北京时间 09:27 · 币安现货，滚动 24 小时
+BTC  64,539.50 USDT  -0.21%
+ETH  1,811.57 USDT  -0.34%
+BNB  593.91 USDT  +0.38%
+SOL  74.54 USDT  +3.93%
+
+今早币安现货 BTC 报 64,539.50 USDT，过去 24 小时跌 0.21%，SOL 涨 3.93%。英伟达公布 2027 财年第三季度营收 1,158 亿美元，同比增长 103%。
+币安现货  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+英伟达财报  https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027
+
+链上温度｜11/17 完整 UTC 日 DEX 成交，较前一日
+Solana  7.03 亿美元  -52.52%
+Ethereum  11.43 亿美元  -26.24%
+Base  9.97 亿美元  -6.70%
+BSC  3.36 亿美元  -64.97%
+来源  https://defillama.com/dexs
+
+━━━━━━━━━━━━━━━━
+一、黄仁勋在 X 谈回任，BSC 皮夹克币 JACKET 跨夜冲高
+
+北京时间 11 月 18 日 00:18，黄仁勋在 X 表示，如果英伟达董事会认为回任符合公司等各方利益，他愿意回任 CEO。随后，BSC 皮夹克币 JACKET 的社区用户在原帖回复和转引里贴出合约。英伟达董事会主席 Harvey Jones 在随后举行的财报电话会上表示，董事会无意让黄仁勋复任。
+
+JACKET 的 PancakeSwap 主池在发帖前已经上涨。11 月 17 日 23:00 那根小时 K 线涨约 36%，从约 0.00072 美元升至 0.00098 美元。11 月 18 日 00:25–00:30，主池最高触及约 0.00257 美元，较昨晚 23:00 的开盘价高约 256%，随后回落。今早 10:03 的同一主池快照显示，滚动 24 小时涨约 39%，成交约 125 万美元。
+
+黄仁勋声明原帖  https://x.com/JensenHuang/status/2122726005219737649
+社区转引并贴出合约  https://x.com/iikiiik/status/2122728466311524664
+原帖下的皮衣梗回复  https://x.com/juisXdaddy/status/2122728441959317509
+英伟达财报电话会片段  https://www.yahoo.com/news/videos/nvidia-board-does-not-intend-222742757.html
+JACKET 社区站点与合约  https://jacket.network/
+PancakeSwap 主池 K 线  https://www.geckoterminal.com/bsc/pools/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+JACKET｜BSC
+市值 121.71 万美元｜主池24h成交 124.61 万美元｜主池流动性 14.81 万美元
+CA：0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave：https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+主池：https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+━━━━━━━━━━━━━━━━
+二、从《Ship 42》短片到 Solana 粉丝币 KATIA
+
+11 月 15 日，Katia Karpenko 在 X 发出《Ship 42》短片。昨天下午，马斯克分享了这段视频，配文“Starship 42”。今天 09:09，另一个名为 KatiaMemeX 的社区账号引用马斯克的帖子，公布了自己的 Solana 合约。
+
+社区把片中的角色做成网页小游戏，玩家可以模拟发射、接住助推器。网站将 KATIA 标为非官方粉丝币。今早开出的这个主池，到采样时成交约 62 万美元。
+
+短片作者原帖  https://x.com/KatiaEarth/status/2121914568624820663
+马斯克分享视频  https://x.com/elonmusk/status/2122576221846253837
+社区公布本期合约  https://x.com/KatiaMemeX/status/2122859688551498129
+社区小游戏  https://katiasol.fun/
+
+KATIA｜Solana
+市值 88.60 万美元｜主池成立以来成交 62.26 万美元｜主池流动性 6.90 万美元
+CA：5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump
+Ave：https://ave.ai/token/5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump-solana
+主池：https://dexscreener.com/solana/hwpngws3mk3ar8ncapxzqlzqkpylcqaegfrqryexvcoj
+
+━━━━━━━━━━━━━━━━
+三、GTA VI 发售前，Vice City Index 公布 TTWO 分配计划
+
+昨天有两个 Solana 项目借用了 GTA 虚构股市 BAWSAQ 的名字。今天公布新计划的是 Vice City Index。团队称，计划用其 BAWSAQ 创作者奖励的 20% 买入 Solana 上的 TTWO，每五分钟向 BAWSAQ 持有人分配一次。TTWO 是 Backpack Securities 发行的 Take-Two 代币化股票。08:45 团队还在预告奖励追踪页，09:17 又披露后续点对点交易平台的设想。
+
+GTA 的 Vice City 主题也进了 NBA 球场。迈阿密热火公布主题地板，将在北京时间 11 月 19 日对雄鹿的比赛中使用。同期，取材游戏猫咪的以太坊社区币 GTA6CAT（GATO）主池滚动 24 小时跌约 96%，成交约 308 万美元。
+
+Vice City Index 公布其 BAWSAQ 合约  https://x.com/bawsaqfund/status/2122441099293962589
+团队公布 TTWO 合约与分配计划  https://x.com/bawsaqfund/status/2122816738911752443
+奖励页进度  https://x.com/bawsaqfund/status/2122853787392266379
+后续场外交易计划  https://x.com/bawsaqfund/status/2122861691092500709
+Backpack 代币化股票名录  https://wallet.backpack.exchange/tokenized-stocks/assets
+热火公布球场地板  https://x.com/MiamiHEAT/status/2122755760577024318
+热火与 Rockstar 的活动公告  https://www.nba.com/heat/news/miami-heat-and-rockstar-games-bring-a-night-in-vice-city-to-kaseya-center
+以太坊 GTA6CAT 社区与合约  https://x.com/gatothecat9/status/2121954720894074880
+
+BAWSAQ｜Solana
+市值 59.86 万美元｜主池24h成交 224.73 万美元｜主池流动性 6.97 万美元
+CA：4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump
+Ave：https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana
+主池：https://dexscreener.com/solana/dqnoijies9krpjuiuclexicwh8jcrofl3zzuhgdl55kr
+
+TTWO｜Solana
+链上代币市值 556.55 万美元｜主池24h成交 317.54 万美元｜主池流动性 71.16 万美元
+CA：TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo
+Ave：https://ave.ai/token/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo-solana
+主池：https://www.geckoterminal.com/solana/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL
+代币保留增发与冻结权限。其余合约风险数据暂缺。
+
+GTA6CAT（GATO）｜Ethereum
+市值 61.37 万美元｜主池24h成交 308.27 万美元｜主池流动性 6.49 万美元
+CA：0xab54a27a4b41957beb30d5eabd2cfad559081a87
+Ave：https://ave.ai/token/0xab54a27a4b41957beb30d5eabd2cfad559081a87-eth
+主池：https://dexscreener.com/ethereum/0xc0d2b80f120eb9e4936c8a5d0e9171736470d3aadf34a17bd95d872904a4378e
+全量卖出限制数据暂缺。
+
+━━━━━━━━━━━━━━━━
+四、GANG 上线毕业奖池，最后一笔合格买单另有加奖
+
+昨晚 22:53，BSC 发币平台 GANG 上线「毕业奖励」。开发者创建代币时可以出资设奖池。代币达到平台的毕业条件时，最后一批符合规则的买单按各自实际花费分奖，最后一笔再拿一份加奖。买家可在毕业后 180 天内一次领取自己所有合格买单的奖励。
+
+GANG 毕业奖池公告  https://x.com/gangdotfun/status/2122704803092742188
+平台领取规则  https://x.com/gangdotfun/status/2122704810185212244
+
+GANG｜BSC
+市值 260.14 万美元｜主池24h成交 34.68 万美元｜主池流动性 21.88 万美元
+CA：0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+主池：https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+━━━━━━━━━━━━━━━━
+五、Utila 把两个 Kamino 的 USDC 金库接进机构钱包
+
+凌晨，Kamino 宣布 Utila 已在 Solana 接入 RockawayX RWA USDC 和 Allez USDC 两个金库。Utila 的机构客户可以在自己的钱包里按原有审批权限存入 USDC。Kamino 称入口面向 400 多家机构客户。KMNO 是协议原有的治理代币。
+
+Utila 产品说明  https://utila.io/blog/utila-kamino-rwa-yield-solana
+Kamino 上线公告  https://x.com/kamino/status/2122727464971698652
+两只金库与原有权限  https://x.com/kamino/status/2122727483988726043
+
+KMNO｜Solana
+市值 1.56 亿美元｜主池24h成交 594.05 万美元｜主池流动性 160.16 万美元
+CA：KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS
+Ave：https://ave.ai/token/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS-solana
+主池：https://dexscreener.com/solana/3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk
+本期合约风险数据暂缺。
+
+━━━━━━━━━━━━━━━━
+六、Venice 加入两款文本模型和可用十张参考图的 4K 生图工具
+
+今早 06:14，Venice 宣布上线 GPT‑6.2 Astra 和 Sol。08:23，平台又接入可灵 Kling Image 4.0，用户可把最多十张参考图合成一张 4K 图。Venice 称这三款模型都支持匿名调用。对应的生态代币是 Base 上的 VVV。
+
+Venice 文本模型公告  https://x.com/AskVenice/status/2122815571658158468
+Kling Image 4.0 公告  https://x.com/AskVenice/status/2122848048649031796
+
+VVV｜Base
+市值 10.30 亿美元｜主池24h成交 87.24 万美元｜主池流动性 662.92 万美元
+CA：0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf
+Ave：https://ave.ai/token/0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf-base
+主池：https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce
+合约保留增发权限。
+
+━━━━━━━━━━━━━━━━
+BSC 盘面观察｜一句「现货不怕」，两枚社区币走势分开
+
+此前有社区用户把《慌啥子嘛》的歌词接到何一的「现货不怕」。今早 09:39，两枚社区币走出了不同的行情。各自主池过去 24 小时内，「慌啥子嘛」价格涨约 25%，成交约 69 万美元。「现货不怕」价格跌约 76%，成交约 15 万美元。
+
+何一原话  https://x.com/heyibinance/status/2122215536314749018
+社区接梗原帖  https://x.com/NiaoShen988/status/2122340277776183652
+慌啥子嘛对应的 Flap 页面  https://flap.sh/bnb/0x1501ee216eed4470ae89d0ae6310954c1e617777
+现货不怕对应的 Flap 页面  https://flap.sh/bnb/0x09127ecb8b7345b04a8b07f3933c53f636197777
+
+慌啥子嘛｜BSC
+市值 86.97 万美元｜主池24h成交 68.79 万美元｜主池流动性 8.84 万美元
+CA：0x1501ee216eed4470ae89d0ae6310954c1e617777
+Ave：https://ave.ai/token/0x1501ee216eed4470ae89d0ae6310954c1e617777-bsc
+主池：https://dexscreener.com/bsc/0xca61cc9b08e22ad70167e6aa2308e310ff78b666
+买入税 0.99%，卖出税 0.99%。
+
+现货不怕｜BSC
+市值 2.99 万美元｜主池24h成交 15.24 万美元｜主池流动性 1.65 万美元
+CA：0x09127ecb8b7345b04a8b07f3933c53f636197777
+Ave：https://ave.ai/token/0x09127ecb8b7345b04a8b07f3933c53f636197777-bsc
+主池：https://dexscreener.com/bsc/0x9a93b04878def5430cf5bf28b95250be13896f48
+买入税 0%，卖出税 1%。
+
+━━━━━━━━━━━━━━━━
+本期网页版：https://daily.ave.ai/2026-11-18-am/
+
+来 Ave 交易：ave.ai
+内容仅供参考，不构成投资建议。
+
+🔥 来 Ave，一起打金狗！
+欢迎加入 Ave 金狗研究院，看每日行情简报、项目快讯和金狗提醒。
+你想要的金狗，Ave 金狗研究院都有。来甩 CA。
+👉 入群 https://t.me/+ZV0Mm_k869NiNTNl

@@ -1,0 +1,25 @@
+// Asset icons correspond to the exact chain and token contract in the source briefs.
+window.AVE_ASSET_ICONS = Object.freeze({
+  "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "assets/venice.png",
+  "base:0xb20000000000000000000078ee7ce2fe4908108c": "assets/tokens/nvdac.png",
+  "bsc:0x0c6302401aa5325c2e36f170f52c00b1d220b405": "assets/gang.png",
+  "bsc:0x113d68c8cca4fe5ba25f49c00784079d168e7777": "assets/suica.png",
+  "bsc:0x1535daf85e77363c6a9101dd7bc3ccec1bf97777": "assets/tokens/jacket-new.png",
+  "bsc:0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15": "assets/agent-id.png",
+  "bsc:0x9665f094d862f4d5c221843e019b463d3c607777": "assets/tokens/niubi.png",
+  "bsc:0xb82535e74b03ffe4910efea1c759b6bbbf0a7777": "assets/jacket.png",
+  "bsc:0xe9563df445e8625a28017333d757394f8fb8abcd": "assets/tokens/game-life.png",
+  "solana:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "assets/tokens/jimmy.png",
+  "solana:3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump": "assets/tokens/grokia.png",
+  "solana:4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump": "assets/gta.png",
+  "solana:4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz": "assets/tokens/gta6.png",
+  "solana:5LDowscYVD3a6ZS4m8gCqG5nU16eLTwRXhciFi1bpump": "assets/tokens/donjensen.png",
+  "solana:5xhuX8VK8k8wGDdfFniWUzUQUSHjzKARosCGtEZypump": "assets/katia.png",
+  "solana:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "assets/tokens/dcty.png",
+  "solana:D9EcoQZeAytCrF1kQFSpRNpoPhibJUvJcmRHXhubpump": "assets/tokens/bawsaq-simulator.png",
+  "solana:GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump": "assets/zreal.png",
+  "solana:Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump": "assets/tokens/nohr.png",
+  "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw": "assets/anthropic.png",
+  "solana:TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo": "assets/tokens/ttwo.png",
+  "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "assets/pump.png"
+});

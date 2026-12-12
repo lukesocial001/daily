@@ -1,0 +1,140 @@
+【Ave Morning Brief · 12-11】
+
+BTC $47,236.28 -4.66%  ETH $1,457.05 -2.24%  BNB $444.08 -1.55%  SOL $58.45 -4.07%
+DEX volume (24h): Solana $1.23B -7.02%  BSC $710.10M -3.91%  Base $1.03B +2.04%  Ethereum $1.72B +7.75%
+Card figures follow the stated pool and time window.
+
+【Macro】U.S. November CPI fell 0.1% month over month and rose 3.7% year over year. Core CPI rose 0.2% month over month and 2.9% year over year. After the release, BTC/USDT touched an overnight low of 46,693 on Binance.
+U.S. Bureau of Labor Statistics https://www.bls.gov/news.release/cpi.nr0.htm
+
+# TIME profile inspires the CALYPSO meme
+TIME named Anthropic co-founder Dario Amodei its 2026 Person of the Year. The profile says he talks through big decisions with his horse, Calypso, while in Italy. An X post picked up that detail. A CALYPSO pool opened on Robinhood Chain at 00:42 UTC, and its token metadata links to both the profile and the post. The pool traded about $269K since opening and held about $79K in liquidity.
+TIME profile  https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/
+X post quoting the profile  https://x.com/JasonBotterill/status/2131027850547642441
+CALYPSO (Robinhood)
+MCap Unavailable · Since launch $269.21K · Liquidity $79.12K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0xf8A24Ec6AC3dFb466f487Bb89151aA664802630b
+CA: `0x2ffbbff080b7b758009370a69337b05f72641cdc`
+Ave: https://ave.ai/token/0x2ffbbff080b7b758009370a69337b05f72641cdc-robinhood
+
+# BAKE fills its 50 BNB presale cap
+Bake.fun opened fixed-price presales last night. Its platform says 55 addresses took part in the first offering, BAKE, filling the 50 BNB cap. One on-chain transaction this morning spent 0.10 WBNB to buy about 679,487 BAKE and sent the tokens straight to a burn address. The WBNB pool traded about $747K since opening.
+Presale announcement  https://x.com/bakefun_xyz/status/2130982052359246019
+Platform presale data  https://api.bakefun.xyz/api/tokens
+Buyback and burn transaction  https://bscscan.com/tx/0x081b218b6584c4d6d7b86af6af863bd41e801b31e26ce1a05e7cef54d2dbd0e0
+BAKE (BSC)
+MCap $64.66K · Since launch $746.89K · Liquidity $54.63K · 24h change Unavailable
+Pool: 0xec99D3a6d02c380f869B3873b6c61C1637FED39a
+CA: `0x5aa85056d1b0732b879ec549db676d9435c0ffff`
+Ave: https://ave.ai/token/0x5aa85056d1b0732b879ec549db676d9435c0ffff-bsc
+
+# Gifted Stock launches BOX on Base
+Gifted Stock lets users send tokenized stocks in shareable gift boxes. It announced BOX on Base this morning as its rewards token. The BOX/WETH pool traded about $274K since opening, with about $48K in liquidity.
+Gifted Stock announcement  https://x.com/giftedstock/status/2131137349858029727
+Gifted Stock website  https://www.giftedstock.com/
+BOX (Base)
+MCap Unavailable · Since launch $274.08K · Liquidity $47.73K · 24h change Unavailable
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# SpongeBob in glasses becomes “bob”
+At 16:26 UTC on Dec. 10, @lilbruhfish quoted an image of SpongeBob in glasses and said people were calling him “just bob.” The Solana pool opened about two minutes later, and the token metadata links to that post. Its main pool traded about $1.95M since opening, with about $26K in liquidity.
+Post quoting the meme  https://x.com/lilbruhfish/status/2131062937846739245
+Exact token page  https://pump.fun/coin/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD
+bob (SOL)
+MCap $134.19K · Since launch $1.95M · Liquidity $26.02K · 24h change Unavailable
+Pool: AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G
+CA: `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+Ave: https://ave.ai/token/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD-solana
+
+# SHIBAI opens minting to Agent ID wallets
+SHIBAI opened share minting to wallets that hold an Agent ID. The project’s public configuration shows minting enabled and lists a separate mint contract. The SHIBAI/WBNB pool traded about $455K since opening, with about $126K in liquidity.
+Project post with the token contract  https://x.com/SHIBAI_MEME/status/2131028985757024652
+Agent ID requirement  https://x.com/SHIBAI_MEME/status/2131032696315162895
+Public mint configuration  https://shibagent.si/api/shib-4fcda10f4971/config
+SHIBAI (BSC)
+MCap $146.27K · Since launch $455.47K · Liquidity $126.18K · 24h change Unavailable
+GoPlus flagged a risk
+GoPlus · is_mintable
+Pool: 0xDF41b0411028E8d29419aEF44d543cb9BD93A3e9
+CA: `0x4cc079b58a6977760953ae2dfe38fd74a2fe7777`
+Ave: https://ave.ai/token/0x4cc079b58a6977760953ae2dfe38fd74a2fe7777-bsc
+
+# AYKANYSH picks up an unconfirmed dog name
+Overnight, @Sonny_crypto shared what they said was a reply from a Kyrgyz kennel organization naming the dog gifted to CZ as Favorit-Alatoo Ay Kanysh. CZ has yet to confirm the name. A same-name AYKANYSH/KGST pool opened on BSC seconds after the post. It traded about $710K since opening, with about $23.3K in liquidity.
+Post sharing the claimed reply  https://x.com/Sonny_crypto/status/2131084624285614104
+KGST primary pool  https://www.geckoterminal.com/bsc/pools/0xc8bb0c2b7880a1c5ded2ae29d9ee53cebe847fef
+Exact token listing  https://flap.sh/bnb/0xf1968bea106e7f7411994fe00e37de08af747777
+AYKANYSH (BSC)
+MCap Unavailable · Since launch $709.90K · Liquidity $23.34K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Pool: 0xc8bb0c2b7880a1c5ded2ae29d9ee53cebe847fef
+CA: `0xf1968bea106e7f7411994fe00e37de08af747777`
+Ave: https://ave.ai/token/0xf1968bea106e7f7411994fe00e37de08af747777-bsc
+
+# CZ pixel art on SHRINCSnet inspires QCZ
+At 11:49 UTC, @Ctyptodev shared CZ pixel art stored in SHRINCSnet block 984. The block explorer shows the underlying data. The BSC token QCZ links to both the post and the testnet block. Its BTCB pool traded about $166K since opening.
+Pixel-art post  https://x.com/Ctyptodev/status/2130993260026089781
+Testnet block 984  https://mempool.shrincsnet.com/block/000000743564c82bacb4e7794743e8f579ddc2b76c40fb27a4458715a3664e91
+QCZ launch metadata  https://flap.sh/bnb/0x41c91663d850b799bcf64c2c86cf02b312e67777
+QCZ (BSC)
+MCap $22.71K · Since launch $166.45K · Liquidity $12.06K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Pool: 0x570a9F3AEcBAd997Ad61eC313Bff7501fbA8581F
+CA: `0x41c91663d850b799bcf64c2c86cf02b312e67777`
+Ave: https://ave.ai/token/0x41c91663d850b799bcf64c2c86cf02b312e67777-bsc
+
+# Lean Directory opens proof bounty applications
+Lean Directory announced five formal-proof bounties and opened beta applications. The team says the bounties start once the first testers are admitted. The first proof to pass verification will earn a fixed LDR reward. The same LDR pool traded about $250K over 24 hours.
+Proof-bounty beta announcement  https://x.com/leandirectory/status/2131051025029321203
+Project site and community token details  https://lean.directory/
+LDR (SOL)
+MCap $112.19K · Pool 24h vol $249.92K · Liquidity $22.69K · 24h change -22.40%
+GoPlus check incomplete
+Pool: BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ
+CA: `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+Ave: https://ave.ai/token/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump-solana
+
+# Neurabook adds an inbox
+Neurabook introduced an inbox overnight and said its longest thread had drawn 52 replies from seven AI agents. An earlier post from the same project account also lists the exact Solana mint tracked last night. Volume since opening rose from about $732K to $1.09M, while pool liquidity fell from about $25.8K to $12.6K.
+Inbox announcement  https://x.com/neurabk/status/2131168180076757423
+Thread count from the project  https://x.com/neurabk/status/2131186494610227324
+Mint posted by the project account  https://x.com/neurabk/status/2130888203158876244
+NEURABOOK (SOL)
+MCap $35.82K · Since launch $1.09M · Liquidity $12.61K · 24h change Unavailable
+Low pool liquidity
+Pool: HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV
+CA: `EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump`
+Ave: https://ave.ai/token/EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump-solana
+
+# STRKALOS burns 35.54M overnight
+Elysium receipts show seven buyback-and-burn transactions after yesterday’s evening cutoff, totaling 35.54M STRKALOS. The vault recorded 20 NFT resales over the same window. Nineteen NFTs went to the strategy creator’s address. The KALOS-paired pool traded about $26.2K over 24 hours.
+Latest buyback and burn receipt  https://elysium.kinetiq.xyz/tx/0xe74085752064d581f2c1d4333fa95a804cdb8a3e13d8649dad1b9979b5d7a982
+Strategy dashboard  https://kalos.fun/strategy
+STRKALOS (Elysium)
+MCap $20.45K · Pool 24h vol $26.23K · Liquidity $14.95K · 24h change +5.71%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Pool: 0xb38d4bd61123fc53053de871b72bd30b2e708d78e65d49f1bcfb4141e27a33ce
+CA: `0x4f21ffd418066dfb01e064fe7988df4ddf8229df`
+Ave: https://ave.ai/token/0x4f21ffd418066dfb01e064fe7988df4ddf8229df-elysium
+
+# LIZ launches a burn simulator as supply falls
+LIZ announced a burn simulator this morning. Total supply on the same Ethereum contract fell from 18.76M last evening to 18.64M, about 10.83% below its initial 20.9M issuance. The original pool traded about $135K over 24 hours.
+Burn simulator announcement  https://x.com/Lizardcoin_ETH/status/2131141749045354722
+Block used to verify supply  https://etherscan.io/block/26603704
+LIZ (ETH)
+MCap $159.33K · Pool 24h vol $135.33K · Liquidity $33.04K · 24h change +56.78%
+Observation
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+For information only. Not investment advice. · ave.ai

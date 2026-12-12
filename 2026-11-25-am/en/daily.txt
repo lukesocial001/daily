@@ -1,0 +1,194 @@
+﻿[Ave Market Brief | Morning | Nov 25, 2026]
+
+Solana’s 4CHAN launch links back to a community post about JIMMY. On BSC, a post about a hand gesture in a photo shared by CZ became part of the b token’s launch. Two Solana pools borrowed the names of the White House Thanksgiving turkeys, and both fell about 90% from their opening levels.
+
+Binance Spot | USDT quotes and rolling 24-hour changes
+BTC  59,117.97 USDT  -1.83%
+ETH  1,651.78 USDT  -2.27%
+BNB  540.39 USDT  -1.88%
+SOL  68.62 USDT  -3.42%
+
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%5D
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 24 UTC DEX volume vs. the prior day
+BSC  $881.89M  -31.36%
+Solana  $699.36M  -61.27%
+Ethereum  $1.38B  -21.33%
+Base  $1.07B  -11.27%
+
+For new pools, volume is measured since opening. For older pools, it is measured over a rolling 24 hours unless a different window is stated.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. JIMMY Inspires 4CHAN
+
+At 05:53, @Bud41_ pointed to JIMMY’s popularity and proposed a coin themed around the 4chan forum itself. The launch metadata for the 4CHAN token listed here links to that post.
+
+The main SOL pool opened at 06:00 and traded $1.7283 million since opening, including $127,700 in the latest hour.
+
+Original community post  https://x.com/Bud41_/status/2125347102137938117
+Launch metadata  https://j7m.io/metadata/736d6a0d49f9409e.json
+Pump contract page  https://aag.preview.pump.fun/coin/DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump
+4CHAN listed pool  https://dexscreener.com/solana/Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H
+
+4CHAN | SOL
+MCap $417.90K | Since launch $1.73M | Liquidity $49.49K | 24h change Unavailable
+CA: DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump
+Ave: https://ave.ai/token/DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump-solana
+Primary pool: https://dexscreener.com/solana/Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H
+Launch metadata links to the community post
+
+----------------------------------------
+2. An Old Photo Becomes a Meme
+
+At 21:17 last night, CZ quoted a post by former Binance CFO Wei showing a group photo from 2019, responding to claims about how often he had met with SBF. At 21:25, @chinh132hn compared a hand gesture in the photo to CZ’s “4” meme. The Flap launch page links to both posts. The token was minted at 21:25:33 and its WBNB pool first received liquidity at 21:25:58.
+
+The WBNB pool traded $1.7588 million since opening and $107,900 over the latest six hours.
+
+Original CZ post  https://x.com/cz_binance/status/2125217281349472651
+Community post about the gesture  https://x.com/chinh132hn/status/2125219248993964090
+Flap launch page  https://flap.sh/bnb/0xc7459ba9ecef1ff4adfc613a2cd52bb2f0da7777
+b listed pool  https://dexscreener.com/bsc/0xdb47421612bb3fbad7829569e9a3db33fee0b2ff
+
+b | BSC
+MCap $121.96K | Since launch $1.76M | Liquidity $31.75K | 24h change Unavailable
+CA: 0xc7459ba9ecef1ff4adfc613a2cd52bb2f0da7777
+Ave: https://ave.ai/token/0xc7459ba9ecef1ff4adfc613a2cd52bb2f0da7777-bsc
+Primary pool: https://dexscreener.com/bsc/0xdb47421612bb3fbad7829569e9a3db33fee0b2ff
+Flap WBNB pool. The launch page links to both posts.
+
+----------------------------------------
+3. Two Thanksgiving Turkey Tokens
+
+The White House held its Thanksgiving turkey pardon at 03:00 this morning. Both Freedom and Feathers were pardoned. The Solana FREEDOM pool links to a community post proposing the token and opened at 03:19. FNF takes its name from both turkeys. Its pool profile links to a repost of a clip from the ceremony. The pool opened at 03:30.
+
+The FREEDOM and FNF pools traded about $537,500 and $372,300 since opening, respectively. Their prices fell 91.96% and 90.20% from opening levels. Pool liquidity was about $2,402 and $2,606, respectively.
+
+White House Thanksgiving ceremony  https://www.whitehouse.gov/thanksgiving/
+Community post linked to FREEDOM  https://x.com/lebombjam/status/2125306705915318692
+Clip repost linked to FNF  https://x.com/MarioNawfal/status/2125310625773744481
+FREEDOM listed pool  https://dexscreener.com/solana/Essrx48ewarXeper1iTL9hQwLKr8HMj1iqsYjy4r4fMF
+FNF listed pool  https://dexscreener.com/solana/69JtnoXGMBhxnVHg6pwQxasqJgEngquggFVuAdyV9hY3
+
+FREEDOM | SOL
+MCap $2.36K | Since launch $537.46K | Liquidity $2.40K | 24h change Unavailable
+CA: FDNc812jkHdhkdeRNaLMVwyihHMLR6ztTmRfxG7opump
+Ave: https://ave.ai/token/FDNc812jkHdhkdeRNaLMVwyihHMLR6ztTmRfxG7opump-solana
+Primary pool: https://dexscreener.com/solana/Essrx48ewarXeper1iTL9hQwLKr8HMj1iqsYjy4r4fMF
+Low pool liquidity
+Down about 90% since the pool opened
+
+FNF | SOL
+MCap $2.70K | Since launch $372.27K | Liquidity $2.61K | 24h change Unavailable
+CA: HXRGEqVsVsU1tX6KEXx2iFrKFH3yJGkX9duY5indCU8w
+Ave: https://ave.ai/token/HXRGEqVsVsU1tX6KEXx2iFrKFH3yJGkX9duY5indCU8w-solana
+Primary pool: https://dexscreener.com/solana/69JtnoXGMBhxnVHg6pwQxasqJgEngquggFVuAdyV9hY3
+Low pool liquidity
+Separate Solana contract
+
+----------------------------------------
+4. Two BSC Ant Tokens
+
+After yesterday’s evening cutoff, Flap announced its fourth ANT buyback. From 17:50 to 17:56, the same wallet bought about 16.30 million ANT in eight transactions from the BSC ANT/ANTB pool. All eight succeeded.
+
+The separate Ant (蚂蚁) token in the Four.Meme ecosystem also had an update. At 18:37, a buyback used 4.83 ANTB to acquire a net 654,900 tokens across two pools. An earlier, separate transaction at 18:21 distributed about 6.9909 million tokens to 22 addresses. The listed main pools for the two independent contracts traded about $474,800 and $497,400, respectively, over the past 24 hours.
+
+Flap buyback announcement  https://x.com/flap_eco/status/2125168682599162124
+Example Flap buyback transaction  https://bscscan.com/tx/0xfb664ee6212d46b96f57bdbc47260b1b7d02faf46e3f98635f983c33d7d1ed18
+Four.Meme ecosystem announcement  https://x.com/four_meme_Fora/status/2125180330718196139
+Buyback transaction  https://bscscan.com/tx/0x7f08c145b7bc5d0612aca4264724aa20416f7feabdba1c20dd04d6cd1da2e528
+Airdrop transaction  https://bscscan.com/tx/0x75afc2238875758ac16044be41f9783863f4479dec2bd73a6c74705081552bcf
+ANT (Flap) listed pool  https://dexscreener.com/bsc/0x8d6aA5Eb54e6fD52B7cBf1CEaffbCAa636D0cfc6
+Ant (Four.Meme) listed pool  https://dexscreener.com/bsc/0x243de50DDBf4762dD13e106790a3ceDC3886093E
+
+ANT (Flap) | BSC
+MCap $570.52K | Pool 24h vol $474.78K | Liquidity $79.99K | 24h change -16.59%
+CA: 0xb4f9d1b2cad3646d15797de462e5d773194d7777
+Ave: https://ave.ai/token/0xb4f9d1b2cad3646d15797de462e5d773194d7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x8d6aA5Eb54e6fD52B7cBf1CEaffbCAa636D0cfc6
+GoPlus check incomplete
+ANT/ANTB pool used for all eight fourth-round buybacks
+
+Ant (Four.Meme) | BSC
+MCap $241.26K | Pool 24h vol $497.36K | Liquidity $49.68K | 24h change -66.87%
+CA: 0x523611ed006ef9b16f3315e36ea427fceb36ffff
+Ave: https://ave.ai/token/0x523611ed006ef9b16f3315e36ea427fceb36ffff-bsc
+Primary pool: https://dexscreener.com/bsc/0x243de50DDBf4762dD13e106790a3ceDC3886093E
+GoPlus check incomplete
+Separate contract, quoted in ANTB
+
+----------------------------------------
+5. DOGEBALL Gets a New Pool
+
+At 22:38 last night, the wallet that deployed Ethereum’s DOGEBALL in October opened a Uniswap v4 pool for the existing token. It seeded the initial position with about 910 million DOGEBALL on one side only.
+
+The new pool traded $1.5202 million since opening. Two early checks showed its price down more than 90% over one hour. At publication, the same pool was up 163% over the latest hour and the token had a market cap of about $150,100. The two moves refer to separate one-hour windows.
+
+New pool and position transaction  https://eth.blockscout.com/tx/0x7914c14ccdaa032e262b2c617d3fdea732b237cb22fa2a23fbcdecb41e59808f
+October deployment transaction  https://eth.blockscout.com/tx/0xe5086b52b82c6c68425a6f78b54f89700095cba334b54b192b31ae1583bd9cfc
+DOGEBALL listed pool  https://dexscreener.com/ethereum/0x922ee8ad1c00e86f7d67be1fd8ae5b11f1c4b1695fb5522c67b0f7512e382ddd
+
+DOGEBALL | ETH
+MCap $150.11K | Since launch $1.52M | Liquidity $27.24K | 24h change Unavailable
+CA: 0xba41ff65fd0a19aa75dd4e6a04e9d3c15acab887
+Ave: https://ave.ai/token/0xba41ff65fd0a19aa75dd4e6a04e9d3c15acab887-eth
+Primary pool: https://dexscreener.com/ethereum/0x922ee8ad1c00e86f7d67be1fd8ae5b11f1c4b1695fb5522c67b0f7512e382ddd
+GoPlus check incomplete
+Original deployer opened the Uniswap v4 pool last night
+
+----------------------------------------
+6. Watch | WIKI’s Donation Pitch
+
+At 08:05, a promoter of Solana’s WIKI said the token’s Pump creator rewards would be donated through Donate.gg. The SOL pool linked to the post opened at 08:14 and traded $1.1995 million since opening.
+
+Donate.gg has a fundraiser listing the Wikimedia Foundation as its beneficiary. The page gives no full mint address for WIKI and showed no donations received.
+
+Original promotional post  https://x.com/esotericpigeon/status/2125380273084989623
+Donate.gg fundraiser  https://www.donate.gg/campaigns/giveback-to-wikipedia
+WIKI listed pool  https://dexscreener.com/solana/B6UE1U4u8Sf7hMPwkmT4tvxxz1JzVFsKgWEwuFTNRK9t
+
+WIKI | SOL
+MCap $68.75K | Since launch $1.20M | Liquidity $19.06K | 24h change Unavailable
+CA: E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump
+Ave: https://ave.ai/token/E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump-solana
+Primary pool: https://dexscreener.com/solana/B6UE1U4u8Sf7hMPwkmT4tvxxz1JzVFsKgWEwuFTNRK9t
+Observation
+Low pool liquidity
+The Donate.gg campaign does not identify this contract
+
+----------------------------------------
+7. Watch | Older JACKET Leads
+
+The older JACKET quoted in NVDAB is the main BSC token tracked here, with the larger market cap of $1.4513 million. Its listed pool traded $726,100 over 24 hours and $11,200 over the latest hour.
+
+The newer USDT-quoted JACKET is a separate contract with a market cap of $1.2111 million. Its listed pool traded $320,000 over the same hour, while the price fell 10.09%. The newer pool had risen earlier in the morning before giving up ground in the hour leading up to publication.
+
+Yesterday’s evening brief  https://daily.ave.ai/2026-11-24-pm/
+JACKET (NVDAB) listed pool  https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+JACKET (USDT) listed pool  https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+
+JACKET (NVDAB) | BSC
+MCap $1.45M | Pool 24h vol $726.08K | Liquidity $164.43K | 24h change -36.37%
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+Observation
+Older NVDAB contract with the higher market cap
+
+JACKET (USDT) | BSC
+MCap $1.21M | Pool 24h vol $11.31M | Liquidity $269.59K | 24h change +97.40%
+CA: 0x1535daf85e77363c6a9101dd7bc3ccec1bf97777
+Ave: https://ave.ai/token/0x1535daf85e77363c6a9101dd7bc3ccec1bf97777-bsc
+Primary pool: https://dexscreener.com/bsc/0x05b01bB64Ae26D3Aa84Fdb6692C606ef5D8B9098
+Observation
+Separate USDT contract tracked for comparison
+
+Web edition
+https://daily.ave.ai/2026-11-25-am/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

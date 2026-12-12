@@ -1,0 +1,56 @@
+【Ave 早报 · 10-30】
+
+BTC $77,381.50 -3.21%  ETH $2,212.51 -4.19%  BNB $709.09 -5.23%  SOL $95.68 -4.19%
+链上温度（24h DEX 成交）：Solana $1.92B +11.02%  BSC $1.51B +59.51%  Base $1.47B +36.73%  Ethereum $6.24B +278.51%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# 币安被盗，安全梗发酵
+币安被盗后，安全承诺和防护问题成了社区二创素材。SAFU沿用“资金安全”口号，FRY用薯条卡门锁调侃防护，形成围绕同一事件的两种Meme表达。
+SAFU（BSC）
+市值 $3.08M · 主池24h成交 $6.30M
+CA：`0xdd806e436dda5588bf54061c11590c77ddc87777`
+Ave：https://ave.ai/token/0xdd806e436dda5588bf54061c11590c77ddc87777-bsc
+FRY（SOL）
+市值 $626.96K · 主池成立以来 $8.59M
+CA：`3eb8Ep4R6yiAPtAAYMLLzyswLYdFanzEcd6d3jURtNAB`
+Ave：https://ave.ai/token/3eb8Ep4R6yiAPtAAYMLLzyswLYdFanzEcd6d3jURtNAB-solana
+
+# 名人短句与零日梗
+马斯克转发币安报道并提到“零日”，ZERODAY以同名安全术语承接话题。技术词汇、名人短句与事件情绪结合，成为这类Meme共同的命名素材。
+ZERODAY（SOL）
+市值 $109.46K · 主池成立以来 $17.02M
+CA：`2kj5q46PZiCV7ArfAxS3DErDrqXqRKt2hQhd1kj9StUr`
+Ave：https://ave.ai/token/2kj5q46PZiCV7ArfAxS3DErDrqXqRKt2hQhd1kj9StUr-solana
+
+# 币安谐音与中文火箭
+币安谐音、火箭意象和本土化表达串起BSC中文Meme，社区把熟悉的中文名字与图片做成二创。“中国人能飞”等是这组本土题材的代表。
+中国人能飞（BSC）
+市值 $1.36M · 主池24h成交 $337.70K
+CA：`0x108876c3df3d893350e9b780563b3697aa3e7777`
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+# Agent走进发币市场
+Agent题材从聊天助手延伸到发币和交易，GANG是其中代表。智能体生成操作方案，用户通过钱包确认，AI开始进入链上交易流程。
+GANG（BSC）
+市值 $2.45M · 主池24h成交 $4.04M
+CA：`0x0c6302401aa5325c2e36f170f52c00b1d220b405`
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+
+# 猫图变成代币故事
+PODCAT借猫咪播客画面做梗，GATO围绕游戏猫形象，paws沿用猫图模板。熟悉的图像经过命名和二创，成为各自的社区符号。
+PODCAT（SOL）
+市值 $131.19K · 主池24h成交 $1.44M
+CA：`2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump`
+Ave：https://ave.ai/token/2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump-solana
+GATO（SOL）
+市值 $4.39M · 主池24h成交 $941.42K
+CA：`HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump`
+Ave：https://ave.ai/token/HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump-solana
+paws（SOL）
+市值 $191.32K · 主池24h成交 $799.15K
+CA：`Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump`
+Ave：https://ave.ai/token/Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

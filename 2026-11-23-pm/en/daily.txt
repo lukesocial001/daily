@@ -1,0 +1,202 @@
+﻿[Ave Market Brief | Evening | Nov 23, 2026]
+
+Binance Spot at 18:07 Beijing time (UTC+8) | USDT quotes and rolling 24-hour changes
+BTC  61,388.05 USDT  +0.53%
+ETH  1,723.28 USDT  +0.50%
+BNB  556.58 USDT  +0.33%
+SOL  72.47 USDT  +2.65%
+
+BTC was up 0.53% over the 24 hours to 18:07 Beijing time. ETH, BNB and SOL also gained. All token cards use the 18:07 snapshot. The DEX comparison covers the full UTC day of Nov 22.
+Binance Spot  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+DefiLlama DEX volume  https://defillama.com/dexs
+
+Nov 22 UTC DEX volume vs. the prior day
+BSC  $5.17B  +432.25%
+Solana  $430.26M  -68.03%
+Ethereum  $901.69M  -48.33%
+Base  $966.07M  -24.95%
+
+Pool volume is measured since opening for new pools and over a rolling 24 hours for older pools.
+English renderings of Chinese token names are display labels.
+All story times are Beijing time (UTC+8).
+
+----------------------------------------
+1. BSC tokens pick up Binance's life simulator
+
+At 15:00, Binance's Chinese account introduced One in 300M, a life-simulator game with fictional identities and virtual funds. Several separate BSC tokens linked to the announcement on their Flap launch pages. A WBNB pool opened at 15:02:05. A different contract opened the USDT pool at 15:14:44.
+
+At 17:20, the USDT pool had traded $3.04M since opening and the token was down 98.41% over the prior hour. From 17:15 to 17:20, liquidity measured in dollars fell from $121.6K to $49.5K.
+
+By 18:07, the USDT pool had traded $3.57M and liquidity was down to $22.2K. The token was down 97.96% over the prior hour. The earlier WBNB pool had traded $465.6K.
+
+Binance Chinese account's announcement  https://x.com/binancezh/status/2124759856142037269
+Binance game page  https://www.binance.com/zh-CN/mk-campaign/one-in-300m
+USDT token launch page  https://flap.sh/bnb/0x408d4538871bfd0023f69729633e0100fc7f7777
+WBNB token launch page  https://flap.sh/bnb/0x255184747a740a71bb732ee0fb180b27ec2d7777
+USDT pool  https://dexscreener.com/bsc/0x2F6C0C27546212BbdbC9B97e58a57b681cE8Bb38
+WBNB pool  https://dexscreener.com/bsc/0x3B56B0a60886af7cbcCDD18477D3cE780Db6e869
+
+Life Sim USDT (币安人生模拟) | BSC
+MCap $56.24K | Since launch $3.57M | Liquidity $22.23K | 24h change Unavailable
+CA: 0x408d4538871bfd0023f69729633e0100fc7f7777
+Ave: https://ave.ai/token/0x408d4538871bfd0023f69729633e0100fc7f7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x2F6C0C27546212BbdbC9B97e58a57b681cE8Bb38
+Market data: DEX Screener.
+GoPlus check incomplete
+
+Life Sim WBNB (币安人生模拟) | BSC
+MCap $37.76K | Since launch $465.61K | Liquidity $17.09K | 24h change Unavailable
+CA: 0x255184747a740a71bb732ee0fb180b27ec2d7777
+Ave: https://ave.ai/token/0x255184747a740a71bb732ee0fb180b27ec2d7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x3B56B0a60886af7cbcCDD18477D3cE780Db6e869
+Market data: DEX Screener.
+Low pool liquidity
+
+----------------------------------------
+2. Two on-chain burns for Fly and Flywheel
+
+Fly's morning launch post shared its full contract and pitched the idea that even a fly on the wall could go viral. At 13:29, an on-chain transaction burned about 3.40M Fly. At 14:41, the same signing authority burned about 100M Flywheel, the paired token.
+
+The main Fly/SOL pool had traded $1.86M since opening, including $25.0K in the final hour before the snapshot.
+
+First project post and full contract  https://x.com/JustFlyOnAWall/status/2124698236120391731
+Fly burn transaction  https://solscan.io/tx/3XvCfkiAzDULbSTJPL8pX43FJYCdHBAXvWQ6YU1pJ9DdutngtnJ2GEjytaenG6MvWCTABUoSZTfXxrFMma2doikq
+Flywheel burn transaction  https://solscan.io/tx/24kwHNZrtUQF3F1rMP438KkxW6hSiP3baEGdJxiLY1cxs5aT6Cooz5v2RjuL1MbfmppuhdNoYYvhrRyutZwYsNY8
+Fly/SOL pool  https://dexscreener.com/solana/Hf9GzCEiZRixeXb3fa1q4YnmdWeNaVvKKutG5PcykqKr
+
+Fly | SOL
+MCap $199.11K | Since launch $1.86M | Liquidity $34.63K | 24h change Unavailable
+CA: 84tAcSK5L9kuQEVM8C8vMHXnfdA83nGBT2nYfSbPUcAc
+Ave: https://ave.ai/token/84tAcSK5L9kuQEVM8C8vMHXnfdA83nGBT2nYfSbPUcAc-solana
+Primary pool: https://dexscreener.com/solana/Hf9GzCEiZRixeXb3fa1q4YnmdWeNaVvKKutG5PcykqKr
+Market data: DEX Screener.
+
+----------------------------------------
+3. Community opens a Milo namesake pool
+
+At 14:00, Solana's official account linked to a developer site featuring Milo, an AI trading tool. At 14:04, a user quote-posted it to discuss Milo. The community token's pool profile cites that user's post. Its SOL pool opened at 14:15:29.
+
+The listed pool had traded $472.4K since opening and had $6.3K in liquidity at the snapshot. Replies also posted other contracts under the Milo name.
+
+Solana's original post  https://x.com/solana/status/2124744758434075037
+Developer site  https://solana.ai/
+Community quote-post  https://x.com/prottlegang11/status/2124745774634295758
+Listed Milo/SOL pool  https://dexscreener.com/solana/BqKXfD6nWzZKhPz6pRQcShyW2SGMBctxyTCYHEK3MnKH
+
+Milo | SOL
+MCap $9.93K | Since launch $472.40K | Liquidity $6.30K | 24h change Unavailable
+CA: Cz1bmoA8PW2p8iS5ugxYzhAM1QQg6bRyNp6CmrKui2hL
+Ave: https://ave.ai/token/Cz1bmoA8PW2p8iS5ugxYzhAM1QQg6bRyNp6CmrKui2hL-solana
+Primary pool: https://dexscreener.com/solana/BqKXfD6nWzZKhPz6pRQcShyW2SGMBctxyTCYHEK3MnKH
+Market data: DEX Screener.
+Low pool liquidity
+
+----------------------------------------
+Watch | CM borrows a GIF from CZ's reply
+
+At 15:21:25, CZ replied to a post about market sentiment with a warrior GIF. CM's WBNB pool opened on BSC at 15:22:19. Its Flap launch page cites the reply.
+
+The pool had traded $1.06M since opening, including $26.7K in the final hour before the snapshot. Liquidity was $16.9K.
+
+Original discussion  https://x.com/mrpunkdoteth/status/2124712866016325822
+CZ's GIF reply  https://x.com/cz_binance/status/2124765246002958411
+Flap page for this CM contract  https://flap.sh/bnb/0xbf96906300e7e3500b617dcee82bdd56adfc7777
+Listed CM/WBNB pool  https://dexscreener.com/bsc/0xc86373bbe8244cd987902a7f259b201cfac06d13
+
+CM | BSC
+MCap $34.57K | Since launch $1.06M | Liquidity $16.90K | 24h change Unavailable
+CA: 0xbf96906300e7e3500b617dcee82bdd56adfc7777
+Ave: https://ave.ai/token/0xbf96906300e7e3500b617dcee82bdd56adfc7777-bsc
+Primary pool: https://dexscreener.com/bsc/0xc86373bbe8244cd987902a7f259b201cfac06d13
+Market data: DEX Screener.
+Observation
+Low pool liquidity
+
+----------------------------------------
+Follow-up | hCAT opens its own pool
+
+At 10:45, a community post proposed launching a privacy cat token on Raydium. This hCAT opened its own hSOL pool at 10:52, and the project account posted its full contract at 11:51. The morning's cCAT has a separate contract. Minelius posted an afternoon demo of its creator-fee distribution through Privacy Rings. Its contract can be checked on CoinGecko.
+
+At the 17:14–17:16 checks, the ZOL from the 06:32 pool was down about 75% from the morning, and its liquidity fell from $22.8K to about $10K. The ZOL from the 06:33 pool was up about 13%, while its rolling hourly volume fell from $92.8K to $13.1K.
+
+By 18:07, hCAT had traded $467.9K since opening. The 06:32 ZOL was still down about 75% from the morning. The 06:33 ZOL was up about 34%, with $18.9K in volume over the previous hour.
+
+Community post before hCAT's launch  https://x.com/jxswal/status/2124695704161673528
+hCAT post with the full contract  https://x.com/hCAT_rings/status/2124712475824157098
+Minelius creator-fee demo  https://x.com/MineliusPad/status/2124745061594505405
+CoinGecko contract listing  https://www.coingecko.com/en/coins/minelius
+Today's Ave morning edition  https://daily.ave.ai/2026-11-23-am/
+hCAT/hSOL pool  https://dexscreener.com/solana/J57k53g3MhHn9kcT6ZTn7UbGbLDDwGwB29N3h5Qd7uwm
+ZOL 06:32 pool  https://www.geckoterminal.com/solana/pools/CX8km6AYJwvzfnjHwYVxc51V8LGvJc1kiXefiLK1UYXd
+ZOL 06:33 pool  https://dexscreener.com/solana/GoqdZQCt24c3WHLeuiz1dD1Lh38fzWLuZmdyxVk5i1a3
+
+hCAT | SOL
+MCap $113.87K | Since launch $467.90K | Liquidity $23.71K | 24h change Unavailable
+CA: 2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh
+Ave: https://ave.ai/token/2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh-solana
+Primary pool: https://dexscreener.com/solana/J57k53g3MhHn9kcT6ZTn7UbGbLDDwGwB29N3h5Qd7uwm
+Market data: DEX Screener.
+Observation
+
+ZOL (06:32 pool) | SOL
+MCap $13.77K | Since launch $1.98M | Liquidity $9.80K | 24h change Unavailable
+CA: 3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump
+Ave: https://ave.ai/token/3kFnvwHQcdxsiDHJi5fen5Z67gv3qny8LVCmZVXJpump-solana
+Primary pool: https://www.geckoterminal.com/solana/pools/CX8km6AYJwvzfnjHwYVxc51V8LGvJc1kiXefiLK1UYXd
+Market data: GeckoTerminal for pool metrics. Jupiter for market cap.
+Observation
+Low pool liquidity
+
+ZOL (06:33 pool) | SOL
+MCap $210.30K | Since launch $1.92M | Liquidity $32.47K | 24h change Unavailable
+CA: AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5
+Ave: https://ave.ai/token/AQfw8J74V17erZsmMz4oK474eVLBaP44gD33vVbhtHo5-solana
+Primary pool: https://dexscreener.com/solana/GoqdZQCt24c3WHLeuiz1dD1Lh38fzWLuZmdyxVk5i1a3
+Market data: DEX Screener.
+Observation
+
+----------------------------------------
+Follow-up | GTA meme pools diverge
+
+From the morning snapshot to 17:15, Bold Coin (大胆币) was down about 55% in its existing BSC pool, quoted in wTTWOx. At 17:14, Solana DCTY was up about 8% to $0.002506 in the same TTWO-quoted pool. Its rolling 24-hour volume fell from $1.17M to $834.8K.
+
+At 18:07, Bold Coin's pool had $17.7K in liquidity and its price was down about 55.2% from the morning. Solana DCTY was at $0.002488, up about 7.4% from the morning, with $825.4K in rolling 24-hour volume.
+
+Today's Ave morning edition  https://daily.ave.ai/2026-11-23-am/
+Friday's Ave weekly report  https://daily.ave.ai/2026-11-20-weekly/
+Existing Bold Coin/wTTWOx pool  https://www.geckoterminal.com/bsc/pools/0xd3bf00160c4884dc0243658e98da6558d955fc84
+Existing DCTY/TTWO pool  https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+
+Bold Coin (大胆币) | BSC
+MCap Unavailable | Since launch $1.50M | Liquidity $17.69K | 24h change Unavailable
+CA: 0xaddab8a73b6cbc5272ebf37af159b666cdd37777
+Ave: https://ave.ai/token/0xaddab8a73b6cbc5272ebf37af159b666cdd37777-bsc
+Primary pool: https://www.geckoterminal.com/bsc/pools/0xd3bf00160c4884dc0243658e98da6558d955fc84
+Market data: GeckoTerminal. Circulating market cap was unavailable.
+Observation
+Low pool liquidity
+
+DCTY | SOL
+MCap $2.35M | Pool 24h vol $825.38K | Liquidity $231.24K | 24h change -17.02%
+CA: 9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
+Ave: https://ave.ai/token/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump-solana
+Primary pool: https://dexscreener.com/solana/DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf
+Market data: DEX Screener.
+Observation
+
+Other tokens from the morning brief
+Same pools at 17:14–17:16 Beijing time (UTC+8).
+cCAT | Down about 29% from the morning snapshot. Pool liquidity fell from $60.7K to $54.1K.  https://www.geckoterminal.com/solana/pools/39JthKyGRUWvpHcD5Q9ebtXnzd4QXsT7uiKgPGLzAcDF
+FSDV15 | Up about 1% from the morning. Rolling hourly volume fell from $111.8K to $43.1K. Its CoinGecko application is still pending confirmation.  https://dexscreener.com/solana/DXVpx5PnefCiLVMucmUxrX2x7MgSDMTggmQgiRA2zV6W
+Yangyang (羊羊) | Up about 2% from the morning in the same pool.  https://dexscreener.com/bsc/0xA659C9431213A48f0f56661D979F92d46Be059BE
+Lucky Sheep (幸运羊) | Down about 2% from the morning. Rolling 24-hour volume rose from $91.2K to $138.6K.  https://dexscreener.com/bsc/0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a
+FIONA (Ethereum) | Up about 27% from the morning in the same pool. Rolling six-hour volume fell to $553.7K.  https://www.geckoterminal.com/eth/pools/0xb80eb6a392d33eb1b014656b31b96edf9aa16c39c0baa5dbf7492435327516ea
+
+Web edition
+https://daily.ave.ai/2026-11-23-pm/en/
+
+Ave Current Narratives
+https://daily.ave.ai/#home?lang=en
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

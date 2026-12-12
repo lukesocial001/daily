@@ -1,0 +1,133 @@
+【Ave 早报 · 12-07】
+
+BTC $46,207.05 +6.26%  ETH $1,433.12 +6.19%  BNB $457.08 +5.60%  SOL $60.69 +4.13%
+链上温度（24h DEX 成交）：Solana $452.78M -79.69%  BSC $342.93M -71.69%  Base $910.76M -56.03%  Ethereum $1.37B -71.79%
+新池按成立以来统计，其余为滚动 24 小时。
+
+# TCC 记录首张 S 档裂空座
+TCC 项目记录显示，BSC 卡包首次开出 S 档卡，是一张 PSA 10 日版裂空座。链上同一地址支付 128 USDT 开包，约 45 秒后收到 892.08 USDT，项目记录显示卡已卖回。上期周报为 352 次开包、0 张 S 档，今早累计 436 次、1 张 S 档。TCC 主池近 24 小时成交 14.42 万美元。
+金库开包记录  https://www.tcc.online/api/pulls
+开包交易  https://bscscan.com/tx/0xc2fdf15788d757ea18939aa3eccfc4e4df794d4fb56d44bf50b8dcdc4b97e894
+卖回交易  https://bscscan.com/tx/0x56bf138409c6784f3f4066498f701e1d7369516a6280f8bb747ec9cc0abd0b3f
+TCC（BSC）
+市值 $646.07K · 主池24h成交 $144.21K · 流动性 $69.46K · 24h涨跌 +35.75%
+行情池：0x84D0a51B5aCed91014c1e09e488C0BF908EF420C
+CA：`0x5dca35e149721d7fa598fdb6f239f5e3e4227777`
+Ave：https://ave.ai/token/0x5dca35e149721d7fa598fdb6f239f5e3e4227777-bsc
+
+# Adam Back 回复比特币旧梗图
+X 用户 @AxTrades32 引用了 Adam Back 5 月发过的一张比特币梗图，称社区已通过 Etchy 发出 BITCOINER。Back 在这条引用旧图的帖子下回复说，图是借来的，不过他喜欢。Solana 上这只 BITCOINER 的 WBTC 主池开池以来成交 197.93 万美元，流动性约 6.20 万美元。
+社区帖  https://x.com/AxTrades32/status/2129743185341825252
+Adam Back 回复  https://x.com/adam3us/status/2129743541865980408
+发行页  https://etchy.fun/rune/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH
+BITCOINER（SOL）
+市值 $508.22K · 主池成立以来 $1.98M · 流动性 $62.05K · 24h涨跌 暂缺
+行情池：GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn
+CA：`CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+Ave：https://ave.ai/token/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH-solana
+
+# Blip 宣布接入 0x
+Blip 昨晚公布 Solana 合约，今早称已经接入 0x 兑换，用户换币后可用 Blip 虚拟卡付款。BLIP 主池开池以来成交 269.27 万美元，近 6 小时价格跌 50.45%。
+发币帖  https://x.com/Blip_Cards/status/2129542687267357126
+接入公告  https://x.com/Blip_Cards/status/2129670697597198540
+BLIP（SOL）
+市值 $284.38K · 主池成立以来 $2.69M · 流动性 $48.06K · 24h涨跌 暂缺
+行情池：2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c
+CA：`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+Ave：https://ave.ai/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump-solana
+
+# Saylor 旧梗变成 LAURA
+社区今早公布 Forever Laura 的合约，引用 Michael Saylor 10 月帖里的「It’s going up forever, Laura」。主池开盘成交 162.29 万美元，流动性约 11.79 万美元。社区也披露买了 DexScreener 推广。
+社区发币帖  https://x.com/LauraMemeSOL/status/2129739329039917558
+Saylor 原帖  https://x.com/saylor/status/2112523560413507602
+推广披露  https://x.com/LauraMemeSOL/status/2129745224880804095
+Forever Laura（SOL）
+市值 $2.96M · 主池成立以来 $1.62M · 流动性 $117.94K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+行情池：bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN
+CA：`HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+Ave：https://ave.ai/token/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump-solana
+
+# BSC 社区动向
+马斯克说希望一周左右向符合条件的儿童账户发出首批 SpaceX 股票。约三分钟后，BSC 社区币「1 share and a dream」的主池开盘，成立以来成交 12.62 万美元，流动性约 1.08 万美元。
+
+miao biao 社区贴出合约，号召给抖音原视频冲 500 万赞。500 万是活动目标。主池近 24 小时成交 36.87 万美元，近 1 小时价格跌 24.30%。
+马斯克原帖  https://x.com/elonmusk/status/2129706654359036267
+社区发行页  https://flap.sh/bnb/0xc924653a5e70fffee9f4ed2b1a99f9be952d7777
+梗猫社区帖  https://x.com/chinabiaomiao/status/2129620133249519843
+1 share and a dream（BSC）
+市值 $14.15K · 主池成立以来 $126.20K · 流动性 $10.77K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+行情池：0x3a47fa3d163d045B58914E43997f58b48912e31e
+CA：`0xc924653a5e70fffee9f4ed2b1a99f9be952d7777`
+Ave：https://ave.ai/token/0xc924653a5e70fffee9f4ed2b1a99f9be952d7777-bsc
+miao biao（BSC）
+市值 $124.56K · 主池24h成交 $368.66K · 流动性 $33.00K · 24h涨跌 -36.69%
+观察
+行情池：0x7e48a0BDd0a693C75C59309bB2408Adb7A001407
+CA：`0x0e6ddc488ec8f739dc32291e7cdd8fe511227777`
+Ave：https://ave.ai/token/0x0e6ddc488ec8f739dc32291e7cdd8fe511227777-bsc
+
+# 以太坊与 Base 盘面
+So Did Jesus 沿用 X 上关于「只有 12 个粉丝」的梗。@Heavy_Traffick 当时回了「so did Jesus」。以太坊同名主池近 24 小时成交 137.89 万美元，近 6 小时涨 36.69%。
+
+Base 上 MIGGLES 的 WETH 主池近 24 小时成交 45.75 万美元，价格涨 28.90%，近 6 小时跌 17.92%。
+梗源回复  https://x.com/Heavy_Traffick/status/2128171745463185471
+以太坊社区站  https://sodidjesus.lol
+So Did Jesus（ETH）
+市值 暂缺 · 主池24h成交 $1.38M · 流动性 $281.52K · 24h涨跌 +2513.00%
+观察
+GoPlus 检测信息不完整
+流通市值暂缺
+行情池：0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8
+CA：`0x99194c790dd6de7d959b98c919b884e995dbfd6f`
+Ave：https://ave.ai/token/0x99194c790dd6de7d959b98c919b884e995dbfd6f-eth
+MIGGLES（Base）
+市值 $844.13K · 主池24h成交 $457.51K · 流动性 $219.54K · 24h涨跌 +28.90%
+观察
+行情池：0x17A3Ad8c74c4947005aFEDa9965305ae2EB2518a
+CA：`0xb1a03eda10342529bbf8eb700a06c60441fef25d`
+Ave：https://ave.ai/token/0xb1a03eda10342529bbf8eb700a06c60441fef25d-base
+
+# 周报续报 · BSC 老池
+GM、JACKET 和「中国人能飞」原池近 24 小时分别成交 22.67 万美元、10.33 万美元、6.56 万美元。周报的对照值分别为 14.47 万、14.86 万、6.45 万美元。GM 的 24 小时成交增幅最明显。JACKET 价格近 24 小时涨 26.15%，原池同期成交低于上期周报的 24 小时对照值。
+第六期周报  https://daily.ave.ai/2026-12-04-weekly/
+GREEN MORNING（BSC）
+市值 $1.17M · 主池24h成交 $226.71K · 流动性 $124.23K · 24h涨跌 +14.04%
+观察
+GoPlus 检测信息不完整
+行情池：0xfd55bE774Ea18067bD06A6AeD49fb1cC4Ad966e9
+CA：`0x13920fe6467e9e3c852b8d365a036c995f0f7777`
+Ave：https://ave.ai/token/0x13920fe6467e9e3c852b8d365a036c995f0f7777-bsc
+JACKET（BSC）
+市值 $700.73K · 主池24h成交 $103.27K · 流动性 $110.78K · 24h涨跌 +26.15%
+观察
+GoPlus 检测信息不完整
+行情池：0x29dcd29F4Ec9f08485F87e7777BC463f2B1E1Ebf
+CA：`0xb82535e74b03ffe4910efea1c759b6bbbf0a7777`
+Ave：https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+中国人能飞（BSC）
+市值 $415.27K · 主池24h成交 $65.55K · 流动性 $91.17K · 24h涨跌 +9.66%
+观察
+行情池：0x8650B97Cc260125119D8c6FBE7cCe69A2676eE49
+CA：`0x108876c3df3d893350e9b780563b3697aa3e7777`
+Ave：https://ave.ai/token/0x108876c3df3d893350e9b780563b3697aa3e7777-bsc
+
+# 周报续报 · 发射台
+Elysium 上 MONTRA 原 KNTQ 池流动性由周报的 98.25 万美元增至 122.19 万美元，近 24 小时成交 47.60 万美元。Hermes 今早宣布永续产品上线并公开金库看板。
+
+Pump.fun 的链上配置显示，建币同区块的曲线交易附加费为 1%，创建者钱包的交易豁免。
+Hermes 上线  https://x.com/hermesliquid/status/2129669591349477882
+Hermes 金库看板  https://x.com/hermesliquid/status/2129684716345491830
+Pump.fun 费率说明  https://pump.fun/docs/fees
+链上费率配置  https://explorer.solana.com/address/4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf
+MONTRA（Elysium）
+市值 $19.58M · 主池24h成交 $475.98K · 流动性 $1.22M · 24h涨跌 +4.92%
+观察
+GoPlus 检测信息不完整
+行情池：0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d
+CA：`0x063f7cc5339f92a5fd7baf3d22233044fda1f327`
+Ave：https://ave.ai/token/0x063f7cc5339f92a5fd7baf3d22233044fda1f327-elysium
+
+内容仅供参考，不构成投资建议 · ave.ai

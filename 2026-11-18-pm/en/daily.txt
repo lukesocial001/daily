@@ -1,0 +1,194 @@
+﻿[Ave Market Brief | Evening | Nov 18, 2026]
+
+Binance Spot at 17:14 Beijing time | USDT quotes | Rolling 24-hour change
+BTC  64,684.00 USDT  +0.68%
+ETH  1,811.45 USDT  -0.13%
+BNB  592.11 USDT  +0.37%
+SOL  74.87 USDT  +3.67%
+
+BTC traded at 64,684.00 USDT on Binance Spot in the afternoon, up 0.68% over 24 hours. SOL traded at 74.87 USDT, up 3.67%. The Federal Reserve is scheduled to release the minutes of its Oct 27–28 policy meeting at 03:00 Beijing time on Nov 19.
+Binance Spot quotes  https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT
+Federal Reserve calendar  https://www.federalreserve.gov/newsevents/2026-November.htm
+
+On-chain activity | DefiLlama DEX volume for Nov 17 UTC vs. the prior UTC day
+Solana  $753.72M  -49.07%
+Ethereum  $1,151.57M  -25.70%
+Base  $1,106.54M  +3.53%
+BSC  $860.19M  -10.20%
+
+Volume is for the primary pool. Pools under 24 hours old show volume since launch.
+Story times are Beijing time (UTC+8) unless specified.
+
+----------------------------------------
+1. Binance Wallet opens Anthropic xStocks subscriptions
+
+Binance Wallet opened applications for its Anthropic IPO xStocks campaign at 14:00 today. Applications close at 22:00. The cap is 500 million USDC, with an indicative price of 70–78 USDC per token and a separate 5% service fee. Final pricing and allocations are pending. Successful applicants receive a tokenized product designed to track the share price after issuance. Holding it confers no direct shareholder rights.
+
+The ANTHROPIC token already trading on Solana is a separate PreStocks product. Its primary Raydium pool saw about $2.9 million in rolling 24-hour volume this afternoon. The card below shows the PreStocks contract. The Binance Wallet campaign product is still awaiting distribution.
+
+Binance Wallet announcement  https://www.binance.com/en/support/announcement/detail/81e5668f2453429593002ad515a06b4c
+Issuer and distribution FAQ  https://www.binance.com/en/support/faq/detail/b0cf4818ea6a4076af4cd35ac5d350e8
+PreStocks product page  https://prestocks.com/anthropic
+PreStocks Solana mint and authorities  https://solscan.io/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw
+
+ANTHROPIC (PreStocks) | Solana
+On-chain token MCap $7.18M | Pool 24h vol $2.90M | Pool liquidity $937.00K
+CA: Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw
+Ave: https://ave.ai/token/Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw-solana
+Primary pool: https://dexscreener.com/solana/4qobaadvkmjzecyzdemphzgymxfhzx5fxvy4vqfcomjz
+Ave displays the wrong token name. Use this card's full contract address and pool link. GoPlus says the contract retains mint and freeze authorities and allows transfer fee changes.
+
+----------------------------------------
+2. Vice City Index starts TTWO payouts and opens an OTC page
+
+The TTWO distribution outlined in the morning brief has started. At 11:27, Vice City Index announced that rewards for BAWSAQ holders had gone live and published its payout ledger. Several transfers were recorded on-chain this afternoon. TTWO is tokenized Take-Two stock issued by Backpack Securities.
+
+At 14:33, the team opened its Solana over-the-counter trading page and published the executable mainnet program. The page lets users post peer-to-peer offers. The team says it uses an escrow program and supports partial fills.
+
+TTWO rewards launch  https://x.com/bawsaqfund/status/2122894447247835427
+Public payout ledger  https://bawsaq.fund/ttwo
+On-chain TTWO payout  https://solscan.io/tx/2D2DghRuLnfBPzhSU1Rc61GFcYP64T8zbhRj2oaHnmhAYsbSY47BqkFxguAnRDqp1whGAKh35FgYFwkpqPsMBgEB
+OTC launch announcement  https://x.com/bawsaqfund/status/2122941344297496609
+Escrow and partial-fill details  https://x.com/bawsaqfund/status/2122944323541188980
+Backpack tokenized stock directory  https://wallet.backpack.exchange/tokenized-stocks/assets
+
+BAWSAQ | Solana
+MCap $558.81K | Pool 24h vol $1.35M | Pool liquidity $67.93K
+CA: 4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump
+Ave: https://ave.ai/token/4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump-solana
+Primary pool: https://dexscreener.com/solana/dqnoijies9krpjuiuclexicwh8jcrofl3zzuhgdl55kr
+
+TTWO | Solana
+On-chain token MCap $5.80M | Pool 24h vol $3.45M | Pool liquidity $429.91K
+CA: TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo
+Ave: https://ave.ai/token/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo-solana
+Primary pool: https://www.geckoterminal.com/solana/pools/6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL
+Ave displays the wrong token name. Use this card's full contract address and pool link. Mint and freeze authorities remain active.
+
+----------------------------------------
+3. GANG adds a countdown after graduation
+
+At 17:00, BSC token launchpad GANG announced a countdown reward. After a token graduates, each buy through GANG resets the timer. When the timer expires, the last eligible buyers split the pool, with an extra reward for the final qualifying buy.
+
+The pool comes from the creator-set trading tax, and the remainder rolls into the next round. The graduation reward covered in the morning brief pays out at graduation. The countdown reward runs in rounds after graduation.
+
+Countdown reward announcement  https://x.com/gangdotfun/status/2122978128871993752
+Settlement and rollover rules  https://x.com/gangdotfun/status/2122978129517908213
+Reward pool funding  https://x.com/gangdotfun/status/2122978129723449552
+
+GANG | BSC
+MCap $2.80M | Pool 24h vol $425.50K | Pool liquidity $227.24K
+CA: 0x0c6302401aa5325c2e36f170f52c00b1d220b405
+Ave: https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+Primary pool: https://dexscreener.com/bsc/0x0bd5ded695d61c2db15c703c345d57e039fd0b6d
+
+----------------------------------------
+4. Suica picks a new mascot, and a BSC fan community reacts
+
+JR East unveiled a new mascot for its Suica transit card today. The purple design, option B, received about 860,000 votes and won out over two other designs. Nickname submissions are open until Dec 15. JR East plans to announce the name at the handover ceremony on Mar 31, 2027.
+
+The BSC community behind Suica Rabbit (うさぎ) turned the long-eared character into a purple rabbit meme. Its account celebrated option B's win and later posted the token's contract. During the 13:00 hourly candle, the primary pool reached about 79% above the open before pulling back. At 17:08, the pool was down about 38% over 24 hours on roughly $880,000 in volume.
+
+JR East voting results and naming contest  https://www.jreast.co.jp/press/2026/20261118_ho01.pdf
+Fan community post on the winning design  https://x.com/suicarabbitcto/status/2122922859513405587
+Community post with the BSC contract  https://x.com/suicarabbitcto/status/2122927269958353035
+
+Suica Rabbit (うさぎ) | BSC
+MCap $1.48M | Pool 24h vol $882.47K | Pool liquidity $153.11K
+CA: 0x113d68c8cca4fe5ba25f49c00784079d168e7777
+Ave: https://ave.ai/token/0x113d68c8cca4fe5ba25f49c00784079d168e7777-bsc
+Primary pool: https://dexscreener.com/bsc/0xd6fe21107c05a153d419edc3d93072066d52dff9
+Buy tax: 0%. Sell tax: 1%.
+
+----------------------------------------
+5. Agent ID hackathon opens, and JAGENT plans to enter
+
+Binance Wallet and BNB Chain opened Agent ID hackathon submissions at 16:00. Entries must deploy on BNB Chain and integrate .ai Agent ID. Of the 60,000 USDC in total rewards, 58,000 is for projects and 2,000 is for community promotion.
+
+At 16:35, the JAGENT team said it plans to submit an entry. Earlier that day the team reported that the total number of JAGENT shares minted had topped 600,000.
+
+Binance hackathon rules  https://www.binance.com/en/support/announcement/detail/95f5dbe0ea674a48a739b59e046648bf
+Binance Wallet announcement  https://x.com/BinanceWallet/status/2122973166758945045
+JAGENT's statement of intent  https://x.com/jagerbnb_/status/2122971952478580816
+JAGENT mint-share count  https://x.com/jagerbnb_/status/2122899360002527367
+
+JAGENT | BSC
+MCap $6.00M | Pool 24h vol $1.42M | Pool liquidity $3.25M
+CA: 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15
+Ave: https://ave.ai/token/0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15-bsc
+Primary pool: https://dexscreener.com/bsc/0xe6efcdef2b720d1eca2b69edb7ef357725680bea
+The contract can still mint new tokens. Buy tax: 1%. Sell tax: 2%.
+
+----------------------------------------
+6. BSC watch: Niubi, JACKET and two community tokens
+
+The following BSC observations use primary-pool snapshots around 18:00 Beijing time.
+
+Niubi (牛逼)
+
+Yesterday, Musk told the host of New York's DealBook Summit that he would be in China and appear at the New York event as a ‘digital me.’ At 11:52 today he quote-posted a joke about his China trip and new memes with a laughing emoji. The APEC Economic Leaders' Meeting takes place in Shenzhen on Nov 18–19. Musk has not announced plans to attend a specific session. Niubi takes its name from his Nov 9 post praising Chinese X. Some users brought up the meme again in light of his travel plans, and FomoLens displayed public posts with reported positions in the same contract. At 18:00, the primary pool was up about 27% over 24 hours on about $320,000 in volume.
+
+Musk's reply to the DealBook host  https://x.com/elonmusk/status/2122542607653896255
+Musk's quote post on the China trip joke  https://x.com/elonmusk/status/2122900620495704530
+Official APEC meeting schedule  https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters
+Musk's Nov 9 Chinese-language post  https://x.com/elonmusk/status/2119629310969467053
+Community discussion of the trip and meme  https://x.com/bxiaokang/status/2122636078436024569
+Flap page linking the contract and original post  https://flap.sh/bnb/0x9665f094d862f4d5c221843e019b463d3c607777
+Public posts and reported positions for the same contract  https://fomolens.app/token/bsc/0x9665f094d862f4d5c221843e019b463d3c607777
+
+Niubi (牛逼) | BSC
+MCap $1.11M | Pool 24h vol $321.87K | Pool liquidity $137.86K
+CA: 0x9665f094d862f4d5c221843e019b463d3c607777
+Ave: https://ave.ai/token/0x9665f094d862f4d5c221843e019b463d3c607777-bsc
+Primary pool: https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a
+Contract risk data was unavailable for this edition.
+
+JACKET
+
+Overnight, Jensen Huang said on X he would return as Nvidia CEO if the board supported his return. A community member replied with a black leather jacket joke and posted the full JACKET contract address. Nvidia's board chair later said on the earnings call that the board did not intend to reinstate Huang. At 18:00, JACKET was about 63% below its overnight high. The same pool was still up about 28% over the prior 24 hours, with roughly $1.31 million in volume.
+
+Jensen Huang's statement  https://x.com/JensenHuang/status/2122726005219737649
+Reply with the JACKET contract  https://x.com/juisXdaddy/status/2122728441959317509
+Nvidia board chair on the earnings call  https://www.yahoo.com/news/videos/nvidia-board-does-not-intend-222742757.html
+JACKET community site and contract  https://jacket.network/
+
+JACKET | BSC
+MCap $941.36K | Pool 24h vol $1.31M | Pool liquidity $132.43K
+CA: 0xb82535e74b03ffe4910efea1c759b6bbbf0a7777
+Ave: https://ave.ai/token/0xb82535e74b03ffe4910efea1c759b6bbbf0a7777-bsc
+Primary pool: https://dexscreener.com/bsc/0x29dcd29f4ec9f08485f87e7777bc463f2b1e1ebf
+
+Starsdog
+
+The Starsdog community posted its BSC contract today and said it had moved from the OKX ecosystem to BSC. At 13:49 it said it had updated its listings on DEX trackers and Ave. The primary pool was still less than 24 hours old at 18:00 and had traded about $1.17 million since opening.
+
+Starsdog's BSC contract announcement  https://x.com/STARSDOGCOIN/status/2122750555504476431
+Starsdog's listing update  https://x.com/STARSDOGCOIN/status/2122930289081196636
+
+Starsdog | BSC
+MCap $332.37K | Since launch $1.17M | Pool liquidity $189.57K
+CA: 0x2af814e60778671b04cb6c4024b926fe114fb349
+Ave: https://ave.ai/token/0x2af814e60778671b04cb6c4024b926fe114fb349-bsc
+Primary pool: https://dexscreener.com/bsc/0x22019109a611d491b24d5af0a1c175124dd66c42
+At 17:08, the contract showed a 1.99% buy tax and a 0% sell tax.
+
+Why Panic? (慌啥子嘛)
+
+The morning brief covered this BSC token inspired by lyrics from Why Panic? In the same primary pool, its market cap fell from about $870,000 at 09:39 to $540,000 around 18:00. At the evening snapshot it was down about 39% over 24 hours with roughly $750,000 in volume.
+
+Community post linking the song lyric to the spot meme  https://x.com/NiaoShen988/status/2122340277776183652
+Why Panic? token page on Flap  https://flap.sh/bnb/0x1501ee216eed4470ae89d0ae6310954c1e617777
+
+Why Panic? (慌啥子嘛) | BSC
+MCap $535.46K | Pool 24h vol $746.70K | Pool liquidity $69.68K
+CA: 0x1501ee216eed4470ae89d0ae6310954c1e617777
+Ave: https://ave.ai/token/0x1501ee216eed4470ae89d0ae6310954c1e617777-bsc
+Primary pool: https://dexscreener.com/bsc/0xca61cc9b08e22ad70167e6aa2308e310ff78b666
+Buy tax: about 1%. Sell tax: 0.99%.
+
+
+Web edition
+https://daily.ave.ai/2026-11-18-pm/en/
+
+Trade on Ave: ave.ai
+For informational purposes only. This is not investment advice.

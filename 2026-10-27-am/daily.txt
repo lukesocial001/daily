@@ -1,0 +1,59 @@
+【Ave 早报 · 10-27】
+
+BTC $80,042.01 +0.27%  ETH $2,320.63 +0.31%  BNB $742.56 +0.48%  SOL $100.58 -0.54%
+链上温度（24h DEX 成交）：Solana $1.72B +18.37%  BSC $929.09M +32.59%  Base $995.87M +39.18%  Ethereum $1.40B +93.44%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# 钱包 AI 题材分化
+BSC 的 AI／Agent 题材延续。GANG 昨夜预告新版，账号现为 @gangdotfun；BIBI 延续币安 AI 助手的社区联想，本期回撤明显。
+GANG（BSC）
+市值 $4.24M · 主池24h成交 $1.71M
+CA：`0x0c6302401aa5325c2e36f170f52c00b1d220b405`
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+BIBI · bibi.ai（BSC）
+市值 $209.10K · 主池24h成交 $512.96K
+CA：`0xb0e974ee58899dd77eb13c2c0a0adefeb30f7777`
+Ave：https://ave.ai/token/0xb0e974ee58899dd77eb13c2c0a0adefeb30f7777-bsc
+
+# 总统人物梗扩散
+Kalshi 发布马斯克相关委员会消息，带动社区讨论。Solana 总统主题新币活跃，PRESIDENT 同期公布人物币迁移及销毁进度。
+ELON2028（SOL）
+市值 $1.42M · 主池成立以来 $2.49M
+CA：`27Qg7EcnGfmbthfQeQXTs4qjfnvU6gXf8W1ahJiJpump`
+Ave：https://ave.ai/token/27Qg7EcnGfmbthfQeQXTs4qjfnvU6gXf8W1ahJiJpump-solana
+PRESIDENT（SOL）
+市值 $193.19K · 主池24h成交 $446.10K
+CA：`3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump`
+Ave：https://ave.ai/token/3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump-solana
+
+# 年年延续公益猫叙事
+年年社区今晨引用 CZ 的纳斯达克敲钟帖，围绕 BNB 生态延展猫咪话题，并继续强调儿童教育公益主张。
+年年（BSC）
+市值 $4.38M · 主池24h成交 $572.91K
+CA：`0xf4d5765e448774ed9482870420da7c3c4c787777`
+Ave：https://ave.ai/token/0xf4d5765e448774ed9482870420da7c3c4c787777-bsc
+
+# Kimchi 交易延续
+Kimchi 简介重新挂回 Pump.fun 后，话题继续发酵。其主页目前仍保留相关标记，Solana 同名币本期继续维持成交。
+Kimchi · Aura Final Boss（SOL）
+市值 $9.29M · 主池24h成交 $1.30M
+CA：`CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump`
+Ave：https://ave.ai/token/CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump-solana
+
+# 豆皮猫咪梗出海
+Firstpost 发布中国猫咪豆皮的视频，动物梗传到海外。BSC 的警仔豆皮同名币持续交易，猫咪题材再添话题。
+警仔豆皮（BSC）
+市值 $56.91K · 主池24h成交 $293.70K
+CA：`0x1fad9e01ed7632b8bfc99e2a5193087cd26a7777`
+Ave：https://ave.ai/token/0x1fad9e01ed7632b8bfc99e2a5193087cd26a7777-bsc
+
+# 只有信念成为新梗
+X 上围绕“Nothing but Belief”的讨论传到 Solana，同名新币将“只有信念”做成梗，社区传播伴随链上成交活跃。
+Nothing（SOL）
+市值 $511.82K · 主池成立以来 $2.74M
+CA：`51SfaAyrYaR8FpibXT4TXtxEpnZSNoDwYVRojtKupump`
+Ave：https://ave.ai/token/51SfaAyrYaR8FpibXT4TXtxEpnZSNoDwYVRojtKupump-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai

@@ -1,0 +1,66 @@
+【Ave 早报 · 10-28】
+
+BTC $81,010.10 +1.17%  ETH $2,358.00 +1.53%  BNB $745.01 +0.21%  SOL $101.73 +1.03%
+链上温度（24h DEX 成交）：Solana $1.85B -10.72%  BSC $922.09M -3.29%  Base $892.04M -10.90%  Ethereum $1.15B -17.51%
+币卡成交取主池滚动24h，新池按成立以来统计。
+
+# Agent新版上线
+BSC 的钱包 AI／Agent 题材继续分化。GANG 今晨宣布新版上线；BIBI 延续币安 AI 助手的社区联想，盘面继续回撤。
+GANG（BSC）
+市值 $7.10M · 主池24h成交 $6.56M
+CA：`0x0c6302401aa5325c2e36f170f52c00b1d220b405`
+Ave：https://ave.ai/token/0x0c6302401aa5325c2e36f170f52c00b1d220b405-bsc
+BIBI · bibi.ai（BSC）
+市值 $61.43K · 主池24h成交 $256.62K
+CA：`0xb0e974ee58899dd77eb13c2c0a0adefeb30f7777`
+Ave：https://ave.ai/token/0xb0e974ee58899dd77eb13c2c0a0adefeb30f7777-bsc
+
+# 前沿模因概念发酵
+Solana 联创 Toly 的“前沿模因”讨论引来社区创作。Frongus 借题塑造新角色，账号持续发布图像和短片，同名币成交活跃。
+Frongus（SOL）
+市值 $179.40K · 主池成立以来 $6.64M
+CA：`2BJDwUdMbnJhRRfhacFDjrDNhxUWdzE9H6LEND89pump`
+Ave：https://ave.ai/token/2BJDwUdMbnJhRRfhacFDjrDNhxUWdzE9H6LEND89pump-solana
+
+# 狗狗上班梗走红
+Solana 的 DogWifJob 今晨上线，用狗狗上班的形象演绎打工人日常；账号连续发布快餐店和遛狗梗图，JOB 交易升温。
+JOB · DogWifJob（SOL）
+市值 $1.61M · 主池成立以来 $626.15K
+CA：`9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
+Ave：https://ave.ai/token/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump-solana
+
+# 思考表情图走红
+Threadguy 看数学问题的直播截图被社区制成表情包，相关账号今晨发布梗图模板，Solana 同名币随二创传播进入交易视野。
+THINKGUY（SOL）
+市值 $79.26K · 主池成立以来 $332.07K
+CA：`FfR4XdDPVrRmq7SFhkaH4srv54uFnNW2wfi83eNPpump`
+Ave：https://ave.ai/token/FfR4XdDPVrRmq7SFhkaH4srv54uFnNW2wfi83eNPpump-solana
+
+# 特朗普吃肉成梗
+特朗普说出“I love the meat”的短视频今晨引发转发与二创，Solana 社区随即围绕这句话发行同名币，meat 新池交易活跃。
+meat（SOL）
+市值 $136.08K · 主池成立以来 $1.85M
+CA：`AwYpgrsz17cA26UosYkHyX9dAhyx7ACZAR4BmneVpump`
+Ave：https://ave.ai/token/AwYpgrsz17cA26UosYkHyX9dAhyx7ACZAR4BmneVpump-solana
+
+# 年年与Kimchi回调
+BSC 年年与 Solana 的 Kimchi 本期均出现回调，主池仍有持续成交。年年作为中文公益猫题材继续跟踪，Kimchi 则延续人物话题交易。
+年年（BSC）
+市值 $3.63M · 主池24h成交 $420.87K
+CA：`0xf4d5765e448774ed9482870420da7c3c4c787777`
+Ave：https://ave.ai/token/0xf4d5765e448774ed9482870420da7c3c4c787777-bsc
+Kimchi · Aura Final Boss（SOL）
+市值 $7.19M · 主池24h成交 $579.73K
+CA：`CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump`
+Ave：https://ave.ai/token/CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump-solana
+
+# 总统人物币更新进度
+Solana 的 PRESIDENT 项目今晨公布新的回购销毁进度，继续把人物币手续费与主币销毁连接起来；人物币玩法持续推进，主币盘面仍在回调。
+PRESIDENT（SOL）
+市值 $143.56K · 主池24h成交 $98.50K
+CA：`3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump`
+Ave：https://ave.ai/token/3LPTanzycRAjguU6VAXE7T2Fd12LePQLpHATXXs9pump-solana
+
+Ave Tips｜来 Ave 交易 BSC：下单更快、数据更全：一键买入、防夹、金狗信号推送，打 BSC 土狗都在这。
+
+内容仅供参考，不构成投资建议 · ave.ai
