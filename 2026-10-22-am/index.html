@@ -140,4 +140,92 @@ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(ca
   status.textContent=done?button.dataset.copySuccess:'复制未完成，请下载 TXT 后复制';
  });
 })();
+</script><script id="daily-native">// Only enhance validated brief cards. The original HTTPS href is always usable.
+(function () {
+  'use strict';
+  if (window.top !== window.self || !/Ave\.ai|ChainPulse\.ai/i.test(navigator.userAgent)) return;
+
+  const handlers = window.webkit && window.webkit.messageHandlers;
+  let iosBridge = window.WKWebViewJavascriptBridge;
+  const inject = handlers && handlers.iOS_Native_InjectJavascript;
+  // Warm up at page load. A late callback may enable the next tap, never replay one.
+  if (!iosBridge && inject && typeof inject.postMessage === 'function') {
+    const ready = bridge => { iosBridge = bridge; };
+    try {
+      if (window.WKWVJBCallbacks) {
+        window.WKWVJBCallbacks.push(ready);
+      } else {
+        window.WKWVJBCallbacks = [ready];
+        inject.postMessage(null);
+      }
+    } catch (_) {
+      // Some WebViews expose the handler but disable the bridge on this host.
+    }
+  }
+
+  function route(query) {
+    const android = [window._tw_, window.main].find(api => api && typeof api.openAppPage === 'function');
+    if (android) {
+      // openAppPage expects a DeepLink. Keep the brief open underneath the chart.
+      return android.openAppPage('ave://openapp/kline?' + query, false) !== false;
+    }
+    const payload = {method: 'routeTo', data: ['native://m.ave.ai/kline/index?' + query]};
+    const bridge = window.WKWebViewJavascriptBridge || iosBridge;
+    if (bridge && typeof bridge.callHandler === 'function') {
+      return bridge.callHandler('iosJSAPI', payload, function () {}) !== false;
+    }
+    if (handlers && handlers.iosJSAPI && typeof handlers.iosJSAPI.postMessage === 'function') {
+      return handlers.iosJSAPI.postMessage(payload) !== false;
+    }
+    return false;
+  }
+
+  // routeTo and openAppPage can return void. Never navigate twice on a timer.
+  let timer, backup;
+  function clearBackup() {
+    clearTimeout(timer);
+    if (backup) backup.remove();
+    backup = null;
+  }
+  function offerWebLink(href) {
+    timer = setTimeout(function () {
+      if (document.hidden) return;
+      backup = document.createElement('a');
+      backup.href = href;
+      backup.textContent = document.documentElement.lang === 'en'
+        ? 'Didn’t open? View on web ↗' : '未跳转？打开网页版 ↗';
+      backup.style.cssText = 'position:fixed;z-index:9999;left:50%;transform:translateX(-50%);' +
+        'bottom:calc(16px + env(safe-area-inset-bottom, 0px));background:#143569;color:#fff;' +
+        'border-radius:24px;padding:12px 20px;font-size:14px;white-space:nowrap';
+      document.body.appendChild(backup);
+      timer = setTimeout(clearBackup, 7000);
+    }, 1600);
+  }
+  window.addEventListener('pagehide', clearBackup);
+  window.addEventListener('blur', clearBackup);
+  document.addEventListener('visibilitychange', clearBackup);
+
+  document.addEventListener('click', function (event) {
+    if (!event.isTrusted || event.defaultPrevented || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    const link = event.target.closest('#issue-content .chip a.go');
+    if (!link || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
+    const match = /^https:\/\/ave\.ai\/token\/([A-Za-z0-9]+)-(solana|bsc|eth|base|robinhood|elysium)$/.exec(link.getAttribute('href'));
+    if (!match) return;
+    const [, token, chain] = match;
+    const copy = link.closest('.chip').querySelector('.copy[data-ca]');
+    if (!copy || copy.dataset.ca !== token) return;
+    const valid = chain === 'solana' ? /^[1-9A-HJ-NP-Za-km-z]{32,44}$/ : /^0x[0-9a-fA-F]{40}$/;
+    if (!valid.test(token)) return;
+
+    clearBackup();
+    try {
+      if (!route('token=' + token + '&chain=' + chain)) return;
+    } catch (_) {
+      return;
+    }
+    event.preventDefault();
+    offerWebLink(link.href);
+  });
+})();
 </script></body></html>
