@@ -21,7 +21,7 @@
   const state = { lang: 'zh', route: 'home', id: '', chain: 'all', search: '' };
   const localIssues = ['2026-11-17-am', '2026-11-18-am', '2026-11-18-pm', '2026-11-19-am'];
   const latestIssue = localIssues[localIssues.length - 1];
-  const coverStory = { id: 'jacket', image: 'assets/tokens/donjensen.png', alt: {zh:'DONJENSEN 的 GPU 教父角色头像', en:'DONJENSEN GPU Godfather character portrait'} };
+  const coverStory = catalog.featured || {id: catalog.topics[0].id, image: assetIcon(catalog.topics[0].tokens[0]), alt: catalog.topics[0].title};
   const viewNames = {
     plaza: ['主线广场', 'Plaza'],
     headlines: ['AI 头条', 'Headlines'],
@@ -115,7 +115,7 @@
   }
 
   function eventHeat(event) {
-    if (!event) return '';
+    if (!event || !event.sources?.some(s => /^https:\/\/(?:www\.)?(?:x|twitter)\.com\//.test(s.url))) return '';
     const batch = window.AVE_EVENT_HEAT;
     const reading = batch?.events?.[event.id];
     const post = reading?.post;
@@ -126,7 +126,7 @@
     const status = reading?.status || (source ? 'sampling' : 'no-post');
     const value = status === 'ranked' ? esc(reading.score) + '/100'
       : status === 'measured' ? '+' + reading.delta.toLocaleString(state.lang) + label(' 互动',' interactions')
-      : status === 'no-post' ? label('暂无 X 原帖','No cited X post') : label('采样中','Sampling');
+      : status === 'no-post' ? label('暂无 X 原帖','No cited X post') : label('数据不足','Unavailable');
     const cohort = batch?.cohortSize ?? 0;
     const reasons = {
       'missing-baseline': label('已记录当前读数，等待可对比的 24 小时样本。','The current count is recorded. A comparable 24-hour baseline is needed.'),
@@ -150,7 +150,7 @@
       ? `<p>${label('按点赞、回复和转发的合计净增量，取本事件引用原帖中的最高值。','Uses the largest gain in likes, replies and reposts among this event’s cited posts.')}</p>` : '';
     const title = status === 'measured' ? label('X 互动','X interactions') : label('X 关注指数','X attention');
     return `<details class="event-heat" data-event-id="${esc(event.id)}" data-status="${esc(status)}">
-      <summary><span>${title} · ${label('近 24h','24h')}</span><strong class="heat-value">${value}</strong>${ico('down',12)}</summary>
+      <summary><span>${title} · ${label('采样窗口','Sample window')}</span><strong class="heat-value">${value}</strong>${ico('down',12)}</summary>
       <div class="heat-panel"><p class="heat-event-title">${esc(t(event.title))}</p><p>${note}</p>${method}${numbers.length ? `<dl>${numbers.map(([name,amount])=>`<div><dt>${name}</dt><dd>${amount}</dd></div>`).join('')}</dl>` : ''}
       ${source ? `<a class="heat-source" href="${esc(source)}" target="_blank" rel="noopener noreferrer">${post && status !== 'sampling' ? label('查看计分原帖','View measured post') : label('查看引用原帖','View cited post')} ${ico('external',13)}</a>` : ''}</div></details>`;
   }
@@ -167,8 +167,8 @@
     top.innerHTML = `<div class="container top-inner">${brand()}
       <nav class="primary-nav" aria-label="${label('主导航','Main navigation')}">
         <a ${active==='home'?'aria-current="page"':''} href="${link('home')}">${label('当下主线','Narratives')}</a>
-        <a ${active==='compare'?'aria-current="page"':''} href="${link('compare',getTopic(state.id)?.tokens.length > 1 ? state.id : 'gta')}">${label('同题币对比','Compare tokens')}</a>
-        <a href="${brief()}">${label('今日简报','Daily brief')}</a>
+        <a ${active==='compare'?'aria-current="page"':''} href="${link('compare',getTopic(state.id)?.tokens.length > 1 ? state.id : coverStory.id)}">${label('同题币对比','Compare tokens')}</a>
+        <a href="${brief()}">${label('最新简报','Latest brief')}</a>
       </nav>
       <div class="top-end"><a class="lang" href="${link(state.route,state.id,otherLang)}" lang="${otherLang}" aria-label="${label('Switch to English','切换到中文')}">${ico('globe',16)} ${label('EN','中文')}</a><a class="trade" href="https://ave.ai/" target="_blank" rel="noopener">${label('打开 Ave','Open Ave')} ${ico('external',15)}</a></div>
       </div>`;
@@ -201,10 +201,10 @@
     }).join('')}</nav>`;
   }
   function heading() {
-    return `<div class="page-heading"><div><h1>${label('当下主线','Meme narratives')}</h1><p class="snapshot">${ico('clock',15)}<span>${label('历史快照','Snapshot')} <b>${esc(snapshotDay.replaceAll('-','.'))} ${esc(date(catalog.asOf).slice(-5))}</b> <span class="zone">UTC+8</span></span></p></div>${tabs()}</div>`;
+    return `<div class="page-heading"><div><h1>${label('当下主线','Meme narratives')}</h1><p class="snapshot">${ico('clock',15)}<span>${label('主线更新','Updated')} <b>${esc(snapshotDay.replaceAll('-','.'))} ${esc(date(catalog.asOf).slice(-5))}</b> <span class="zone">UTC+8</span></span></p></div>${tabs()}</div>`;
   }
   function hero(topic) {
-    return `<article class="cover"><img class="cover-art" src="${coverStory.image}" fetchpriority="high" alt="${tx(coverStory.alt)}"><div class="cover-shade"></div>
+    return `<article class="cover" data-topic="${esc(topic.id)}"><img class="cover-art" src="${esc(coverStory.image)}" fetchpriority="high" alt="${tx(coverStory.alt)}"><div class="cover-shade"></div>
       <div class="cover-content"><div class="cover-meta"><span>${tx(topic.category)}</span>${chains(topic)}</div>
         <h2><a href="${link('topic',topic.id)}">${tx(topic.shortName || topic.title)}</a></h2>
         <p>${tx(topic.summary)}</p><div class="event-meta cover-event"><time datetime="${esc(topic.updated)}">${esc(date(topic.updated))}</time>${eventHeat(latestEvent(topic))}</div>
@@ -212,16 +212,26 @@
       </div>${assetList(topic, true)}</article>`;
   }
   function latestUpdates() {
-    const latest = catalog.topics.flatMap(topic => topic.timeline.map(event => ({event,topic})))
-      .filter(({event})=>event.time && editionDay(event.time)===snapshotDay)
-      .sort((a,b)=>newestFirst(a.event.time,b.event.time));
-    const ids=new Set();
-    const feed=latest.filter(({topic})=>!ids.has(topic.id) && ids.add(topic.id)).slice(0,3);
-    return `<aside class="updates"><div class="updates-title"><span class="feed-icon">${ico('activity',20)}</span><h2>${label('最近跟进','Latest updates')}</h2></div><ol>${feed.map(({topic,event})=>{
+    const active = getTopic(coverStory.id);
+    const feed = [...active.timeline].sort((a,b) => newestFirst(a.time,b.time)).slice(0,3)
+      .map(event => ({topic: active, event}));
+    return `<aside class="updates"><div class="updates-title"><span class="feed-icon">${ico('activity',20)}</span><h2>${label('主线进展','Story timeline')}</h2></div><ol>${feed.map(({topic,event})=>{
       const source=event.sources?.[0];
-      const anchor=source ? `<a class="feed-source" href="${esc(source.url)}" target="_blank" rel="noopener noreferrer" aria-label="${tx(source.label)}" title="${tx(source.label)}">${label('原始来源','Source')} ${ico('external',11)}</a>` : '';
+      const anchor=source ? `<a class="feed-source" href="${esc(source.url)}" target="_blank" rel="noopener noreferrer" aria-label="${tx(source.label)}" title="${tx(source.label)}">${label('查看来源','Source')} ${ico('external',11)}</a>` : '';
       return `<li><div class="feed-meta"><time datetime="${esc(event.time)}">${esc(date(event.time))}</time>${anchor}</div><a href="${link('topic',topic.id)}">${tx(event.title)}</a>${eventHeat(event)}</li>`;
     }).join('')}</ol></aside>`;
+  }
+  function recentReading() {
+    const {daily, weekly} = publication?.reading || {};
+    if (!daily && !weekly) return '';
+    const open = item => esc(publication.editions[item.id][state.lang] || publication.editions[item.id].zh);
+    const titles = daily?.stories?.map(story => story[state.lang]).filter(Boolean) || [];
+    const issueDate = item => esc(item.id.slice(5,10).replace('-', '/'));
+    const dailyName = daily?.id.endsWith('-am') ? label('早报','Morning') : label('晚报','Evening');
+    return `<section class="edition-bar" aria-label="${label('最近出刊','Recent editions')}">
+      ${daily ? `<a class="recent-brief" href="${open(daily)}"><b>${issueDate(daily)} ${dailyName}</b><span>${esc(titles.join(' · ') || label('阅读最新简报','Read the latest brief'))}</span>${ico('arrow',16)}</a>` : ''}
+      ${weekly ? `<a class="recent-week" href="${open(weekly)}">${issueDate(weekly)} ${label('投研周报','Weekly review')} ${ico('arrow',16)}</a>` : ''}
+      </section>`;
   }
   function filters() {
     const enabled=[...new Set(catalog.topics.flatMap(topic=>topic.chains))];
@@ -261,12 +271,12 @@
   function plazaResults() {
     const items = sortedTopics().filter(matchesFilters);
     const group = (title, members) => members.length ? `<section class="story-group"><div class="group-heading"><h3>${title}</h3><span>${members.length}</span></div><div class="topic-grid">${members.map(tile).join('')}</div></section>` : '';
-    return group(label('今日有进展','Updated today'),items.filter(topic=>editionDay(topic.updated)===snapshotDay)) +
-      group(label('近期仍可追踪','Recent stories to follow'),items.filter(topic=>editionDay(topic.updated)!==snapshotDay)) || noMatches();
+    return group(label('本期主线','In focus'),items.filter(topic=>topic.id===coverStory.id)) +
+      group(label('历史专题','Past narratives'),items.filter(topic=>topic.id!==coverStory.id)) || noMatches();
   }
   function plaza() {
     const featured=getTopic(coverStory.id);
-    return heading()+`<div class="lead-grid">${hero(featured)}${latestUpdates()}</div><section class="library"><div class="section-head library-head"><h2>${label('主线广场','Narrative plaza')}</h2>${libraryControls()}</div><div id="story-results">${plazaResults()}</div></section>`;
+    return heading()+`<div class="lead-grid">${hero(featured)}${latestUpdates()}</div>${recentReading()}<section class="library"><div class="section-head library-head"><h2>${label('主线广场','Narrative plaza')}</h2>${libraryControls()}</div><div id="story-results">${plazaResults()}</div></section>`;
   }
   function headlines() {
     const lead=getTopic(coverStory.id);
@@ -274,9 +284,9 @@
     return heading()+`<article class="headline"><div class="headline-text"><div class="metadata">${tx(lead.category)} <span>·</span> ${chains(lead)}</div>
       <h2><a href="${link('topic',lead.id)}">${tx(lead.title)}</a></h2>
       <p>${tx(lead.summary)}</p><div class="event-meta"><time datetime="${esc(lead.updated)}">${esc(date(lead.updated))}</time>${eventHeat(latestEvent(lead))}</div>
-      <div class="headline-actions"><a class="solid-link" href="${link('topic',lead.id)}">${label('读懂主线','Read the story')} ${ico('arrow',16)}</a><a class="plain-link" href="${link('compare',lead.id)}">${label('对比同题币','Compare tokens')}</a></div></div><img class="headline-art" src="${coverStory.image}" alt="${tx(coverStory.alt)}">${assetList(lead, true)}</article>
-      <div class="lead-facts">${bullets.map(e=>`<article><div class="event-meta"><time datetime="${esc(e.time)}">${esc(date(e.time))}</time>${eventHeat(e)}</div><a href="${link('topic',lead.id)}">${tx(e.title)} ${ico('chevron',15)}</a></article>`).join('')}</div>
-      <section class="library"><div class="section-head"><h2>${label('其他主线','Other narratives')}</h2></div><div class="digest">${sortedTopics().filter(topic=>topic.id!==lead.id).map(topic=>`<article>${avatar(topic)}<div><div class="metadata">${tx(topic.category)}</div><h3><a href="${link('topic',topic.id)}">${tx(topic.title)}</a></h3><p>${tx(topic.summary)}</p><div class="event-meta"><time datetime="${esc(topic.updated)}">${esc(date(topic.updated))}</time>${eventHeat(latestEvent(topic))}</div></div><a class="round-link" aria-label="${tx(topic.title)}" href="${link('topic',topic.id)}">${ico('arrow',17)}</a>${assetList(topic)}</article>`).join('')}</div></section>`;
+      <div class="headline-actions"><a class="solid-link" href="${link('topic',lead.id)}">${label('读懂主线','Read the story')} ${ico('arrow',16)}</a><a class="plain-link" href="${link('compare',lead.id)}">${label('对比同题币','Compare tokens')}</a></div></div><img class="headline-art" src="${esc(coverStory.image)}" alt="${tx(coverStory.alt)}">${assetList(lead, true)}</article>
+      ${recentReading()}<div class="lead-facts">${bullets.map(e=>`<article><div class="event-meta"><time datetime="${esc(e.time)}">${esc(date(e.time))}</time>${eventHeat(e)}</div><a href="${link('topic',lead.id)}">${tx(e.title)} ${ico('chevron',15)}</a></article>`).join('')}</div>
+      <section class="library"><div class="section-head"><h2>${label('历史专题','Past narratives')}</h2></div><div class="digest">${sortedTopics().filter(topic=>topic.id!==lead.id).map(topic=>`<article>${avatar(topic)}<div><div class="metadata">${tx(topic.category)}</div><h3><a href="${link('topic',topic.id)}">${tx(topic.title)}</a></h3><p>${tx(topic.summary)}</p><div class="event-meta"><time datetime="${esc(topic.updated)}">${esc(date(topic.updated))}</time>${eventHeat(latestEvent(topic))}</div></div><a class="round-link" aria-label="${tx(topic.title)}" href="${link('topic',topic.id)}">${ico('arrow',17)}</a>${assetList(topic)}</article>`).join('')}</div></section>`;
   }
   function marketRow(topic) {
     return `<article class="market-entry"><div class="market-intro"><div class="market-topic">${avatar(topic)}<div><small>${tx(topic.category)}</small><h3><a href="${link('topic',topic.id)}">${tx(topic.title)}</a></h3></div></div>
@@ -295,7 +305,7 @@
         <time>${label('行情快照','Snapshot')} ${esc(date(token.asOf))}</time>${window.AveDetail.tradeActions(token)}</div>`;
   }
   function market() {
-    return heading()+`<section class="market-board"><div class="section-head"><h2>${label('叙事行情表','Narrative market table')}</h2>${filters()}</div>
+    return heading()+recentReading()+`<section class="market-board"><div class="section-head"><h2>${label('叙事行情表','Narrative market table')}</h2>${filters()}</div>
       ${sortedTopics().filter(matchesFilters).map(marketRow).join('')}</section>`;
   }
 

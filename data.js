@@ -1,6 +1,612 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-11-24T17:45:00+08:00",
+  "asOf": "2026-12-14T00:39:00+08:00",
   "topics": [
+    {
+      "id": "sheep",
+      "title": {
+        "zh": "一枚贺岁币、一封红包，BSC 的「羊群」从哪来？",
+        "en": "How a coin and a red envelope inspired BSC’s sheep memes"
+      },
+      "shortName": {
+        "zh": "BSC 的「羊群」从哪来？",
+        "en": "Where did BSC’s sheep come from?"
+      },
+      "category": {
+        "zh": "羊年梗",
+        "en": "Year of the Sheep"
+      },
+      "summary": {
+        "zh": "贺岁币上的「丁未」成了代号，红包上的「我羊你啊」让人想起《喜剧之王》。周日，「我羊你啊」主池成交约 109 万美元。",
+        "en": "One token took its name from a coin. Fans linked a red envelope pun to a line from King of Comedy. The 我羊你啊 pool traded $1.09M on Sunday."
+      },
+      "background": {
+        "zh": "同样是羊年梗，三个名字的来路各不相同。丁未取自实物纪念币上的题字，吉羊羊走的是生肖形象路线，「我羊你啊」则靠红包和电影台词串起来。三枚币各有合约和交易池。",
+        "en": "The flock brings together three distinct community tokens. 丁未 borrows a physical coin’s inscription, 吉羊羊 uses a zodiac mascot, and fans link 我羊你啊 to a movie line. Each has its own contract and pool."
+      },
+      "updated": "2026-12-14T00:00:00+08:00",
+      "chains": [
+        "BSC"
+      ],
+      "timeline": [
+        {
+          "id": "flock-coin",
+          "time": "2026-12-11T18:00:11+08:00",
+          "title": {
+            "zh": "贺岁纪念币背面印着「丁未」",
+            "en": "Two characters on a New Year coin"
+          },
+          "body": {
+            "zh": "中国人民银行公布 2027 年贺岁普通纪念币图案。面额十元，背面有一只彩色生肖羊，旁边写着「丁未」。",
+            "en": "The People’s Bank of China unveiled its 2027 New Year coin. The reverse of the ten-yuan coin shows a colorful sheep alongside the characters 丁未."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "央行贺岁币公告",
+                "en": "PBOC coin announcement"
+              },
+              "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html"
+            }
+          ]
+        },
+        {
+          "id": "flock-ticker",
+          "time": "2026-12-12T04:21:54+08:00",
+          "title": {
+            "zh": "从币面取名，丁未在 BSC 开池",
+            "en": "The inscription becomes a ticker"
+          },
+          "body": {
+            "zh": "04:16，@TraderWOP 提议直接用「丁未」做代号。约六分钟后，Flap 上出现引用该帖的丁未，主池配对 FXIon。",
+            "en": "At 04:16, @TraderWOP suggested using 丁未 as a ticker. About six minutes later, a Flap listing citing the post opened a pool against FXIon."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "币面取名原帖",
+                "en": "Naming suggestion"
+              },
+              "url": "https://x.com/TraderWOP/status/2131483174656233876"
+            },
+            {
+              "label": {
+                "zh": "丁未 发行页",
+                "en": "丁未 listing"
+              },
+              "url": "https://flap.sh/bnb/0x67b8cadff32994ab5cc22b884a32bec874357777"
+            },
+            {
+              "label": {
+                "zh": "丁未 小时线",
+                "en": "丁未 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
+            }
+          ]
+        },
+        {
+          "id": "flock-ding-reply",
+          "time": "2026-12-12T04:46:39+08:00",
+          "title": {
+            "zh": "提议用「丁未」的网友贴出合约",
+            "en": "The original poster shares a contract"
+          },
+          "body": {
+            "zh": "同名代币不止一枚。@TraderWOP 在提议取名的原帖下贴出以 0x67b8 开头的合约。",
+            "en": "More than one token used the name. In a reply to the naming post, @TraderWOP shared the address starting with 0x67b8."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "提议者回复合约",
+                "en": "Naming post author’s contract reply"
+              },
+              "url": "https://x.com/TraderWOP/status/2131490869626769417"
+            },
+            {
+              "label": {
+                "zh": "币面取名原帖",
+                "en": "Naming suggestion"
+              },
+              "url": "https://x.com/TraderWOP/status/2131483174656233876"
+            }
+          ]
+        },
+        {
+          "id": "flock-ji",
+          "time": "2026-12-12T15:18:49+08:00",
+          "title": {
+            "zh": "红围巾小羊也有了名字",
+            "en": "A red scarf for 吉羊羊"
+          },
+          "body": {
+            "zh": "吉羊羊的发行页写到 2027 年生肖，配图是一只系着红围巾、戴着「吉」字铃铛的小羊。",
+            "en": "The 吉羊羊 listing references the 2027 zodiac. Its mascot wears a red scarf and a bell marked 吉, meaning good fortune."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "吉羊羊 发行页",
+                "en": "吉羊羊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
+            }
+          ]
+        },
+        {
+          "id": "flock-packet",
+          "time": "2026-12-12T17:06:25+08:00",
+          "title": {
+            "zh": "红包上写着「我羊你啊」",
+            "en": "A pun on a red envelope"
+          },
+          "body": {
+            "zh": "@haoduoyuvujy 在 X 晒出一款羊年红包。BSC 上「我羊你啊」的发行资料同时列出这条帖和小红书链接。",
+            "en": "@haoduoyuvujy shared a Year of the Sheep red envelope on X. The BSC token listing links to the post and its Xiaohongshu reference."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "红包设计原帖",
+                "en": "Red envelope post"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131677039119978952"
+            },
+            {
+              "label": {
+                "zh": "我羊你啊 发行页",
+                "en": "我羊你啊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+            }
+          ]
+        },
+        {
+          "id": "flock-packet-reply",
+          "time": "2026-12-12T17:24:33+08:00",
+          "title": {
+            "zh": "发红包图的用户贴出了合约",
+            "en": "The red envelope poster shares the address"
+          },
+          "body": {
+            "zh": "约十八分钟后，@haoduoyuvujy 在自己的红包帖下贴出衣服图片和「我羊你啊」的完整合约。",
+            "en": "About eighteen minutes later, @haoduoyuvujy replied to the original post with a clothing image and the full token address."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "红包发帖人回复合约",
+                "en": "Original poster’s reply with contract"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131681602380148907"
+            },
+            {
+              "label": {
+                "zh": "红包设计原帖",
+                "en": "Red envelope post"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131677039119978952"
+            }
+          ]
+        },
+        {
+          "id": "flock-film",
+          "time": "2026-12-12T22:11:48+08:00",
+          "title": {
+            "zh": "电影台词和合约出现在同一条讨论里",
+            "en": "Movie fans connect the pun to the token"
+          },
+          "body": {
+            "zh": "网友把红包上的谐音联想到《喜剧之王》的台词「我养你啊」。当晚另一位用户引用这条讨论，附上「我羊你啊」的完整合约。",
+            "en": "A fan connected the pun to the line “I’ll take care of you” in King of Comedy. A quote post that evening included the full token address."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "带合约的引用帖",
+                "en": "Quote post with contract"
+              },
+              "url": "https://x.com/bnxiaoyv/status/2131753890316202061"
+            },
+            {
+              "label": {
+                "zh": "电影台词讨论",
+                "en": "Film reference"
+              },
+              "url": "https://x.com/sakakimay1995/status/2131687026135118027"
+            }
+          ]
+        },
+        {
+          "id": "flock-art",
+          "time": "2026-12-13T10:54:14+08:00",
+          "title": {
+            "zh": "「我羊你啊」两帖连发十一张图",
+            "en": "Seven images, then four more"
+          },
+          "body": {
+            "zh": "周日早上，社区用户分享七张「我羊你啊」配图并附上合约。一个多小时后，同一账号又引用原帖补了四张。",
+            "en": "On Sunday morning, a community member shared seven images with the contract address. Just over an hour later, the same account quoted the post with four more."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "七张图与完整合约",
+                "en": "Seven images and contract"
+              },
+              "url": "https://x.com/iqEaB4oozl43429/status/2131923679567343893"
+            },
+            {
+              "label": {
+                "zh": "第二组四张图",
+                "en": "Four more images"
+              },
+              "url": "https://x.com/iqEaB4oozl43429/status/2131945765245481376"
+            }
+          ]
+        },
+        {
+          "id": "flock-stickers",
+          "time": "2026-12-13T16:48:17+08:00",
+          "title": {
+            "zh": "吉羊羊接上「go build」，又发了五张表情包",
+            "en": "吉羊羊 riffs on “go build” with five memes"
+          },
+          "body": {
+            "zh": "周日下午，吉羊羊账号引用 @eth_cedric 的「go build」帖，又在回复里发了五张表情包。同一账号早些时候贴过这枚币的合约。",
+            "en": "The 吉羊羊 account quoted @eth_cedric’s “go build” post, then shared five memes in a reply. It had posted the token address earlier that afternoon."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "五张表情包",
+                "en": "Five memes"
+              },
+              "url": "https://x.com/JIYangYang_BSC/status/2132034863150871001"
+            },
+            {
+              "label": {
+                "zh": "引用帖",
+                "en": "Quote post"
+              },
+              "url": "https://x.com/JIYangYang_BSC/status/2132026480146489825"
+            },
+            {
+              "label": {
+                "zh": "账号与合约",
+                "en": "Account and contract"
+              },
+              "url": "https://x.com/JIYangYang_BSC/status/2132013167903437010"
+            }
+          ]
+        },
+        {
+          "id": "flock-contact",
+          "time": "2026-12-13T23:31:18+08:00",
+          "title": {
+            "zh": "发图者寻找更新 DEX 资料的人",
+            "en": "The poster asks to reach the DEX listing editor"
+          },
+          "body": {
+            "zh": "深夜，发布「我羊你啊」配图的用户再次贴出相同合约，想把更新 DEX 资料的人和网站、X 账号管理员联系起来。",
+            "en": "The creator of the 我羊你啊 image thread shared the address again and offered to connect whoever updated the DEX listing with the website and X account managers."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "社区对接帖",
+                "en": "Community request"
+              },
+              "url": "https://x.com/iqEaB4oozl43429/status/2132136285775233374"
+            }
+          ]
+        },
+        {
+          "id": "flock-volume",
+          "time": "2026-12-14T00:00:00+08:00",
+          "title": {
+            "zh": "周日「我羊你啊」主池成交约 109 万美元",
+            "en": "The red envelope token traded $1.09M on Sunday"
+          },
+          "body": {
+            "zh": "按北京时间 12 月 13 日全天的小时线相加，「我羊你啊」主池成交约 109.36 万美元，吉羊羊约 55.42 万美元，丁未约 20.16 万美元。币卡另列采样时的滚动 24 小时数据。",
+            "en": "Across the 24 hourly bars for Dec 13 in Beijing, main-pool volume was $1.09M for 我羊你啊, $554K for 吉羊羊 and $202K for 丁未. The cards show a separate rolling 24-hour window."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊 小时线",
+                "en": "我羊你啊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊 小时线",
+                "en": "吉羊羊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            },
+            {
+              "label": {
+                "zh": "丁未 小时线",
+                "en": "丁未 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "我羊你啊",
+          "name": {
+            "zh": "我羊你啊",
+            "en": "我羊你啊"
+          },
+          "role": {
+            "zh": "红包谐音梗",
+            "en": "Red envelope pun"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777",
+          "relation": {
+            "zh": "发行页引用羊年红包设计帖。社区把「我养你啊」的「养」换成「羊」，并贴出这枚币的合约。",
+            "en": "A red envelope swaps the verb 养 (support) for 羊 (sheep). A community post pairs the pun with this contract."
+          },
+          "marketCap": 614667,
+          "volume": 1215733.47,
+          "volumePeriod": {
+            "zh": "主池滚动 24h 成交",
+            "en": "Main pool · Rolling 24h volume"
+          },
+          "change24h": 165,
+          "liquidity": 72852.32,
+          "asOf": "2026-12-14T00:35:57+08:00",
+          "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊 发行页",
+                "en": "我羊你啊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+            },
+            {
+              "label": {
+                "zh": "红包发帖人回复合约",
+                "en": "Original poster’s reply with contract"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131681602380148907"
+            },
+            {
+              "label": {
+                "zh": "红包设计原帖",
+                "en": "Red envelope post"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131677039119978952"
+            },
+            {
+              "label": {
+                "zh": "带合约的引用帖",
+                "en": "Quote post with contract"
+              },
+              "url": "https://x.com/bnxiaoyv/status/2131753890316202061"
+            },
+            {
+              "label": {
+                "zh": "七张图与完整合约",
+                "en": "Seven images and contract"
+              },
+              "url": "https://x.com/iqEaB4oozl43429/status/2131923679567343893"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+            },
+            {
+              "label": {
+                "zh": "我羊你啊 小时线",
+                "en": "我羊你啊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+            }
+          ]
+        },
+        {
+          "symbol": "吉羊羊",
+          "name": {
+            "zh": "吉羊羊",
+            "en": "吉羊羊"
+          },
+          "role": {
+            "zh": "生肖形象",
+            "en": "Zodiac character"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777",
+          "relation": {
+            "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
+            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
+          },
+          "marketCap": 1157862,
+          "volume": 556298.37,
+          "volumePeriod": {
+            "zh": "主池滚动 24h 成交",
+            "en": "Main pool · Rolling 24h volume"
+          },
+          "change24h": 40.64,
+          "liquidity": 133119.54,
+          "asOf": "2026-12-14T00:35:57+08:00",
+          "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
+          "sources": [
+            {
+              "label": {
+                "zh": "吉羊羊 发行页",
+                "en": "吉羊羊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊 小时线",
+                "en": "吉羊羊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            }
+          ]
+        },
+        {
+          "symbol": "丁未",
+          "name": {
+            "zh": "丁未",
+            "en": "丁未"
+          },
+          "role": {
+            "zh": "贺岁币题字",
+            "en": "Coin inscription"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0x67b8cadff32994ab5cc22b884a32bec874357777",
+          "relation": {
+            "zh": "社区取贺岁纪念币图案上的「丁未」作代号。这枚 BSC 代币的发行页引用了取名帖。",
+            "en": "A community token takes its name from the characters 丁未 on the commemorative coin. The listing cites the naming post."
+          },
+          "marketCap": 142984,
+          "volume": 207329.13,
+          "volumePeriod": {
+            "zh": "主池滚动 24h 成交",
+            "en": "Main pool · Rolling 24h volume"
+          },
+          "change24h": -3.38,
+          "liquidity": 33621,
+          "asOf": "2026-12-14T00:35:57+08:00",
+          "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
+          "sources": [
+            {
+              "label": {
+                "zh": "丁未 发行页",
+                "en": "丁未 listing"
+              },
+              "url": "https://flap.sh/bnb/0x67b8cadff32994ab5cc22b884a32bec874357777"
+            },
+            {
+              "label": {
+                "zh": "提议者回复合约",
+                "en": "Naming post author’s contract reply"
+              },
+              "url": "https://x.com/TraderWOP/status/2131490869626769417"
+            },
+            {
+              "label": {
+                "zh": "币面取名原帖",
+                "en": "Naming suggestion"
+              },
+              "url": "https://x.com/TraderWOP/status/2131483174656233876"
+            },
+            {
+              "label": {
+                "zh": "央行贺岁币公告",
+                "en": "PBOC coin announcement"
+              },
+              "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
+            },
+            {
+              "label": {
+                "zh": "丁未 小时线",
+                "en": "丁未 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "panels": [
+        {
+          "title": {
+            "zh": "一字之差，怎么对上合约？",
+            "en": "How do we know which token the pun refers to?"
+          },
+          "body": {
+            "zh": "红包图能解释名字。发图者随后在自己的帖子下贴出了完整合约。发行页也链接了这条红包帖。",
+            "en": "The artwork explains the name. The original poster replied with the full address. The listing also links back to the post."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "红包设计原帖",
+                "en": "Red envelope post"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131677039119978952"
+            },
+            {
+              "label": {
+                "zh": "红包发帖人回复合约",
+                "en": "Original poster’s reply with contract"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131681602380148907"
+            },
+            {
+              "label": {
+                "zh": "我羊你啊 发行页",
+                "en": "我羊你啊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "周日哪个时段成交最集中？",
+            "en": "When was trading busiest?"
+          },
+          "body": {
+            "zh": "北京时间 15:00 至 16:00，「我羊你啊」和吉羊羊主池分别成交约 20.75 万和 12.76 万美元，都是各自当天成交最高的一小时。",
+            "en": "Both pools were busiest from 15:00 to 16:00 Beijing time on Sunday. 我羊你啊 traded about $207,500 in that hour and 吉羊羊 about $127,600."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊 小时线",
+                "en": "我羊你啊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊 小时线",
+                "en": "吉羊羊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "gta",
       "title": {
@@ -3181,5 +3787,13 @@ window.AVE_DEMO_DATA = {
         }
       ]
     }
-  ]
+  ],
+  "featured": {
+    "id": "sheep",
+    "image": "assets/tokens/ji-yang-yang.jpeg",
+    "alt": {
+      "zh": "吉羊羊的红围巾生肖形象",
+      "en": "The red-scarfed 吉羊羊 mascot"
+    }
+  }
 };

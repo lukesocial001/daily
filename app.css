@@ -240,3 +240,43 @@ noscript{display:block;margin:12px}noscript a{text-decoration:underline}
   .feed-meta{align-items:center}.updates .feed-source{min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:0s!important}}
+
+/* A curated cover uses the listing artwork; the risk and volume data stay in their own cards. */
+.cover[data-topic="sheep"]{background:#19151a}
+.cover[data-topic="sheep"] .cover-art{inset:0 0 auto auto;width:59%;height:calc(100% - 132px);object-position:50% 44%}
+.cover[data-topic="sheep"] .cover-shade{background:linear-gradient(90deg,#19151a 0%,#22171ae8 41%,#19151a33 66%,transparent 85%)}
+.cover[data-topic="sheep"] .cover-content{margin-block:auto;max-width:62%}
+.cover[data-topic="sheep"] .asset-rail{background:#211c24}
+.cover[data-topic="sheep"] .cover-meta>span:first-child{background:#fae5bd;color:#53290b}
+.cover[data-topic="sheep"] .cover-event{color:#ffe4be}
+.edition-bar{display:flex;align-items:center;gap:20px;background:#fff;border:1px solid var(--line);border-radius:10px;margin:15px 0 0;padding:15px 21px;font-size:14px}
+.edition-bar a{display:flex;align-items:center;min-width:0;gap:12px}
+.edition-bar svg,.edition-bar b{flex:none}
+.edition-bar b,.recent-week,.edition-bar a:hover{color:var(--blue-dark)}
+.recent-brief{flex:1}
+.recent-brief span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.recent-week{font-weight:650;border-left:1px solid var(--line);padding-left:20px}
+@media(max-width:900px){
+  .cover[data-topic="sheep"] .cover-content{max-width:74%;padding:22px}
+  .cover[data-topic="sheep"] .cover-shade{background:linear-gradient(90deg,#19151a 0%,#211619e8 41%,#19151a55 70%,transparent)}
+}
+@media(max-width:720px){
+  .cover[data-topic="sheep"] .cover-art{height:calc(100% - 126px);width:65%;object-position:36% 48%}
+  .cover[data-topic="sheep"] .cover-content{max-width:100%;padding:20px 18px}
+  .cover[data-topic="sheep"] .cover-shade{background:linear-gradient(90deg,#19151afc 0%,#19151ae6 45%,#19151a75 73%,transparent),linear-gradient(0deg,#211c24 30%,#211c2466 62%,transparent 80%)}
+  .cover[data-topic="sheep"] h2{max-width:8.2em;font-size:28px;line-height:1.18;text-wrap:balance}
+  .cover[data-topic="sheep"] p{max-width:77%;font-size:13px;line-height:1.54}
+  .edition-bar{align-items:stretch;flex-direction:column;gap:11px;padding:13px 15px;font-size:13px}
+  .recent-brief span{flex:1}
+  .recent-week{padding:10px 0 0;border:0;border-top:1px solid var(--line);justify-content:space-between}
+}
+.cover[data-topic="sheep"] h2:lang(zh){max-width:7.3em;text-wrap:wrap}
+.cover[data-topic="sheep"] p{text-wrap:pretty}
+.nd-focus .nd-focus-metrics dd{font-size:clamp(16px,1.33vw,20px);font-variant-numeric:tabular-nums}
+@media(max-width:380px){
+  .nd-focus .nd-focus-metrics{column-gap:5px}
+  .nd-focus .nd-focus-metrics dd{font-size:clamp(13px,4.15vw,16px)}
+}
+.nd-focus .nd-focus-metrics dt{text-wrap:balance}
+.nd-focus .nd-focus-metrics>div{display:flex;flex-direction:column;justify-content:space-between}
+@media(max-width:720px){.cover[data-topic="sheep"] p:lang(zh){text-wrap:balance}}
