@@ -1,0 +1,164 @@
+【Ave 晚报 · 12-14】
+
+BTC $46,815.68 -2.98%  ETH $1,461.22 -1.82%  BNB $443.84 -2.12%  SOL $57.22 -1.45%
+链上温度（24h DEX 成交）：Solana $356.99M -47.82%  BSC $298.32M -36.36%  Base $586.07M +7.17%  Ethereum $632.45M -1.33%
+现货为币安 USDT 报价，池内行情取自 DEX Screener，QQ人生市值取自 Flap。链上温度为 12 月 13 日 UTC 全日。新池成交从开池起算，其他池采用滚动 24 小时。文中时间均为北京时间。
+
+# ① 相邻两个区块，同一秒各出了一个「QQ人生」
+中午，@QQLife_ 邀大家聊老 QQ 的回忆，又让大家在黄金矿工、质押挖矿等玩法里挑一个。15:15，项目号宣布在 TapeX 上线矿机 NFT，帖末贴出了代币合约。
+三分半后，BSC 连续两个区块都出现了「QQ人生」，时间戳同为 15:18:30。项目号给出的地址在后一个区块里。那笔交易铸造了 10 亿枚，其中 2 亿枚进入 WBNB 池，8 亿枚转入 Flap 的 OpenTokenDock 储备合约。16:57 查询时，储备仍有 8 亿枚。
+17:41，Flap 显示市值约 29.77 万美元。DEX Screener 把约 150.44 万美元同时列为市值和完全稀释估值，接近按全部 10 亿枚计算的结果。本期采用 Flap 的市值。
+资料
+预热帖  https://x.com/QQLife_/status/2132329061531988404
+项目号公布地址  https://x.com/QQLife_/status/2132373775794532377
+TapeX 公告  https://x.com/TapeX_BSC/status/2132373775240806457
+前一个区块的交易  https://bscscan.com/tx/0xaf05e5246c7047ac0b28ed2d7e25b16f2eab08585cd3fac31dcaaa26ca54b92c
+项目号对应交易  https://bscscan.com/tx/0xa997d48f7461bb3207299e4925f867d6001e80ef34d4e8b713d90f44eaaf37cc
+Flap 发行页  https://flap.sh/bnb/0xe42ed7c527cee253b500df69d0054d8a38827777
+储备合约机制  https://docs.flap.sh/en/flap/v2/developers/pool-launch/basic-and-mechanism
+Flap 合约名录  https://docs.flap.sh/en/flap/v2/developers/deployed-contract-addresses
+QQ人生（BSC）
+市值 $297.67K · 主池成立以来 $521.17K · 流动性 $127.18K · 24h涨跌 暂缺
+市值取自 Flap。DEX Screener 标示的市值与完全稀释估值相同。
+行情池：0xcdc5473afaE19dD3df71878a78c138a36e68418d
+CA：`0xe42ed7c527cee253b500df69d0054d8a38827777`
+Ave：https://ave.ai/token/0xe42ed7c527cee253b500df69d0054d8a38827777-bsc
+
+# ② 我羊你啊午后成交反超吉羊羊，六小时价格跌了 18.38%
+一款羊年红包的设计把「我养你啊」写成了「我羊你啊」。今天 10:15，社区账号「今晚打老虎」贴出这枚币的合约。11:24，他又聊起这句谐音梗，说的是哪怕一无所有，也想给喜欢的人一个家。
+GeckoTerminal 的小时数据记录了这次换位。10 点到 13 点，我羊你啊主池成交 4.64 万美元，低于吉羊羊的 5.28 万美元。13 点到 16 点，我羊你啊成交 12.72 万美元，吉羊羊为 7.40 万美元。
+从 10 点到 16 点，我羊你啊的 FXIon 池成交 17.36 万美元，美元报价下跌 18.38%。吉羊羊的 WBNB 池成交 12.68 万美元，报价上涨 1.57%。若从零点算到 16 点，累计成交仍是吉羊羊领先。
+吉羊羊项目号还在 14:12 公布了公益钱包的转账凭证。13:34，这个钱包向 0x85a4…a3c2 转出 1,200 USDT。收款方身份和资金实际用途仍待核实。
+资料
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+原帖作者公布地址  https://x.com/haoduoyuvujy/status/2131681602380148907
+今日社区合约帖  https://x.com/iqEaB4oozl43429/status/2132298458514247980
+谐音梗续帖  https://x.com/iqEaB4oozl43429/status/2132315871700005086
+我羊你啊主池小时数据  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1/ohlcv/hour?aggregate=1&limit=48&currency=usd
+吉羊羊主池小时数据  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48/ohlcv/hour?aggregate=1&limit=48&currency=usd
+项目合约  https://x.com/JIYangYang_BSC/status/2131662146228679034
+项目公示  https://x.com/JIYangYang_BSC/status/2132358167036301756
+转账凭证  https://bscscan.com/tx/0x7ca593ad73e8f89400e13334e1c835943d85701771cbd004bc04d207e187e1f4
+我羊你啊（BSC）
+市值 $434.62K · 主池24h成交 $661.38K · 流动性 $61.93K · 24h涨跌 暂缺
+10–16 时成交 17.36 万美元，报价跌 18.38%。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊（BSC）
+市值 $1.20M · 主池24h成交 $597.56K · 流动性 $135.26K · 24h涨跌 暂缺
+10–16 时成交 12.68 万美元，报价涨 1.57%。
+行情池：0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ③ 早报更正｜BOX 的 2,400 盒里，2,084 盒是免费铸造
+今早我们照着 Gifted Stock 页面上的“boxes sold”，把 2,400 盒都写成了售出。我们核对了 Base 上礼盒合约从部署开始的铸造记录。到早报取数时，实际付费的有 316 盒，其中 243 盒记在 FeePaid 项下，73 盒用 ETH 铸造。其余 2,084 盒都有免费铸造记录。
+16:30 和 16:33，两笔交易分别支付了 1 和 10 USDC，共铸造 11 盒。到 16:54，官网显示售出 327 盒、已开 207 盒。售出栏与链上累计付费数吻合。这里数的是礼盒，不能用来推算买家人数。
+资料
+礼盒计数  https://www.giftedstock.com/box
+礼盒合约说明  https://docs.giftedstock.com/box/odds-and-prizes
+礼盒事件  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+免费铸造示例  https://basescan.org/tx/0x658acb31aceab011b5c4ee9af856abbf7d9c7036763b66060eef94322189bacb
+第一笔购买  https://basescan.org/tx/0xb5cd88a8fc9262d38467743da397d6754b4c80d0255841b3a307ed51bf435442
+第二笔购买  https://basescan.org/tx/0x0356131f107db1fc23a3f843539f60026d8f3481edade7fbd0d677248998d0b1
+BOX（Base）
+市值 $88.29K · 主池24h成交 $13.52K · 流动性 $38.82K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+早报 2,400 盒里有 2,084 盒免费。付费数从 316 增至 327。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ 一本儿童涂色书的捐款地址，收到了约 7.58 BNB 的 CCB 交易税分成
+Lisa 和 Blockcast 社区做了一本儿童加密知识涂色书。11:02，Lisa 发了下载链接，留下两个捐款钱包，希望给流浪动物筹粮。15:35，社区账号 @run1ooooo1 在回复里贴出了一枚 CCB 的 Flap 税费页。16:05，参与制作的 Anndy Lian 说，他没想到会有人发币。
+从这枚 CCB 创建到 16:53，税费合约向 Lisa 所列的 EVM 钱包分配了约 7.58 BNB，共 102 笔。16:50 的一笔约 0.0592 BNB，收款地址在相邻区块的余额增幅与之吻合。两枚同名币的发行页都引用了 Anndy 谈涂色书的帖子，另一枚的税费收款地址却不同。分配记录无法证明救助款的最终去向。
+资料
+Lisa 的原帖  https://x.com/Cosma9861/status/2132310337299136540
+Anndy 谈涂色书  https://x.com/anndylian/status/2132353005194559937
+社区回复  https://x.com/run1ooooo1/status/2132378824264540189
+作者回应  https://x.com/anndylian/status/2132386369511325975
+发行参数  https://bscscan.com/tx/0xfbc08dda8e3f5cec4ac973d7c1df5909bc8f9c6897bbc07f37417a662f41d4fd
+税费分配事件  https://bscscan.com/address/0xf7d7f3d49e7b34454c8c1f7f3b034f1dff4f8f32#events
+单笔核对  https://bscscan.com/tx/0x6b62371561a4ba1d04431d57b51e2831b52291a28114832b3f0cb3adc5f20939
+CCB（BSC）
+市值 $30.65K · 主池成立以来 $773.77K · 流动性 $14.10K · 24h涨跌 暂缺
+池内流动性偏低
+截至 16:53，102 笔分配合计约 7.58 BNB。
+行情池：0x6bD49fE1d3B69658776411EA7f129d81A255DDd2
+CA：`0xf4926c83139e73b7ba831f41c487d5eb10a47777`
+Ave：https://ave.ai/token/0xf4926c83139e73b7ba831f41c487d5eb10a47777-bsc
+
+# ⑤ Brok 新版能在浏览器里对话了，开发者展示测试画面
+17:07，开发者 tetsuo 展示了 Brok v0.2 的浏览器测试画面。他说，写进比特币的上一版用来背诵密码朋克文章，新版能接话，还能保留 2,048 个词元的对话上下文。这个版本仍在测试。
+今早，tetsuo 分享了 Etchy 上的 BROK 页面。他说，有人通过 Etchy 创建了这枚比特币 Rune，它也可以在 Solana 上交易。我们从比特币区块 979,799 的铭文里读出了旧版模型清单，里面的捐款地址和 Etchy 的费用收款地址一致。
+从 10:26 到 16:12，比特币区块 980,068 至 980,107 中，这个地址收到 26 笔已确认转账，合计 0.17025194 BTC。链上记录无法区分其中有多少来自 BROK 交易费。
+资料
+新版演示  https://x.com/tetsuoai/status/2132402151544820215
+开发者原帖  https://x.com/tetsuoai/status/2132255683202679009
+模型清单铭文  https://www.blockchain.com/explorer/transactions/btc/a43cad713d9babab21955e9ccf25b4aaa72fff20673246103e31492d4709fcdc
+清单校验  https://brok.agenc.ag/embed-root.js
+费用地址  https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH
+收款记录  https://mempool.space/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+同池复核  https://api.geckoterminal.com/api/v2/networks/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK（SOL）
+市值 $1.17M · 主池24h成交 $3.55M · 流动性 $108.57K · 24h涨跌 暂缺
+17:41，WBTC 池 24h 成交有分歧，DEX Screener 355.48 万美元，GeckoTerminal 408.93 万美元。
+行情池：2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA：`2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave：https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ⑥ 两枚 GCAT 相隔 11 秒，后发币主池流动性降至约 2,000 美元
+15:57，@Flask_Coins 分享一张猫图，说这是他在 Google 搜索“cat”时看到的第一只猫。随后，两个不同的钱包用同一张图、同一份代币资料，在 Solana 上创建了两枚 GCAT。
+两枚币分别创建于 15:58:37 和 15:58:48。16:00，发帖人在原帖下回复了先发那枚的地址。下方这枚晚了 11 秒，发行页也链接到那条猫帖。它的 PumpSwap 池在 16:02 开出，开池以来成交约 154.95 万美元。
+从 17:09 到 17:41，这个池的流动性从约 37,973 美元降至 2,036 美元。GeckoTerminal 随后也显示约 2,040 美元。仅凭美元价值的变化无法确认有多少流动性被撤出。
+资料
+猫图原帖  https://x.com/Flask_Coins/status/2132384546025091200
+作者回复  https://x.com/Flask_Coins/status/2132385125572722807
+回复对应发行页  https://pump.fun/coin/DaUKz3qemX16F51wu2KLNWpLXQAZVXaHuf6SDS3wpump
+本期观察池对应发行页  https://pump.fun/coin/4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump
+池内流动性复核  https://api.geckoterminal.com/api/v2/networks/solana/pools/9uyQxRzdGVzpBNxpoLJWrY9Vf9BGy9sowUFypNYPjTA3
+GCAT（SOL）
+市值 $1.76K · 主池成立以来 $1.55M · 流动性 $2.04K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+17:09 至 17:41，池内流动性从约 37,973 美元降至 2,036 美元。
+行情池：9uyQxRzdGVzpBNxpoLJWrY9Vf9BGy9sowUFypNYPjTA3
+CA：`4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
+Ave：https://ave.ai/token/4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump-solana
+
+# ⑦ MEH 主池六小时成交约 129 万美元，vitalik.eth 持有的是另一枚
+我们比对了以太坊上的两枚同名 MEH。新币的 ETH 池近六小时成交约 129.49 万美元，旧币的主池同期约 3.35 万美元。
+如果把旧项目网站的持仓说法套到新币上，就会认错地址。我们把两次余额查询固定在以太坊区块 26,627,450。16:54，vitalik.eth 持有旧币 170,046,371 枚，占旧币总量约 17%。同一地址的新币余额为零。余额记录不能说明持有人主动买过或支持过这个项目。
+资料
+旧项目网站  https://ercmeh.com/
+旧合约余额  https://etherscan.io/token/0x1f38d22F4eC3479C8268C85476b9418716bdB115?a=0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
+新合约余额  https://etherscan.io/token/0x9258f9DdC783fAc437bea1480a1fB3Ed2Bfa8BBB?a=0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
+固定区块  https://etherscan.io/block/26627450
+旧池成交  https://api.dexscreener.com/token-pairs/v1/ethereum/0x1f38d22f4ec3479c8268c85476b9418716bdb115
+MEH（ETH）
+市值 $8.58M · 主池24h成交 $2.40M · 流动性 $222.56K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+16:54 钱包持有旧币总量的约 17%，本卡合约余额为零。
+行情池：0x96aa5e97f226c866e2aeb6fc0051df983b0189060eb111a7a9a02f02f3643e44
+CA：`0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb`
+Ave：https://ave.ai/token/0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb-eth
+
+# ⑧ 早报提示高风险的 ALM，原池报价下跌 83.39%
+早报提到的 ALM 借用了 Asian Lives Matter 话题。早报时，Ave 给这份合约的风险评分为 100，标记为高风险。早前那笔捐款发生在这个池开出之前，尚无证据把两者联系起来。
+从 09:57 到 17:41，同一 ALM/USDT 池的美元报价从 0.002327 跌到 0.0003864，跌幅 83.39%。这是两次取样间的变化。滚动 24 小时涨跌另有分歧，DEX Screener 显示涨 38.38%，GeckoTerminal 显示涨 24.56%。仅凭池内资产的美元价值减少，无法判定有人撤出了流动性。
+资料
+Ave 合约页  https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+同池小时行情  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0xe2373e038017fbf172e456274224de82a4916705/ohlcv/hour?aggregate=1&limit=48&currency=usd
+同池复核  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0xe2373e038017FbF172e456274224dE82A4916705
+早报  https://daily.aveai.trade/2026-12-14-am/
+ALM（BSC）
+市值 $386.44K · 主池24h成交 $7.43M · 流动性 $165.61K · 24h涨跌 暂缺
+观察
+早报时 Ave 风险评分 100。09:57 至 17:41 原池报价下跌 83.39%。
+行情池：0xe2373e038017FbF172e456274224dE82A4916705
+CA：`0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
+Ave：https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

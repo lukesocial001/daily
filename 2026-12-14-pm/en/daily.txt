@@ -1,0 +1,164 @@
+【Ave Evening Brief · 12-14】
+
+BTC $46,815.68 -2.98%  ETH $1,461.22 -1.82%  BNB $443.84 -2.12%  SOL $57.22 -1.45%
+DEX volume (24h): Solana $356.99M -47.82%  BSC $298.32M -36.36%  Base $586.07M +7.17%  Ethereum $632.45M -1.33%
+Binance spot quotes are in USDT. Pool data comes from DEX Screener and the market cap for QQ人生 from Flap. Chain activity covers Dec 13 UTC. New pools show volume since launch. Others show rolling 24h volume. All story times are UTC+8.
+
+# ① Two QQ人生 tokens appeared one block apart, in the same second
+The team behind QQ人生 asked people what they remembered about the old QQ messenger and which mining game they would try first. At 15:15, @QQLife_ announced mining NFTs on TapeX and included a token address.
+Three and a half minutes later, consecutive BSC blocks carried the same timestamp, 15:18:30. Each contained a new QQ人生 token. The second matched the address in the post. Of the billion tokens minted in that transaction, 200 million went into the WBNB pool and 800 million into Flap’s OpenTokenDock reserve contract. The reserve still held that amount at 16:57.
+At 17:41, Flap reported a market cap of $297,670. DEX Screener displayed $1,504,376 for both market cap and fully diluted value, consistent with counting all one billion tokens. The card uses Flap’s market cap.
+Sources
+The QQ prompt  https://x.com/QQLife_/status/2132329061531988404
+Project announcement  https://x.com/QQLife_/status/2132373775794532377
+TapeX announcement  https://x.com/TapeX_BSC/status/2132373775240806457
+First transaction  https://bscscan.com/tx/0xaf05e5246c7047ac0b28ed2d7e25b16f2eab08585cd3fac31dcaaa26ca54b92c
+Matching transaction  https://bscscan.com/tx/0xa997d48f7461bb3207299e4925f867d6001e80ef34d4e8b713d90f44eaaf37cc
+Flap listing  https://flap.sh/bnb/0xe42ed7c527cee253b500df69d0054d8a38827777
+How the reserve works  https://docs.flap.sh/en/flap/v2/developers/pool-launch/basic-and-mechanism
+Flap contracts  https://docs.flap.sh/en/flap/v2/developers/deployed-contract-addresses
+QQ人生 (BSC)
+MCap $297.67K · Since launch $521.17K · Liquidity $127.18K · 24h change Unavailable
+Market cap from Flap. DEX Screener lists identical figures for market cap and FDV.
+Pool: 0xcdc5473afaE19dD3df71878a78c138a36e68418d
+CA: `0xe42ed7c527cee253b500df69d0054d8a38827777`
+Ave: https://ave.ai/token/0xe42ed7c527cee253b500df69d0054d8a38827777-bsc
+
+# ② 我羊你啊 overtook 吉羊羊 in volume while its price fell 18.38%
+A Lunar New Year red envelope put a sheep-themed twist on “I’ll take care of you.” The name 我羊你啊 swaps 养, meaning “to support,” for the similar-sounding 羊, meaning “sheep.” At 10:15, a community member posted the token address. At 11:24, the same account described the phrase as a promise to give someone a home even when you have little yourself.
+The two pools traded places in the afternoon. GeckoTerminal’s hourly data shows $46,418 in volume for 我羊你啊 from 10:00 to 13:00, behind 吉羊羊 at $52,756. From 13:00 to 16:00, the figures were $127,163 and $73,999 respectively.
+Across those six hours, the 我羊你啊/FXIon pool traded $173,580 as the token’s dollar price fell 18.38%. The 吉羊羊/WBNB pool traded $126,756 and its price rose 1.57%. Counting from midnight through 16:00, 吉羊羊 still led on volume.
+At 14:12, the 吉羊羊 team posted a receipt from its charity wallet. It shows 1,200 USDT going to 0x85a4…a3c2 at 13:34. The recipient’s identity and the use of the funds remain unverified.
+Sources
+Red envelope post  https://x.com/haoduoyuvujy/status/2131677039119978952
+Address from the original poster  https://x.com/haoduoyuvujy/status/2131681602380148907
+Community post with the address  https://x.com/iqEaB4oozl43429/status/2132298458514247980
+The wordplay explained  https://x.com/iqEaB4oozl43429/status/2132315871700005086
+我羊你啊 hourly candles  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1/ohlcv/hour?aggregate=1&limit=48&currency=usd
+吉羊羊 hourly candles  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48/ohlcv/hour?aggregate=1&limit=48&currency=usd
+Token announcement  https://x.com/JIYangYang_BSC/status/2131662146228679034
+Project disclosure  https://x.com/JIYangYang_BSC/status/2132358167036301756
+Transaction receipt  https://bscscan.com/tx/0x7ca593ad73e8f89400e13334e1c835943d85701771cbd004bc04d207e187e1f4
+我羊你啊 (BSC)
+MCap $434.62K · Pool 24h vol $661.38K · Liquidity $61.93K · 24h change Unavailable
+10:00–16:00 · $173,580 traded, price down 18.38%.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊 (BSC)
+MCap $1.20M · Pool 24h vol $597.56K · Liquidity $135.26K · 24h change Unavailable
+10:00–16:00 · $126,756 traded, price up 1.57%.
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ③ Correction · Of the first 2,400 BOX gift boxes, 2,084 were free
+This morning we reported 2,400 sales using the “boxes sold” counter on Gifted Stock. We checked the gift box contract on Base back to deployment. At the morning snapshot, 316 boxes had been paid for. FeePaid events covered 243 and ETH mints another 73. Free mints accounted for the remaining 2,084.
+At 16:30 and 16:33, two transactions paid 1 USDC and 10 USDC for another 11 boxes. At 16:54 the site showed 327 sold and 207 opened. The sales counter now matched the cumulative paid mints. These are box counts. A single buyer can mint several boxes.
+Sources
+Gift box counter  https://www.giftedstock.com/box
+Gift box contract  https://docs.giftedstock.com/box/odds-and-prizes
+Mint events  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+Sample free mint  https://basescan.org/tx/0x658acb31aceab011b5c4ee9af856abbf7d9c7036763b66060eef94322189bacb
+First purchase  https://basescan.org/tx/0xb5cd88a8fc9262d38467743da397d6754b4c80d0255841b3a307ed51bf435442
+Second purchase  https://basescan.org/tx/0x0356131f107db1fc23a3f843539f60026d8f3481edade7fbd0d677248998d0b1
+BOX (Base)
+MCap $88.29K · Pool 24h vol $13.52K · Liquidity $38.82K · 24h change Unavailable
+GoPlus check incomplete
+2,084 of the first 2,400 boxes were free. Paid mints rose from 316 to 327.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ A coloring book fundraiser received 7.58 BNB in CCB trading fees
+Lisa and the Blockcast community made a children’s crypto coloring book. At 11:02, she shared a download link and two donation wallets to help feed stray animals. In a reply at 15:35, @run1ooooo1 linked to the fee settings for one CCB token on Flap. At 16:05, contributor Anndy Lian said he had never expected anyone to launch a token.
+From launch through 16:53, the fee contract recorded 102 payments totaling about 7.58 BNB to the EVM address in Lisa’s post. A payment of 0.0592 BNB at 16:50 matched the wallet’s balance increase across consecutive blocks. Two CCB listings linked to Anndy’s post about the book. The other one named a different fee recipient. The records do not show how the money was spent.
+Sources
+Lisa’s post  https://x.com/Cosma9861/status/2132310337299136540
+Anndy on the book  https://x.com/anndylian/status/2132353005194559937
+Community reply  https://x.com/run1ooooo1/status/2132378824264540189
+Contributor’s response  https://x.com/anndylian/status/2132386369511325975
+Launch transaction  https://bscscan.com/tx/0xfbc08dda8e3f5cec4ac973d7c1df5909bc8f9c6897bbc07f37417a662f41d4fd
+Fee distributions  https://bscscan.com/address/0xf7d7f3d49e7b34454c8c1f7f3b034f1dff4f8f32#events
+Sample payment  https://bscscan.com/tx/0x6b62371561a4ba1d04431d57b51e2831b52291a28114832b3f0cb3adc5f20939
+CCB (BSC)
+MCap $30.65K · Since launch $773.77K · Liquidity $14.10K · 24h change Unavailable
+Low pool liquidity
+102 payments totaling 7.58 BNB by 16:53 UTC+8.
+Pool: 0x6bD49fE1d3B69658776411EA7f129d81A255DDd2
+CA: `0xf4926c83139e73b7ba831f41c487d5eb10a47777`
+Ave: https://ave.ai/token/0xf4926c83139e73b7ba831f41c487d5eb10a47777-bsc
+
+# ⑤ Brok developer shows a working browser chat demo
+At 17:07, developer tetsuo showed a browser test of Brok v0.2. The version inscribed on Bitcoin was built to recite cypherpunk texts. The new one can talk back and keep 2,048 tokens of conversation in context, according to the developer. It is still in testing.
+Earlier today, tetsuo shared the Etchy page for BROK. He said someone had created the Bitcoin Rune through Etchy and that it also trades on Solana. We decoded the earlier model’s manifest in Bitcoin block 979,799. Its donation address matches the one Etchy lists for BROK fees.
+Between 10:26 and 16:12, the address received 26 confirmed transfers totaling 0.17025194 BTC across blocks 980,068 through 980,107. The records do not show how much came from trading fees.
+Sources
+Browser test  https://x.com/tetsuoai/status/2132402151544820215
+Developer post  https://x.com/tetsuoai/status/2132255683202679009
+Inscription  https://www.blockchain.com/explorer/transactions/btc/a43cad713d9babab21955e9ccf25b4aaa72fff20673246103e31492d4709fcdc
+Manifest root  https://brok.agenc.ag/embed-root.js
+Fee routing  https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH
+Bitcoin address  https://mempool.space/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+Pool cross-check  https://api.geckoterminal.com/api/v2/networks/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK (SOL)
+MCap $1.17M · Pool 24h vol $3.55M · Liquidity $108.57K · 24h change Unavailable
+17:41 UTC+8 · WBTC pool 24h volume differs by source. DEX Screener $3.55M, GeckoTerminal $4.09M.
+Pool: 2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave: https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ⑥ Two GCAT tokens launched 11 seconds apart. Liquidity in the later pool fell to about $2,000
+At 15:57, @Flask_Coins posted a photo of what the account called the first cat in a Google search for “cat.” Two wallets then created GCAT tokens on Solana using identical images and metadata.
+The two tokens were created at 15:58:37 and 15:58:48. At 16:00, the poster shared the earlier address in a reply. The card below tracks the later token. Its listing links to the same photo. Its PumpSwap pool opened at 16:02 and traded $1,549,489 through our snapshot.
+Between 17:09 and 17:41, liquidity in this pool fell from $37,973 to $2,036. GeckoTerminal also showed about $2,040 shortly afterward. The change in dollar value alone cannot establish how much liquidity was withdrawn.
+Sources
+Cat photo  https://x.com/Flask_Coins/status/2132384546025091200
+Reply with address  https://x.com/Flask_Coins/status/2132385125572722807
+Listing in the reply  https://pump.fun/coin/DaUKz3qemX16F51wu2KLNWpLXQAZVXaHuf6SDS3wpump
+Listing for this pool  https://pump.fun/coin/4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump
+Liquidity cross-check  https://api.geckoterminal.com/api/v2/networks/solana/pools/9uyQxRzdGVzpBNxpoLJWrY9Vf9BGy9sowUFypNYPjTA3
+GCAT (SOL)
+MCap $1.76K · Since launch $1.55M · Liquidity $2.04K · 24h change Unavailable
+Observation
+Low pool liquidity
+Pool liquidity fell from $37,973 to $2,036 between 17:09 and 17:41 UTC+8.
+Pool: 9uyQxRzdGVzpBNxpoLJWrY9Vf9BGy9sowUFypNYPjTA3
+CA: `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
+Ave: https://ave.ai/token/4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump-solana
+
+# ⑦ A MEH pool traded $1.29M in six hours. The MEH in vitalik.eth is a different token
+We compared two Ethereum tokens that share the ticker MEH. Over the same six hours the newer token’s ETH pool traded $1.29 million, versus $33,491 in the older token’s main pool.
+The older project’s website points to a large holding in vitalik.eth. At Ethereum block 26,627,450, stamped 16:54, the wallet held 170,046,371 of the older tokens, about 17% of the supply. Its balance of the newer token was zero. A wallet balance alone shows neither a purchase nor an endorsement.
+Sources
+Older project site  https://ercmeh.com/
+Older token balance  https://etherscan.io/token/0x1f38d22F4eC3479C8268C85476b9418716bdB115?a=0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
+Newer token balance  https://etherscan.io/token/0x9258f9DdC783fAc437bea1480a1fB3Ed2Bfa8BBB?a=0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
+Snapshot block  https://etherscan.io/block/26627450
+Older pool  https://api.dexscreener.com/token-pairs/v1/ethereum/0x1f38d22f4ec3479c8268c85476b9418716bdb115
+MEH (ETH)
+MCap $8.58M · Pool 24h vol $2.40M · Liquidity $222.56K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+At 16:54 the wallet held about 17% of the older supply and none of this token.
+Pool: 0x96aa5e97f226c866e2aeb6fc0051df983b0189060eb111a7a9a02f02f3643e44
+CA: `0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb`
+Ave: https://ave.ai/token/0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb-eth
+
+# ⑧ ALM fell 83.39% in the pool flagged in our morning brief
+The ALM token in our morning brief used the Asian Lives Matter theme. Ave gave that contract a risk score of 100 and marked it high risk. A donation discussed this morning predated the pool. Its connection to this token remains unverified.
+From 09:57 to 17:41 the price in the same ALM/USDT pool fell from $0.002327 to $0.0003864, a drop of 83.39%. Rolling 24-hour changes cover a different period. DEX Screener showed a gain of 38.38% and GeckoTerminal 24.56%. A fall in the pool’s dollar value alone cannot establish that liquidity was withdrawn.
+Sources
+Ave token page  https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+Hourly candles  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0xe2373e038017fbf172e456274224de82a4916705/ohlcv/hour?aggregate=1&limit=48&currency=usd
+Pool cross-check  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0xe2373e038017FbF172e456274224dE82A4916705
+Morning edition  https://daily.aveai.trade/2026-12-14-am/
+ALM (BSC)
+MCap $386.44K · Pool 24h vol $7.43M · Liquidity $165.61K · 24h change Unavailable
+Observation
+Ave risk score of 100 this morning. Price down 83.39% from 09:57 to 17:41 UTC+8.
+Pool: 0xe2373e038017FbF172e456274224dE82A4916705
+CA: `0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
+Ave: https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+
+For information only. Not investment advice. · ave.ai
