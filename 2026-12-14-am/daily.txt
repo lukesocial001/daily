@@ -1,0 +1,105 @@
+【Ave 早报 · 12-14】
+
+BTC $47,256.26 -1.24%  ETH $1,461.74 -0.31%  BNB $447.08 -1.06%  SOL $57.05 -0.66%
+链上温度（24h DEX 成交）：Solana $356.99M -47.82%  BSC $298.32M -36.36%  Base $586.07M +7.17%  Ethereum $632.45M -1.33%
+现货为币安 USDT 报价。链上温度为 12 月 13 日 UTC 全日成交。文中时间均为北京时间。主池成交和涨跌取自 DEX Screener，有分歧时并列 GeckoTerminal 的数值。
+
+# ① Brok 模型上了比特币，开发者今晨贴出 BROK 代币链接
+周六，Brok 团队把语言模型、代码等拆成 65 份，写进比特币的三个连续区块（979799 至 979801）。今晨 03:41，模型开发者 tetsuo 说，3.6 亿参数的新版还在测试。07:25，他贴出含 Solana 合约地址的 Etchy 链接，并说有人通过 Etchy 创建了比特币上的 BROK 符文，相关费用将支持下一版模型训练。
+GeckoTerminal 记录显示，早在他贴链接之前，Solana 上的 BROK/WBTC 池仅 04:00 至 06:00 两小时就成交了约 170.37 万美元。
+另看 SI-01｜04:12，tetsuo 还分享了用 AgenC 的 SI-01 重制《Emerald Rush》的演示。07:46，Solana 上开出同名池。08:04 贴出池链接的是 SI-01 社区账号。
+BROK（SOL）
+市值 $1.25M · 主池24h成交 $2.89M · 流动性 $111.65K · 24h涨跌 +11521.00%
+09:57 同池 24h 成交与涨跌有分歧。
+DEX Screener $2,893,494（+11,521.00%）
+GeckoTerminal $3,349,059（+11,123.00%）
+行情池：2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA：`2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave：https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+SI-01（SOL）
+市值 $623.55K · 主池成立以来 $1.18M · 流动性 $51.91K · 24h涨跌 暂缺
+观察
+社区同名币
+行情池：4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf
+CA：`BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+Ave：https://ave.ai/token/BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump-solana
+
+# ② Punch 投票还没结束，创作者奖励分配已改
+周五，市川市动植物园公布了小猴 Punch 去世的消息。周日深夜，@0xAvast 发起投票，问创作者奖励是否该转给持有人。投票今晚 23:28 才结束，社区今晨 02:22 已宣布切换完成。Pump.fun 原币页显示，100% 的创作者奖励分给持仓价值超过 20 美元的持有人。页面只显示分配规则，无法确认实际到账。
+Punch（SOL）
+市值 $2.14M · 主池24h成交 $2.01M · 流动性 $323.29K · 24h涨跌 -7.71%
+09:57 同池 24h 成交与涨跌有分歧。
+DEX Screener $2,013,232（-7.71%）
+GeckoTerminal $2,374,451（-6.06%）
+行情池：A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq
+CA：`NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`
+Ave：https://ave.ai/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump-solana
+
+# ③ 羊群三池成交只多了 1.7%，吉羊羊却从第二升到第一
+同样是零点到早上九点，三个主池周日合计成交 54.04 万美元，今晨为 54.94 万美元。吉羊羊从 14.12 万增至 32.01 万，其中 23.08 万集中在今晨七点到八点。「我羊你啊」从 28.95 万降至 14.89 万，丁未从 10.97 万降至 8.04 万。
+「我羊你啊」借的是红包上把「养」换成「羊」的谐音梗。吉羊羊账号凌晨发了机制介绍短片。07:14，丁未账号公布了头像生成器，用户可以为生肖羊选场景、配饰和配色。
+吉羊羊（BSC）
+市值 $1.22M · 主池24h成交 $740.70K · 流动性 $137.01K · 24h涨跌 +26.15%
+行情池：0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+我羊你啊（BSC）
+市值 $733.72K · 主池24h成交 $1.01M · 流动性 $79.91K · 24h涨跌 +49.24%
+观察
+GoPlus 检测信息不完整
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+丁未（BSC）
+市值 $92.99K · 主池24h成交 $189.69K · 流动性 $27.31K · 24h涨跌 -43.83%
+GoPlus 检测信息不完整
+行情池：0x36777C299eec7b6Ac16DdEf816A1334D6ce1BB4e
+CA：`0x67b8cadff32994ab5cc22b884a32bec874357777`
+Ave：https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc
+
+# ④ RATS 超过比特币，排在 CoinMarketCap 访问榜首位
+08:54 的实时榜单统计的是币种页面访问量，无法据此判断买盘。周六，RATS Swap 上线 Give Back，邀请人可以把自己拿到的部分一级手续费分成返给受邀人。
+RATS（BSC）
+市值 $893.82K · 主池24h成交 $423.22K · 流动性 $143.32K · 24h涨跌 +34.84%
+流通量由项目自报
+行情池：0xC87F80FfD7847c0E4F4Aca38C6810608fE5A2461
+CA：`0x69c98386f337109d5e3afc734a8c07c4251f6666`
+Ave：https://ave.ai/token/0x69c98386f337109d5e3afc734a8c07c4251f6666-bsc
+
+# ⑤ snowball 社区接管获批，两个账户持有约三分之一供应量
+06:33，snowball 接管团队宣布申请获批。去年十二月发行的原币在 Pump.fun 上已经挂出社区接管标记。团队打算用创作者费用购买代币化股票和评级收藏卡，官网将购买过程标为演示，并称尚未买入。按官网列出的发起人持仓地址核算，两个代币账户合计持有总供应量的 34.37%。
+snowball（SOL）
+市值 $483.27K · 主池24h成交 $717.86K · 流动性 $113.22K · 24h涨跌 +1019.00%
+官网所列两账户合计持有 34.37%。
+行情池：4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA：`Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave：https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑥ 风险观察｜ALM 新池开在捐款之后，Ave 标为高风险
+Four.meme 周日披露首批善款 80,774 美元。梁杰才家属的 GoFundMe 页面显示，署名 Four Meme 的同额记录在周五 00:32 就已产生。
+本期观察的是 Asian Lives Matter（ALM）新开的 USDT 池，开池时间为周日 03:27。两个时间相差约 51 小时，不能把这笔捐款归给新池。Ave 将 0x4950 开头的这份合约标为高风险，风险评分 100。
+ALM（BSC）
+市值 $2.33M · 主池24h成交 $10.42M · 流动性 $400.93K · 24h涨跌 +726.00%
+观察
+Ave 高风险 · 评分 100
+行情池：0xe2373e038017FbF172e456274224dE82A4916705
+CA：`0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
+Ave：https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+
+# ⑦ 周末追踪｜BOX 黑洞地址多了近 60 万枚，LIZ 总量少了 30 万枚
+从周五下午到今晨，Gifted Stock 官网显示累计售出礼盒从 164 盒增至 2,400 盒，开盒数从 71 增至 196。同期，Base 上 BOX 的黑洞地址多了 59.57 万枚，合约总供应量仍为 10 亿枚。以太坊上 LIZ 的总供应量则减少约 30.06 万枚，剩约 1,830.28 万枚。
+BOX（Base）
+市值 $94.06K · 主池24h成交 $13.14K · 流动性 $40.43K · 24h涨跌 +15.89%
+观察
+GoPlus 检测信息不完整
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+LIZ（ETH）
+市值 $297.08K · 主池24h成交 $83.06K · 流动性 $46.41K · 24h涨跌 -0.96%
+观察
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+内容仅供参考，不构成投资建议 · ave.ai

@@ -1,6 +1,328 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-14T00:39:00+08:00",
+  "asOf": "2026-12-14T09:57:44+08:00",
   "topics": [
+    {
+      "id": "brok",
+      "title": {
+        "zh": "Brok 写进了比特币，代币链接却指向 Solana",
+        "en": "An AI model on Bitcoin and a token link to Solana"
+      },
+      "shortName": {
+        "zh": "Brok 写进了比特币，代币链接指向 Solana",
+        "en": "Brok on Bitcoin. A token link to Solana."
+      },
+      "category": {
+        "zh": "AI 模型",
+        "en": "AI model"
+      },
+      "chains": [
+        "Solana"
+      ],
+      "updated": "2026-12-14T09:00:00+08:00",
+      "timeline": [
+        {
+          "id": "brok-blocks",
+          "time": "2026-12-12T18:27:55+08:00",
+          "title": {
+            "zh": "65 笔铭文交易写入三个比特币区块",
+            "en": "65 inscriptions in three Bitcoin blocks"
+          },
+          "body": {
+            "zh": "Brok 团队把语言模型、代码等拆成 65 份。项目清单上的 65 笔交易都能在比特币区块 979799 至 979801 中找到。",
+            "en": "The team split Brok’s language model, code and other files into 65 pieces. All 65 transactions in the manifest appear in Bitcoin blocks 979799 through 979801."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "65 份铭文清单",
+                "en": "Inscription manifest"
+              },
+              "url": "https://brok.agenc.ag/pieces.json"
+            }
+          ]
+        },
+        {
+          "id": "brok-test",
+          "time": "2026-12-14T03:41:09+08:00",
+          "title": {
+            "zh": "3.6 亿参数的新版正在测试",
+            "en": "A 360-million-parameter update enters testing"
+          },
+          "body": {
+            "zh": "开发者 tetsuo 说，写入比特币的是 Brok v0.1，新版 v0.2 还在测试，参数量约为前一版的 23 倍。",
+            "en": "According to model developer tetsuo, Bitcoin holds Brok v0.1. The version in testing, v0.2, has about 23 times as many parameters."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "新版测试原帖",
+                "en": "Model update"
+              },
+              "url": "https://x.com/tetsuoai/status/2132199164234936333"
+            }
+          ]
+        },
+        {
+          "id": "brok-link",
+          "time": "2026-12-14T07:25:44+08:00",
+          "title": {
+            "zh": "tetsuo 贴出带 Solana 地址的链接",
+            "en": "Tetsuo shares a Solana address via Etchy"
+          },
+          "body": {
+            "zh": "他感谢通过 Etchy 创建 BROK 符文的人，并称相关费用将支持下一版模型的训练。链接里的地址与 Solana 上 BROK/WBTC 池的代币地址相同。",
+            "en": "He thanked whoever created the BROK Rune through Etchy and said fees would help train the next model. The address in his link matches the token in the BROK/WBTC pool on Solana."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            },
+            {
+              "label": {
+                "zh": "Etchy 符文页",
+                "en": "Etchy Rune page"
+              },
+              "url": "https://etchy.fun/rune/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "BROK 主池小时线",
+                "en": "BROK hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            }
+          ]
+        },
+        {
+          "id": "brok-hours",
+          "time": "2026-12-14T09:00:00+08:00",
+          "title": {
+            "zh": "凌晨四点到六点，主池成交约 170 万美元",
+            "en": "The pool traded $1.70M from 04:00 to 06:00"
+          },
+          "body": {
+            "zh": "北京时间零点至九点，BROK/WBTC 主池合计成交约 273 万美元。其中 04:00 至 06:00 两小时成交约 170.37 万美元，早于开发者 07:25 的帖子。",
+            "en": "The BROK/WBTC pool traded $2.73M from midnight to 09:00 in Beijing. Of that, $1.70M traded between 04:00 and 06:00, before the developer posted at 07:25."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "BROK 主池小时线",
+                "en": "BROK hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            },
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "zh": "Brok 团队把模型和代码等拆成 65 份，写进三个比特币区块。今晨 07:25，开发者 tetsuo 分享的 Etchy 链接里出现了 BROK 的 Solana 地址。",
+        "en": "Brok’s model and code span three Bitcoin blocks. At 07:25, developer tetsuo shared an Etchy link containing BROK’s Solana address."
+      },
+      "background": {
+        "zh": "Brok 是一个语言模型。按开发者的说法，另有人用 Etchy 在比特币上创建了 BROK 符文，又通过 Etchy 让它能在 Solana 交易。下方卡片列的是他贴出的 Solana 地址。",
+        "en": "Brok is a language model. Its developer says someone else created the BROK Rune on Bitcoin through Etchy, which also makes it tradable on Solana. The card uses the Solana address from his link."
+      },
+      "tokens": [
+        {
+          "symbol": "BROK",
+          "name": {
+            "zh": "BROK",
+            "en": "BROK"
+          },
+          "role": {
+            "zh": "开发者贴出链接",
+            "en": "Linked by the developer"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+          "relation": {
+            "zh": "tetsuo 贴出的 Etchy 链接里有这枚 Solana 代币的完整地址。他说，比特币上的 BROK 符文由他人创建。",
+            "en": "The Etchy link tetsuo shared contains this Solana address. He credits someone else with creating the BROK Rune on Bitcoin."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            },
+            {
+              "label": {
+                "zh": "Etchy 符文页",
+                "en": "Etchy Rune page"
+              },
+              "url": "https://etchy.fun/rune/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            },
+            {
+              "label": {
+                "zh": "BROK 主池小时线",
+                "en": "BROK hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            }
+          ],
+          "marketCap": 1250769,
+          "volume": 2730020.223140644,
+          "volumePeriod": {
+            "zh": "12/14 零至九点成交",
+            "en": "Dec 14 · 00:00–09:00 UTC+8"
+          },
+          "change24h": 11521,
+          "liquidity": 111651.07,
+          "asOf": "2026-12-14T09:57:43+08:00",
+          "url": "https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana",
+          "marketUrl": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+        },
+        {
+          "symbol": "SI-01",
+          "name": {
+            "zh": "SI-01",
+            "en": "SI-01"
+          },
+          "role": {
+            "zh": "独立社区币",
+            "en": "Independent community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+          "relation": {
+            "zh": "tetsuo 分享了用 SI-01 制作的音乐演示。贴出这枚独立社区币交易池的是 @SI_01_Meme，未见模型开发者参与发行的证据。",
+            "en": "Tetsuo shared a music demo made with SI-01. The community account @SI_01_Meme linked this separate token’s pool. His involvement in its launch is unconfirmed."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "社区账号贴池",
+                "en": "Community pool link"
+              },
+              "url": "https://x.com/SI_01_Meme/status/2132265415112012138"
+            },
+            {
+              "label": {
+                "zh": "SI-01 音乐演示",
+                "en": "SI-01 music demo"
+              },
+              "url": "https://x.com/tetsuoai/status/2132207000029372430"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+            },
+            {
+              "label": {
+                "zh": "SI-01 主池小时线",
+                "en": "SI-01 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+            }
+          ],
+          "marketCap": 623546,
+          "volume": 1175054.23,
+          "volumePeriod": {
+            "zh": "DEX 开池以来成交",
+            "en": "DEX Screener · Since launch"
+          },
+          "change24h": null,
+          "liquidity": 51914.47,
+          "asOf": "2026-12-14T09:57:43+08:00",
+          "url": "https://ave.ai/token/BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-14",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "panels": [
+        {
+          "title": {
+            "zh": "费用会用来训练模型吗？",
+            "en": "Will the fees fund training?"
+          },
+          "body": {
+            "zh": "tetsuo 说，费用已指定给随模型写入比特币的捐款地址。实际到账、训练支出和跨链储备仍待独立核实。",
+            "en": "Tetsuo says fees are directed to a donation address inscribed alongside the model. We have yet to verify receipts, training expenses or cross-chain reserves."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            },
+            {
+              "label": {
+                "zh": "65 份铭文清单",
+                "en": "Inscription manifest"
+              },
+              "url": "https://brok.agenc.ag/pieces.json"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "另看 SI-01，谁贴了交易池？",
+            "en": "SI-01 came from a separate community post"
+          },
+          "body": {
+            "zh": "04:12，tetsuo 分享了用 SI-01 重制《Emerald Rush》的演示。07:46，Solana 上开出 SI-01/SOL 池。08:04，社区账号 @SI_01_Meme 贴出池链接。",
+            "en": "At 04:12, tetsuo shared a remake of “Emerald Rush” made with SI-01. Its namesake SI-01/SOL pool opened at 07:46. Community account @SI_01_Meme posted the pool link at 08:04."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "SI-01 音乐演示",
+                "en": "SI-01 music demo"
+              },
+              "url": "https://x.com/tetsuoai/status/2132207000029372430"
+            },
+            {
+              "label": {
+                "zh": "社区账号贴池",
+                "en": "Community pool link"
+              },
+              "url": "https://x.com/SI_01_Meme/status/2132265415112012138"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "sheep",
       "title": {
@@ -16,14 +338,14 @@ window.AVE_DEMO_DATA = {
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "贺岁币上的「丁未」成了代号，红包上的「我羊你啊」让人想起《喜剧之王》。周日，「我羊你啊」主池成交约 109 万美元。",
-        "en": "One token took its name from a coin. Fans linked a red envelope pun to a line from King of Comedy. The 我羊你啊 pool traded $1.09M on Sunday."
+        "zh": "从贺岁币到红包梗，三只羊各有来路。今晨零点至九点，吉羊羊主池成交 32.01 万美元，升至三池第一。其中 23.08 万美元集中在七点到八点。",
+        "en": "The three sheep memes draw on a coin, a mascot and a red envelope. 吉羊羊 led the three pools with $320K from midnight to 09:00, including $231K between 07:00 and 08:00."
       },
       "background": {
         "zh": "同样是羊年梗，三个名字的来路各不相同。丁未取自实物纪念币上的题字，吉羊羊走的是生肖形象路线，「我羊你啊」则靠红包和电影台词串起来。三枚币各有合约和交易池。",
         "en": "The flock brings together three distinct community tokens. 丁未 borrows a physical coin’s inscription, 吉羊羊 uses a zodiac mascot, and fans link 我羊你啊 to a movie line. Each has its own contract and pool."
       },
-      "updated": "2026-12-14T00:00:00+08:00",
+      "updated": "2026-12-14T09:00:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -335,9 +657,145 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
             }
           ]
+        },
+        {
+          "id": "flock-explainer",
+          "time": "2026-12-14T01:43:15+08:00",
+          "title": {
+            "zh": "吉羊羊用短片介绍机制",
+            "en": "吉羊羊 posts a short explainer"
+          },
+          "body": {
+            "zh": "吉羊羊账号发布了一段 35 秒的视频，介绍这枚代币的机制。",
+            "en": "The 吉羊羊 account posted a 35-second video explaining how the token works."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "机制短片",
+                "en": "Explainer"
+              },
+              "url": "https://x.com/JIYangYang_BSC/status/2132169491882934605"
+            }
+          ]
+        },
+        {
+          "id": "flock-maker",
+          "time": "2026-12-14T07:14:54+08:00",
+          "title": {
+            "zh": "丁未上线头像生成器",
+            "en": "丁未 releases an avatar maker"
+          },
+          "body": {
+            "zh": "丁未账号贴出了头像生成器链接。页面上可以选头像或梗图，还能设置场景、配饰和配色。",
+            "en": "The 丁未 account shared a tool for creating avatars and memes. It lets users pick a scene, accessories and colors."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "工具发布帖",
+                "en": "Launch post"
+              },
+              "url": "https://x.com/goatcoinonbsc/status/2132252956439298090"
+            },
+            {
+              "label": {
+                "zh": "头像生成器",
+                "en": "Avatar maker"
+              },
+              "url": "https://itsgoatcoin.vip/create/"
+            }
+          ]
+        },
+        {
+          "id": "flock-nine-hours",
+          "time": "2026-12-14T09:00:00+08:00",
+          "title": {
+            "zh": "三只羊，今晨谁排第一？",
+            "en": "Which sheep led the morning?"
+          },
+          "body": {
+            "zh": "按北京时间零点至九点的九根小时线相加，吉羊羊主池成交 32.01 万美元，「我羊你啊」14.89 万美元，丁未 8.04 万美元。三池合计比周日同时段多 1.66%。",
+            "en": "Between midnight and 09:00 Beijing time, 吉羊羊 traded $320,148, 我羊你啊 $148,903 and 丁未 $80,374. The three pools together traded 1.66% more than in the same hours on Sunday."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "吉羊羊 主池小时线",
+                "en": "吉羊羊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            },
+            {
+              "label": {
+                "zh": "我羊你啊 主池小时线",
+                "en": "我羊你啊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+            },
+            {
+              "label": {
+                "zh": "丁未 主池小时线",
+                "en": "丁未 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
+            }
+          ]
         }
       ],
       "tokens": [
+        {
+          "symbol": "吉羊羊",
+          "name": {
+            "zh": "吉羊羊",
+            "en": "吉羊羊"
+          },
+          "role": {
+            "zh": "生肖形象",
+            "en": "Zodiac character"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777",
+          "relation": {
+            "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
+            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
+          },
+          "marketCap": 1217630,
+          "volume": 740695.76,
+          "volumePeriod": {
+            "zh": "DEX 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
+          },
+          "change24h": 26.15,
+          "liquidity": 137011.33,
+          "asOf": "2026-12-14T09:57:44+08:00",
+          "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
+          "sources": [
+            {
+              "label": {
+                "zh": "吉羊羊 发行页",
+                "en": "吉羊羊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊 小时线",
+                "en": "吉羊羊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            }
+          ]
+        },
         {
           "symbol": "我羊你啊",
           "name": {
@@ -355,15 +813,15 @@ window.AVE_DEMO_DATA = {
             "zh": "发行页引用羊年红包设计帖。社区把「我养你啊」的「养」换成「羊」，并贴出这枚币的合约。",
             "en": "A red envelope swaps the verb 养 (support) for 羊 (sheep). A community post pairs the pun with this contract."
           },
-          "marketCap": 614667,
-          "volume": 1215733.47,
+          "marketCap": 733715,
+          "volume": 1008063.36,
           "volumePeriod": {
-            "zh": "主池滚动 24h 成交",
-            "en": "Main pool · Rolling 24h volume"
+            "zh": "DEX 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
           },
-          "change24h": 165,
-          "liquidity": 72852.32,
-          "asOf": "2026-12-14T00:35:57+08:00",
+          "change24h": 49.24,
+          "liquidity": 79909.85,
+          "asOf": "2026-12-14T09:57:44+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -419,58 +877,6 @@ window.AVE_DEMO_DATA = {
           ]
         },
         {
-          "symbol": "吉羊羊",
-          "name": {
-            "zh": "吉羊羊",
-            "en": "吉羊羊"
-          },
-          "role": {
-            "zh": "生肖形象",
-            "en": "Zodiac character"
-          },
-          "type": "subject",
-          "chain": "BSC",
-          "address": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777",
-          "relation": {
-            "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
-            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
-          },
-          "marketCap": 1157862,
-          "volume": 556298.37,
-          "volumePeriod": {
-            "zh": "主池滚动 24h 成交",
-            "en": "Main pool · Rolling 24h volume"
-          },
-          "change24h": 40.64,
-          "liquidity": 133119.54,
-          "asOf": "2026-12-14T00:35:57+08:00",
-          "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
-          "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
-          "sources": [
-            {
-              "label": {
-                "zh": "吉羊羊 发行页",
-                "en": "吉羊羊 listing"
-              },
-              "url": "https://flap.sh/bnb/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
-            },
-            {
-              "label": {
-                "zh": "DEX Screener 主池",
-                "en": "DEX Screener pool"
-              },
-              "url": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
-            },
-            {
-              "label": {
-                "zh": "吉羊羊 小时线",
-                "en": "吉羊羊 hourly chart"
-              },
-              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
-            }
-          ]
-        },
-        {
           "symbol": "丁未",
           "name": {
             "zh": "丁未",
@@ -487,15 +893,15 @@ window.AVE_DEMO_DATA = {
             "zh": "社区取贺岁纪念币图案上的「丁未」作代号。这枚 BSC 代币的发行页引用了取名帖。",
             "en": "A community token takes its name from the characters 丁未 on the commemorative coin. The listing cites the naming post."
           },
-          "marketCap": 142984,
-          "volume": 207329.13,
+          "marketCap": 92988,
+          "volume": 189688.62,
           "volumePeriod": {
-            "zh": "主池滚动 24h 成交",
-            "en": "Main pool · Rolling 24h volume"
+            "zh": "DEX 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
           },
-          "change24h": -3.38,
-          "liquidity": 33621,
-          "asOf": "2026-12-14T00:35:57+08:00",
+          "change24h": -43.83,
+          "liquidity": 27307.64,
+          "asOf": "2026-12-14T09:57:44+08:00",
           "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
           "sources": [
@@ -544,7 +950,13 @@ window.AVE_DEMO_DATA = {
           ]
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "date": "2026-12-14",
+          "slot": "am",
+          "en": true
+        }
+      ],
       "panels": [
         {
           "title": {
@@ -3789,11 +4201,11 @@ window.AVE_DEMO_DATA = {
     }
   ],
   "featured": {
-    "id": "sheep",
-    "image": "assets/tokens/ji-yang-yang.jpeg",
+    "id": "brok",
+    "image": "assets/tokens/brok.jpeg",
     "alt": {
-      "zh": "吉羊羊的红围巾生肖形象",
-      "en": "The red-scarfed 吉羊羊 mascot"
+      "zh": "Brok 橙色发光字标",
+      "en": "Brok in orange lights"
     }
   }
 };

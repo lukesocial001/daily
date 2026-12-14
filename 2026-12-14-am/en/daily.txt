@@ -1,0 +1,105 @@
+【Ave Morning Brief · 12-14】
+
+BTC $47,256.26 -1.24%  ETH $1,461.74 -0.31%  BNB $447.08 -1.06%  SOL $57.05 -0.66%
+DEX volume (24h): Solana $356.99M -47.82%  BSC $298.32M -36.36%  Base $586.07M +7.17%  Ethereum $632.45M -1.33%
+Spot quotes are in USDT on Binance. DEX activity covers Dec 13 UTC. All story times are UTC+8. Pool volumes and price changes are from DEX Screener. Material differences with GeckoTerminal are noted.
+
+# ① Brok developer shares a Solana token link after putting the AI model on Bitcoin
+On Saturday, the Brok team split its model, code and other files into 65 pieces. All 65 inscription transactions in its manifest appear in Bitcoin blocks 979799–979801. At 03:41, developer tetsuo said the new 360-million-parameter model was in testing. At 07:25, he shared an Etchy link containing the Solana address, thanked whoever created the BROK Rune and said the fees would help train the next model.
+Trading was already active before his post. GeckoTerminal recorded $1.70M in the BROK/WBTC pool on Solana between 04:00 and 06:00.
+At 04:12, tetsuo also shared a demo of “Emerald Rush” remade with AgenC’s SI-01. A Solana pool bearing the SI-01 name opened at 07:46. A community account shared the pool link at 08:04.
+BROK (SOL)
+MCap $1.25M · Pool 24h vol $2.89M · Liquidity $111.65K · 24h change +11521.00%
+09:57 UTC+8 · Same pool, different 24h volume and price change.
+DEX Screener $2,893,494 (+11,521.00%)
+GeckoTerminal $3,349,059 (+11,123.00%)
+Pool: 2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave: https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+SI-01 (SOL)
+MCap $623.55K · Since launch $1.18M · Liquidity $51.91K · 24h change Unavailable
+Observation
+Community token
+Pool: 4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf
+CA: `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+Ave: https://ave.ai/token/BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump-solana
+
+# ② Punch switches creator rewards to holders while voting is still open
+After Ichikawa Zoo announced the death of Punch the macaque on Friday, @0xAvast asked in a poll whether holders should receive creator rewards. The poll closes at 23:28 tonight. The community reported the switch at 02:22 this morning. Pump.fun now allocates 100% of creator rewards to holders with more than $20 worth of Punch. The page shows the allocation rule. Individual payouts remain unverified.
+Punch (SOL)
+MCap $2.14M · Pool 24h vol $2.01M · Liquidity $323.29K · 24h change -7.71%
+09:57 UTC+8 · Same pool, different 24h volume and price change.
+DEX Screener $2,013,232 (-7.71%)
+GeckoTerminal $2,374,451 (-6.06%)
+Pool: A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq
+CA: `NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`
+Ave: https://ave.ai/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump-solana
+
+# ③ 吉羊羊 leads three BSC sheep pools as combined volume edges up 1.7%
+Across the same nine hours on Sunday and Monday, from midnight to 09:00, the three pools traded $540,447 and $549,425 respectively. Volume in 吉羊羊 more than doubled from $141,244 to $320,148, with $230,808 in the 07:00–08:00 hour alone. Volume fell from $289,531 to $148,903 for 我羊你啊 and from $109,672 to $80,374 for 丁未.
+The name 我羊你啊 comes from a red envelope that swapped 养 (to support) for 羊 (sheep). In Mandarin the two words differ only in tone. The 吉羊羊 account posted a short explainer overnight. At 07:14, the 丁未 team released an avatar maker with options for scenes, accessories and colors.
+吉羊羊 (BSC)
+MCap $1.22M · Pool 24h vol $740.70K · Liquidity $137.01K · 24h change +26.15%
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+我羊你啊 (BSC)
+MCap $733.72K · Pool 24h vol $1.01M · Liquidity $79.91K · 24h change +49.24%
+Observation
+GoPlus check incomplete
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+丁未 (BSC)
+MCap $92.99K · Pool 24h vol $189.69K · Liquidity $27.31K · 24h change -43.83%
+GoPlus check incomplete
+Pool: 0x36777C299eec7b6Ac16DdEf816A1334D6ce1BB4e
+CA: `0x67b8cadff32994ab5cc22b884a32bec874357777`
+Ave: https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc
+
+# ④ RATS ranks ahead of Bitcoin on CoinMarketCap’s most-visited list
+At 08:54, RATS ranked first on CoinMarketCap’s real-time list of most-visited asset pages, ahead of Bitcoin. The ranking measures page traffic. On Saturday, RATS Swap added Give Back, which lets referrers pass part of their first-level fee rewards to the friends they invite.
+RATS (BSC)
+MCap $893.82K · Pool 24h vol $423.22K · Liquidity $143.32K · 24h change +34.84%
+Self-reported circulating supply
+Pool: 0xC87F80FfD7847c0E4F4Aca38C6810608fE5A2461
+CA: `0x69c98386f337109d5e3afc734a8c07c4251f6666`
+Ave: https://ave.ai/token/0x69c98386f337109d5e3afc734a8c07c4251f6666-bsc
+
+# ⑤ Pump.fun marks a community takeover for snowball
+The team taking over snowball, launched last December, announced approval at 06:33. Pump.fun now displays a community takeover badge. The team plans to use creator fees to buy tokenized stocks and graded collectibles. Its website labels the purchases as a preview and says nothing has been bought yet. Two token accounts the site attributes to the organizer held 34.37% of supply at the time of our check.
+snowball (SOL)
+MCap $483.27K · Pool 24h vol $717.86K · Liquidity $113.22K · 24h change +1019.00%
+Two team-listed accounts hold 34.37%.
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑥ Risk watch | A new ALM pool opened after the donation
+On Sunday, Four.meme reported an initial $80,774 donation. The GoFundMe page for Liang Jie Cai’s family records a matching donation under the name Four Meme at 00:32 on Friday.
+The new Asian Lives Matter (ALM) pool paired with USDT opened at 03:27 on Sunday, about 51 hours later. That donation predates the pool. Ave flags this particular contract, beginning 0x4950, as high risk with a score of 100.
+ALM (BSC)
+MCap $2.33M · Pool 24h vol $10.42M · Liquidity $400.93K · 24h change +726.00%
+Observation
+Ave high risk · Score 100
+Pool: 0xe2373e038017FbF172e456274224dE82A4916705
+CA: `0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
+Ave: https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+
+# ⑦ Weekend follow-up | BOX’s burn address grew while LIZ supply shrank
+Between Friday afternoon and Monday morning, Gifted Stock’s counters rose from 164 to 2,400 boxes sold and from 71 to 196 opened. On Base, the BOX burn address gained 595,654 tokens while total supply stayed at one billion. On Ethereum, LIZ’s reported total supply fell by 300,562 tokens to about 18.30 million.
+BOX (Base)
+MCap $94.06K · Pool 24h vol $13.14K · Liquidity $40.43K · 24h change +15.89%
+Observation
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+LIZ (ETH)
+MCap $297.08K · Pool 24h vol $83.06K · Liquidity $46.41K · 24h change -0.96%
+Observation
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+For information only. Not investment advice. · ave.ai
