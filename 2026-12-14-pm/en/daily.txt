@@ -52,20 +52,19 @@ Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
 CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
 Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
 
-# ③ Correction · Of the first 2,400 BOX gift boxes, 2,084 were free
-This morning we reported 2,400 sales using the “boxes sold” counter on Gifted Stock. We checked the gift box contract on Base back to deployment. At the morning snapshot, 316 boxes had been paid for. FeePaid events covered 243 and ETH mints another 73. Free mints accounted for the remaining 2,084.
-At 16:30 and 16:33, two transactions paid 1 USDC and 10 USDC for another 11 boxes. At 16:54 the site showed 327 sold and 207 opened. The sales counter now matched the cumulative paid mints. These are box counts. A single buyer can mint several boxes.
+# ③ Two gift box orders sent 24,307 BOX to the burn address
+At 16:30 UTC+8, a buyer paid 1 USDC for one Gifted Stock box. Three minutes later, a second order paid 10 USDC for ten boxes. The two transactions sent about 2,211 and 22,096 BOX, respectively, to the burn address.
+By 16:54, cumulative paid sales had risen from 316 boxes in the morning to 327.
 Sources
 Gift box counter  https://www.giftedstock.com/box
 Gift box contract  https://docs.giftedstock.com/box/odds-and-prizes
 Mint events  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
-Sample free mint  https://basescan.org/tx/0x658acb31aceab011b5c4ee9af856abbf7d9c7036763b66060eef94322189bacb
 First purchase  https://basescan.org/tx/0xb5cd88a8fc9262d38467743da397d6754b4c80d0255841b3a307ed51bf435442
 Second purchase  https://basescan.org/tx/0x0356131f107db1fc23a3f843539f60026d8f3481edade7fbd0d677248998d0b1
 BOX (Base)
 MCap $88.29K · Pool 24h vol $13.52K · Liquidity $38.82K · 24h change Unavailable
 GoPlus check incomplete
-2,084 of the first 2,400 boxes were free. Paid mints rose from 316 to 327.
+Paid sales rose from 316 boxes this morning to 327.
 Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
 CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
 Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base

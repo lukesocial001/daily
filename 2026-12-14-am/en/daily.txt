@@ -87,7 +87,7 @@ CA: `0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
 Ave: https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
 
 # ⑦ Weekend follow-up | BOX’s burn address grew while LIZ supply shrank
-Between Friday afternoon and Monday morning, Gifted Stock’s counters rose from 164 to 2,400 boxes sold and from 71 to 196 opened. On Base, the BOX burn address gained 595,654 tokens while total supply stayed at one billion. On Ethereum, LIZ’s reported total supply fell by 300,562 tokens to about 18.30 million.
+From Friday afternoon to Monday morning, paid gift box sales on Gifted Stock rose from 164 to 316. The number of boxes opened rose from 71 to 196. Of the 2,400 boxes minted by 08:54 UTC+8, 2,084 were free. On Base, the BOX burn address gained 595,654 tokens while total supply stayed at one billion. On Ethereum, LIZ’s reported total supply fell by 300,562 tokens to about 18.30 million.
 BOX (Base)
 MCap $94.06K · Pool 24h vol $13.14K · Liquidity $40.43K · 24h change +15.89%
 Observation

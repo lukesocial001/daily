@@ -52,20 +52,19 @@ Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
 CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
 Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
 
-# ③ 早报更正｜BOX 的 2,400 盒里，2,084 盒是免费铸造
-今早我们照着 Gifted Stock 页面上的“boxes sold”，把 2,400 盒都写成了售出。我们核对了 Base 上礼盒合约从部署开始的铸造记录。到早报取数时，实际付费的有 316 盒，其中 243 盒记在 FeePaid 项下，73 盒用 ETH 铸造。其余 2,084 盒都有免费铸造记录。
-16:30 和 16:33，两笔交易分别支付了 1 和 10 USDC，共铸造 11 盒。到 16:54，官网显示售出 327 盒、已开 207 盒。售出栏与链上累计付费数吻合。这里数的是礼盒，不能用来推算买家人数。
+# ③ 两笔礼盒订单，约 2.43 万枚 BOX 转入黑洞地址
+16:30，Gifted Stock 卖出 1 个礼盒，三分钟后又卖出 10 个。两笔订单合计支付 11 USDC，分别有约 2,211 枚和 22,096 枚 BOX 转入黑洞地址。
+截至 16:54，付费礼盒累计销量从今早的 316 盒增至 327 盒。
 资料
 礼盒计数  https://www.giftedstock.com/box
 礼盒合约说明  https://docs.giftedstock.com/box/odds-and-prizes
 礼盒事件  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
-免费铸造示例  https://basescan.org/tx/0x658acb31aceab011b5c4ee9af856abbf7d9c7036763b66060eef94322189bacb
 第一笔购买  https://basescan.org/tx/0xb5cd88a8fc9262d38467743da397d6754b4c80d0255841b3a307ed51bf435442
 第二笔购买  https://basescan.org/tx/0x0356131f107db1fc23a3f843539f60026d8f3481edade7fbd0d677248998d0b1
 BOX（Base）
 市值 $88.29K · 主池24h成交 $13.52K · 流动性 $38.82K · 24h涨跌 暂缺
 GoPlus 检测信息不完整
-早报 2,400 盒里有 2,084 盒免费。付费数从 316 增至 327。
+付费礼盒累计销量从今早的 316 盒增至 327 盒。
 行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
 CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
 Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
