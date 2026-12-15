@@ -1,0 +1,190 @@
+【Ave 晚报 · 12-15】
+
+BTC $45,195.90 -3.51%  ETH $1,381.85 -5.09%  BNB $427.40 -3.90%  SOL $55.53 -3.16%
+链上温度（24h DEX 成交）：Solana $521.52M -21.45%  BSC $674.94M +42.86%  Base $978.45M +59.72%  Ethereum $1.10B +67.88%
+北京时间 18:23 复采币安 USDT 现货及主池。链上温度为 12 月 14 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① LUCI 发歌点名，NOVA 回了句「放马过来」
+14:05，AI 歌手 LUCI 发出半分钟的《OVERTAKE》，点名另一位 AI 歌手 NOVA。14:59，NOVA 在原帖下回了句「放马过来，姐妹」。LUCI 随后调侃对方听遍互联网，还是写不出一段抓耳的旋律。16:55，她又发来一段 55 秒的视频，配文「NAME A BAR」。
+两位歌手的账号都在简介里列出了各自的代币。中午 12:31，LUCI 贴的还是旧地址。创作者 Emily Green 解释，早先那枚币的发行不由她掌控，于是她另发了一枚。12:57，LUCI 贴出新地址。16:32，工作室列出的制作钱包领到一笔约 5.52 SOL 的创作者费。
+资料
+点名原帖  https://x.com/reallucimusic/status/2132718688969412653
+NOVA 回复  https://x.com/nova_popstar/status/2132732263251271998
+LUCI 接话  https://x.com/reallucimusic/status/2132740368248553589
+新视频  https://x.com/reallucimusic/status/2132761554324279373
+旧地址  https://x.com/reallucimusic/status/2132695071023853614
+创作者说明  https://x.com/greenemilymay/status/2132701338869829687
+新币创建  https://solscan.io/tx/2ZB79Na1eBCHP4ycnoUnFWyNB3WhtYemL6hvdYLxyS2DRJFqkuS8DSGemt8ihvCBpHs9wBrGqoxxvERoSi2jxkQk
+新地址  https://x.com/reallucimusic/status/2132701594546503886
+LUCI 工作室  https://lucisounds.studio/
+NOVA 主页  https://x.com/nova_popstar
+制作钱包领取记录  https://solscan.io/tx/57opEJVhgiFxcPzESFLHh9VKyNZRFpWobwEFg7mLte8K2e2iCjx4ij1mvP7mK6hBKiaaQmiCXdh67TR8r1qWrps
+制作钱包  https://lucisounds.studio/api/luci/public/treasury
+LUCI（SOL）
+市值 $119.46K · 主池成立以来 $442.23K · 流动性 $21.89K · 24h涨跌 暂缺
+GeckoTerminal 同池成交 49.93 万美元。
+行情池：8Q4s2VBJRrQYkDhVyCQKpW6xu8kydoY7Hcn6bnWKjoT4
+CA：`r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+Ave：https://ave.ai/token/r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump-solana
+NOVA（SOL）
+市值 $407.18K · 主池24h成交 $783.13K · 流动性 $46.06K · 24h涨跌 +412.00%
+GeckoTerminal 同池成交 88.27 万美元。
+行情池：4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+CA：`AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+Ave：https://ave.ai/token/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump-solana
+
+# ② Soyjak 把红线尽头的那点绿裁进了头像
+一条红线从左上角一路跌下来，末尾只翘起一小截绿线。图里的人指着那一点绿，上面写着「+5%」。昨晚 CZ 转发比特币周线收阳的消息时，就配了这张图。
+今天 15:49，BSC 上新发的 Soyjak 把这条帖挂在 Flap 的发行页，头像截取了指着绿线的那张脸。开池头一小时，主池记录了 5,608 次兑换，按 USDT 一侧合计约 145 万 USDT。
+资料
+梗图  https://x.com/cz_binance/status/2132417765940314564
+周线消息  https://x.com/BitcoinMagazine/status/2132265509366448604
+发行页  https://flap.sh/bnb/0x24ff3c6843a79dce0f7065ecfe79813b21d97777
+首笔兑换  https://bscscan.com/tx/0x10080dcc83a1cd4959d266b02b049aec7e7b451ef2f73ddd01e34ccab0dbf60f
+主池事件  https://bscscan.com/address/0xed4f4d930048ecd8d8263254f778b06174006a21#events
+Soyjak（BSC）
+市值 $3.84M · 主池成立以来 $3.79M · 流动性 $180.34K · 24h涨跌 暂缺
+行情池：0xEd4f4D930048ecD8D8263254F778b06174006a21
+CA：`0x24ff3c6843a79dce0f7065ecfe79813b21d97777`
+Ave：https://ave.ai/token/0x24ff3c6843a79dce0f7065ecfe79813b21d97777-bsc
+
+# ③ 重生回到 2017 年，他还是没拿住 BNB
+一觉醒来回到 2017 年，BNB 还不到 1 美元。故事里的主角买完就卸载了币安，打算一直拿着。第二天涨了 20%，他又装回来，卖了。
+这是网友为「重生之我在币安抄底」写的短剧。14:10，Yuki 发帖征集故事，也欢迎 AI 视频。14:10:38 至 14:11:25，Flap 上至少 5 个同名合约把这条征集帖放进了代币资料。下方这枚发行于 14:10:43。
+资料
+征集帖  https://x.com/Yuki27__/status/2132719911604719884
+网友短剧  https://x.com/lw666_bn/status/2132727062536560895
+同名发行 14:10:38  https://flap.sh/bnb/0xb5f42950de47ca876965d9b6c7b9b186d9bd7777
+同名发行 14:10:43  https://flap.sh/bnb/0xd1c10e27c070e5914ebe86735b8be68742dd7777
+同名发行 14:10:56  https://flap.sh/bnb/0x23aab6fcb0e9731e8054a5da00c5a5e9574e7777
+同名发行 14:11:22  https://flap.sh/bnb/0x129294b9c87ae2d5f1aeaa823cad3cb46f047777
+同名发行 14:11:25  https://flap.sh/bnb/0xed68d56d8873067822fabc4dcc7d3428af197777
+重生之我在币安抄底（BSC）
+市值 $13.51K · 主池成立以来 $153.61K · 流动性 $8.88K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0x18c4DB8D01c553eE440a3B74bf0689a2CB081f7b
+CA：`0xd1c10e27c070e5914ebe86735b8be68742dd7777`
+Ave：https://ave.ai/token/0xd1c10e27c070e5914ebe86735b8be68742dd7777-bsc
+
+# ④ 第 2623 号礼盒，买下 12 秒后开出 50 美元奖档
+14:44:21，Base 上一个地址花 1 USDC 买下第 2623 号礼盒。12 秒后，开盒记录落在 50 美元奖档，付款地址收到 650,627.75 枚 BOX。项目公布的这一档概率是 0.05%。随后，有玩家晒出同档结果，项目账号转发了这条帖。
+截至 16:52，累计付费礼盒从早报的 513 盒增至 549 盒。这段时间一共打开 37 盒，里面有 1 盒是此前发出的。
+资料
+购买记录  https://basescan.org/tx/0x7582a85a634fff33279642751d808b7f923fd4c03306e49a3349f46f033a5c65
+开盒记录  https://basescan.org/tx/0xa98f21353f87ca692c01fc18c97d566fa9dd4e493d9094d2555de4e2ef07841f
+奖档概率  https://docs.giftedstock.com/box/odds-and-prizes
+玩家分享  https://x.com/Canbayerhan/status/2132728750647431488
+项目转发  https://x.com/giftedstock/status/2132731382116040904
+礼盒合约  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+BOX（Base）
+市值 $77.31K · 主池24h成交 $32.34K · 流动性 $34.83K · 24h涨跌 -10.77%
+GoPlus 检测信息不完整
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ 日语聊天室改版，开发者贴出 DRKT 地址
+日语里的「だれかと」有「和某个人一起」的意思。打开这个聊天室，不用注册就能随机遇见一个陌生人。
+15:58，开发者解释，已有第三方用这个名字发币，因此自己另发了 DRKT，创作者费用于支付服务器等运营开支。16:40，日文更新帖列出了三项改动，包括减少掉线、加强垃圾消息拦截和改进界面。英文帖还附上了 Solana 地址。
+资料
+网站  https://darekato.pengu.info/
+同名说明  https://x.com/penguin_expo/status/2132747020196888582
+日文更新  https://x.com/penguin_expo/status/2132757592992797064
+合约原帖  https://x.com/penguin_expo/status/2132757596218257826
+DRKT（SOL）
+市值 $67.01K · 主池成立以来 $579.91K · 流动性 $16.48K · 24h涨跌 暂缺
+池内流动性偏低
+GeckoTerminal 同池成交 67.61 万美元。
+行情池：4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj
+CA：`F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump`
+Ave：https://ave.ai/token/F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump-solana
+
+# ⑥ QQ 人生给矿机加了五天倒计时
+13:30，QQ 人生公布矿机加速规则。无论选 2 倍、3 倍还是 5 倍算力，每档都只持续 5 天，到期自动回到基础算力。
+从公告发出到 16:55，链上另有 33 笔转账把约 166.95 万枚 QQ 人生送到黑洞地址。合约记录的总供应量仍为 10 亿枚。
+18:23 复采时，DEX Screener 和 Flap 的单价均约为 0.00205 美元。DEX Screener 把约 202.36 万美元同时列为市值和完全稀释估值，Flap 列出的市值约为 37.24 万美元。
+资料
+加速规则  https://x.com/QQLife_/status/2132709738966069326
+发行数据  https://flap.sh/bnb/0xe42ed7c527cee253b500df69d0054d8a38827777
+转账记录  https://bscscan.com/tx/0x5100019283327535a95654ab09af9c5f947d118de9bb3fac5ff799ef25d5391c
+代币合约  https://bscscan.com/token/0xe42ed7c527cee253b500df69d0054d8a38827777
+QQ人生（BSC）
+市值 $2.02M · 主池24h成交 $511.53K · 流动性 $146.48K · 24h涨跌 +33.79%
+观察
+GoPlus 检出风险
+GoPlus · external_call
+Flap 市值另报 37.24 万美元。
+行情池：0xcdc5473afaE19dD3df71878a78c138a36e68418d
+CA：`0xe42ed7c527cee253b500df69d0054d8a38827777`
+Ave：https://ave.ai/token/0xe42ed7c527cee253b500df69d0054d8a38827777-bsc
+
+# ⑦ 一笔卖单让 LIZ 累计销毁跨过 13%
+15:14:59，一笔卖单把约 7.48 万枚 LIZ 送进交易池，另有 1,138.59 枚转入零地址。这一笔让累计销毁量从 2,716,269.59 枚升至 2,717,408.18 枚。
+蜥蜴币 LIZ 的初始供应量为 2,090 万枚，销毁 13% 的分界线正好是 271.7 万枚。项目账号随后把这件事写进了第一周的回顾。
+资料
+卖单与销毁  https://etherscan.io/tx/0x81f9a563da3e434d1041b1a624680d986d2dee81a21512966bbe34f0964dda85
+首周回顾  https://x.com/Lizardcoin_ETH/status/2132759230553764290
+供应量  https://x.com/Lizardcoin_ETH/status/2132741901921190140
+官网  https://lizardcoin.org/
+LIZ（ETH）
+市值 $161.31K · 主池24h成交 $52.53K · 流动性 $33.51K · 24h涨跌 -23.73%
+观察
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# ⑧ TWO 下午一小时的成交，超过昨天六小时
+15 点到 16 点，匿名聊天网站 TwoStrangers 对应的 TWO/SOL 主池成交 20.43 万美元。昨天 10 点到 16 点，同一池六小时合计成交 17.11 万美元。
+把两天都放回相同的 10 点到 16 点，今天成交 45.58 万美元，其中近 45% 集中在最后一小时。
+资料
+作者给出的合约  https://x.com/imadvay/status/2130635853492084908
+小时成交  https://api.geckoterminal.com/api/v2/networks/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo/ohlcv/hour?aggregate=1&limit=48&currency=usd
+网站  https://twostrangers.social/
+TWO（SOL）
+市值 $5.46M · 主池24h成交 $2.25M · 流动性 $205.14K · 24h涨跌 +191.00%
+观察
+GeckoTerminal 同池成交 241.07 万美元。
+行情池：HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA：`7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave：https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑨ 我羊你啊建群，吉羊羊晒出米和油
+「我羊你啊」把电影台词里的「养」换成了「羊」。15:21，一位社区成员带着这枚币的合约地址发出建群消息。稍早，吉羊羊的社区账号也发了近况，说当天走访慰问时带去了大米、食用油和慰问金。
+零点到 8 点，我羊你啊和吉羊羊两个主池分别成交 10.54 万和 4.47 万美元。8 点到 16 点，两边分别成交 10.12 万和 7.70 万美元，相差约 2.42 万美元。
+资料
+我羊你啊建群  https://x.com/iqEaB4oozl43429/status/2132737769848148189
+吉羊羊慰问  https://x.com/JIYangYang_BSC/status/2132717393541750842
+吉羊羊合约  https://x.com/JIYangYang_BSC/status/2132499745860166022
+我羊你啊主池小时线  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1/ohlcv/hour?aggregate=1&limit=48&currency=usd
+吉羊羊主池小时线  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48/ohlcv/hour?aggregate=1&limit=48&currency=usd
+早报的两池对照  https://daily.aveai.trade/2026-12-15-am/
+我羊你啊（BSC）
+市值 $311.36K · 主池24h成交 $414.02K · 流动性 $52.89K · 24h涨跌 -10.55%
+观察
+GoPlus 检测信息不完整
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊（BSC）
+市值 $1.11M · 主池24h成交 $201.57K · 流动性 $128.50K · 24h涨跌 -6.32%
+观察
+行情池：0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ⑩ 同一笔交易，BURN 从主池转到黑洞地址
+10:03:59，约 0.343 WBNB 转入 BURN 主池。一份合约收到约 147.44 万枚 BURN，随后在同一笔交易里把收到的代币全部转进黑洞地址。
+这份合约的地址与 Flap 发行页列出的金库地址不同。18:23 主池流动性约 5,389 美元。
+资料
+交易回执  https://bscscan.com/tx/0x1b3087b34b99a70488f24d8a92e1d78826023840abfb5463d92cef137391012d
+转出合约  https://bscscan.com/address/0xd773835a352b266ab7cef77b6f0364f160b2e7d9
+发行页  https://flap.sh/bnb/0x8ae6998b7d760bbb881168414a5c1207a2277777
+BURN（BSC）
+市值 $4.49K · 主池24h成交 $233.51K · 流动性 $5.39K · 24h涨跌 -91.60%
+观察
+池内流动性偏低
+行情池：0xbBA8326fe96D8e387aE50856D45054edb04c884f
+CA：`0x8ae6998b7d760bbb881168414a5c1207a2277777`
+Ave：https://ave.ai/token/0x8ae6998b7d760bbb881168414a5c1207a2277777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

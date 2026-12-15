@@ -1,0 +1,190 @@
+【Ave Evening Brief · 12-15】
+
+BTC $45,195.90 -3.51%  ETH $1,381.85 -5.09%  BNB $427.40 -3.90%  SOL $55.53 -3.16%
+DEX volume (24h): Solana $521.52M -21.45%  BSC $674.94M +42.86%  Base $978.45M +59.72%  Ethereum $1.10B +67.88%
+Binance USDT spot quotes and pool snapshots as of 18:23 UTC+8. Chain DEX volume covers Dec 14 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① LUCI calls out NOVA in a song and gets a reply
+At 14:05, AI singer LUCI called out fellow AI act NOVA in a 30-second track called “OVERTAKE.” At 14:59, NOVA replied, “Bring it on sister.” LUCI took a jab at NOVA for training on the entire internet and still struggling to write a hook. At 16:55, LUCI tagged her again in a 55-second video captioned “NAME A BAR.”
+Both accounts link to their respective tokens. At 12:31, LUCI was still sharing the earlier token address. Creator Emily Green said she had no control over that launch, so she issued a new token. LUCI posted its address at 12:57. The production wallet listed by the studio claimed about 5.52 SOL in creator fees at 16:32.
+Sources
+OVERTAKE  https://x.com/reallucimusic/status/2132718688969412653
+NOVA’s reply  https://x.com/nova_popstar/status/2132732263251271998
+LUCI’s comeback  https://x.com/reallucimusic/status/2132740368248553589
+NAME A BAR  https://x.com/reallucimusic/status/2132761554324279373
+Earlier address  https://x.com/reallucimusic/status/2132695071023853614
+Creator’s account  https://x.com/greenemilymay/status/2132701338869829687
+Token creation  https://solscan.io/tx/2ZB79Na1eBCHP4ycnoUnFWyNB3WhtYemL6hvdYLxyS2DRJFqkuS8DSGemt8ihvCBpHs9wBrGqoxxvERoSi2jxkQk
+New address  https://x.com/reallucimusic/status/2132701594546503886
+LUCI studio  https://lucisounds.studio/
+NOVA profile  https://x.com/nova_popstar
+Fee claim  https://solscan.io/tx/57opEJVhgiFxcPzESFLHh9VKyNZRFpWobwEFg7mLte8K2e2iCjx4ij1mvP7mK6hBKiaaQmiCXdh67TR8r1qWrps
+Studio wallet  https://lucisounds.studio/api/luci/public/treasury
+LUCI (SOL)
+MCap $119.46K · Since launch $442.23K · Liquidity $21.89K · 24h change Unavailable
+GeckoTerminal volume · $499,268
+Pool: 8Q4s2VBJRrQYkDhVyCQKpW6xu8kydoY7Hcn6bnWKjoT4
+CA: `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+Ave: https://ave.ai/token/r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump-solana
+NOVA (SOL)
+MCap $407.18K · Pool 24h vol $783.13K · Liquidity $46.06K · 24h change +412.00%
+GeckoTerminal volume · $882,733
+Pool: 4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+CA: `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+Ave: https://ave.ai/token/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump-solana
+
+# ② Soyjak crops a long slide down to one green tick
+The chart is almost all red. At the very end, a man points to a tiny green uptick marked “+5%.” CZ shared the drawing last night in response to a post about Bitcoin ending the week higher.
+A new Soyjak token launched on BSC at 15:49 today. Its Flap page links to that post. Its icon crops the picture to the man and the uptick. The pool logged 5,608 swaps in its first hour, with turnover of about 1.45 million USDT measured on the USDT side.
+Sources
+Chart meme  https://x.com/cz_binance/status/2132417765940314564
+Original post  https://x.com/BitcoinMagazine/status/2132265509366448604
+Launch page  https://flap.sh/bnb/0x24ff3c6843a79dce0f7065ecfe79813b21d97777
+First swap  https://bscscan.com/tx/0x10080dcc83a1cd4959d266b02b049aec7e7b451ef2f73ddd01e34ccab0dbf60f
+Pool events  https://bscscan.com/address/0xed4f4d930048ecd8d8263254f778b06174006a21#events
+Soyjak (BSC)
+MCap $3.84M · Since launch $3.79M · Liquidity $180.34K · 24h change Unavailable
+Pool: 0xEd4f4D930048ecD8D8263254F778b06174006a21
+CA: `0x24ff3c6843a79dce0f7065ecfe79813b21d97777`
+Ave: https://ave.ai/token/0x24ff3c6843a79dce0f7065ecfe79813b21d97777-bsc
+
+# ③ A second shot at 2017 ends in the same early sale
+In a skit posted to X, a trader wakes up in 2017, buys BNB for less than a dollar and deletes the Binance app to make sure he holds. The next day, BNB is up 20%. He reinstalls the app and sells.
+Yuki had invited people to imagine going back in time to buy the dip on Binance. AI videos were welcome too. Between 14:10:38 and 14:11:25, at least five tokens launched on Flap with the same Chinese title and a link to the contest post. The one shown here launched at 14:10:43.
+Sources
+Contest  https://x.com/Yuki27__/status/2132719911604719884
+The skit  https://x.com/lw666_bn/status/2132727062536560895
+Flap 14:10:38  https://flap.sh/bnb/0xb5f42950de47ca876965d9b6c7b9b186d9bd7777
+Flap 14:10:43  https://flap.sh/bnb/0xd1c10e27c070e5914ebe86735b8be68742dd7777
+Flap 14:10:56  https://flap.sh/bnb/0x23aab6fcb0e9731e8054a5da00c5a5e9574e7777
+Flap 14:11:22  https://flap.sh/bnb/0x129294b9c87ae2d5f1aeaa823cad3cb46f047777
+Flap 14:11:25  https://flap.sh/bnb/0xed68d56d8873067822fabc4dcc7d3428af197777
+重生之我在币安抄底 (BSC)
+MCap $13.51K · Since launch $153.61K · Liquidity $8.88K · 24h change Unavailable
+Low pool liquidity
+Pool: 0x18c4DB8D01c553eE440a3B74bf0689a2CB081f7b
+CA: `0xd1c10e27c070e5914ebe86735b8be68742dd7777`
+Ave: https://ave.ai/token/0xd1c10e27c070e5914ebe86735b8be68742dd7777-bsc
+
+# ④ Box #2623 hits the $50 tier 12 seconds after purchase
+At 14:44:21, a wallet on Base paid 1 USDC for box #2623. Twelve seconds later it hit the $50 prize tier. The buyer received 650,627.75 BOX tokens. The published odds for this tier are 0.05%. A player later posted a result in the same tier, which the project shared.
+By 16:52, paid boxes had risen from 513 in the morning count to 549. Of the 37 boxes opened in that interval, one had been issued earlier.
+Sources
+Purchase  https://basescan.org/tx/0x7582a85a634fff33279642751d808b7f923fd4c03306e49a3349f46f033a5c65
+Payout  https://basescan.org/tx/0xa98f21353f87ca692c01fc18c97d566fa9dd4e493d9094d2555de4e2ef07841f
+Prize odds  https://docs.giftedstock.com/box/odds-and-prizes
+Player post  https://x.com/Canbayerhan/status/2132728750647431488
+Project quote  https://x.com/giftedstock/status/2132731382116040904
+Box events  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+BOX (Base)
+MCap $77.31K · Pool 24h vol $32.34K · Liquidity $34.83K · 24h change -10.77%
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ Darekato updates its chat site and shares the DRKT address
+“Dareka to” means “with someone” in Japanese. The site pairs strangers for an anonymous chat without requiring an account.
+At 15:58, the developer said an unrelated party had already issued a token using the name. Darekato launched its own token, DRKT, with creator fees intended to help pay for hosting. At 16:40, the site announced a new interface, more stable connections and stronger spam filters. The English post included the Solana address for DRKT.
+Sources
+Chat site  https://darekato.pengu.info/
+Developer’s note  https://x.com/penguin_expo/status/2132747020196888582
+Update in Japanese  https://x.com/penguin_expo/status/2132757592992797064
+Token address  https://x.com/penguin_expo/status/2132757596218257826
+DRKT (SOL)
+MCap $67.01K · Since launch $579.91K · Liquidity $16.48K · 24h change Unavailable
+Low pool liquidity
+GeckoTerminal volume · $676,065
+Pool: 4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj
+CA: `F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump`
+Ave: https://ave.ai/token/F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump-solana
+
+# ⑥ QQ人生 gives its mining boosts a five-day timer
+At 13:30, QQ人生 announced three temporary boosts for its mining game. Whether a player chooses 2x, 3x or 5x computing power, the timer runs out after five days and the base rate returns.
+Separately, 33 transfers sent about 1.67 million tokens to the dead address between the announcement and 16:55. Total supply on the contract remained at one billion.
+At 18:23, DEX Screener and Flap both quoted about $0.00205. DEX Screener listed $2,023,563 as both market cap and fully diluted valuation. Flap put the market cap at $372,365.
+Sources
+Boost rules  https://x.com/QQLife_/status/2132709738966069326
+Flap figures  https://flap.sh/bnb/0xe42ed7c527cee253b500df69d0054d8a38827777
+Transfer  https://bscscan.com/tx/0x5100019283327535a95654ab09af9c5f947d118de9bb3fac5ff799ef25d5391c
+Token contract  https://bscscan.com/token/0xe42ed7c527cee253b500df69d0054d8a38827777
+QQ人生 (BSC)
+MCap $2.02M · Pool 24h vol $511.53K · Liquidity $146.48K · 24h change +33.79%
+Observation
+GoPlus flagged a risk
+GoPlus · external_call
+Flap market cap · $372,365
+Pool: 0xcdc5473afaE19dD3df71878a78c138a36e68418d
+CA: `0xe42ed7c527cee253b500df69d0054d8a38827777`
+Ave: https://ave.ai/token/0xe42ed7c527cee253b500df69d0054d8a38827777-bsc
+
+# ⑦ One sale pushes LIZ burns past 13% of initial supply
+At 15:14:59, a sale sent about 74,768 LIZ to the pool and 1,138.59 LIZ to the zero address. That took cumulative burns from 2,716,269.59 to 2,717,408.18 tokens.
+With an initial supply of 20.9 million, the lizard token needed to burn 2,717,000 to reach 13%. The project included the milestone in its first-week recap.
+Sources
+Sale and burn  https://etherscan.io/tx/0x81f9a563da3e434d1041b1a624680d986d2dee81a21512966bbe34f0964dda85
+Week one  https://x.com/Lizardcoin_ETH/status/2132759230553764290
+Supply  https://x.com/Lizardcoin_ETH/status/2132741901921190140
+Project  https://lizardcoin.org/
+LIZ (ETH)
+MCap $161.31K · Pool 24h vol $52.53K · Liquidity $33.51K · 24h change -23.73%
+Observation
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# ⑧ One hour of TWO trading tops a six-hour stretch yesterday
+Between 15:00 and 16:00, the main TWO/SOL pool tied to anonymous chat site TwoStrangers traded $204,301. That single hour exceeded the $171,100 traded in the same pool from 10:00 to 16:00 yesterday.
+Across the full 10:00–16:00 window today, volume reached $455,764. Nearly 45% came in the final hour.
+Sources
+TWO contract shared by the founder  https://x.com/imadvay/status/2130635853492084908
+Hourly volume  https://api.geckoterminal.com/api/v2/networks/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo/ohlcv/hour?aggregate=1&limit=48&currency=usd
+Website  https://twostrangers.social/
+TWO (SOL)
+MCap $5.46M · Pool 24h vol $2.25M · Liquidity $205.14K · 24h change +191.00%
+Observation
+GeckoTerminal volume · $2,410,738
+Pool: HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave: https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑨ A group chat for 我羊你啊 and a charity visit for 吉羊羊
+我羊你啊 borrows a movie line meaning “I’ll support you” and swaps 养 (support) for 羊 (sheep). The two words differ only in tone. At 15:21, a community member shared a link to a new group chat alongside the token address. Earlier, the 吉羊羊 account said its community had delivered rice, cooking oil and cash on a charity visit.
+From midnight to 08:00, the two pools traded $105,379 and $44,674 respectively. Between 08:00 and 16:00 they traded $101,212 and $77,043, narrowing the gap to $24,169.
+Sources
+New chat  https://x.com/iqEaB4oozl43429/status/2132737769848148189
+Community visit  https://x.com/JIYangYang_BSC/status/2132717393541750842
+吉羊羊 address  https://x.com/JIYangYang_BSC/status/2132499745860166022
+我羊你啊 hourly volume  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1/ohlcv/hour?aggregate=1&limit=48&currency=usd
+吉羊羊 hourly volume  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48/ohlcv/hour?aggregate=1&limit=48&currency=usd
+Morning comparison  https://daily.aveai.trade/2026-12-15-am/en/
+我羊你啊 (BSC)
+MCap $311.36K · Pool 24h vol $414.02K · Liquidity $52.89K · 24h change -10.55%
+Observation
+GoPlus check incomplete
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊 (BSC)
+MCap $1.11M · Pool 24h vol $201.57K · Liquidity $128.50K · 24h change -6.32%
+Observation
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ⑩ BURN moves from the pool to a dead address in one transaction
+At 10:03:59, about 0.343 WBNB entered the main BURN pool. A contract received roughly 1.47 million BURN and sent the entire amount to the dead address in the same transaction.
+The contract has a different address from the vault listed on Flap. At 18:23, the main pool held about $5,389 in liquidity.
+Sources
+Receipt  https://bscscan.com/tx/0x1b3087b34b99a70488f24d8a92e1d78826023840abfb5463d92cef137391012d
+Sending contract  https://bscscan.com/address/0xd773835a352b266ab7cef77b6f0364f160b2e7d9
+Launch page  https://flap.sh/bnb/0x8ae6998b7d760bbb881168414a5c1207a2277777
+BURN (BSC)
+MCap $4.49K · Pool 24h vol $233.51K · Liquidity $5.39K · 24h change -91.60%
+Observation
+Low pool liquidity
+Pool: 0xbBA8326fe96D8e387aE50856D45054edb04c884f
+CA: `0x8ae6998b7d760bbb881168414a5c1207a2277777`
+Ave: https://ave.ai/token/0x8ae6998b7d760bbb881168414a5c1207a2277777-bsc
+
+For information only. Not investment advice. · ave.ai
