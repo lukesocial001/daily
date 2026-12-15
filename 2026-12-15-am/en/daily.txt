@@ -1,0 +1,178 @@
+【Ave Morning Brief · 12-15】
+
+BTC $45,622.81 -4.40%  ETH $1,392.61 -5.79%  BNB $435.73 -3.37%  SOL $55.61 -3.74%
+DEX volume (24h): Solana $380.83M -42.64%  BSC $358.05M -24.21%  Base $927.30M +51.37%  Ethereum $1.05B +60.29%
+Binance spot in USDT and DEX Screener pool data as of 10:31 UTC+8. Chain volumes cover Dec 14 UTC. New pools show volume since launch. Others show rolling 24h volume. All story times are UTC+8.
+
+# ① Players vote Israel off the map in round one of Last Country Standing
+At 20:26 yesterday, developer Divikkk launched Last Country Standing, a web game with a shrinking world map. Players vote to remove one country at a time. At 08:01 he reported the first result. Israel was voted off with 561,024 votes.
+During the vote, Divikkk shared the Solana address for LAST and said he planned to use creator rewards to cover server costs. At 03:49, about 15.66 million LAST moved into the Streamflow escrow he linked shortly afterward.
+Sources
+Game  https://lastcountry.pages.dev/
+Launch  https://x.com/divikkk1/status/2132452040035254333
+First result  https://x.com/divikkk1/status/2132626949029916761
+Developer’s token post  https://x.com/divikkk1/status/2132562485995856381
+Escrow announcement  https://x.com/divikkk1/status/2132563875325468799
+Escrow deposit  https://solscan.io/tx/47Jks7mn2sm2rqPjpy91VXWe3fgyHVuq9FCkSwxS2hKwMaaqguskrKMYexHkjDXAUKmz7RoGcYmJ9jWTUWc1YrMZ
+LAST (SOL)
+MCap $113.89K · Since launch $234.58K · Liquidity $20.79K · 24h change Unavailable
+GeckoTerminal reports $266,910 for this pool.
+Pool: 4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA: `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave: https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ② Two BSC tokens launched 54 seconds apart with their names and tickers reversed
+At 04:42, MeMe4150 asked Grok if the title 羊高 was a pun on 羊羔子, meaning “lamb.” 高 and 羔 sound alike. Two BSC listings linked to the same reply from Grok.
+At 04:51:37, one used 羊高 as its name and 羊羔子 as its ticker. A second listing reversed them 54 seconds later. The card covers the first token, starting with 0xc4b5. At 05:29, MeMe4150 shared a third contract address starting with 0x1c28.
+Sources
+Question  https://x.com/MeMe4150/status/2132576995850768531
+Reply  https://x.com/grok/status/2132577144572109094
+First listing  https://flap.sh/bnb/0xc4b5d8ab741db88b1a5eed2b2f70a202594e7777
+Second listing  https://flap.sh/bnb/0x27b3e8c8148ddbd0cb3283f6ab1a88fe21d67777
+Address posted by the asker  https://x.com/MeMe4150/status/2132588806809506149
+羊羔子 (BSC)
+MCap $72.91K · Since launch $1.96M · Liquidity $26.83K · 24h change Unavailable
+Pool: 0x27f240352CE4aC440BC83970e2eE3e29D2C2DA1E
+CA: `0xc4b5d8ab741db88b1a5eed2b2f70a202594e7777`
+Ave: https://ave.ai/token/0xc4b5d8ab741db88b1a5eed2b2f70a202594e7777-bsc
+
+# ③ Brok goes from a browser demo to a pocket computer
+Yesterday’s demo showed Brok chatting in a browser. At 02:50, signerless showed a pocket device running the model locally on a Raspberry Pi Zero 2 W. At 06:58, tetsuo shared the demo and called it “Pocket Brok.”
+The team had previously inscribed the model and its code on Bitcoin. The card tracks the Solana token linked by tetsuo, using the same BROK/WBTC pool as yesterday.
+Sources
+Device demo  https://x.com/signerless/status/2132548714585862368
+Developer’s post  https://x.com/tetsuoai/status/2132611326463889605
+Model and code  https://x.com/tetsuoai/status/2131659108952703337
+Token link  https://x.com/tetsuoai/status/2132255683202679009
+Previous edition  https://daily.aveai.trade/2026-12-14-pm/en/
+BROK (SOL)
+MCap $944.92K · Pool 24h vol $1.35M · Liquidity $97.69K · 24h change -24.20%
+GeckoTerminal reports $1,503,606 for this pool.
+Pool: 2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave: https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ④ Snowball’s “employee of the month” burned 23,490 tokens in three hours
+The snowball team named its bot “employee of the month” and joked that it had yet to ask for a chair. From 04:13 to 07:13, the wallet the team disclosed burned about 23,490 snowball in ten transactions.
+The project also posted receipts for nine graded cards totaling 754.16 USDC. The fee wallet paid 740.44 USDC for eight cards. A separate wallet paid 13.72 USDC for the first card, a Mega Dragonite ex.
+Sources
+Team post  https://x.com/LetsSnowball/status/2132626703562469827
+Wallet disclosure  https://x.com/LetsSnowball/status/2132593186690249210
+Wallet activity  https://solscan.io/account/GcjEaR2uUEubZEGqW2WoqMg1AmbVuL5DnXmMeLsFLQo4
+Burn transaction  https://solscan.io/tx/34CMo24fGYXDMQDhJ6oWbrkGWMexPXP7RJbXaw6LMje4JMsgm6gaVcuG1ErfkRfkKCtLy8KvarZafYC1d8YRRF48
+Card collection  https://snowball.fun/cards
+Card purchase  https://solscan.io/tx/VCXPTvNhQbCFNmTVAZmHudcbHrECDjpKEFy7h4xsDb9DvqTZXyHLSSgx4evUSo2n13EBbqtZ4rVESbEcAMgR4KQ
+snowball (SOL)
+MCap $618.30K · Pool 24h vol $428.19K · Liquidity $127.28K · 24h change +20.70%
+GeckoTerminal reports $470,860 for this pool.
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑤ PengMeet gives users three seconds per question on its Chinese quiz
+At 22:14 yesterday, Alpha Niko introduced the multilingual chat site PengMeet. Choosing “I’m Chinese” brings up ten questions with three seconds for each. International users can choose a language, and the site offers automatic translation.
+A Flap listing for 碰面 linked to the post minutes later. At 07:18:33 the site creator shared the token contract and a fee recipient. The Flap vault set that address as its recipient 22 seconds later.
+Sources
+Launch  https://x.com/RoguetraderNiko/status/2132479459798536310
+PengMeet  https://pengmeetchina.com/
+Flap listing  https://flap.sh/bnb/0x0e3522f9ad1b92c9eca26935ccf141dfdef57777
+Creator’s post  https://x.com/RoguetraderNiko/status/2132616262278889852
+Vault update  https://bscscan.com/tx/0x47db97e58d7bb2029ff2c9229cae0281ac1217179baccab0d3bf81e2f7c87dbf
+碰面 (BSC)
+MCap $12.80K · Since launch $153.70K · Liquidity $8.78K · 24h change Unavailable
+Low pool liquidity
+Pool: 0xaFcE9b3E024bbcFa878fd0D2381Bf9F50d98DFdC
+CA: `0x0e3522f9ad1b92c9eca26935ccf141dfdef57777`
+Ave: https://ave.ai/token/0x0e3522f9ad1b92c9eca26935ccf141dfdef57777-bsc
+
+# ⑥ TwoStrangers says it does not train AI on private chats
+At 07:24, TwoStrangers said it neither trains AI on chats nor sells conversations. Its privacy policy says the server keeps no anonymous chat history and the browser temporarily caches recent messages during a session.
+The team later reported 5.1 million unique visitors and 5.9 million sessions in a single day. The site lists the same TWO address the founder shared earlier.
+Sources
+Statement  https://x.com/TwoStrangersX/status/2132617757191463356
+Privacy policy  https://twostrangers.social/privacy
+Traffic figures  https://x.com/TwoStrangersX/status/2132622728926482450
+Website  https://twostrangers.social/
+Founder’s post  https://x.com/imadvay/status/2130635853492084908
+TWO (SOL)
+MCap $2.98M · Pool 24h vol $1.66M · Liquidity $150.02K · 24h change +47.40%
+Observation
+GeckoTerminal reports $1,775,815 for this pool.
+Pool: HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave: https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑦ LIZ launches a 16-level game with frogs and a rolling bitcoin
+At 03:46, Lizardcoin launched Tail Runner. Players guide a lizard through 16 levels across four worlds, collecting coins and dodging frogs and a giant rolling bitcoin.
+Collect ten in-game coins and reach a Burn Machine to set the lizard’s tail on fire.
+Separately, in a sale on Ethereum at 08:52, about 48.92 LIZ went to the zero address and 3,212.28 LIZ entered the pool.
+Sources
+Launch  https://x.com/Lizardcoin_ETH/status/2132562999588057381
+Game  https://lizardcoin.org/play/
+Website  https://lizardcoin.org/
+On-chain sale  https://etherscan.io/tx/0xa556ab07ff5d9e24bf4dff60bd58c0962a04c22fb349bb260522151140c4772e
+LIZ (ETH)
+MCap $152.97K · Pool 24h vol $74.75K · Liquidity $32.76K · 24h change -38.82%
+Observation
+Pool: 0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA: `0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave: https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# ⑧ One order of 100 gift boxes sent 233,311 BOX to the burn address
+At 04:35, one Gifted Stock order paid 100 USDC for boxes 2484 through 2583. The same transaction sent about 233,311 BOX to the burn address.
+Cumulative paid mints rose from 327 at 16:54 yesterday to 513 at 08:57 today. Of the 238 boxes opened during that period, 53 had been minted before it began.
+Sources
+Purchase  https://basescan.org/tx/0x087fc77432e9c90a0790cedada758aa4214c3c51952ab1961385c16e216abb81
+Gift boxes  https://www.giftedstock.com/box
+Contract events  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+Rules  https://docs.giftedstock.com/box/how-it-works
+BOX (Base)
+MCap $78.66K · Pool 24h vol $35.74K · Liquidity $35.36K · 24h change -15.86%
+Observation
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑨ 我羊你啊 led 吉羊羊 on volume as both pools slowed
+The name 我羊你啊 riffs on a Lunar New Year envelope that replaced 养 (“support”) with 羊 (“sheep”) in “I’ll take care of you.” From midnight to 08:00, its FXIon pool traded $105,379 against $44,674 for 吉羊羊 in its WBNB pool. Dollar prices fell 30.66% and 16.47%, respectively.
+The same pools traded $122,355 and $256,107 over those hours yesterday. Both slowed, with the steeper drop in 吉羊羊 reversing the ranking.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Community post  https://x.com/iqEaB4oozl43429/status/2132298458514247980
+吉羊羊 team  https://x.com/JIYangYang_BSC/status/2132499745860166022
+我羊你啊 hourly data  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1/ohlcv/hour?aggregate=1&limit=48&currency=usd
+吉羊羊 hourly data  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48/ohlcv/hour?aggregate=1&limit=48&currency=usd
+我羊你啊 (BSC)
+MCap $344.16K · Pool 24h vol $662.43K · Liquidity $55.27K · 24h change -51.84%
+Observation
+00:00–08:00 UTC+8 · $105K · price −30.66%.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊 (BSC)
+MCap $1.06M · Pool 24h vol $247.85K · Liquidity $126.34K · 24h change -11.89%
+Observation
+00:00–08:00 UTC+8 · $45K · price −16.47%.
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ⑩ One address received all 88 outgoing USDT transfers from the ALM pool
+Between 01:15 and 01:38, the high-risk ALM pool tracked yesterday recorded 99 swaps. One address received all 88 outgoing USDT transfers, totaling 93,506.38 USDT. Eleven incoming transfers from ten other addresses totaled 2,143.11 USDT.
+Before that series of swaps, the pool held 91,363.31 USDT. At 08:58 it held only about 0.044 USDT. Ave gave this contract a risk score of 100.
+Sources
+Token risk  https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+Pool USDT  https://bscscan.com/token/0x55d398326f99059ff775485246999027b3197955?a=0xe2373e038017FbF172e456274224dE82A4916705
+First sample  https://bscscan.com/tx/0x5bb867ab05ad7d125f0af9b823eb98d9282f5c4cb66c1e74ffa6175c2a9c8630
+Second sample  https://bscscan.com/tx/0x6e0df59dd67a15df0de0f218f7b6f81018de30b682ec7dfd19cefdcee7e90b3c
+ALM (BSC)
+MCap Unavailable · Pool 24h vol $2.45M · Liquidity $0.08 · 24h change Unavailable
+Observation
+Low pool liquidity
+Ave risk score 100. Only 0.044 USDT remained at 08:58.
+Pool: 0xe2373e038017FbF172e456274224dE82A4916705
+CA: `0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
+Ave: https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+
+For information only. Not investment advice. · ave.ai

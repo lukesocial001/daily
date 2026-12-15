@@ -1,0 +1,178 @@
+【Ave 早报 · 12-15】
+
+BTC $45,622.81 -4.40%  ETH $1,392.61 -5.79%  BNB $435.73 -3.37%  SOL $55.61 -3.74%
+链上温度（24h DEX 成交）：Solana $380.83M -42.64%  BSC $358.05M -24.21%  Base $927.30M +51.37%  Ethereum $1.05B +60.29%
+北京时间 10:31 取币安 USDT 现货及 DEX Screener 主池数据。链上温度取 12 月 14 日 UTC 全日。新池成交从开池起算，其他池采用滚动 24 小时。文中时间均为北京时间。
+
+# ① 网页游戏《Last Country Standing》首轮淘汰以色列
+昨天 20:26，开发者 Divikkk 发布了网页游戏《Last Country Standing》。玩家每天投票，从地图上淘汰一个国家。今早 8:01，他公布第一轮结果，以色列以 561,024 票出局。
+投票期间，Divikkk 公布了 Solana 上的 LAST 地址，表示打算用创作者奖励支付服务器费用。03:49，一笔交易将约 1,566.42 万枚 LAST 转入他随后公开的 Streamflow 托管合约。
+资料
+游戏  https://lastcountry.pages.dev/
+发起投票  https://x.com/divikkk1/status/2132452040035254333
+首轮结果  https://x.com/divikkk1/status/2132626949029916761
+作者公布的代币  https://x.com/divikkk1/status/2132562485995856381
+托管链接  https://x.com/divikkk1/status/2132563875325468799
+托管交易  https://solscan.io/tx/47Jks7mn2sm2rqPjpy91VXWe3fgyHVuq9FCkSwxS2hKwMaaqguskrKMYexHkjDXAUKmz7RoGcYmJ9jWTUWc1YrMZ
+LAST（SOL）
+市值 $113.89K · 主池成立以来 $234.58K · 流动性 $20.79K · 24h涨跌 暂缺
+GeckoTerminal 同池成交为 26.69 万美元。
+行情池：4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA：`5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave：https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ② 「羊高」和「羊羔子」相隔 54 秒发行，全名与简称刚好对调
+04:42，网友 MeMe4150 问 Grok，片名《羊高》是不是取自「羊羔子」的谐音。Grok 回了句「差不多就是这个意思」。几分钟后，两枚 BSC 代币都把同一条回复挂在了发行页上。
+04:51:37 出现的那枚全名叫「羊高」，简称「羊羔子」。54 秒后，另一枚恰好反过来。下方币卡对应先出现的这枚，地址以 0xc4b5 开头。05:29，提问人再次贴出的合约以 0x1c28 开头，与前两枚都不同。
+资料
+提问  https://x.com/MeMe4150/status/2132576995850768531
+回复  https://x.com/grok/status/2132577144572109094
+羊羔子发行页  https://flap.sh/bnb/0xc4b5d8ab741db88b1a5eed2b2f70a202594e7777
+羊高发行页  https://flap.sh/bnb/0x27b3e8c8148ddbd0cb3283f6ab1a88fe21d67777
+提问人贴出的地址  https://x.com/MeMe4150/status/2132588806809506149
+羊羔子（BSC）
+市值 $72.91K · 主池成立以来 $1.96M · 流动性 $26.83K · 24h涨跌 暂缺
+行情池：0x27f240352CE4aC440BC83970e2eE3e29D2C2DA1E
+CA：`0xc4b5d8ab741db88b1a5eed2b2f70a202594e7777`
+Ave：https://ave.ai/token/0xc4b5d8ab741db88b1a5eed2b2f70a202594e7777-bsc
+
+# ③ 昨天还在浏览器里聊天，今早 Brok 进了口袋
+昨天，开发者还在浏览器里演示怎么和 Brok 对话。今晨 02:50，开发者 signerless 展示了一台能放进口袋的小设备，用树莓派 Zero 2 W 在本地运行 Brok。06:58，tetsuo 转发演示，配文「Pocket Brok」。
+Brok 团队此前把模型和代码写进了比特币。下方跟踪的是 tetsuo 分享过的 Solana 代币，沿用 BROK/WBTC 池。
+资料
+口袋设备  https://x.com/signerless/status/2132548714585862368
+开发者转发  https://x.com/tetsuoai/status/2132611326463889605
+模型与代码  https://x.com/tetsuoai/status/2131659108952703337
+代币链接  https://x.com/tetsuoai/status/2132255683202679009
+昨日晚报  https://daily.aveai.trade/2026-12-14-pm/
+BROK（SOL）
+市值 $944.92K · 主池24h成交 $1.35M · 流动性 $97.69K · 24h涨跌 -24.20%
+GeckoTerminal 同池成交为 150.36 万美元。
+行情池：2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA：`2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave：https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ④ 雪人的「月度最佳员工」，上班三小时烧掉 23,490 枚币
+今早，snowball 团队把「月度最佳员工」颁给了自己的机器人，还打趣说它连椅子都没要。团队公开的钱包从 04:13 到 07:13 共执行 10 次销毁，合计约 23,490 枚 snowball。
+评级卡的采购记录也已公开。项目列出的 9 张卡共花费 754.16 USDC，其中 8 张由手续费钱包支付，共 740.44 USDC。首张 Mega Dragonite ex 由另一个钱包支付，花了 13.72 USDC。
+资料
+团队原帖  https://x.com/LetsSnowball/status/2132626703562469827
+公开钱包  https://x.com/LetsSnowball/status/2132593186690249210
+钱包记录  https://solscan.io/account/GcjEaR2uUEubZEGqW2WoqMg1AmbVuL5DnXmMeLsFLQo4
+销毁样本  https://solscan.io/tx/34CMo24fGYXDMQDhJ6oWbrkGWMexPXP7RJbXaw6LMje4JMsgm6gaVcuG1ErfkRfkKCtLy8KvarZafYC1d8YRRF48
+评级卡清单  https://snowball.fun/cards
+购卡样本  https://solscan.io/tx/VCXPTvNhQbCFNmTVAZmHudcbHrECDjpKEFy7h4xsDb9DvqTZXyHLSSgx4evUSo2n13EBbqtZ4rVESbEcAMgR4KQ
+snowball（SOL）
+市值 $618.30K · 主池24h成交 $428.19K · 流动性 $127.28K · 24h涨跌 +20.70%
+GeckoTerminal 同池成交为 47.09 万美元。
+行情池：4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA：`Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave：https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑤ 「碰面」的中文入口要先答 10 道题，每题只有 3 秒
+昨晚 22:14，Alpha Niko 介绍了跨语言聊天网站「碰面」。选择「我是中国人」要先答 10 道题，每题 3 秒。国际用户可以选语言，网站提供自动翻译。
+几分钟后，Flap 上一枚同名代币的发行页引用了这条介绍。今晨 07:18:33，网站作者贴出这枚币的合约和一个费用接收地址。22 秒后，Flap 金库将收款目标更新为同一地址。
+资料
+网站介绍  https://x.com/RoguetraderNiko/status/2132479459798536310
+网站  https://pengmeetchina.com/
+代币资料  https://flap.sh/bnb/0x0e3522f9ad1b92c9eca26935ccf141dfdef57777
+作者原帖  https://x.com/RoguetraderNiko/status/2132616262278889852
+地址更新  https://bscscan.com/tx/0x47db97e58d7bb2029ff2c9229cae0281ac1217179baccab0d3bf81e2f7c87dbf
+碰面（BSC）
+市值 $12.80K · 主池成立以来 $153.70K · 流动性 $8.78K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0xaFcE9b3E024bbcFa878fd0D2381Bf9F50d98DFdC
+CA：`0x0e3522f9ad1b92c9eca26935ccf141dfdef57777`
+Ave：https://ave.ai/token/0x0e3522f9ad1b92c9eca26935ccf141dfdef57777-bsc
+
+# ⑥ TwoStrangers 回应匿名聊天会不会被拿去训练 AI
+今晨 07:24，TwoStrangers 团队表示，平台不会拿聊天内容训练 AI，也不会出售对话。隐私政策写明，服务器不保存匿名聊天历史，浏览器会在聊天期间临时缓存最近的消息。
+团队随后披露，网站单日有 510 万独立访客、590 万次会话。网站页脚和作者此前公布的 TWO 合约一致。
+资料
+项目声明  https://x.com/TwoStrangersX/status/2132617757191463356
+隐私政策  https://twostrangers.social/privacy
+流量自报  https://x.com/TwoStrangersX/status/2132622728926482450
+官网  https://twostrangers.social/
+作者公布地址  https://x.com/imadvay/status/2130635853492084908
+TWO（SOL）
+市值 $2.98M · 主池24h成交 $1.66M · 流动性 $150.02K · 24h涨跌 +47.40%
+观察
+GeckoTerminal 同池成交为 177.58 万美元。
+行情池：HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA：`7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave：https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑦ 躲开滚来的巨型比特币，LIZ 推出 16 关跑酷游戏
+03:46，Lizardcoin 发布跑酷游戏 Tail Runner。玩家操控蜥蜴，在 4 个世界的 16 个关卡中收集金币，躲开青蛙和滚来的巨型比特币。
+攒够 10 枚游戏币再碰到燃烧机，蜥蜴的尾巴就会着火。
+以太坊上的 LIZ 有独立的销毁记录。例如 08:52 的一笔卖单中，约 48.92 枚 LIZ 转入零地址，其余约 3,212.28 枚进入交易池。
+资料
+游戏公告  https://x.com/Lizardcoin_ETH/status/2132562999588057381
+游戏  https://lizardcoin.org/play/
+官网  https://lizardcoin.org/
+卖单  https://etherscan.io/tx/0xa556ab07ff5d9e24bf4dff60bd58c0962a04c22fb349bb260522151140c4772e
+LIZ（ETH）
+市值 $152.97K · 主池24h成交 $74.75K · 流动性 $32.76K · 24h涨跌 -38.82%
+观察
+行情池：0xE3d56E0644ebaFa1C61c6e6B7C9ADF23FFC6bd86
+CA：`0x2ad233fdc949125ce0bea2bc0275ae208df0763f`
+Ave：https://ave.ai/token/0x2ad233fdc949125ce0bea2bc0275ae208df0763f-eth
+
+# ⑧ 一笔 100 USDC 的订单买走了 100 个礼盒
+04:35，Gifted Stock 的一笔订单支付了 100 USDC，买走编号 2484 至 2583 的 100 个礼盒。同一笔交易中，约 23.33 万枚 BOX 转入黑洞地址。
+昨天下午 16:54 至今晨 08:57，累计付费礼盒从 327 盒增至 513 盒。期间有 238 盒被打开，其中 53 盒在昨天下午统计前就已铸造。
+资料
+购买交易  https://basescan.org/tx/0x087fc77432e9c90a0790cedada758aa4214c3c51952ab1961385c16e216abb81
+礼盒  https://www.giftedstock.com/box
+合约事件  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+规则  https://docs.giftedstock.com/box/how-it-works
+BOX（Base）
+市值 $78.66K · 主池24h成交 $35.74K · 流动性 $35.36K · 24h涨跌 -15.86%
+观察
+GoPlus 检测信息不完整
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑨ 我羊你啊成交超过吉羊羊，两边都比昨天清淡
+羊年红包把「我养你啊」写成了「我羊你啊」。今晨零点至 8 点，我羊你啊的 FXIon 池成交 10.54 万美元，吉羊羊的 WBNB 池成交 4.47 万美元。两枚币的美元报价分别下跌 30.66% 和 16.47%。
+昨天同一时段，两个池的成交分别为 12.24 万和 25.61 万美元。排名对调，主要是吉羊羊的成交缩得更多。
+资料
+红包梗  https://x.com/haoduoyuvujy/status/2131677039119978952
+社区原帖  https://x.com/iqEaB4oozl43429/status/2132298458514247980
+吉羊羊  https://x.com/JIYangYang_BSC/status/2132499745860166022
+我羊你啊小时线  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1/ohlcv/hour?aggregate=1&limit=48&currency=usd
+吉羊羊小时线  https://api.geckoterminal.com/api/v2/networks/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48/ohlcv/hour?aggregate=1&limit=48&currency=usd
+我羊你啊（BSC）
+市值 $344.16K · 主池24h成交 $662.43K · 流动性 $55.27K · 24h涨跌 -51.84%
+观察
+零点至 8 点成交 10.54 万美元，价格跌 30.66%。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊（BSC）
+市值 $1.06M · 主池24h成交 $247.85K · 流动性 $126.34K · 24h涨跌 -11.89%
+观察
+零点至 8 点成交 4.47 万美元，价格跌 16.47%。
+行情池：0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ⑩ ALM 主池转出 88 笔 USDT，收款地址相同
+昨晚跟踪的高风险 ALM，今晨 01:15 至 01:38 在原池发生了 99 笔兑换。88 笔转出的 USDT 都去了同一个地址，合计 93,506.38 USDT。另有 10 个地址分 11 笔转入 2,143.11 USDT。
+这轮兑换开始前，池内有 91,363.31 USDT。到 08:58，池内仅余约 0.044 USDT。Ave 对该合约的风险评分为 100。
+资料
+合约风险  https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+主池 USDT  https://bscscan.com/token/0x55d398326f99059ff775485246999027b3197955?a=0xe2373e038017FbF172e456274224dE82A4916705
+第一笔样本  https://bscscan.com/tx/0x5bb867ab05ad7d125f0af9b823eb98d9282f5c4cb66c1e74ffa6175c2a9c8630
+第二笔样本  https://bscscan.com/tx/0x6e0df59dd67a15df0de0f218f7b6f81018de30b682ec7dfd19cefdcee7e90b3c
+ALM（BSC）
+市值 暂缺 · 主池24h成交 $2.45M · 流动性 $0.08 · 24h涨跌 暂缺
+观察
+池内流动性偏低
+Ave 风险评分 100。08:58 池内仅余 0.044 USDT。
+行情池：0xe2373e038017FbF172e456274224dE82A4916705
+CA：`0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777`
+Ave：https://ave.ai/token/0x4950682b13c074abb7b9ed1c3d4aa991a2eb7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai
