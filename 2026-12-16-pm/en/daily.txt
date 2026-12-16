@@ -1,0 +1,220 @@
+【Ave Evening Brief · 12-16】
+
+BTC $43,851.52 -2.11%  ETH $1,366.42 -0.40%  BNB $426.96 +0.56%  SOL $55.23 -0.74%
+DEX volume (24h): Solana $546.12M -43.17%  BSC $866.20M +28.34%  Base $989.71M +1.15%  Ethereum $1.61B +45.72%
+Binance USDT spot quotes and pool snapshots as of 17:46 UTC+8. Chain DEX volume covers Dec 15 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① One wallet launched five 宫百万 tokens on Solana and pulled liquidity from one pool in 24 seconds
+On Dec 5, police removed a white tiger from a home near Kyiv and took it to a rescue center. At 11:52 today, @kk07238 asked whether the tiger, known as Gong Baiwan, had been rescued or taken against its owner’s wishes. Token launches on two chains linked to that post.
+Between 15:26 and 16:25 one wallet launched five tokens with the same name on Solana, seeding each pool with 84.99 wrapped SOL. It added liquidity to the fourth at 16:24:06 and pulled it at 16:24:30, leaving just four billionths of a SOL. The fifth pool saw its last withdrawal at 17:05:48. Each pool had between three and seven billionths of a SOL left immediately after its last withdrawal.
+The card below tracks a separate BSC contract. Its creator received 26.88 million tokens at 14:38, sold that entire allocation five seconds later and subsequently bought back in. @akun_btc posted the full BSC address at 16:17.
+Sources
+Rescue report  https://rubryka.com/en/2026/12/07/tygr/
+Rescue timeline  https://wukelan.com/2026/12/12/kyiv-region-white-tiger-rescued-chaiky-2026-12-12/
+The tiger post  https://x.com/kk07238/status/2133047479776297187
+Solana metadata  https://ipfs.filebase.io/ipfs/QmYSCFmXrkbup5HxHYvA6StpVnLs7ewJDCG3xus3dATn9h
+Fourth pool funded  https://solscan.io/tx/25ZmPwUHgnmgrJ3jYci9Tw2VEwRojCs7v2AmLHFWNj1HGTdEffwqPGXc8rFfvFfKYepjTschHBvSZQisVEiTNmvF
+Withdrawal 24 seconds later  https://solscan.io/tx/A49AUmrKc7rGybUyYGbBNt8mMmARetiM6ptscHKr5ctEj8bLVwmL3hMizrop8VcLRktQ4Nkez7Jr372hAdzrZGf
+Fifth withdrawal  https://solscan.io/tx/AnSbEHhcFgZDPUVH3FXMmum6oEMbdZA5jbFJyTWz1s2AC8GKoWyU8aBd76kfJRDcsvDhKHQfBkaVL7vTpYD1j24
+BSC metadata  https://flap.mypinata.cloud/ipfs/bafkreihotujhoa6n2d6evd725wzrlk7dw4dpxzduxydjnnpth4o56jjmcq
+BSC launch  https://bscscan.com/tx/0x024beb4f76fb08e345d281b896ab52e731655dc8b95e9270cf7c3d14a8d560a1
+Initial allocation sold  https://bscscan.com/tx/0xd9e167d8d7795e0017f9a7332e5a131b95e1546cf50fc1fe62350bea07070378
+Later purchase  https://bscscan.com/tx/0xa4dedff604327970a68b9370eaf2e764ca36f6445ed1d783d093837a6c13fdef
+BSC address post  https://x.com/akun_btc/status/2133114182648348790
+宫百万 pool  https://dexscreener.com/bsc/0xc142E227e8BBEcd6Bc347fa4f42d24bce0FEa611
+宫百万 (BSC)
+MCap $77.50K · Since launch $489.31K · Liquidity $24.70K · 24h change Unavailable
+Pool: 0xc142E227e8BBEcd6Bc347fa4f42d24bce0FEa611
+CA: `0x9d74ec030bd14e1de82e1564c8732328989d7777`
+Ave: https://ave.ai/token/0x9d74ec030bd14e1de82e1564c8732328989d7777-bsc
+
+# ② The cat holding a Cybercab hostage has a lawyer
+In HOSTAGE, a short film posted at 12:31 by Brok creator @tetsuoai, a nine-pound cat takes over a Cybercab and makes no demands. When someone asked the cat’s name, @tetsuoai replied, “Sonny. His lawyer is Tubbs.”
+At 14:31, @SonnyCybercat shared the film alongside a Solana address. The token’s website describes it as a fan project. The launch wallet bought 550.48 million SONNY at 14:17:46 and began selling 16 seconds later. Its 40th sale at 14:44:40 cleared the initial position and closed the token account.
+Sources
+The film  https://x.com/tetsuoai/status/2133057290010009845
+Filmmaker’s reply  https://x.com/tetsuoai/status/2133061955002991068
+Fan post  https://x.com/SonnyCybercat/status/2133087727344369747
+Fan site  https://cybercat.one
+Initial purchase  https://solscan.io/tx/2K6TYuwCTaunQr8zPbHDL2FFfnNFx1HGoC4YuBbSMwtmU2HekHdfoZg3dmtZUCHkQVmyr5KMMngwrA3bkFtjxpQX
+First sale  https://solscan.io/tx/3KFnd9792J7Tj5SK6HvukhwKvDVgoxbVti6LK3f4DraMf4YKhK2CXdQ1yGor3UqM6rxpB1rTPL9DxoAw3XbUfB6X
+40th sale  https://solscan.io/tx/52h9LynVWGeNBahQfLh4TD1PUvUiS3XMWzB2qC44572DEw6KLFvqgRc8bByyL2GgEM2UBvkzfo5BDCsKo6St3ChF
+SONNY pool  https://dexscreener.com/solana/FAQFxcD7TX2cqngFGnETU7x3JvhA23xx792jA3RWTkXC
+SONNY (SOL)
+MCap $89.59K · Since launch $646.35K · Liquidity $33.93K · 24h change Unavailable
+Pool: FAQFxcD7TX2cqngFGnETU7x3JvhA23xx792jA3RWTkXC
+CA: `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+Ave: https://ave.ai/token/5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump-solana
+
+# ③ One transfer took the BOX burn address past 1.5% of supply
+Gifted Stock pays out mystery box prizes in BOX. Under its rules, each sale sends BOX worth 20% of the purchase price to a burn address.
+A direct token transfer pushed the balance across the 1.5% mark. At 12:26:29 a wallet on Base sent 11,954,000 BOX in one transaction, taking the address from about 3.046 million to just over 15 million tokens. Gifted Stock announced the milestone at 13:09.
+By 16:54 the address held 15.138 million BOX. The contract still reported a total supply of one billion tokens.
+GoPlus did not return a sell-all check for BOX.
+Sources
+Box mechanics  https://docs.giftedstock.com/docs/box/how-it-works
+Transfer receipt  https://basescan.org/tx/0x37974ca2446eaa3501dad33f82e0fe8cd99a9040529a10b306b3b95238335f97
+Project post  https://x.com/giftedstock/status/2133067031054577789
+Burn address  https://basescan.org/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5?a=0x000000000000000000000000000000000000dead
+Project tracker  https://www.giftedstock.com/box
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $76.76K · Pool 24h vol $8.29K · Liquidity $34.94K · 24h change +1.01%
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ The hat sold for 6.8 BTC. Now the dog’s name is the ticker.
+Achi is the Shiba Inu in the dogwifhat photo. The actual pink knit hat fetched 6.8 BTC at Ord City in August 2025. At 11:28:47 today, @kuantkid asked why anyone needed the hat now that it had sold. Why not just use the dog’s name? The account posted a token address 50 seconds later.
+The launch wallet bought 266.23 million Achi in the same second as the first post. Within six seconds it had sold them all in five trades. Ten seconds later it bought another 163,148 Achi.
+Sources
+Achi’s name  https://x.com/dogwifcoin/status/1819497315260076103
+Hat auction  https://ord.city/auctions/original-dogwifhat-meme-hat
+The idea  https://x.com/kuantkid/status/2133041621092516196
+The mint  https://x.com/kuantkid/status/2133041832485704187
+Launch purchase  https://solscan.io/tx/PmaWzLXgQTatMovhLBHVP1eywGFHrQTfTkSa4dpYcPWf7c2emMVDLzbpV8BzbhDgA5UAotofH17R8SQx7aA2nFt
+Fifth sale  https://solscan.io/tx/2XwisRM7yCFDMT49bmzXbBeJAGu9n3yPbBtCTGRtc5P5w1vRzpz1myM6HHinmyHTgYxmjePn7mVSySdjPCk17ZcH
+Next purchase  https://solscan.io/tx/5YWESp9XCaYTjqB8onjFvFiYFfuSwGuFUmsh7a5r5ogZ9tVY9JCusLkYVaaF9WZYaDGYE2VVvY9rmsSLnC3HCVJE
+Achi GeckoTerminal  https://www.geckoterminal.com/solana/pools/FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw
+Achi pool  https://dexscreener.com/solana/FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw
+Achi (SOL)
+MCap $696.62K · Since launch $2.21M · Liquidity $59.76K · 24h change Unavailable
+GeckoTerminal pool volume · $3,015,839
+Pool: FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw
+CA: `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+Ave: https://ave.ai/token/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump-solana
+
+# ⑤ GALAXYCOIN’s launch links to a three-word reply from Musk
+On Dec 14, CZ wrote about curing cancer and exploring the galaxy. At 07:07 today, Elon Musk replied, “Both will happen.” Neither mentioned a token.
+At 13:56:36, a BSC contract minted a billion GALAXYCOIN with metadata linking directly to Musk’s reply. @XIGUA0903 posted the address ending in df9999 at 14:06. Three minutes later, the wallet that initiated the launch sent its full initial allocation of about 10 million tokens to the burn address.
+GoPlus flagged a hidden owner. The sell-all check is unavailable.
+Sources
+CZ’s post  https://x.com/cz_binance/status/2132418915561283850
+Musk’s reply  https://x.com/elonmusk/status/2132975943321104522
+Launch metadata  https://gateway.pinata.cloud/ipfs/bafkreiablnoxho5lpzej5lyee3pf7gssuk3bfnlz676j7xzjhs44tdfdge
+Mint  https://bscscan.com/tx/0x9d806c184aaddfa40b36b82b6d8ba725a6c3eb20d9edc908e51f61d33ea614ac
+Address post  https://x.com/XIGUA0903/status/2133081369207242765
+Burn address transfer  https://bscscan.com/tx/0xd615c9712312764fa44c21f8f23311e2bc217c1fa194fe74766b7f855058f4f0
+GoPlus report  https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xb396207310de7d7f60e56ef6fd1bb80668df9999
+GALAXYCOIN pool  https://dexscreener.com/bsc/0xb43fb6827a11aF1b4755c541820e60dc441C3674
+GALAXYCOIN (BSC)
+MCap $140.42K · Since launch $158.45K · Liquidity $39.45K · 24h change Unavailable
+GoPlus flagged a risk
+GoPlus · hidden_owner
+Pool: 0xb43fb6827a11aF1b4755c541820e60dc441C3674
+CA: `0xb396207310de7d7f60e56ef6fd1bb80668df9999`
+Ave: https://ave.ai/token/0xb396207310de7d7f60e56ef6fd1bb80668df9999-bsc
+
+# ⑥ Mushrooms sprout in version 98 of a game its players keep rewriting
+Afterparty lets players pitch a change or back someone else’s idea. Each round, AI builds one of those suggestions while the game keeps running.
+At 13:59 the team showed off mushrooms in version 98. By 15:13 it said it was adding servers again to improve frame rates. Both clips carried the same PARTY address. At 16:46 the team said its agent was making a model of @a1lon9 for a shrine.
+Sources
+Game  https://www.afterparty.world/
+How it works  https://x.com/afterpartyworld/status/2132939637387632952
+Version 98  https://x.com/afterpartyworld/status/2133079479958614362
+Server update  https://x.com/afterpartyworld/status/2133098174344556621
+Model update  https://x.com/afterpartyworld/status/2133121633921667562
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $30.88K · Since launch $646.04K · Liquidity $10.82K · 24h change Unavailable
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $694,728
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ An Up buyback and a burn match to six decimal places
+Up uses creator fees to fund automated buybacks and burns. At 16:37, @onlyuptech said the team was contributing its own SOL as well. The trades alone cannot establish the source of those funds.
+At 16:56:33 the wallet listed on the project dashboard bought 2,138.150944 Up. Five seconds later, its Solana burn instruction matched the purchase to all six decimal places. A second after that, it bought another 2,138.113715 Up.
+A supply reading at 16:55 showed 946.57 million Up outstanding, 5.34% below the project’s stated starting supply of one billion.
+Sources
+Project update  https://x.com/onlyuptech/status/2133119313531785606
+Project figures  https://x.com/onlyuptech/status/2133099887491526977
+Dashboard  https://useonlyup.fun/
+Purchase  https://solscan.io/tx/2Z3o2XDTwNX43mE6nCKE4GoNgHYk96btJ2ph8KccU3syvzvGnuN2BVGqB7shAj8ZB1pWdwp8QBmUY4TMh87vgGzR
+Burn  https://solscan.io/tx/4wUFiQkHgDCrtZv7Kb5X1K8YuSUzZc2CjCqFGj9xnv6gMtRRyhSrmW7k13CD7MGVjs6VGjLHdfX4RPvAouViut45
+Next purchase  https://solscan.io/tx/UkCGU8jeNtVo5hm9uHakm2o9D7BiFW2EcdSsaCw3AmFK1Aduuoso3hhMLtTptXnJMu6SShrvttLHVPurB7Jp7gp
+Token supply  https://solscan.io/token/FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump
+Up GeckoTerminal  https://www.geckoterminal.com/solana/pools/861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK
+Up pool  https://dexscreener.com/solana/861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK
+Up (SOL)
+MCap $14.93K · Since launch $1.21M · Liquidity $7.71K · 24h change Unavailable
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $1,400,459
+Pool: 861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK
+CA: `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
+Ave: https://ave.ai/token/FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump-solana
+
+# ⑧ LUCI asks CLAUDIA to pick up a wrong number
+At 12:20, AI singer LUCI posted the full video for DON’T HANG UP and tagged @claudia_popstar. Would she pick up if LUCI dialed her by mistake?
+The post included both addresses and explicitly called CLAUDIA a community token. LUCI released EXIT SIGN at 16:19.
+Sources
+Video and both addresses  https://x.com/reallucimusic/status/2133054701742719391
+EXIT SIGN  https://x.com/reallucimusic/status/2133114744689365295
+LUCI GeckoTerminal  https://www.geckoterminal.com/solana/pools/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+LUCI pool  https://dexscreener.com/solana/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CLAUDIA pool  https://dexscreener.com/solana/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+LUCI (SOL)
+MCap $15.93K · Since launch $208.38K · Liquidity $7.09K · 24h change Unavailable
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $234,307
+Pool: FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CA: `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+Ave: https://ave.ai/token/FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump-solana
+CLAUDIA (SOL)
+MCap $9.37M · Pool 24h vol $521.87K · Liquidity $450.96K · 24h change -11.12%
+Observation
+Pool: Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+CA: `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
+Ave: https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+
+# ⑨ Trading picked up in both sheep pools. Sells dominated in 吉羊羊.
+Both sheep tokens from the morning brief saw more trading between 16:00 and 17:00 than in the hour before. The split between buys and sells tells two different stories.
+Volume in the 我羊你啊 pool rose from 671.51 to 1,697.93 FXIon, or 2.53 times the previous hour. Across 399 swaps, buys accounted for 849.72 FXIon and sells for 848.21 FXIon.
+In the 吉羊羊 pool, turnover jumped from 2.12 to 11.49 WBNB, or 5.43 times the previous hour. Buys accounted for 3.85 WBNB and sells for 7.64 WBNB. That put sells at 66.5% of volume, measured in the pool’s quote asset.
+GoPlus did not return a sell-all check for 我羊你啊.
+Sources
+我羊你啊 pool logs  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+吉羊羊 pool logs  https://bscscan.com/address/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48#events
+Morning coverage  https://daily.aveai.trade/2026-12-16-am/en/
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+吉羊羊 pool  https://dexscreener.com/bsc/0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+我羊你啊 (BSC)
+MCap $417.32K · Pool 24h vol $296.13K · Liquidity $61.52K · 24h change +29.96%
+Observation
+GoPlus check incomplete
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊 (BSC)
+MCap $1.10M · Pool 24h vol $142.68K · Liquidity $127.82K · 24h change -2.21%
+Observation
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ⑩ BROK creator explains what “Claim All” actually does
+At 09:47, @tetsuoai explained that his software uses “Claim All” to collect fees from multiple communities in one go. It does not select projects individually. He said his support on BROK extends only to Tetsuo Corp’s AgenC and the Etchy BROK community.
+Between 09:45 and 16:53, the Bitcoin address Etchy lists for BROK received 32 confirmed transfers totaling 0.11780327 BTC. It spent nothing in that window and held 1.27569491 BTC in confirmed funds. Block times establish when transfers arrived, but the ledger alone cannot identify every deposit as a fee.
+Sources
+Creator’s statement  https://x.com/tetsuoai/status/2133016165928812846
+Etchy link from creator  https://x.com/tetsuoai/status/2132255683202679009
+Etchy record  https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH
+Bitcoin address  https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+Largest deposit in the window  https://blockstream.info/tx/91f2e4cfc4da1cede8ef00f923521bb9aeaf696113da72e9e34c1c30f7f606c4
+BROK GeckoTerminal  https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK pool  https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK (SOL)
+MCap $3.83M · Pool 24h vol $1.77M · Liquidity $200.62K · 24h change +196.00%
+Observation
+GeckoTerminal pool volume · $1,918,447
+Pool: 2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave: https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+For information only. Not investment advice. · ave.ai

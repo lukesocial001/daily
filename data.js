@@ -1,5 +1,5 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-16T09:48:30+08:00",
+  "asOf": "2026-12-16T17:46:10+08:00",
   "topics": [
     {
       "id": "brok",
@@ -18,7 +18,7 @@ window.AVE_DEMO_DATA = {
       "chains": [
         "Solana"
       ],
-      "updated": "2026-12-15T22:12:47+08:00",
+      "updated": "2026-12-16T16:53:47+08:00",
       "timeline": [
         {
           "id": "brok-blocks",
@@ -180,11 +180,67 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
             }
           ]
+        },
+        {
+          "id": "brok-claim-all",
+          "time": "2026-12-16T09:47:38+08:00",
+          "title": {
+            "zh": "自动领取手续费，意味着支持哪些项目？",
+            "en": "What does “Claim All” mean for endorsements?"
+          },
+          "body": {
+            "zh": "tetsuo 说，他的程序会用「Claim All」一次领取多个社区的手续费。就 BROK 而言，他明确支持的只有 Tetsuo 旗下的 AgenC 和 Etchy 上的 BROK 社区。",
+            "en": "Tetsuo said his software uses “Claim All” to collect fees from multiple communities at once. He said his support on BROK extends only to Tetsuo Corp’s AgenC and the Etchy BROK community."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "作者说明",
+                "en": "Creator’s statement"
+              },
+              "url": "https://x.com/tetsuoai/status/2133016165928812846"
+            }
+          ]
+        },
+        {
+          "id": "brok-dec16-deposits",
+          "time": "2026-12-16T16:53:47+08:00",
+          "title": {
+            "zh": "32 笔转账合计到账 0.11780327 BTC",
+            "en": "32 deposits totaled 0.11780327 BTC"
+          },
+          "body": {
+            "zh": "按比特币区块时间，09:45 至 16:53，Etchy 列出的 BROK 收款地址收到 32 笔已确认转账，共 0.11780327 BTC，期间没有支出。16:53 已确认余额为 1.27569491 BTC。仅凭这些转账无法确认每笔都是手续费。",
+            "en": "Between 09:45 and 16:53 UTC+8, the Bitcoin address Etchy lists for BROK received 32 confirmed transfers totaling 0.11780327 BTC and recorded no spending. Its confirmed balance at 16:53 was 1.27569491 BTC. The Bitcoin records alone cannot identify every deposit as a fee."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目资料",
+                "en": "Etchy record"
+              },
+              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "比特币收款地址",
+                "en": "Bitcoin address"
+              },
+              "url": "https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy"
+            },
+            {
+              "label": {
+                "zh": "区间最大一笔",
+                "en": "Largest deposit in the window"
+              },
+              "url": "https://blockstream.info/tx/91f2e4cfc4da1cede8ef00f923521bb9aeaf696113da72e9e34c1c30f7f606c4"
+            }
+          ]
         }
       ],
       "summary": {
-        "zh": "Brok 把模型文件刻进比特币区块，读者用浏览器就能运行。12 月 15 日，开发者 tetsuo 把新版模型的目标从 3.6 亿参数上调至 10 亿。当晚，一笔 148,734 聪的转账让项目收款地址的余额越过 1 BTC。",
-        "en": "Brok stores its model files on Bitcoin so anyone can run it in a browser. On Dec 15, developer tetsuo raised the target from 360 million parameters to one billion. That evening, a deposit of 148,734 satoshis took the project’s funding address past 1 BTC."
+        "zh": "Brok 把模型文件刻进比特币区块，读者用浏览器就能运行。12 月 16 日，tetsuo 说明了自动领取手续费的规则。当天 09:45 至 16:53，项目收款地址收到 32 笔比特币转账。",
+        "en": "Brok stores its model files on Bitcoin so anyone can run it in a browser. On Dec 16, tetsuo explained how his software collects fees. The project’s Bitcoin address received 32 confirmed transfers between 09:45 and 16:53 UTC+8."
       },
       "background": {
         "zh": "模型和代币分处两条链。有人通过 Etchy 在比特币上创建了 BROK 符文，又通过 Etchy 让它能在 Solana 交易。下方 BROK 卡片列的是 tetsuo 分享的 Solana 地址。",
@@ -238,15 +294,15 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
             }
           ],
-          "marketCap": 2198015,
-          "volume": 1337822.7,
+          "marketCap": 3834216,
+          "volume": 1767073.43,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 103,
-          "liquidity": 151271.07,
-          "asOf": "2026-12-16T09:48:29+08:00",
+          "change24h": 196,
+          "liquidity": 200618.58,
+          "asOf": "2026-12-16T17:46:10+08:00",
           "url": "https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana",
           "marketUrl": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
         },
@@ -311,6 +367,11 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-16",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-16",
           "slot": "am",
@@ -406,14 +467,14 @@ window.AVE_DEMO_DATA = {
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "从贺岁币到红包梗，三只羊各有来路。12 月 14 日零点至九点，吉羊羊主池成交 32.01 万美元，升至三池第一。其中 23.08 万美元集中在七点到八点。",
-        "en": "The three sheep memes draw on a coin, a mascot and a red envelope. On Dec 14, 吉羊羊 led the three pools with $320K from midnight to 09:00, including $231K between 07:00 and 08:00."
+        "zh": "从贺岁币到红包梗，三只羊各有来路。12 月 16 日 16 至 17 时，我羊你啊主池买卖金额几乎各半，吉羊羊主池按 WBNB 计，卖出约占三分之二。",
+        "en": "A commemorative coin, a mascot and a red envelope inspired three sheep tokens. From 16:00 to 17:00 UTC+8 on Dec 16, buys and sells nearly matched in 我羊你啊. Sells accounted for about two thirds of 吉羊羊 volume in WBNB."
       },
       "background": {
         "zh": "同样是羊年梗，三个名字的来路各不相同。丁未取自实物纪念币上的题字，吉羊羊走的是生肖形象路线，「我羊你啊」则靠红包和电影台词串起来。三枚币各有合约和交易池。",
         "en": "The flock brings together three distinct community tokens. 丁未 borrows a physical coin’s inscription, 吉羊羊 uses a zodiac mascot, and fans link 我羊你啊 to a movie line. Each has its own contract and pool."
       },
-      "updated": "2026-12-14T09:00:00+08:00",
+      "updated": "2026-12-16T17:00:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -809,6 +870,34 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e"
             }
           ]
+        },
+        {
+          "id": "flock-dec16-volume",
+          "time": "2026-12-16T17:00:00+08:00",
+          "title": {
+            "zh": "我羊你啊买卖几乎各半，吉羊羊卖出占 66.5%",
+            "en": "Trading was nearly even in 我羊你啊. Sells led in 吉羊羊."
+          },
+          "body": {
+            "zh": "16 至 17 时，我羊你啊主池按 FXIon 计，成交为前一小时的 2.53 倍，买卖金额几乎各半。吉羊羊主池按 WBNB 计，成交为前一小时的 5.43 倍，其中卖出占约 66.5%。",
+            "en": "Between 16:00 and 17:00 UTC+8, volume in the 我羊你啊 pool reached 2.53 times the previous hour’s level in FXIon, with buys and sells nearly even. The 吉羊羊 pool traded 5.43 times as much WBNB as in the previous hour. Sells made up 66.5% of that volume."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊池记录",
+                "en": "我羊你啊 pool logs"
+              },
+              "url": "https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊池记录",
+                "en": "吉羊羊 pool logs"
+              },
+              "url": "https://bscscan.com/address/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48#events"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -829,15 +918,15 @@ window.AVE_DEMO_DATA = {
             "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
             "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
           },
-          "marketCap": 1158166,
-          "volume": 172479.7,
+          "marketCap": 1097706,
+          "volume": 142684.06,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 6.47,
-          "liquidity": 131565.73,
-          "asOf": "2026-12-16T09:48:30+08:00",
+          "change24h": -2.21,
+          "liquidity": 127816.1,
+          "asOf": "2026-12-16T17:46:10+08:00",
           "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
           "sources": [
@@ -881,15 +970,15 @@ window.AVE_DEMO_DATA = {
             "zh": "发行页引用羊年红包设计帖。社区把「我养你啊」的「养」换成「羊」，并贴出这枚币的合约。",
             "en": "A red envelope swaps the verb 养 (support) for 羊 (sheep). A community post pairs the pun with this contract."
           },
-          "marketCap": 293375,
-          "volume": 269752,
+          "marketCap": 417316,
+          "volume": 296126.84,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 1.67,
-          "liquidity": 51155.43,
-          "asOf": "2026-12-16T09:48:30+08:00",
+          "change24h": 29.96,
+          "liquidity": 61517.48,
+          "asOf": "2026-12-16T17:46:10+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -1019,6 +1108,11 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-16",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-16",
           "slot": "am",

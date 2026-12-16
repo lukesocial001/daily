@@ -1,0 +1,220 @@
+【Ave 晚报 · 12-16】
+
+BTC $43,851.52 -2.11%  ETH $1,366.42 -0.40%  BNB $426.96 +0.56%  SOL $55.23 -0.74%
+链上温度（24h DEX 成交）：Solana $546.12M -43.17%  BSC $866.20M +28.34%  Base $989.71M +1.15%  Ethereum $1.61B +45.72%
+北京时间 17:46 复采币安 USDT 现货及主池。链上温度为 12 月 15 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① 同一钱包在 Solana 连发 5 枚「宫百万」，最快一池 24 秒就撤走了几乎全部 SOL
+12 月 5 日，乌克兰警方从基辅州一处住宅带走一只白虎，交给救助中心。今天 11:52，@kk07238 发帖问，把「宫百万」带走算救它还是抢它？随后，Solana 和 BSC 上出现了同名币，发行资料都链接到这条帖文。
+15:26 至 16:25，同一钱包在 Solana 创建了五枚同名币，向每个池子各投入 84.99 枚封装 SOL（WSOL）。第四池 16:24:06 加入流动性，16:24:30 同一钱包撤池，只留下 0.000000004 SOL。到 17:05:48，第五池也几乎撤空。按各池最后一笔撤资交易计算，每池都只剩下 0.000000003 至 0.000000007 SOL。
+下方币卡对应 BSC 上另一份合约。14:38，创建钱包收到约 2,688 万枚，5 秒后全部卖出，随后又有买入。16:17，@akun_btc 贴出了这份合约的完整地址。
+资料
+白虎获救报道  https://rubryka.com/en/2026/12/07/tygr/
+事发日期  https://wukelan.com/2026/12/12/kyiv-region-white-tiger-rescued-chaiky-2026-12-12/
+白虎讨论  https://x.com/kk07238/status/2133047479776297187
+Solana 发行资料  https://ipfs.filebase.io/ipfs/QmYSCFmXrkbup5HxHYvA6StpVnLs7ewJDCG3xus3dATn9h
+第四池加池  https://solscan.io/tx/25ZmPwUHgnmgrJ3jYci9Tw2VEwRojCs7v2AmLHFWNj1HGTdEffwqPGXc8rFfvFfKYepjTschHBvSZQisVEiTNmvF
+24 秒后撤池  https://solscan.io/tx/A49AUmrKc7rGybUyYGbBNt8mMmARetiM6ptscHKr5ctEj8bLVwmL3hMizrop8VcLRktQ4Nkez7Jr372hAdzrZGf
+第五池撤池  https://solscan.io/tx/AnSbEHhcFgZDPUVH3FXMmum6oEMbdZA5jbFJyTWz1s2AC8GKoWyU8aBd76kfJRDcsvDhKHQfBkaVL7vTpYD1j24
+BSC 发行资料  https://flap.mypinata.cloud/ipfs/bafkreihotujhoa6n2d6evd725wzrlk7dw4dpxzduxydjnnpth4o56jjmcq
+BSC 创建  https://bscscan.com/tx/0x024beb4f76fb08e345d281b896ab52e731655dc8b95e9270cf7c3d14a8d560a1
+首仓卖出  https://bscscan.com/tx/0xd9e167d8d7795e0017f9a7332e5a131b95e1546cf50fc1fe62350bea07070378
+后续买入  https://bscscan.com/tx/0xa4dedff604327970a68b9370eaf2e764ca36f6445ed1d783d093837a6c13fdef
+BSC 地址出处  https://x.com/akun_btc/status/2133114182648348790
+宫百万 主池  https://dexscreener.com/bsc/0xc142E227e8BBEcd6Bc347fa4f42d24bce0FEa611
+宫百万（BSC）
+市值 $77.50K · 主池成立以来 $489.31K · 流动性 $24.70K · 24h涨跌 暂缺
+行情池：0xc142E227e8BBEcd6Bc347fa4f42d24bce0FEa611
+CA：`0x9d74ec030bd14e1de82e1564c8732328989d7777`
+Ave：https://ave.ai/token/0x9d74ec030bd14e1de82e1564c8732328989d7777-bsc
+
+# ② 短片里的猫扣住了 Cybercab，作者还给它配了位律师
+Brok 作者 @tetsuoai 中午发了部短片《HOSTAGE》。一只九磅重的猫霸着一辆 Cybercab，什么条件也没提。有人追问猫叫什么，他回了一句，猫叫 Sonny，律师叫 Tubbs。
+14:31，@SonnyCybercat 把短片和 SONNY 的合约地址放在了一起，网站注明是粉丝创作。创建钱包在 14:17:46 买下约 5.50 亿枚，16 秒后开始卖。到 14:44:40，第 40 笔卖单成交，首仓归零，该代币账户随即关闭。
+资料
+原片  https://x.com/tetsuoai/status/2133057290010009845
+作者回复  https://x.com/tetsuoai/status/2133061955002991068
+粉丝帖  https://x.com/SonnyCybercat/status/2133087727344369747
+粉丝站  https://cybercat.one
+创建时买入  https://solscan.io/tx/2K6TYuwCTaunQr8zPbHDL2FFfnNFx1HGoC4YuBbSMwtmU2HekHdfoZg3dmtZUCHkQVmyr5KMMngwrA3bkFtjxpQX
+第一笔卖出  https://solscan.io/tx/3KFnd9792J7Tj5SK6HvukhwKvDVgoxbVti6LK3f4DraMf4YKhK2CXdQ1yGor3UqM6rxpB1rTPL9DxoAw3XbUfB6X
+第 40 笔卖出  https://solscan.io/tx/52h9LynVWGeNBahQfLh4TD1PUvUiS3XMWzB2qC44572DEw6KLFvqgRc8bByyL2GgEM2UBvkzfo5BDCsKo6St3ChF
+SONNY 主池  https://dexscreener.com/solana/FAQFxcD7TX2cqngFGnETU7x3JvhA23xx792jA3RWTkXC
+SONNY（SOL）
+市值 $89.59K · 主池成立以来 $646.35K · 流动性 $33.93K · 24h涨跌 暂缺
+行情池：FAQFxcD7TX2cqngFGnETU7x3JvhA23xx792jA3RWTkXC
+CA：`5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+Ave：https://ave.ai/token/5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump-solana
+
+# ③ 一笔转入 1,195.4 万枚，BOX 销毁地址余额越过总量的 1.5%
+Gifted Stock 的礼盒用 BOX 发奖。按项目规则，每售出一盒，售价的 20% 对应的 BOX 会转到销毁地址。
+今天跨过 1.5% 门槛的是一笔直接转账。12:26:29，Base 上一个钱包一次转入 11,954,000 枚 BOX，销毁地址余额从约 304.63 万枚升至 1,500.03 万枚。13:09，项目方公布了这个里程碑。
+截至 16:54，销毁地址持有约 1,513.80 万枚，合约总供应仍为 10 亿枚。
+GoPlus 未提供BOX能否全部卖出的检测结果。
+资料
+礼盒规则  https://docs.giftedstock.com/docs/box/how-it-works
+转账回执  https://basescan.org/tx/0x37974ca2446eaa3501dad33f82e0fe8cd99a9040529a10b306b3b95238335f97
+项目公告  https://x.com/giftedstock/status/2133067031054577789
+销毁地址  https://basescan.org/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5?a=0x000000000000000000000000000000000000dead
+项目看板  https://www.giftedstock.com/box
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $76.76K · 主池24h成交 $8.29K · 流动性 $34.94K · 24h涨跌 +1.01%
+GoPlus 检测信息不完整
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ 帽子去年拍了 6.8 BTC，今天有人提议只用柴犬本名 Achi
+WIF 头像里那只柴犬叫 Achi。去年 8 月，照片里的粉色针织帽实物在 Ord City 以 6.8 BTC 成交。今天 11:28:47，@kuantkid 接着这个梗问，帽子都卖了，干脆只叫 Achi 怎么样？50 秒后，他贴出了合约地址。
+11:28:47，也就是第一条帖文发出的那一秒，创建钱包买入约 2.66 亿枚 Achi。6 秒内分五笔卖完，10 秒后又买了约 16.31 万枚。
+资料
+狗名出处  https://x.com/dogwifcoin/status/1819497315260076103
+实物拍卖  https://ord.city/auctions/original-dogwifhat-meme-hat
+起名提议  https://x.com/kuantkid/status/2133041621092516196
+地址原帖  https://x.com/kuantkid/status/2133041832485704187
+创建与买入  https://solscan.io/tx/PmaWzLXgQTatMovhLBHVP1eywGFHrQTfTkSa4dpYcPWf7c2emMVDLzbpV8BzbhDgA5UAotofH17R8SQx7aA2nFt
+第五笔卖出  https://solscan.io/tx/2XwisRM7yCFDMT49bmzXbBeJAGu9n3yPbBtCTGRtc5P5w1vRzpz1myM6HHinmyHTgYxmjePn7mVSySdjPCk17ZcH
+再买入  https://solscan.io/tx/5YWESp9XCaYTjqB8onjFvFiYFfuSwGuFUmsh7a5r5ogZ9tVY9JCusLkYVaaF9WZYaDGYE2VVvY9rmsSLnC3HCVJE
+Achi GeckoTerminal  https://www.geckoterminal.com/solana/pools/FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw
+Achi 主池  https://dexscreener.com/solana/FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw
+Achi（SOL）
+市值 $696.62K · 主池成立以来 $2.21M · 流动性 $59.76K · 24h涨跌 暂缺
+GeckoTerminal 同池成交 $3,015,839。
+行情池：FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw
+CA：`7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+Ave：https://ave.ai/token/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump-solana
+
+# ⑤ 马斯克回了 CZ 三个词，下午这条回复出现在 GALAXYCOIN 发行资料里
+12 月 14 日，CZ 感叹人类原本该去治愈癌症、探索银河。今天 07:07，马斯克回了三个词 “Both will happen”。两人都没提代币。
+13:56:36，BSC 上一份 GALAXYCOIN 合约铸出 10 亿枚，发行资料直接链接到这条回复。14:06，@XIGUA0903 贴出尾号 df9999 的合约。三分钟后，发行交易的发起地址把最初收到的约 1,000 万枚全部转到了销毁地址。
+GoPlus 提示隐藏所有者，未提供能否全部卖出的检测结果。
+资料
+CZ 原帖  https://x.com/cz_binance/status/2132418915561283850
+马斯克回复  https://x.com/elonmusk/status/2132975943321104522
+发行资料  https://gateway.pinata.cloud/ipfs/bafkreiablnoxho5lpzej5lyee3pf7gssuk3bfnlz676j7xzjhs44tdfdge
+发行交易  https://bscscan.com/tx/0x9d806c184aaddfa40b36b82b6d8ba725a6c3eb20d9edc908e51f61d33ea614ac
+合约帖  https://x.com/XIGUA0903/status/2133081369207242765
+转至销毁地址  https://bscscan.com/tx/0xd615c9712312764fa44c21f8f23311e2bc217c1fa194fe74766b7f855058f4f0
+合约检测  https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xb396207310de7d7f60e56ef6fd1bb80668df9999
+GALAXYCOIN 主池  https://dexscreener.com/bsc/0xb43fb6827a11aF1b4755c541820e60dc441C3674
+GALAXYCOIN（BSC）
+市值 $140.42K · 主池成立以来 $158.45K · 流动性 $39.45K · 24h涨跌 暂缺
+GoPlus 检出风险
+GoPlus · hidden_owner
+行情池：0xb43fb6827a11aF1b4755c541820e60dc441C3674
+CA：`0xb396207310de7d7f60e56ef6fd1bb80668df9999`
+Ave：https://ave.ai/token/0xb396207310de7d7f60e56ef6fd1bb80668df9999-bsc
+
+# ⑥ 玩家边玩边改游戏，Afterparty 第 98 版长出了蘑菇
+在 Afterparty 里，玩家可以提一个点子，也可以支持别人的提案。每轮选出一条交给 AI，改游戏时大家照玩。
+13:59，项目方晒出第 98 版的蘑菇。到了 15:13，团队说又得加服务器改善帧率了。两段演示都带着同一份 PARTY 合约。16:46，项目方又预告，AI 正在给 @a1lon9 做模型，准备放进游戏里的神龛。
+资料
+游戏  https://www.afterparty.world/
+玩法  https://x.com/afterpartyworld/status/2132939637387632952
+第 98 版  https://x.com/afterpartyworld/status/2133079479958614362
+扩容  https://x.com/afterpartyworld/status/2133098174344556621
+建模预告  https://x.com/afterpartyworld/status/2133121633921667562
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $30.88K · 主池成立以来 $646.04K · 流动性 $10.82K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 $694,728。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ 买入 2,138 枚 Up，5 秒后销毁等量代币
+Up 原本用创作者手续费自动回购并销毁代币。16:37，@onlyuptech 说团队也在往系统里补自己的 SOL。公开交易能看见买入和销毁，单凭这些记录无法辨认每笔资金的来源。
+16:56:33，项目看板所列钱包买入 2,138.150944 枚 Up。5 秒后，它调用 Solana 的 BurnChecked 指令，销毁数量精确到小数点后六位都吻合。下一秒，它又买了 2,138.113715 枚。
+16:55 的链上快照显示，Up 总供应约 9.466 亿枚，比项目列出的初始 10 亿枚少约 5.34%。
+资料
+项目说明  https://x.com/onlyuptech/status/2133119313531785606
+项目数据  https://x.com/onlyuptech/status/2133099887491526977
+项目看板  https://useonlyup.fun/
+买入  https://solscan.io/tx/2Z3o2XDTwNX43mE6nCKE4GoNgHYk96btJ2ph8KccU3syvzvGnuN2BVGqB7shAj8ZB1pWdwp8QBmUY4TMh87vgGzR
+销毁  https://solscan.io/tx/4wUFiQkHgDCrtZv7Kb5X1K8YuSUzZc2CjCqFGj9xnv6gMtRRyhSrmW7k13CD7MGVjs6VGjLHdfX4RPvAouViut45
+下一笔  https://solscan.io/tx/UkCGU8jeNtVo5hm9uHakm2o9D7BiFW2EcdSsaCw3AmFK1Aduuoso3hhMLtTptXnJMu6SShrvttLHVPurB7Jp7gp
+代币供应  https://solscan.io/token/FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump
+Up GeckoTerminal  https://www.geckoterminal.com/solana/pools/861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK
+Up 主池  https://dexscreener.com/solana/861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK
+Up（SOL）
+市值 $14.93K · 主池成立以来 $1.21M · 流动性 $7.71K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 $1,400,459。
+行情池：861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK
+CA：`FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
+Ave：https://ave.ai/token/FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump-solana
+
+# ⑧ LUCI 发新歌问 CLAUDIA，要是我打错了你会接吗？
+中午 12:20，AI 歌手 LUCI 发了《DON’T HANG UP》完整版 MV，隔空问 @claudia_popstar，要是我不小心拨错打给你，你会接吗？
+配文列出 LUCI 和 CLAUDIA 两个合约，并把 CLAUDIA 标作社区币。16:19，LUCI 又发了《EXIT SIGN》。
+资料
+新歌与双合约  https://x.com/reallucimusic/status/2133054701742719391
+第二首歌  https://x.com/reallucimusic/status/2133114744689365295
+LUCI GeckoTerminal  https://www.geckoterminal.com/solana/pools/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+LUCI 主池  https://dexscreener.com/solana/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CLAUDIA 主池  https://dexscreener.com/solana/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+LUCI（SOL）
+市值 $15.93K · 主池成立以来 $208.38K · 流动性 $7.09K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 $234,307。
+行情池：FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CA：`FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+Ave：https://ave.ai/token/FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump-solana
+CLAUDIA（SOL）
+市值 $9.37M · 主池24h成交 $521.87K · 流动性 $450.96K · 24h涨跌 -11.12%
+观察
+行情池：Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+CA：`2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
+Ave：https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+
+# ⑨ 我羊你啊买卖几乎对半，吉羊羊每三份成交里约两份是卖出
+从下午三点到五点，早报里两只「羊」的主池都热闹起来。把 16:00 至 17:00 和前一个小时分开看，买卖方向差别很大。
+我羊你啊的主池成交从 671.51 增至 1,697.93 FXIon，约为前一小时的 2.53 倍。399 次兑换中，买入合计 849.72 FXIon，卖出 848.21 FXIon，几乎各占一半。
+吉羊羊的主池成交从 2.12 增至 11.49 WBNB，约为前一小时的 5.43 倍。其中买入 3.85 WBNB，卖出 7.64 WBNB，卖出占约 66.5%。两池分别按各自的报价币统计。
+GoPlus 未提供我羊你啊能否全部卖出的检测结果。
+资料
+我羊你啊池记录  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+吉羊羊池记录  https://bscscan.com/address/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48#events
+今晨两池  https://daily.aveai.trade/2026-12-16-am/
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+吉羊羊 主池  https://dexscreener.com/bsc/0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+我羊你啊（BSC）
+市值 $417.32K · 主池24h成交 $296.13K · 流动性 $61.52K · 24h涨跌 +29.96%
+观察
+GoPlus 检测信息不完整
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+吉羊羊（BSC）
+市值 $1.10M · 主池24h成交 $142.68K · 流动性 $127.82K · 24h涨跌 -2.21%
+观察
+行情池：0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+
+# ⑩ BROK 作者说清支持范围，自动领取手续费覆盖多个社区
+领过手续费就等于支持这个项目吗？09:47，@tetsuoai 解释，他的程序会用「Claim All」一次领取多个社区的费用，过程中不逐个挑项目。他明确支持的只有 Tetsuo 旗下的 AgenC 和 Etchy 上的 BROK 社区。
+按比特币区块时间，09:45 至 16:53，Etchy 列出的 BROK 收款地址新增 32 笔已确认入账，共 0.11780327 BTC，期间没有支出。地址已确认余额为 1.27569491 BTC。这些转账不能逐笔认定为手续费。
+资料
+作者说明  https://x.com/tetsuoai/status/2133016165928812846
+作者引用的地址  https://x.com/tetsuoai/status/2132255683202679009
+项目资料  https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH
+比特币收款地址  https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+区间最大一笔  https://blockstream.info/tx/91f2e4cfc4da1cede8ef00f923521bb9aeaf696113da72e9e34c1c30f7f606c4
+BROK GeckoTerminal  https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK 主池  https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK（SOL）
+市值 $3.83M · 主池24h成交 $1.77M · 流动性 $200.62K · 24h涨跌 +196.00%
+观察
+GeckoTerminal 同池成交 $1,918,447。
+行情池：2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA：`2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave：https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+内容仅供参考，不构成投资建议 · ave.ai
