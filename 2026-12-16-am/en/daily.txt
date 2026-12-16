@@ -1,0 +1,208 @@
+【Ave Morning Brief · 12-16】
+
+BTC $44,452.60 -2.56%  ETH $1,383.91 -0.58%  BNB $429.83 -1.10%  SOL $54.95 -1.29%
+DEX volume (24h): Solana $444.47M -54.27%  BSC $354.69M -47.45%  Base $925.90M -5.37%  Ethereum $1.54B +39.82%
+Binance USDT spot quotes and pool snapshots as of 09:48 UTC+8. Chain DEX volume covers Dec 15 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① One wallet launched two DMR tokens 9 minutes and 22 seconds apart
+At 02:19:43, the wallet listed by @DeadManRolln created DMR on Pump. At 02:25:34, it sold the roughly 13.95 million tokens it had bought at launch. Three minutes and 31 seconds later, the same wallet launched DeadManRolln under the same ticker.
+At 03:02, @DeadManRolln wrote about opening a Pump account without using their hands. An edit two minutes later added a profile link. Both tokens trace back to that profile. The post did not single out either one. The card shows the later launch.
+Sources
+First post  https://x.com/DeadManRolln/status/2132914113034793181
+Edited post  https://x.com/DeadManRolln/status/2132914593085456518
+Creator profile  https://pump.fun/profile/DeadManRolln
+First launch  https://solscan.io/tx/ZoZQ8QRfuBLmjWjWhcSv7mpcDZNGj5sWyTMWMBExwYNPznAs73jWqX55DRvMcpcM8uqz3DBGkqHZ6V1qoDAA5x9
+Sale  https://solscan.io/tx/5ScraukwSLSCMvfAtoEgMnubjYzrxuuwraspFSwceqHHuXcWMc4qDcqS8VaqyD7mcgs9W3UMvomcnGCinsKwYQL3
+Second launch  https://solscan.io/tx/visBNq9axZ5iDpFTnBb9fpAr5yaFZjFYfAcQApdBAhueoFZUAwAeTxkeuDdQ1YhYTNhBMzqPAPSZmFLig6nm7U6
+DMR GeckoTerminal  https://www.geckoterminal.com/solana/pools/84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7
+DMR pool  https://dexscreener.com/solana/84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7
+DMR (SOL)
+MCap $904.08K · Since launch $4.62M · Liquidity $70.68K · 24h change Unavailable
+GeckoTerminal volume · $5,284,311
+Pool: 84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7
+CA: `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
+Ave: https://ave.ai/token/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump-solana
+
+# ② Brok targets 1 billion parameters as the project wallet passes 1 BTC
+Brok stores the files for a language model on Bitcoin so readers can run it in a browser. At 19:06 yesterday, its author, tetsuo, raised the target for the next version from 360 million to 1 billion parameters. The training plan now calls for 240 H200 GPUs, up from 120. The screenshot showed a test run with a smaller model.
+Etchy links BROK on Solana to the Bitcoin Rune of the same name. At 22:12, a deposit of 148,734 satoshis took the project’s designated Bitcoin address from 0.99878192 to 1.00026926 BTC. Its balance stood at about 1.1532 BTC at 08:15.
+Sources
+Training plan  https://x.com/tetsuoai/status/2132794473746928122
+Browser demo  https://brok.agenc.ag/
+Author on BROK  https://x.com/tetsuoai/status/2132255683202679009
+Etchy routing  https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH
+Deposit  https://blockstream.info/tx/f8f3b6e8aeb889045eb4c07692592985b141066c58cf3b467e3ba0087000ff9b
+Bitcoin address  https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+BROK GeckoTerminal  https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK pool  https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK (SOL)
+MCap $2.20M · Pool 24h vol $1.34M · Liquidity $151.27K · 24h change +103.00%
+GeckoTerminal volume · $1,450,253
+Pool: 2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave: https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ③ All 653 USDT payouts from the new Soyjak pool went to one address
+A tiny green uptick marked “+5%” follows a long red slide in the picture on a new BSC token. Another Soyjak contract opened a USDT pool at 03:10. Its listing and yesterday’s both link to the same image posted by CZ.
+From 04:00 to 08:00 the new pool traded 2,061,322 USDT, against 192.71 USDT in last night’s pool. All 653 swaps that paid out USDT sent it straight to 0xb406…07ef, a total of 1,023,335 USDT.
+The same address also appears on the buy side. In 796 of 810 buys, it first sent an intermediary the exact USDT amount the intermediary then paid into the pool in the same block. Trading volume counts both directions.
+Sources
+Original image  https://x.com/cz_binance/status/2132417765940314564
+Pool creation  https://bscscan.com/tx/0x0152f41ab32689542b742e8fca31844ad58711adcb01a7a10a0a361eb6a5b573
+Earlier pool  https://dexscreener.com/bsc/0xEd4f4D930048ecD8D8263254F778b06174006a21
+First transfer  https://bscscan.com/tx/0x28ec841286fbf59b05a52b9735247cfcbe63ccbb9b89ad5082d2885ac54ed196
+Payment into the pool  https://bscscan.com/tx/0x6d62eff46cc41ac0952bca00db5c9df03bf2a1b6339a3511ab712f3f94f5abe3
+Pool payout  https://bscscan.com/tx/0x05a6d7f505ea3d42a64d7e803c993f8b96e3558ca4f8ad3f510034eda33fc5f7
+Soyjak pool  https://dexscreener.com/bsc/0x00867fAe50D665CBeaC0407B7c2c4A53079b5621
+Soyjak (BSC)
+MCap $330.51K · Since launch $3.34M · Liquidity $124.94K · 24h change Unavailable
+Pool: 0x00867fAe50D665CBeaC0407B7c2c4A53079b5621
+CA: `0x7a356aacd67f833d359f627ed373f8ce97127777`
+Ave: https://ave.ai/token/0x7a356aacd67f833d359f627ed373f8ce97127777-bsc
+
+# ④ The US is out of LAST after 274,312 votes
+Last Country Standing gives players two choices on its world map. They can vote a country out and separately predict who will go. At 08:01 the creator announced the second elimination. The US drew 274,312 votes, ahead of India’s 162,362.
+The round drew 657,555 elimination votes. Of 431,805 predictions, 175,583 picked the US. Voting for the next round closes at 20:00 tonight.
+Sources
+Round two  https://x.com/divikkk1/status/2132989422165750111
+Next round  https://x.com/divikkk1/status/2132997920274465171
+Live map  https://lastcountry.pages.dev/
+Vote totals  https://lastcountry.pages.dev/api/lcs/state
+LAST GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST pool  https://dexscreener.com/solana/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST (SOL)
+MCap $391.06K · Pool 24h vol $985.66K · Liquidity $41.37K · 24h change +158.00%
+GeckoTerminal volume · $1,059,711
+Pool: 4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA: `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave: https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ⑤ Three tokens launched on Flap within 28 seconds of a reply from CZ
+A video shared by @BNC168 plotted CZ’s life as a stock chart. At 19:31:49 yesterday, CZ replied that life looks like a candlestick chart. Six seconds later, a Flap listing appeared under 人生K线. Two more launched 9 and 28 seconds after his reply. Both reversed the order of the words to form K线人生. All three linked back to it.
+The last launch saw the most volume from 19:35 to 19:55. In launch order, the three pools traded 263.86, 6.44 and 989.89 WBNB. The card shows the third.
+Sources
+Video post  https://x.com/BNC168/status/2132739969211072574
+CZ’s reply  https://x.com/cz_binance/status/2132800795536244903
+Listing 1  https://flap.sh/bnb/0xa4a76f7cb798e3cefe432ff6bf63d1b009e77777
+Listing 2  https://flap.sh/bnb/0xc8a5de34db05b19d9e5eb92b7bffd70a22dd7777
+Listing 3  https://flap.sh/bnb/0x11a97563bd9fdd8637fd00730796bc8fbc8b7777
+Example swap  https://bscscan.com/tx/0x053c57dfe7f55f06a233a9eb4891f4bed87a07cde6472df3b040eb4d9bc7d424
+Flap market cap  https://flap.sh/bnb/0x11a97563bd9fdd8637fd00730796bc8fbc8b7777
+K线人生 pool  https://dexscreener.com/bsc/0x84713F7c948E888F07487b41a06c2FcD70E35E50
+K线人生 (BSC)
+MCap $13.94K · Since launch $964.00K · Liquidity $9.43K · 24h change Unavailable
+Low pool liquidity
+Flap market cap · $22,114
+Pool: 0x84713F7c948E888F07487b41a06c2FcD70E35E50
+CA: `0x11a97563bd9fdd8637fd00730796bc8fbc8b7777`
+Ave: https://ave.ai/token/0x11a97563bd9fdd8637fd00730796bc8fbc8b7777-bsc
+
+# ⑥ Two Strangers gives you a minute after goodbye to stay in touch
+Ending a good conversation by accident used to mean losing touch. The anonymous chat site Two Strangers now gives both people a minute to reconnect.
+Once each person has sent ten messages, they can add each other during the chat or for one minute after it ends. Both have to agree. Each browser can keep up to 20 friends. The update also lets people choose between worldwide and continent-wide rooms.
+Sources
+Update  https://x.com/TwoStrangersX/status/2132894740810973552
+Friend rules  https://twostrangers.social/privacy
+Project site  https://twostrangers.social
+Token post  https://x.com/imadvay/status/2130635853492084908
+TWO GeckoTerminal  https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO pool  https://dexscreener.com/solana/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO (SOL)
+MCap $5.44M · Pool 24h vol $2.49M · Liquidity $207.65K · 24h change +77.03%
+Observation
+GeckoTerminal volume · $2,757,659
+Pool: HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave: https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑦ LUCI posts a new contract and calls out NOVA in two more videos
+Yesterday, AI singer NOVA replied to LUCI’s “OVERTAKE” with “Bring it on sister.” At 01:47 today, LUCI listed FkpP…pump as her new token address and marked yesterday’s r8RG…pump as the old one. Creator Emily Green also posted the new address.
+At 02:48 LUCI released “PULL THE PLUG” and invited NOVA to take a turn. At 06:19 she followed with “FALLING STAR,” teasing NOVA about why the room goes dark whenever a star like her starts to rap. Both posts include the new LUCI address and NOVA’s contract.
+Sources
+NOVA’s reply  https://x.com/nova_popstar/status/2132732263251271998
+Both contracts  https://x.com/reallucimusic/status/2132895292127105190
+Creator’s post  https://x.com/greenemilymay/status/2132959039533318355
+PULL THE PLUG  https://x.com/reallucimusic/status/2132910646333239693
+FALLING STAR  https://x.com/reallucimusic/status/2132963754879127664
+LUCI GeckoTerminal  https://www.geckoterminal.com/solana/pools/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+NOVA GeckoTerminal  https://www.geckoterminal.com/solana/pools/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI pool  https://dexscreener.com/solana/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+NOVA pool  https://dexscreener.com/solana/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI (SOL)
+MCap $26.63K · Since launch $190.42K · Liquidity $9.43K · 24h change Unavailable
+Observation
+Low pool liquidity
+GeckoTerminal volume · $215,176
+Pool: FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CA: `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+Ave: https://ave.ai/token/FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump-solana
+NOVA (SOL)
+MCap $476.69K · Pool 24h vol $599.79K · Liquidity $50.50K · 24h change +105.00%
+Observation
+GeckoTerminal volume · $764,056
+Pool: 4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+CA: `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+Ave: https://ave.ai/token/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump-solana
+
+# ⑧ 吉羊羊 sends 3,003 USDT as 我羊你啊 sees its busiest hour at 01:00
+At 18:00 yesterday, the wallet listed by 吉羊羊 (Lucky Sheep) sent 3,003 USDT to a different address from the one that received 1,200 USDT a day earlier. At 21:47 the project described both transfers, totaling 4,203 USDT, as charitable spending. The transfers alone do not identify the recipients or how they used the money.
+我羊你啊 plays on a movie line meaning “I’ll support you,” swapping 养 (support) for 羊 (sheep). From midnight to 08:00 its main pool traded about 1,952.50 FXIon. The hour starting at 01:00 accounted for 38.89% of that volume. For 吉羊羊, the final two hours of the same window accounted for 69.48% of its WBNB pool volume.
+Sources
+Disclosure  https://x.com/JIYangYang_BSC/status/2132834832019497131
+First transfer  https://bscscan.com/tx/0x7ca593ad73e8f89400e13334e1c835943d85701771cbd004bc04d207e187e1f4
+Second transfer  https://bscscan.com/tx/0x5df38d184d41cfc9be77a5db9fafe7cedf170c13af1eceaff16345eea1f5578f
+Community post  https://x.com/iqEaB4oozl43429/status/2132875036642181404
+吉羊羊 pool  https://dexscreener.com/bsc/0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+吉羊羊 (BSC)
+MCap $1.16M · Pool 24h vol $172.48K · Liquidity $131.57K · 24h change +6.47%
+Observation
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+我羊你啊 (BSC)
+MCap $293.38K · Pool 24h vol $269.75K · Liquidity $51.16K · 24h change +1.67%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑨ A wallet with 56 tickets wins Snowball’s first card draw
+The community running Snowball offered a ticket for holding 100,000 tokens. The first draw was for a Mega Gardevoir ex card. The published list shows 4,577 tickets across 397 addresses. The winning address, 24uT…pifv, held 56.
+The site identifies Solana block 481832612 at 22:00 yesterday as the draw block. It lists the winner without a delivery receipt. The site also says the community lead owns about a third of the token supply.
+Sources
+Draw rules  https://x.com/LetsSnowball/status/2132814922929275334
+Result  https://snowball.fun/cards
+Ticket list  https://snowball.fun/api/draw?list=2026-12-15
+Draw block  https://solscan.io/block/481832612
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball pool  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball (SOL)
+MCap $459.84K · Pool 24h vol $167.41K · Liquidity $109.57K · 24h change -32.42%
+Observation
+GeckoTerminal volume · $183,343
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑩ One wallet bought 147 BOX gifts in ten minutes. The last batch opened 22 seconds later
+Three orders between 08:17:58 and 08:27:58 sent 100, 10 and 37 boxes to the same address for a combined 147 USDC. By 08:28:20 the last batch was open. Together the three batches paid out about 1.45 million BOX tokens. Nine boxes hit the $2.50 tier, the highest in these orders.
+The paid-box count rose from 549 in yesterday’s evening brief to 744 this morning. Those three orders accounted for 75.38% of the 195 new paid boxes. Separately, 244 boxes were opened, including 49 issued earlier.
+Sources
+Box contract  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+100 boxes  https://basescan.org/tx/0xa8171bc408f5ab7df9e4e0013887ca295025cdd35b043783a4ea642070f1cd13
+10 boxes  https://basescan.org/tx/0x930af6926abdfe0b10102adc7c80858a04029ca8ca63eca20fb2719a10f830c2
+37 boxes  https://basescan.org/tx/0x861b8b3a78ad8e8a64ffa4d63957b798640bc67780a0b2fc10c78c668ebc6812
+Opened 100  https://basescan.org/tx/0xa7e323e8c794fa1dc5ff86dfdf2fae38eb4774a8804c484141bb9d0ce1c2af8f
+Opened 10  https://basescan.org/tx/0x9c2ea4ac86cf796f1826a22ec475a4dbe9cdb8a053527c61f04fc465fdc7135f
+Opened 37  https://basescan.org/tx/0x72cfcdf76d24218d40059460ff487bf0e309db62aab669b9484fae8ed9ab1495
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $74.11K · Pool 24h vol $7.06K · Liquidity $34.00K · 24h change -5.97%
+Observation
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+For information only. Not investment advice. · ave.ai

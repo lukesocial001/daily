@@ -1,0 +1,208 @@
+【Ave 早报 · 12-16】
+
+BTC $44,452.60 -2.56%  ETH $1,383.91 -0.58%  BNB $429.83 -1.10%  SOL $54.95 -1.29%
+链上温度（24h DEX 成交）：Solana $444.47M -54.27%  BSC $354.69M -47.45%  Base $925.90M -5.37%  Ethereum $1.54B +39.82%
+北京时间 09:48 复采币安 USDT 现货及主池。链上温度为 12 月 15 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① 9 分 22 秒内，同一钱包发了两枚 DMR
+02:19:43，@DeadManRolln 主页上的钱包在 Pump 创建了一枚叫 DMR 的币。02:25:34，它卖出了创建时买入的约 1,395 万枚。又过了 3 分 31 秒，这个钱包创建了 DeadManRolln，代号仍是 DMR。
+03:02，@DeadManRolln 说自己刚接触社区币，没用双手就开好了 Pump 账户。两分钟后，帖子里多了一个个人主页链接。两枚币都能追溯到这个主页，帖子没有单独点名其中任何一枚。下方列出的是后发的 DeadManRolln。
+资料
+原帖初版  https://x.com/DeadManRolln/status/2132914113034793181
+补入主页的版本  https://x.com/DeadManRolln/status/2132914593085456518
+创建者主页  https://pump.fun/profile/DeadManRolln
+首次创建  https://solscan.io/tx/ZoZQ8QRfuBLmjWjWhcSv7mpcDZNGj5sWyTMWMBExwYNPznAs73jWqX55DRvMcpcM8uqz3DBGkqHZ6V1qoDAA5x9
+卖出记录  https://solscan.io/tx/5ScraukwSLSCMvfAtoEgMnubjYzrxuuwraspFSwceqHHuXcWMc4qDcqS8VaqyD7mcgs9W3UMvomcnGCinsKwYQL3
+再次创建  https://solscan.io/tx/visBNq9axZ5iDpFTnBb9fpAr5yaFZjFYfAcQApdBAhueoFZUAwAeTxkeuDdQ1YhYTNhBMzqPAPSZmFLig6nm7U6
+DMR GeckoTerminal  https://www.geckoterminal.com/solana/pools/84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7
+DMR 主池  https://dexscreener.com/solana/84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7
+DMR（SOL）
+市值 $904.08K · 主池成立以来 $4.62M · 流动性 $70.68K · 24h涨跌 暂缺
+GeckoTerminal 同池成交 528.43 万美元。
+行情池：84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7
+CA：`63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
+Ave：https://ave.ai/token/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump-solana
+
+# ② Brok 把新模型目标定在 10 亿参数，项目钱包余额突破 1 BTC
+Brok 把语言模型的文件写进了比特币区块，读者打开浏览器就能运行。昨晚 19:06，作者 tetsuo 公布第二版训练计划，参数目标从 3.6 亿调到 10 亿，拟用的 H200 显卡从 120 张增至 240 张。他展示的截图来自小模型试跑。
+Solana 上的 BROK 通过 Etchy 对应比特币上的同名 Rune。Etchy 为它设置的收款地址在 22:12 收到 148,734 聪，余额从 0.99878192 BTC 升至 1.00026926 BTC。今早 08:15，余额约为 1.1532 BTC。
+资料
+作者的训练计划  https://x.com/tetsuoai/status/2132794473746928122
+浏览器版  https://brok.agenc.ag/
+作者介绍 BROK  https://x.com/tetsuoai/status/2132255683202679009
+Etchy 收款设置  https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH
+越过一枚的交易  https://blockstream.info/tx/f8f3b6e8aeb889045eb4c07692592985b141066c58cf3b467e3ba0087000ff9b
+收款地址  https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+BROK GeckoTerminal  https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK 主池  https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK（SOL）
+市值 $2.20M · 主池24h成交 $1.34M · 流动性 $151.27K · 24h涨跌 +103.00%
+GeckoTerminal 同池成交 145.03 万美元。
+行情池：2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA：`2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave：https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ③ Soyjak 新池 653 笔 USDT 转出，收款地址相同
+红线一路下滑，末尾那一小截绿却标着「+5%」。今晨 03:10，BSC 上又一枚 Soyjak 建起 USDT 池。它的头像用上了这张图，资料页和昨晚那枚一样，都指向 CZ 分享图片的帖子。
+04:00 至 08:00，新池成交 206.13 万 USDT，昨晚那枚的原池同期只有 192.71 USDT。新池 653 笔卖出换回的 USDT 全数直接转到 0xb406…07ef，合计 102.33 万 USDT。
+这个地址也出现在买入一侧。810 笔买入里，有 796 笔走了同一条路径。它先转出 USDT，中间地址在同一区块内把同样的金额付给池子。上面的成交额把两个方向都算了进去。
+资料
+配图原帖  https://x.com/cz_binance/status/2132417765940314564
+建池交易  https://bscscan.com/tx/0x0152f41ab32689542b742e8fca31844ad58711adcb01a7a10a0a361eb6a5b573
+昨晚原池  https://dexscreener.com/bsc/0xEd4f4D930048ecD8D8263254F778b06174006a21
+转给中间地址  https://bscscan.com/tx/0x28ec841286fbf59b05a52b9735247cfcbe63ccbb9b89ad5082d2885ac54ed196
+同区块付入池中  https://bscscan.com/tx/0x6d62eff46cc41ac0952bca00db5c9df03bf2a1b6339a3511ab712f3f94f5abe3
+池中转出  https://bscscan.com/tx/0x05a6d7f505ea3d42a64d7e803c993f8b96e3558ca4f8ad3f510034eda33fc5f7
+Soyjak 主池  https://dexscreener.com/bsc/0x00867fAe50D665CBeaC0407B7c2c4A53079b5621
+Soyjak（BSC）
+市值 $330.51K · 主池成立以来 $3.34M · 流动性 $124.94K · 24h涨跌 暂缺
+行情池：0x00867fAe50D665CBeaC0407B7c2c4A53079b5621
+CA：`0x7a356aacd67f833d359f627ed373f8ce97127777`
+Ave：https://ave.ai/token/0x7a356aacd67f833d359f627ed373f8ce97127777-bsc
+
+# ④ 美国以 274,312 票出局，LAST 第二轮约四成预测猜中
+在 Last Country Standing 的世界地图上，玩家可以投票淘汰一个国家，也能单独猜谁会离场。今早 08:01，发起人公布第二轮结果。美国拿到 274,312 张淘汰票，印度以 162,362 票排在第二。
+这一轮共有 657,555 张淘汰票。另有 431,805 份预测，其中 175,583 份猜中美国。第三轮投票将在今晚 20:00 截止。
+资料
+第二轮结果  https://x.com/divikkk1/status/2132989422165750111
+下一轮  https://x.com/divikkk1/status/2132997920274465171
+游戏地图  https://lastcountry.pages.dev/
+票数记录  https://lastcountry.pages.dev/api/lcs/state
+LAST GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST 主池  https://dexscreener.com/solana/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST（SOL）
+市值 $391.06K · 主池24h成交 $985.66K · 流动性 $41.37K · 24h涨跌 +158.00%
+GeckoTerminal 同池成交 105.97 万美元。
+行情池：4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA：`5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave：https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ⑤ CZ 回复「人生像K线」后 28 秒内，Flap 接连发出三枚新币
+@BNC168 发了一段视频，把 CZ 的人生起伏画成一只股票的 K 线。昨晚 19:31:49，CZ 在评论区写下「人生像K线」。6 秒后，Flap 上出现一枚「人生K线」。第 9 秒和第 28 秒，又各多了一枚「K线人生」。三份发行资料都挂着这条回复。
+19:35 到 19:55，按发行顺序，三个 WBNB 主池分别成交 263.86、6.44 和 989.89 WBNB。最后出现的那枚，在这 20 分钟里成交最多。
+资料
+视频帖  https://x.com/BNC168/status/2132739969211072574
+CZ 的回复  https://x.com/cz_binance/status/2132800795536244903
+发行记录 1  https://flap.sh/bnb/0xa4a76f7cb798e3cefe432ff6bf63d1b009e77777
+发行记录 2  https://flap.sh/bnb/0xc8a5de34db05b19d9e5eb92b7bffd70a22dd7777
+发行记录 3  https://flap.sh/bnb/0x11a97563bd9fdd8637fd00730796bc8fbc8b7777
+交易示例  https://bscscan.com/tx/0x053c57dfe7f55f06a233a9eb4891f4bed87a07cde6472df3b040eb4d9bc7d424
+Flap 市值  https://flap.sh/bnb/0x11a97563bd9fdd8637fd00730796bc8fbc8b7777
+K线人生 主池  https://dexscreener.com/bsc/0x84713F7c948E888F07487b41a06c2FcD70E35E50
+K线人生（BSC）
+市值 $13.94K · 主池成立以来 $964.00K · 流动性 $9.43K · 24h涨跌 暂缺
+池内流动性偏低
+Flap 另报市值 $22,114。
+行情池：0x84713F7c948E888F07487b41a06c2FcD70E35E50
+CA：`0x11a97563bd9fdd8637fd00730796bc8fbc8b7777`
+Ave：https://ave.ai/token/0x11a97563bd9fdd8637fd00730796bc8fbc8b7777-bsc
+
+# ⑥ TWO 给陌生人留了一分钟，聊完也能加好友
+随机配对聊得投机，手快点了结束，还能找回对方吗？Two Strangers 凌晨上线的好友功能，给双方多留了一分钟。
+两个人各发满 10 条消息，就能在聊天时或结束后一分钟内互加好友。两边都点了同意，浏览器才会记住这段关系。每个浏览器最多留 20 位好友。新版还能选全球房间，或只在同一大洲匹配。
+资料
+更新公告  https://x.com/TwoStrangersX/status/2132894740810973552
+好友规则  https://twostrangers.social/privacy
+项目主页  https://twostrangers.social
+代币帖  https://x.com/imadvay/status/2130635853492084908
+TWO GeckoTerminal  https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO 主池  https://dexscreener.com/solana/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO（SOL）
+市值 $5.44M · 主池24h成交 $2.49M · 流动性 $207.65K · 24h涨跌 +77.03%
+观察
+GeckoTerminal 同池成交 275.77 万美元。
+行情池：HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA：`7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave：https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑦ LUCI 公布新合约，两支新歌视频都点了 NOVA 的名
+昨天，AI 歌手 NOVA 在 LUCI 的《OVERTAKE》下面回了句「放马过来，姐妹」。今天 01:47，LUCI 把两个合约并排贴了出来，把 FkpP…pump 列为新地址，昨天的 r8RG…pump 列为旧地址。创作者 Emily Green 也贴出了新地址。
+02:48，LUCI 放出《PULL THE PLUG》，喊 NOVA 接招。06:19 的《FALLING STAR》又拿对方的星名开玩笑，大意是，明明名字像颗星，怎么一开口，屋里就黑了？两支视频的配文都列了新 LUCI 和 NOVA 的地址。
+资料
+昨天的回应  https://x.com/nova_popstar/status/2132732263251271998
+新旧地址  https://x.com/reallucimusic/status/2132895292127105190
+创作者发帖  https://x.com/greenemilymay/status/2132959039533318355
+PULL THE PLUG  https://x.com/reallucimusic/status/2132910646333239693
+FALLING STAR  https://x.com/reallucimusic/status/2132963754879127664
+LUCI GeckoTerminal  https://www.geckoterminal.com/solana/pools/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+NOVA GeckoTerminal  https://www.geckoterminal.com/solana/pools/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI 主池  https://dexscreener.com/solana/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+NOVA 主池  https://dexscreener.com/solana/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI（SOL）
+市值 $26.63K · 主池成立以来 $190.42K · 流动性 $9.43K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 21.52 万美元。
+行情池：FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CA：`FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+Ave：https://ave.ai/token/FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump-solana
+NOVA（SOL）
+市值 $476.69K · 主池24h成交 $599.79K · 流动性 $50.50K · 24h涨跌 +105.00%
+观察
+GeckoTerminal 同池成交 76.41 万美元。
+行情池：4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+CA：`AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+Ave：https://ave.ai/token/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump-solana
+
+# ⑧ 吉羊羊再转 3,003 USDT，我羊你啊近四成夜间成交集中在一小时
+昨晚 18:00，吉羊羊公布的公益钱包向一个新收款地址转出 3,003 USDT。21:47，项目账号发帖，把这笔钱和前一天转给另一地址的 1,200 USDT 一起列作公益支出。两笔合计 4,203 USDT，收款方身份和后续用途没有在这两笔交易里披露。
+同是羊年梗，我羊你啊把电影台词「我养你啊」换了一个字。今天 00:00 到 08:00，它的 FXIon 主池成交约 1,952.50 FXIon，其中 38.89% 集中在 01:00 到 02:00。吉羊羊的 WBNB 主池则有 69.48% 的成交落在 06:00 至 08:00。
+资料
+吉羊羊公示  https://x.com/JIYangYang_BSC/status/2132834832019497131
+首笔转账  https://bscscan.com/tx/0x7ca593ad73e8f89400e13334e1c835943d85701771cbd004bc04d207e187e1f4
+第二笔转账  https://bscscan.com/tx/0x5df38d184d41cfc9be77a5db9fafe7cedf170c13af1eceaff16345eea1f5578f
+我羊你啊社区帖  https://x.com/iqEaB4oozl43429/status/2132875036642181404
+吉羊羊 主池  https://dexscreener.com/bsc/0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+吉羊羊（BSC）
+市值 $1.16M · 主池24h成交 $172.48K · 流动性 $131.57K · 24h涨跌 +6.47%
+观察
+行情池：0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA：`0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave：https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+我羊你啊（BSC）
+市值 $293.38K · 主池24h成交 $269.75K · 流动性 $51.16K · 24h涨跌 +1.67%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑨ Snowball 首张卡抽出，中签地址拿了 56 张票
+持有 10 万枚 snowball 可获得一张抽签票。社区接手运营的网站昨晚公布了首张卡的抽签结果，奖品是超级沙奈朵 ex。票表里共有 397 个不同地址、4,577 张票，中签的 24uT…pifv 持有 56 张。
+网站用昨晚 22:00 的 Solana 区块 481832612 标记这次开奖，页面列出中签地址，尚无发卡回执。运营方披露，接手社区的负责人持有约三分之一的代币。
+资料
+抽签规则  https://x.com/LetsSnowball/status/2132814922929275334
+开奖结果  https://snowball.fun/cards
+完整票表  https://snowball.fun/api/draw?list=2026-12-15
+开奖区块  https://solscan.io/block/481832612
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball 主池  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball（SOL）
+市值 $459.84K · 主池24h成交 $167.41K · 流动性 $109.57K · 24h涨跌 -32.42%
+观察
+GeckoTerminal 同池成交 18.33 万美元。
+行情池：4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA：`Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave：https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑩ 同一地址十分钟买下 147 个 BOX 礼盒，末批 37 盒 22 秒开完
+08:17:58 至 08:27:58，同一个地址分三笔买入 100 盒、10 盒和 37 盒，共付 147 USDC。08:28:20，最后一批也开完了。三批合计兑付约 144.98 万枚 BOX，其中有 9 盒开到这批最高的 2.50 美元档。
+BOX 的累计付费盒数从昨晚的 549 个增至 744 个。新增的 195 个里，这个地址占了 75.38%。同期打开的 244 个礼盒里，有 49 个在此前就已发出。
+资料
+礼盒合约  https://basescan.org/address/0xbfF6718Ee016fdA39Be529c0C29b649DAb561c98#events
+购买 100 盒  https://basescan.org/tx/0xa8171bc408f5ab7df9e4e0013887ca295025cdd35b043783a4ea642070f1cd13
+购买 10 盒  https://basescan.org/tx/0x930af6926abdfe0b10102adc7c80858a04029ca8ca63eca20fb2719a10f830c2
+购买 37 盒  https://basescan.org/tx/0x861b8b3a78ad8e8a64ffa4d63957b798640bc67780a0b2fc10c78c668ebc6812
+开盒 100 个  https://basescan.org/tx/0xa7e323e8c794fa1dc5ff86dfdf2fae38eb4774a8804c484141bb9d0ce1c2af8f
+开盒 10 个  https://basescan.org/tx/0x9c2ea4ac86cf796f1826a22ec475a4dbe9cdb8a053527c61f04fc465fdc7135f
+开盒 37 个  https://basescan.org/tx/0x72cfcdf76d24218d40059460ff487bf0e309db62aab669b9484fae8ed9ab1495
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $74.11K · 主池24h成交 $7.06K · 流动性 $34.00K · 24h涨跌 -5.97%
+观察
+GoPlus 检测信息不完整
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+内容仅供参考，不构成投资建议 · ave.ai
