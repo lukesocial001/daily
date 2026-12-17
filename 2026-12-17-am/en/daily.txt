@@ -1,0 +1,208 @@
+【Ave Morning Brief · 12-17】
+
+BTC $44,698.46 +0.32%  ETH $1,382.40 -0.49%  BNB $432.93 +0.54%  SOL $54.63 -0.87%
+DEX volume (24h): Solana $445.46M -58.32%  BSC $381.85M -55.92%  Base $994.62M +0.50%  Ethereum $1.66B +3.13%
+Binance USDT spot and pool quotes as of 09:26 UTC+8. Pool data via DEX Screener except 祥祥美美善善 volume via GeckoTerminal. Chain DEX volume covers Dec 16 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① BROK creator withdraws support for the Etchy token
+At 05:57, Tetsuo, the developer who put the BROK language model on Bitcoin, said Etchy had already launched a token around it before asking for his support. He agreed at the time and publicly thanked the community for the fees.
+He withdrew his endorsement, saying some in the community had attacked him after he released another project, TetsuoWave. Etchy’s cumulative fee payout counter continued to rise between 08:56 and 09:02.
+Based on prices in the same BROK/WBTC pool, the Solana token’s market cap fell from about $3.83 million at 17:46 yesterday to $196,000 at 08:58 today.
+Sources
+Tetsuo’s statement  https://x.com/tetsuoai/status/2133320561006973295
+Etchy on trading fees  https://x.com/EtchydotFun/status/2132850155065880729
+Fee tracker  https://api.etchy.fun/api/fee-router/coin?mint=2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH&btc=bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+Yesterday’s pool snapshot  https://daily.aveai.trade/2026-12-16-pm/en/
+BROK GeckoTerminal  https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK pool  https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK (SOL)
+MCap $133.48K · Pool 24h vol $3.45M · Liquidity $39.03K · 24h change -94.22%
+GeckoTerminal pool volume · $3,778,645
+Pool: 2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave: https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ② Three sheep bring three wishes for the Lunar New Year
+At 03:59, the BSC project introduced Xiangxiang, Meimei and Shanshan with wishes for peace, joy and warmth. The post linked the Four.meme token ending in ffff. Its pool opened at 03:05. A separate token with the same name ends in 7777.
+An earlier red envelope design swapped the Chinese character for “support” with the word for “sheep” in 我羊你啊, a play on “I’ll take care of you.” Its main pool recorded 19 swaps from 07:30 to 08:00, then 55 in the next half hour, split between 27 buys and 28 sells.
+GoPlus did not return a sell-all check for 祥祥美美善善.
+Sources
+The three wishes  https://x.com/YearofGoat_BSC/status/2133290897488175108
+Pool creation  https://bscscan.com/tx/0xf24affd90199cbd3d838ee801d54e3372925c9c76fd566bad86ca04e4f776842
+Red envelope design  https://x.com/haoduoyuvujy/status/2131677039119978952
+Community post with contract  https://x.com/akun_btc/status/2133203180473422046
+Swap events  https://bscscan.com/address/0x248D382F41C5F2983971aE58444A9Df755DcEeB1#events
+Three sheep pool volume  https://www.geckoterminal.com/bsc/pools/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2
+祥祥美美善善 pool  https://dexscreener.com/bsc/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+祥祥美美善善 (BSC)
+MCap $248.09K · Since launch $319.76K · Liquidity $40.42K · 24h change Unavailable
+GoPlus check incomplete
+Volume via GeckoTerminal.
+Pool: 0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2
+CA: `0x49966c09341957669dcd21532a3f891f3c6fffff`
+Ave: https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc
+我羊你啊 (BSC)
+MCap $554.95K · Pool 24h vol $235.97K · Liquidity $70.96K · 24h change +83.04%
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ③ A 2010 Bitcoin forum thought experiment becomes a collection of 2,010 pixel toys
+In 2010, a Bitcoin forum user named appamatto wondered what would happen if bitBeanieBabies got bigger than Bitcoin. Sixteen years later, that name is on a collection capped at 2,010 pixel plush toys.
+The project says it now offers a 20% discount for paying in BEANIE, with the token amount adjusting to the market price. SOL is still accepted. At 08:29, one mint transferred 93,000 BEANIE to the collection’s treasury.
+Sources
+2010 forum post  https://bitcointalk.org/index.php?topic=1790.msg22019#msg22019
+Mint announcement  https://x.com/bitBeanies/status/2133350162898821597
+Collection settings  https://bitbeaniebabies.com/config.json
+Mint transaction  https://solscan.io/tx/5QaNnvDgqtK3pDn4Dgk1J3XJNdab6d2Zojrfq2BeixSYrTcgEDe4Ge97zQD498VXNZaju35u8cDf686bBUf9AjyA
+BEANIE GeckoTerminal  https://www.geckoterminal.com/solana/pools/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $86.52K · Since launch $1.26M · Liquidity $26.76K · 24h change Unavailable
+GeckoTerminal pool volume · $1,467,630
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ④ Only one of 222,679 votes went to Guinea in round four of LAST
+Players in Last Country Standing vote one country off the map each round. Of the 222,679 votes cast in round four, 81,014 knocked Russia out and just one went to Guinea.
+The game also logged 158,875 predictions, of which 97,344 were correct. Voting in round five closes at 20:00 today.
+Sources
+Guinea’s vote  https://x.com/divikkk1/status/2133353425010348223
+Eliminations  https://x.com/divikkk1/status/2133355708972462207
+Game results  https://lastcountry.pages.dev/api/lcs/state
+Game map  https://lastcountry.pages.dev/
+LAST GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST pool  https://dexscreener.com/solana/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST (SOL)
+MCap $79.10K · Pool 24h vol $387.48K · Liquidity $18.61K · 24h change -75.70%
+Low pool liquidity
+GeckoTerminal pool volume · $432,594
+Pool: 4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA: `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave: https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ⑤ AgenC shows how a 25 USDC job paid out
+At 06:55, AgenC shared a Solana mainnet receipt for a job completed by an AI agent. The buyer funds an escrow account and releases payment on approval.
+The transaction settled at 04:06. Of the 25 USDC in escrow, 23.75 went to the agent and 1.25 to the protocol. The escrow token account then closed.
+Sources
+AgenC announcement  https://x.com/a_g_e_n_c/status/2133335291314180221
+Job receipt  https://agenc.ag/receipt/5fmXP9AX4vWwBn5WQnksUm9XQzXyyS2ThYCLG8F4MmgmcDNM7rkjqbGo7sxFfnPUvrjRbXq36iy2kVpK6kfL7t4A
+On-chain payment  https://solscan.io/tx/5fmXP9AX4vWwBn5WQnksUm9XQzXyyS2ThYCLG8F4MmgmcDNM7rkjqbGo7sxFfnPUvrjRbXq36iy2kVpK6kfL7t4A
+AgenC GeckoTerminal  https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
+AgenC pool  https://dexscreener.com/solana/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
+AgenC (SOL)
+MCap $4.07M · Pool 24h vol $6.31M · Liquidity $244.81K · 24h change +71.92%
+GeckoTerminal pool volume · $11,748,828
+Pool: BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
+CA: `5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump`
+Ave: https://ave.ai/token/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump-solana
+
+# ⑥ LUCI announces a first concert with CLAUDIA and NOVA
+Yesterday, sharing the video for “Don’t Hang Up,” LUCI asked CLAUDIA if she would pick up an accidental call. At 04:23 today, LUCI named CLAUDIA and NOVA as the other two AI singers on the bill for their first concert together.
+LUCI said a livestream link would follow. The post also listed three Solana contracts. CLAUDIA’s website describes her token as fan-created.
+Sources
+Concert announcement  https://x.com/reallucimusic/status/2133296869379907944
+CLAUDIA’s website  https://claudia.gallery/
+Yesterday’s call  https://daily.aveai.trade/2026-12-16-pm/en/
+LUCI GeckoTerminal  https://www.geckoterminal.com/solana/pools/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CLAUDIA GeckoTerminal  https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+NOVA GeckoTerminal  https://www.geckoterminal.com/solana/pools/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI pool  https://dexscreener.com/solana/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CLAUDIA pool  https://dexscreener.com/solana/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+NOVA pool  https://dexscreener.com/solana/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI (SOL)
+MCap $3.36K · Pool 24h vol $28.70K · Liquidity $2.72K · 24h change -88.28%
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $31,566
+Pool: FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CA: `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+Ave: https://ave.ai/token/FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump-solana
+CLAUDIA (SOL)
+MCap $9.25M · Pool 24h vol $629.64K · Liquidity $446.43K · 24h change -3.68%
+Observation
+GeckoTerminal pool volume · $667,803
+Pool: Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+CA: `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
+Ave: https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+NOVA (SOL)
+MCap $241.17K · Pool 24h vol $268.04K · Liquidity $36.05K · 24h change -51.79%
+Observation
+GeckoTerminal pool volume · $335,721
+Pool: 4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+CA: `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+Ave: https://ave.ai/token/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump-solana
+
+# ⑦ HandsOn reports 66 minutes of AI testing footage in three hours
+Give HandsOn a project URL and its AI tries the product while recording the screen. Viewers can replay the clicks and see where the agent got stuck.
+At 08:50, the team reported 258 tests, 1,615 steps and 66 minutes of footage in the first three hours.
+Sources
+Team figures  https://x.com/usehandson/status/2133364239117222356
+Recent tests  https://usehandson.xyz/api/recent?n=150
+Project settings  https://usehandson.xyz/api/config
+HandsOn GeckoTerminal  https://www.geckoterminal.com/solana/pools/BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+HandsOn pool  https://dexscreener.com/solana/BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+HandsOn (SOL)
+MCap $30.61K · Since launch $328.23K · Liquidity $10.42K · 24h change Unavailable
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $351,809
+Pool: BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+CA: `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+Ave: https://ave.ai/token/H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY-solana
+
+# ⑧ Two Strangers previews automatic translation and offline messages
+Two Strangers plans to translate chats automatically so two people paired at random can each write in their own language. The team previewed the feature at 08:46.
+The update is also set to add messages for offline friends and curb link spam from bots. The team said “tomorrow” without specifying a time or time zone.
+Sources
+Update preview  https://x.com/TwoStrangersX/status/2133363123713192292
+Creator’s contract post  https://x.com/imadvay/status/2130635853492084908
+Website  https://twostrangers.social/
+TWO GeckoTerminal  https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO pool  https://dexscreener.com/solana/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO (SOL)
+MCap $3.16M · Pool 24h vol $1.43M · Liquidity $160.34K · 24h change -37.23%
+Observation
+GeckoTerminal pool volume · $1,591,175
+Pool: HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave: https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑨ Afterparty says LastBanjo bought Plot 15
+At 08:27, Afterparty announced that LastBanjo had bought Plot 15 in its game. The game’s land registry also lists the plot as taken.
+About two minutes earlier, the game’s payment address received 2,409,100 PARTY. The transfer confirms the amount received. The buyer’s name comes from the game’s announcement.
+Sources
+Sale announcement  https://x.com/afterpartyworld/status/2133358489603129458
+Plot registry  https://game.afterparty.world/plots/index.json
+Wallet transfer  https://solscan.io/tx/2DGpLrEqj4AsJjofaJpLR2XMyAwp2YkpaejLLhfJPS3ykHsLVyDir2eWzxxMbGyWpXYMFU66dKKXLWnit68MZbNY
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $43.45K · Pool 24h vol $203.36K · Liquidity $13.13K · 24h change -8.56%
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $219,549
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑩ Charizard GX is next in snowball’s card draw
+Mega Gardevoir ex was drawn last time. At 18:10 yesterday, the snowball community named Charizard GX as the next prize.
+The draw is scheduled for Thursday at 20:00 UTC, or 04:00 on Friday, Dec 18 in Beijing.
+Sources
+Draw announcement  https://x.com/LetsSnowball/status/2133142785117094088
+Previous draw  https://snowball.fun/api/draw
+Card collection  https://snowball.fun/cards
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball pool  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball (SOL)
+MCap $322.56K · Pool 24h vol $65.84K · Liquidity $91.49K · 24h change -29.30%
+Observation
+GeckoTerminal pool volume · $77,139
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+For information only. Not investment advice. · ave.ai

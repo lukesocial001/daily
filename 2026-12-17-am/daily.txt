@@ -1,0 +1,208 @@
+【Ave 早报 · 12-17】
+
+BTC $44,698.46 +0.32%  ETH $1,382.40 -0.49%  BNB $432.93 +0.54%  SOL $54.63 -0.87%
+链上温度（24h DEX 成交）：Solana $445.46M -58.32%  BSC $381.85M -55.92%  Base $994.62M +0.50%  Ethereum $1.66B +3.13%
+北京时间 09:26 复采币安 USDT 现货及主池。祥祥美美善善的成交取自 GeckoTerminal，其余以 DEX Screener 为主。链上温度为 12 月 16 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① BROK 作者撤回对 Etchy 同名币的支持
+05:57，把语言模型 BROK 写上比特币区块链的开发者 tetsuo 发文说，Etchy 找上门时，围绕模型发行的同名币已经上线。他当时同意为它站台，也公开感谢过收到的分成。
+他称，自己发布另一个项目 TetsuoWave 后遭到部分社区成员攻击，决定撤回支持。08:56 到 09:02，Etchy 记录的累计分费仍在增加。
+昨晚 17:46 到今早 08:58，按同一个 BROK/WBTC 池报价计算，这枚 Solana 代币的市值从约 383 万美元降至 19.6 万美元。
+资料
+作者声明  https://x.com/tetsuoai/status/2133320561006973295
+Etchy 分费说明  https://x.com/EtchydotFun/status/2132850155065880729
+累计分费  https://api.etchy.fun/api/fee-router/coin?mint=2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH&btc=bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy
+昨晚同池数据  https://daily.aveai.trade/2026-12-16-pm/
+BROK GeckoTerminal  https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK 主池  https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+BROK（SOL）
+市值 $133.48K · 主池24h成交 $3.45M · 流动性 $39.03K · 24h涨跌 -94.22%
+GeckoTerminal 同池成交 $3,778,645。
+行情池：2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4
+CA：`2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Ave：https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana
+
+# ② 羊年梗又添三只羊，祥祥、美美、善善各送一句祝福
+03:59，「祥祥美美善善」项目账号晒出三只小羊，祥祥祝平安，美美祝喜乐，善善送温暖。帖子附的合约尾号是 ffff，对应今晨 03:05 开池的 Four.meme 版本，另有一枚同名币尾号为 7777。
+另一只羊来自红包上的谐音「我羊你啊」。它的主池在 07:30 至 08:00 有 19 次兑换，08:00 至 08:30 增至 55 次，其中 27 次买入、28 次卖出。
+GoPlus 未提供祥祥美美善善能否全部卖出的检测结果。
+资料
+三羊原帖  https://x.com/YearofGoat_BSC/status/2133290897488175108
+建池交易  https://bscscan.com/tx/0xf24affd90199cbd3d838ee801d54e3372925c9c76fd566bad86ca04e4f776842
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+社区合约帖  https://x.com/akun_btc/status/2133203180473422046
+我羊你啊兑换记录  https://bscscan.com/address/0x248D382F41C5F2983971aE58444A9Df755DcEeB1#events
+三羊成交数据  https://www.geckoterminal.com/bsc/pools/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2
+祥祥美美善善 主池  https://dexscreener.com/bsc/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+祥祥美美善善（BSC）
+市值 $248.09K · 主池成立以来 $319.76K · 流动性 $40.42K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+成交取自 GeckoTerminal 同池。
+行情池：0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2
+CA：`0x49966c09341957669dcd21532a3f891f3c6fffff`
+Ave：https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc
+我羊你啊（BSC）
+市值 $554.95K · 主池24h成交 $235.97K · 流动性 $70.96K · 24h涨跌 +83.04%
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ③ 16 年前论坛里的一个假设，变成了 2,010 只像素玩偶
+2010 年，论坛用户 appamatto 讨论区块链还能用来做什么，提出一个假设，万一 bitBeanieBabies 比比特币还火呢？16 年后，这个名字成了一套上限为 2,010 只的像素毛绒玩偶。
+项目今早宣布，除 SOL 外，也可以用 BEANIE 铸造，价格打八折，所需枚数随价格变化。08:29 的一笔铸造中，收款地址收到 93,000 枚 BEANIE。
+资料
+2010 年原帖  https://bitcointalk.org/index.php?topic=1790.msg22019#msg22019
+铸造公告  https://x.com/bitBeanies/status/2133350162898821597
+系列配置  https://bitbeaniebabies.com/config.json
+铸造交易  https://solscan.io/tx/5QaNnvDgqtK3pDn4Dgk1J3XJNdab6d2Zojrfq2BeixSYrTcgEDe4Ge97zQD498VXNZaju35u8cDf686bBUf9AjyA
+BEANIE GeckoTerminal  https://www.geckoterminal.com/solana/pools/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE 主池  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE（SOL）
+市值 $86.52K · 主池成立以来 $1.26M · 流动性 $26.76K · 24h涨跌 暂缺
+GeckoTerminal 同池成交 $1,467,630。
+行情池：7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA：`jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave：https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ④ LAST 第四轮投出 22 万多票，几内亚只收到一票
+在 Last Country Standing 这款地图游戏里，玩家每轮投票淘汰一个国家。第四轮共投出 222,679 张淘汰票，俄罗斯以 81,014 票出局，几内亚只收到一票。
+还有 158,875 份预测，其中 97,344 份猜中了结果。第五轮投票将于今天 20:00 截止。
+资料
+几内亚票数  https://x.com/divikkk1/status/2133353425010348223
+淘汰结果  https://x.com/divikkk1/status/2133355708972462207
+游戏票表  https://lastcountry.pages.dev/api/lcs/state
+游戏地图  https://lastcountry.pages.dev/
+LAST GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST 主池  https://dexscreener.com/solana/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST（SOL）
+市值 $79.10K · 主池24h成交 $387.48K · 流动性 $18.61K · 24h涨跌 -75.70%
+池内流动性偏低
+GeckoTerminal 同池成交 $432,594。
+行情池：4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA：`5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave：https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ⑤ AgenC 晒出一张 25 USDC 的任务结算单
+06:55，AgenC 公布了一笔 AI 代理在 Solana 主网上的任务结算。买家先把报酬存进托管账户，验收通过后才付款。
+这笔交易在 04:06 完成。托管的 25 USDC 分成两笔，代理收入 23.75 USDC，协议收取 1.25 USDC，随后托管代币账户关闭。
+资料
+项目公告  https://x.com/a_g_e_n_c/status/2133335291314180221
+结算单  https://agenc.ag/receipt/5fmXP9AX4vWwBn5WQnksUm9XQzXyyS2ThYCLG8F4MmgmcDNM7rkjqbGo7sxFfnPUvrjRbXq36iy2kVpK6kfL7t4A
+链上付款  https://solscan.io/tx/5fmXP9AX4vWwBn5WQnksUm9XQzXyyS2ThYCLG8F4MmgmcDNM7rkjqbGo7sxFfnPUvrjRbXq36iy2kVpK6kfL7t4A
+AgenC GeckoTerminal  https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
+AgenC 主池  https://dexscreener.com/solana/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
+AgenC（SOL）
+市值 $4.07M · 主池24h成交 $6.31M · 流动性 $244.81K · 24h涨跌 +71.92%
+GeckoTerminal 同池成交 $11,748,828。
+行情池：BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1
+CA：`5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump`
+Ave：https://ave.ai/token/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump-solana
+
+# ⑥ LUCI 预告和 CLAUDIA、NOVA 首次同台
+昨天，LUCI 发布《DON’T HANG UP》MV 时问 CLAUDIA，打错电话给你，你会接吗？今天 04:23，LUCI 公布了三位 AI 歌手的演出阵容，除了自己和 CLAUDIA，还有 NOVA。
+据 LUCI 的预告，这是三人第一次合办线上演唱会，直播链接稍后公布。预告里还列出了三份 Solana 合约，其中 CLAUDIA 的网站注明，代币由粉丝创建。
+资料
+LUCI 预告  https://x.com/reallucimusic/status/2133296869379907944
+CLAUDIA 网站  https://claudia.gallery/
+昨晚电话梗  https://daily.aveai.trade/2026-12-16-pm/
+LUCI GeckoTerminal  https://www.geckoterminal.com/solana/pools/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CLAUDIA GeckoTerminal  https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+NOVA GeckoTerminal  https://www.geckoterminal.com/solana/pools/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI 主池  https://dexscreener.com/solana/FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CLAUDIA 主池  https://dexscreener.com/solana/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+NOVA 主池  https://dexscreener.com/solana/4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+LUCI（SOL）
+市值 $3.36K · 主池24h成交 $28.70K · 流动性 $2.72K · 24h涨跌 -88.28%
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 $31,566。
+行情池：FRazeJicp6aFyMBWVc8VLExgkvBz2Jx9vWM3pH44ddDr
+CA：`FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+Ave：https://ave.ai/token/FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump-solana
+CLAUDIA（SOL）
+市值 $9.25M · 主池24h成交 $629.64K · 流动性 $446.43K · 24h涨跌 -3.68%
+观察
+GeckoTerminal 同池成交 $667,803。
+行情池：Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+CA：`2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
+Ave：https://ave.ai/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM-solana
+NOVA（SOL）
+市值 $241.17K · 主池24h成交 $268.04K · 流动性 $36.05K · 24h涨跌 -51.79%
+观察
+GeckoTerminal 同池成交 $335,721。
+行情池：4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv
+CA：`AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+Ave：https://ave.ai/token/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump-solana
+
+# ⑦ HandsOn 称前三小时录下 66 分钟 AI 试用视频
+给 HandsOn 一个项目网址，AI 会打开网页，一步步试用，把操作录下来。用户可以回看它点了什么、在哪一步卡住。
+据团队 08:50 公布的数据，上线头三小时共跑了 258 次测试，执行 1,615 个步骤，累计录下 66 分钟视频。
+资料
+项目自报数据  https://x.com/usehandson/status/2133364239117222356
+试用记录  https://usehandson.xyz/api/recent?n=150
+项目配置  https://usehandson.xyz/api/config
+HandsOn GeckoTerminal  https://www.geckoterminal.com/solana/pools/BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+HandsOn 主池  https://dexscreener.com/solana/BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+HandsOn（SOL）
+市值 $30.61K · 主池成立以来 $328.23K · 流动性 $10.42K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 $351,809。
+行情池：BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+CA：`H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+Ave：https://ave.ai/token/H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY-solana
+
+# ⑧ Two Strangers 预告聊天自动翻译，好友离线也能留言
+Two Strangers 计划让随机配对的两个人各用自己的语言聊天。08:46，项目账号把自动翻译列入下一版预告。
+团队还计划让用户给离线好友留言，并限制机器人刷链接。预告只说「明天」推出，未注明时区和具体时间。
+资料
+更新预告  https://x.com/TwoStrangersX/status/2133363123713192292
+创建者合约帖  https://x.com/imadvay/status/2130635853492084908
+产品主页  https://twostrangers.social/
+TWO GeckoTerminal  https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO 主池  https://dexscreener.com/solana/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO（SOL）
+市值 $3.16M · 主池24h成交 $1.43M · 流动性 $160.34K · 24h涨跌 -37.23%
+观察
+GeckoTerminal 同池成交 $1,591,175。
+行情池：HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA：`7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave：https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑨ Afterparty 的 15 号地有了买家
+08:27，Afterparty 宣布玩家 LastBanjo 买下游戏里的 15 号地。游戏的地块清单也标出了 15 号。
+约两分钟前，游戏指定的收款地址收到 2,409,100 枚 PARTY。链上记录能确认到账金额，买家名字来自游戏公告。
+资料
+售地公告  https://x.com/afterpartyworld/status/2133358489603129458
+地块清单  https://game.afterparty.world/plots/index.json
+地址入账  https://solscan.io/tx/2DGpLrEqj4AsJjofaJpLR2XMyAwp2YkpaejLLhfJPS3ykHsLVyDir2eWzxxMbGyWpXYMFU66dKKXLWnit68MZbNY
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $43.45K · 主池24h成交 $203.36K · 流动性 $13.13K · 24h涨跌 -8.56%
+观察
+池内流动性偏低
+GeckoTerminal 同池成交 $219,549。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑩ snowball 公布下一张抽奖卡，喷火龙 GX 接棒
+上一轮抽出的卡是超级沙奈朵 ex。昨晚 18:10，snowball 社区公布了下一张奖卡，喷火龙 GX。
+预告里的开奖时间为周四 20:00 UTC，换成北京时间是 12 月 18 日周五凌晨 4 点。
+资料
+开奖预告  https://x.com/LetsSnowball/status/2133142785117094088
+上轮结果  https://snowball.fun/api/draw
+卡片页  https://snowball.fun/cards
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball 主池  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball（SOL）
+市值 $322.56K · 主池24h成交 $65.84K · 流动性 $91.49K · 24h涨跌 -29.30%
+观察
+GeckoTerminal 同池成交 $77,139。
+行情池：4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA：`Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave：https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai
