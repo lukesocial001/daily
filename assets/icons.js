@@ -26,5 +26,6 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "bsc:0xfc6da610e3f1a12422ab5f46e92a2f5f41127777": "assets/tokens/ji-yang-yang.jpeg",
   "bsc:0x67b8cadff32994ab5cc22b884a32bec874357777": "assets/tokens/ding-wei.png",
   "solana:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "assets/tokens/brok.jpeg",
-  "solana:BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": "assets/tokens/si-01.png"
+  "solana:BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": "assets/tokens/si-01.png",
+  "bsc:0x49966c09341957669dcd21532a3f891f3c6fffff": "assets/tokens/three-sheep.webp"
 });

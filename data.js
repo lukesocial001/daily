@@ -1,480 +1,29 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-16T17:46:10+08:00",
+  "asOf": "2026-12-17T10:28:03+08:00",
   "topics": [
-    {
-      "id": "brok",
-      "title": {
-        "zh": "Brok 把目标调到十亿参数，项目钱包余额越过一枚比特币",
-        "en": "Brok targets a billion parameters as its funding address passes one bitcoin"
-      },
-      "shortName": {
-        "zh": "Brok 目标上调至十亿参数，项目钱包突破 1 BTC",
-        "en": "Brok targets a billion parameters as funding passes 1 BTC"
-      },
-      "category": {
-        "zh": "AI 模型",
-        "en": "AI model"
-      },
-      "chains": [
-        "Solana"
-      ],
-      "updated": "2026-12-16T16:53:47+08:00",
-      "timeline": [
-        {
-          "id": "brok-blocks",
-          "time": "2026-12-12T18:27:55+08:00",
-          "title": {
-            "zh": "65 笔铭文交易写入三个比特币区块",
-            "en": "65 inscriptions in three Bitcoin blocks"
-          },
-          "body": {
-            "zh": "Brok 团队把语言模型、代码等拆成 65 份。项目清单上的 65 笔交易都能在比特币区块 979799 至 979801 中找到。",
-            "en": "The team split Brok’s language model, code and other files into 65 pieces. All 65 transactions in the manifest appear in Bitcoin blocks 979799 through 979801."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "65 份铭文清单",
-                "en": "Inscription manifest"
-              },
-              "url": "https://brok.agenc.ag/pieces.json"
-            }
-          ]
-        },
-        {
-          "id": "brok-test",
-          "time": "2026-12-14T03:41:09+08:00",
-          "title": {
-            "zh": "3.6 亿参数的新版正在测试",
-            "en": "A 360-million-parameter update enters testing"
-          },
-          "body": {
-            "zh": "开发者 tetsuo 说，写入比特币的是 Brok v0.1，新版 v0.2 还在测试，参数量约为前一版的 23 倍。",
-            "en": "According to model developer tetsuo, Bitcoin holds Brok v0.1. The version in testing, v0.2, has about 23 times as many parameters."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "新版测试原帖",
-                "en": "Model update"
-              },
-              "url": "https://x.com/tetsuoai/status/2132199164234936333"
-            }
-          ]
-        },
-        {
-          "id": "brok-link",
-          "time": "2026-12-14T07:25:44+08:00",
-          "title": {
-            "zh": "tetsuo 贴出带 Solana 地址的链接",
-            "en": "Tetsuo shares a Solana address via Etchy"
-          },
-          "body": {
-            "zh": "他感谢通过 Etchy 创建 BROK 符文的人，并称相关费用将支持下一版模型的训练。链接里的地址与 Solana 上 BROK/WBTC 池的代币地址相同。",
-            "en": "He thanked whoever created the BROK Rune through Etchy and said fees would help train the next model. The address in his link matches the token in the BROK/WBTC pool on Solana."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "模型开发者原帖",
-                "en": "Model developer’s post"
-              },
-              "url": "https://x.com/tetsuoai/status/2132255683202679009"
-            },
-            {
-              "label": {
-                "zh": "Etchy 符文页",
-                "en": "Etchy Rune page"
-              },
-              "url": "https://etchy.fun/rune/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
-            },
-            {
-              "label": {
-                "zh": "BROK 主池小时线",
-                "en": "BROK hourly chart"
-              },
-              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
-            }
-          ]
-        },
-        {
-          "id": "brok-hours",
-          "time": "2026-12-14T09:00:00+08:00",
-          "title": {
-            "zh": "凌晨四点到六点，主池成交约 170 万美元",
-            "en": "The pool traded $1.70M from 04:00 to 06:00"
-          },
-          "body": {
-            "zh": "北京时间零点至九点，BROK/WBTC 主池合计成交约 273 万美元。其中 04:00 至 06:00 两小时成交约 170.37 万美元，早于开发者 07:25 的帖子。",
-            "en": "The BROK/WBTC pool traded $2.73M from midnight to 09:00 in Beijing. Of that, $1.70M traded between 04:00 and 06:00, before the developer posted at 07:25."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "BROK 主池小时线",
-                "en": "BROK hourly chart"
-              },
-              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
-            },
-            {
-              "label": {
-                "zh": "模型开发者原帖",
-                "en": "Model developer’s post"
-              },
-              "url": "https://x.com/tetsuoai/status/2132255683202679009"
-            }
-          ]
-        },
-        {
-          "id": "brok-billion",
-          "time": "2026-12-15T19:06:42+08:00",
-          "title": {
-            "zh": "新版模型目标从 3.6 亿参数调到 10 亿",
-            "en": "Brok raises its target from 360 million parameters to one billion"
-          },
-          "body": {
-            "zh": "tetsuo 计划把训练用的 H200 显卡从 120 张增加到 240 张。他展示的截图来自一个较小模型的试跑。12 月 16 日 09:17，项目公开的比特币铭文清单仍标注 v0.1。",
-            "en": "Tetsuo plans to use 240 H200 GPUs for training, up from 120. His screenshot showed a test run with a smaller model. At 09:17 UTC+8 on Dec 16, the project’s Bitcoin inscription manifest still listed v0.1."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "开发者的训练计划",
-                "en": "Training plan"
-              },
-              "url": "https://x.com/tetsuoai/status/2132794473746928122"
-            },
-            {
-              "label": {
-                "zh": "模型文件清单",
-                "en": "Model manifest"
-              },
-              "url": "https://brok.agenc.ag/pieces.json"
-            }
-          ]
-        },
-        {
-          "id": "brok-one-btc",
-          "time": "2026-12-15T22:12:47+08:00",
-          "title": {
-            "zh": "一笔 148,734 聪的转账让项目钱包越过 1 BTC",
-            "en": "A 148,734-satoshi deposit takes the balance past 1 BTC"
-          },
-          "body": {
-            "zh": "在比特币区块 980282 中，Etchy 为 BROK 设置的收款地址收到 148,734 聪，余额从 0.99878192 BTC 升至 1.00026926 BTC。",
-            "en": "In Bitcoin block 980282, the address Etchy lists for BROK received 148,734 satoshis. Its balance rose from 0.99878192 BTC to 1.00026926 BTC."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "比特币转账",
-                "en": "Bitcoin transaction"
-              },
-              "url": "https://blockstream.info/tx/f8f3b6e8aeb889045eb4c07692592985b141066c58cf3b467e3ba0087000ff9b"
-            },
-            {
-              "label": {
-                "zh": "Etchy 收款设置",
-                "en": "Etchy payment settings"
-              },
-              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
-            }
-          ]
-        },
-        {
-          "id": "brok-claim-all",
-          "time": "2026-12-16T09:47:38+08:00",
-          "title": {
-            "zh": "自动领取手续费，意味着支持哪些项目？",
-            "en": "What does “Claim All” mean for endorsements?"
-          },
-          "body": {
-            "zh": "tetsuo 说，他的程序会用「Claim All」一次领取多个社区的手续费。就 BROK 而言，他明确支持的只有 Tetsuo 旗下的 AgenC 和 Etchy 上的 BROK 社区。",
-            "en": "Tetsuo said his software uses “Claim All” to collect fees from multiple communities at once. He said his support on BROK extends only to Tetsuo Corp’s AgenC and the Etchy BROK community."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "作者说明",
-                "en": "Creator’s statement"
-              },
-              "url": "https://x.com/tetsuoai/status/2133016165928812846"
-            }
-          ]
-        },
-        {
-          "id": "brok-dec16-deposits",
-          "time": "2026-12-16T16:53:47+08:00",
-          "title": {
-            "zh": "32 笔转账合计到账 0.11780327 BTC",
-            "en": "32 deposits totaled 0.11780327 BTC"
-          },
-          "body": {
-            "zh": "按比特币区块时间，09:45 至 16:53，Etchy 列出的 BROK 收款地址收到 32 笔已确认转账，共 0.11780327 BTC，期间没有支出。16:53 已确认余额为 1.27569491 BTC。仅凭这些转账无法确认每笔都是手续费。",
-            "en": "Between 09:45 and 16:53 UTC+8, the Bitcoin address Etchy lists for BROK received 32 confirmed transfers totaling 0.11780327 BTC and recorded no spending. Its confirmed balance at 16:53 was 1.27569491 BTC. The Bitcoin records alone cannot identify every deposit as a fee."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "项目资料",
-                "en": "Etchy record"
-              },
-              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
-            },
-            {
-              "label": {
-                "zh": "比特币收款地址",
-                "en": "Bitcoin address"
-              },
-              "url": "https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy"
-            },
-            {
-              "label": {
-                "zh": "区间最大一笔",
-                "en": "Largest deposit in the window"
-              },
-              "url": "https://blockstream.info/tx/91f2e4cfc4da1cede8ef00f923521bb9aeaf696113da72e9e34c1c30f7f606c4"
-            }
-          ]
-        }
-      ],
-      "summary": {
-        "zh": "Brok 把模型文件刻进比特币区块，读者用浏览器就能运行。12 月 16 日，tetsuo 说明了自动领取手续费的规则。当天 09:45 至 16:53，项目收款地址收到 32 笔比特币转账。",
-        "en": "Brok stores its model files on Bitcoin so anyone can run it in a browser. On Dec 16, tetsuo explained how his software collects fees. The project’s Bitcoin address received 32 confirmed transfers between 09:45 and 16:53 UTC+8."
-      },
-      "background": {
-        "zh": "模型和代币分处两条链。有人通过 Etchy 在比特币上创建了 BROK 符文，又通过 Etchy 让它能在 Solana 交易。下方 BROK 卡片列的是 tetsuo 分享的 Solana 地址。",
-        "en": "The model lives on Bitcoin. Etchy links the BROK Rune on Bitcoin to a token on Solana. The BROK card shows the Solana address tetsuo shared."
-      },
-      "tokens": [
-        {
-          "symbol": "BROK",
-          "name": {
-            "zh": "BROK",
-            "en": "BROK"
-          },
-          "role": {
-            "zh": "开发者贴出链接",
-            "en": "Linked by the developer"
-          },
-          "type": "subject",
-          "chain": "Solana",
-          "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-          "relation": {
-            "zh": "tetsuo 贴出的 Etchy 链接里有这枚 Solana 代币的完整地址。他说，比特币上的 BROK 符文由他人创建。",
-            "en": "The Etchy link tetsuo shared contains this Solana address. He credits someone else with creating the BROK Rune on Bitcoin."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "模型开发者原帖",
-                "en": "Model developer’s post"
-              },
-              "url": "https://x.com/tetsuoai/status/2132255683202679009"
-            },
-            {
-              "label": {
-                "zh": "Etchy 符文页",
-                "en": "Etchy Rune page"
-              },
-              "url": "https://etchy.fun/rune/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
-            },
-            {
-              "label": {
-                "zh": "DEX Screener 主池",
-                "en": "DEX Screener pool"
-              },
-              "url": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
-            },
-            {
-              "label": {
-                "zh": "BROK 主池小时线",
-                "en": "BROK hourly chart"
-              },
-              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
-            }
-          ],
-          "marketCap": 3834216,
-          "volume": 1767073.43,
-          "volumePeriod": {
-            "zh": "DEX Screener 主池 24h 成交",
-            "en": "DEX Screener · 24h volume"
-          },
-          "change24h": 196,
-          "liquidity": 200618.58,
-          "asOf": "2026-12-16T17:46:10+08:00",
-          "url": "https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana",
-          "marketUrl": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
-        },
-        {
-          "symbol": "SI-01",
-          "name": {
-            "zh": "SI-01",
-            "en": "SI-01"
-          },
-          "role": {
-            "zh": "独立社区币",
-            "en": "Independent community token"
-          },
-          "type": "subject",
-          "chain": "Solana",
-          "address": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
-          "relation": {
-            "zh": "tetsuo 分享了用 SI-01 制作的音乐演示。贴出这枚独立社区币交易池的是 @SI_01_Meme，未见模型开发者参与发行的证据。",
-            "en": "Tetsuo shared a music demo made with SI-01. The community account @SI_01_Meme linked this separate token’s pool. His involvement in its launch is unconfirmed."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "社区账号贴池",
-                "en": "Community pool link"
-              },
-              "url": "https://x.com/SI_01_Meme/status/2132265415112012138"
-            },
-            {
-              "label": {
-                "zh": "SI-01 音乐演示",
-                "en": "SI-01 music demo"
-              },
-              "url": "https://x.com/tetsuoai/status/2132207000029372430"
-            },
-            {
-              "label": {
-                "zh": "DEX Screener 主池",
-                "en": "DEX Screener pool"
-              },
-              "url": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
-            },
-            {
-              "label": {
-                "zh": "SI-01 主池小时线",
-                "en": "SI-01 hourly chart"
-              },
-              "url": "https://www.geckoterminal.com/solana/pools/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
-            }
-          ],
-          "marketCap": 623546,
-          "volume": 1175054.23,
-          "volumePeriod": {
-            "zh": "DEX 开池以来成交",
-            "en": "DEX Screener · Since launch"
-          },
-          "change24h": null,
-          "liquidity": 51914.47,
-          "asOf": "2026-12-14T09:57:43+08:00",
-          "url": "https://ave.ai/token/BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump-solana",
-          "marketUrl": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
-        }
-      ],
-      "issues": [
-        {
-          "date": "2026-12-16",
-          "slot": "pm",
-          "en": true
-        },
-        {
-          "date": "2026-12-16",
-          "slot": "am",
-          "en": true
-        },
-        {
-          "date": "2026-12-14",
-          "slot": "am",
-          "en": true
-        }
-      ],
-      "panels": [
-        {
-          "title": {
-            "zh": "这笔钱会用于训练吗？",
-            "en": "Will the funds pay for training?"
-          },
-          "body": {
-            "zh": "tetsuo 表示，捐款将用于训练下一版模型。12 月 16 日 09:17，项目地址的已确认余额为 1.15655851 BTC。公开记录无法确认所有入账都来自交易费，也无法核实实际训练支出。",
-            "en": "Tetsuo said donations would fund training for the next model. The address held a confirmed 1.15655851 BTC at 09:17 UTC+8 on Dec 16. The records do not establish how much came from trading fees or how much went toward training."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "模型开发者原帖",
-                "en": "Model developer’s post"
-              },
-              "url": "https://x.com/tetsuoai/status/2132255683202679009"
-            },
-            {
-              "label": {
-                "zh": "Etchy 收款设置",
-                "en": "Etchy payment settings"
-              },
-              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
-            },
-            {
-              "label": {
-                "zh": "比特币收款地址",
-                "en": "Bitcoin funding address"
-              },
-              "url": "https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy"
-            }
-          ]
-        },
-        {
-          "title": {
-            "zh": "另看 SI-01，谁贴了交易池？",
-            "en": "SI-01 came from a separate community post"
-          },
-          "body": {
-            "zh": "12 月 14 日 04:12，tetsuo 分享了用 SI-01 重制《Emerald Rush》的演示。07:46，Solana 上开出 SI-01/SOL 池。08:04，社区账号 @SI_01_Meme 贴出池链接。",
-            "en": "On Dec 14 at At 04:12, tetsuo shared a remake of “Emerald Rush” made with SI-01. Its namesake SI-01/SOL pool opened at 07:46. Community account @SI_01_Meme posted the pool link at 08:04."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "SI-01 音乐演示",
-                "en": "SI-01 music demo"
-              },
-              "url": "https://x.com/tetsuoai/status/2132207000029372430"
-            },
-            {
-              "label": {
-                "zh": "社区账号贴池",
-                "en": "Community pool link"
-              },
-              "url": "https://x.com/SI_01_Meme/status/2132265415112012138"
-            },
-            {
-              "label": {
-                "zh": "DEX Screener 主池",
-                "en": "DEX Screener pool"
-              },
-              "url": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "sheep",
       "title": {
-        "zh": "一枚贺岁币、一封红包，BSC 的「羊群」从哪来？",
-        "en": "How a coin and a red envelope inspired BSC’s sheep memes"
+        "zh": "三只小羊送祝福，项目账号贴出「祥祥美美善善」合约",
+        "en": "Three holiday wishes and a contract address for 祥祥美美善善"
       },
       "shortName": {
-        "zh": "BSC 的「羊群」从哪来？",
-        "en": "Where did BSC’s sheep come from?"
+        "zh": "从红包到三只送祝福的小羊",
+        "en": "From red envelopes to three festive sheep"
       },
       "category": {
         "zh": "羊年梗",
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "从贺岁币到红包梗，三只羊各有来路。12 月 16 日 16 至 17 时，我羊你啊主池买卖金额几乎各半，吉羊羊主池按 WBNB 计，卖出约占三分之二。",
-        "en": "A commemorative coin, a mascot and a red envelope inspired three sheep tokens. From 16:00 to 17:00 UTC+8 on Dec 16, buys and sells nearly matched in 我羊你啊. Sells accounted for about two thirds of 吉羊羊 volume in WBNB."
+        "zh": "祥祥祝平安，美美祝喜乐，善善送温暖。项目帖给出的完整合约指向 Four.meme 版「祥祥美美善善」。另一条红包梗「我羊你啊」的主池，07:30 至 08:00 有 19 次兑换，接下来半小时增至 55 次。",
+        "en": "Xiangxiang wishes you peace, Meimei brings joy and Shanshan offers warmth. The project post identifies the Four.meme token by its full address. A separate red-envelope token, 我羊你啊, recorded 19 swaps between 07:30 and 08:00 UTC+8, then 55 in the next half hour."
       },
       "background": {
-        "zh": "同样是羊年梗，三个名字的来路各不相同。丁未取自实物纪念币上的题字，吉羊羊走的是生肖形象路线，「我羊你啊」则靠红包和电影台词串起来。三枚币各有合约和交易池。",
-        "en": "The flock brings together three distinct community tokens. 丁未 borrows a physical coin’s inscription, 吉羊羊 uses a zodiac mascot, and fans link 我羊你啊 to a movie line. Each has its own contract and pool."
+        "zh": "丁未取自纪念币上的题字，吉羊羊用生肖形象，「我羊你啊」来自红包上的谐音。「祥祥美美善善」把祝福写进三只小羊的名字里。每张卡都对应一份独立合约和交易池。",
+        "en": "丁未 draws on a commemorative coin, 吉羊羊 uses a zodiac mascot and 我羊你啊 plays on a red-envelope greeting. 祥祥美美善善 names three sheep after good wishes. Each card identifies a separate contract and pool."
       },
-      "updated": "2026-12-16T17:00:00+08:00",
+      "updated": "2026-12-17T08:30:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -898,9 +447,131 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/address/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48#events"
             }
           ]
+        },
+        {
+          "id": "sheep-dec17-four",
+          "time": "2026-12-17T03:59:19+08:00",
+          "title": {
+            "zh": "三只羊各送一句祝福，项目帖附上合约",
+            "en": "Three wishes and a contract address"
+          },
+          "body": {
+            "zh": "项目账号贴出的合约以 0x4996 开头、ffff 结尾，对应 03:05 建池的 Four.meme 版本。另一枚同名币以 0x2912 开头、7777 结尾。两枚币的交易记录分开统计。",
+            "en": "The project linked the Four.meme contract beginning 0x4996 and ending ffff. Its pool opened at 03:05 UTC+8. A separate token with the same name begins 0x2912 and ends 7777. Their trades are counted separately."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "三羊项目原帖",
+                "en": "Project post"
+              },
+              "url": "https://x.com/YearofGoat_BSC/status/2133290897488175108"
+            },
+            {
+              "label": {
+                "zh": "建池交易",
+                "en": "Pool creation"
+              },
+              "url": "https://bscscan.com/tx/0xf24affd90199cbd3d838ee801d54e3372925c9c76fd566bad86ca04e4f776842"
+            },
+            {
+              "label": {
+                "zh": "另一个同名合约",
+                "en": "Separate contract"
+              },
+              "url": "https://bscscan.com/token/0x2912ed509ad06adbbfe5d76b4517f31c74397777"
+            }
+          ]
+        },
+        {
+          "id": "sheep-dec17-pool",
+          "time": "2026-12-17T08:30:00+08:00",
+          "title": {
+            "zh": "「我羊你啊」半小时 55 次兑换，买入 27 次",
+            "en": "55 swaps in half an hour, including 27 buys"
+          },
+          "body": {
+            "zh": "07:30 至 08:00，红包梗「我羊你啊」的主池有 19 次兑换。接下来半小时有 55 次，其中 27 次买入、28 次卖出。这里统计的是兑换次数。",
+            "en": "The red-envelope token 我羊你啊 recorded 19 swaps in its main pool from 07:30 to 08:00 UTC+8. In the next half hour there were 55 swaps, with 27 buys and 28 sells."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊主池事件",
+                "en": "我羊你啊 pool events"
+              },
+              "url": "https://bscscan.com/address/0x248D382F41C5F2983971aE58444A9Df755DcEeB1#events"
+            },
+            {
+              "label": {
+                "zh": "12 月 17 日早报",
+                "en": "Dec 17 morning brief"
+              },
+              "url": "https://daily.aveai.trade/2026-12-17-am/"
+            }
+          ]
         }
       ],
       "tokens": [
+        {
+          "symbol": "祥祥美美善善",
+          "name": {
+            "zh": "祥祥美美善善",
+            "en": "祥祥美美善善"
+          },
+          "role": {
+            "zh": "三羊祝福",
+            "en": "Three wishes"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0x49966c09341957669dcd21532a3f891f3c6fffff",
+          "relation": {
+            "zh": "项目账号贴出这份完整合约。成交取 GeckoTerminal 同池自开池以来的记录。GoPlus 未提供能否全部卖出的检测结果。",
+            "en": "The project posted this contract. Volume is from GeckoTerminal for this pool since launch. GoPlus returned no result for whether the entire position can be sold."
+          },
+          "marketCap": 248094,
+          "volume": 319759.543169776,
+          "volumePeriod": {
+            "zh": "GeckoTerminal 自开池成交",
+            "en": "GeckoTerminal · volume since launch"
+          },
+          "change24h": null,
+          "liquidity": 40422.09,
+          "asOf": "2026-12-17T09:26:09.715869+08:00",
+          "url": "https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2",
+          "sources": [
+            {
+              "label": {
+                "zh": "三羊项目原帖",
+                "en": "Project post"
+              },
+              "url": "https://x.com/YearofGoat_BSC/status/2133290897488175108"
+            },
+            {
+              "label": {
+                "zh": "建池交易",
+                "en": "Pool creation"
+              },
+              "url": "https://bscscan.com/tx/0xf24affd90199cbd3d838ee801d54e3372925c9c76fd566bad86ca04e4f776842"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 主池",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2"
+            },
+            {
+              "label": {
+                "zh": "12 月 17 日早报",
+                "en": "Dec 17 morning brief"
+              },
+              "url": "https://daily.aveai.trade/2026-12-17-am/"
+            }
+          ]
+        },
         {
           "symbol": "吉羊羊",
           "name": {
@@ -918,15 +589,15 @@ window.AVE_DEMO_DATA = {
             "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
             "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
           },
-          "marketCap": 1097706,
-          "volume": 142684.06,
+          "marketCap": 1120422,
+          "volume": 112566.7,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -2.21,
-          "liquidity": 127816.1,
-          "asOf": "2026-12-16T17:46:10+08:00",
+          "change24h": -5.34,
+          "liquidity": 130281.19,
+          "asOf": "2026-12-17T10:28:01+08:00",
           "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
           "sources": [
@@ -970,15 +641,15 @@ window.AVE_DEMO_DATA = {
             "zh": "发行页引用羊年红包设计帖。社区把「我养你啊」的「养」换成「羊」，并贴出这枚币的合约。",
             "en": "A red envelope swaps the verb 养 (support) for 羊 (sheep). A community post pairs the pun with this contract."
           },
-          "marketCap": 417316,
-          "volume": 296126.84,
+          "marketCap": 507296,
+          "volume": 252108.55,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 29.96,
-          "liquidity": 61517.48,
-          "asOf": "2026-12-16T17:46:10+08:00",
+          "change24h": 71.97,
+          "liquidity": 67796.14,
+          "asOf": "2026-12-17T10:28:02+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -1050,15 +721,15 @@ window.AVE_DEMO_DATA = {
             "zh": "社区取贺岁纪念币图案上的「丁未」作代号。这枚 BSC 代币的发行页引用了取名帖。",
             "en": "A community token takes its name from the characters 丁未 on the commemorative coin. The listing cites the naming post."
           },
-          "marketCap": 92988,
-          "volume": 189688.62,
+          "marketCap": 59747,
+          "volume": 16689.97,
           "volumePeriod": {
-            "zh": "DEX 主池 24h 成交",
+            "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -43.83,
-          "liquidity": 27307.64,
-          "asOf": "2026-12-14T09:57:44+08:00",
+          "change24h": -16.48,
+          "liquidity": 21760.99,
+          "asOf": "2026-12-17T10:28:03+08:00",
           "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
           "sources": [
@@ -1108,6 +779,11 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-17",
+          "slot": "am",
+          "en": true
+        },
         {
           "date": "2026-12-16",
           "slot": "pm",
@@ -1181,6 +857,518 @@ window.AVE_DEMO_DATA = {
                 "en": "吉羊羊 hourly chart"
               },
               "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brok",
+      "title": {
+        "zh": "BROK 模型作者撤回对 Etchy 同名币的支持",
+        "en": "BROK developer withdraws his endorsement of the Etchy token"
+      },
+      "shortName": {
+        "zh": "BROK 作者撤回对同名币的支持",
+        "en": "BROK developer withdraws token endorsement"
+      },
+      "category": {
+        "zh": "AI 模型",
+        "en": "AI model"
+      },
+      "chains": [
+        "Solana"
+      ],
+      "updated": "2026-12-17T09:02:25+08:00",
+      "timeline": [
+        {
+          "id": "brok-blocks",
+          "time": "2026-12-12T18:27:55+08:00",
+          "title": {
+            "zh": "65 笔铭文交易写入三个比特币区块",
+            "en": "65 inscriptions in three Bitcoin blocks"
+          },
+          "body": {
+            "zh": "Brok 团队把语言模型、代码等拆成 65 份。项目清单上的 65 笔交易都能在比特币区块 979799 至 979801 中找到。",
+            "en": "The team split Brok’s language model, code and other files into 65 pieces. All 65 transactions in the manifest appear in Bitcoin blocks 979799 through 979801."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "65 份铭文清单",
+                "en": "Inscription manifest"
+              },
+              "url": "https://brok.agenc.ag/pieces.json"
+            }
+          ]
+        },
+        {
+          "id": "brok-test",
+          "time": "2026-12-14T03:41:09+08:00",
+          "title": {
+            "zh": "3.6 亿参数的新版正在测试",
+            "en": "A 360-million-parameter update enters testing"
+          },
+          "body": {
+            "zh": "开发者 tetsuo 说，写入比特币的是 Brok v0.1，新版 v0.2 还在测试，参数量约为前一版的 23 倍。",
+            "en": "According to model developer tetsuo, Bitcoin holds Brok v0.1. The version in testing, v0.2, has about 23 times as many parameters."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "新版测试原帖",
+                "en": "Model update"
+              },
+              "url": "https://x.com/tetsuoai/status/2132199164234936333"
+            }
+          ]
+        },
+        {
+          "id": "brok-link",
+          "time": "2026-12-14T07:25:44+08:00",
+          "title": {
+            "zh": "tetsuo 贴出带 Solana 地址的链接",
+            "en": "Tetsuo shares a Solana address via Etchy"
+          },
+          "body": {
+            "zh": "他感谢通过 Etchy 创建 BROK 符文的人，并称相关费用将支持下一版模型的训练。链接里的地址与 Solana 上 BROK/WBTC 池的代币地址相同。",
+            "en": "He thanked whoever created the BROK Rune through Etchy and said fees would help train the next model. The address in his link matches the token in the BROK/WBTC pool on Solana."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            },
+            {
+              "label": {
+                "zh": "Etchy 符文页",
+                "en": "Etchy Rune page"
+              },
+              "url": "https://etchy.fun/rune/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "BROK 主池小时线",
+                "en": "BROK hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            }
+          ]
+        },
+        {
+          "id": "brok-hours",
+          "time": "2026-12-14T09:00:00+08:00",
+          "title": {
+            "zh": "凌晨四点到六点，主池成交约 170 万美元",
+            "en": "The pool traded $1.70M from 04:00 to 06:00"
+          },
+          "body": {
+            "zh": "北京时间零点至九点，BROK/WBTC 主池合计成交约 273 万美元。其中 04:00 至 06:00 两小时成交约 170.37 万美元，早于开发者 07:25 的帖子。",
+            "en": "The BROK/WBTC pool traded $2.73M from midnight to 09:00 in Beijing. Of that, $1.70M traded between 04:00 and 06:00, before the developer posted at 07:25."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "BROK 主池小时线",
+                "en": "BROK hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            },
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            }
+          ]
+        },
+        {
+          "id": "brok-billion",
+          "time": "2026-12-15T19:06:42+08:00",
+          "title": {
+            "zh": "新版模型目标从 3.6 亿参数调到 10 亿",
+            "en": "Brok raises its target from 360 million parameters to one billion"
+          },
+          "body": {
+            "zh": "tetsuo 计划把训练用的 H200 显卡从 120 张增加到 240 张。他展示的截图来自一个较小模型的试跑。12 月 16 日 09:17，项目公开的比特币铭文清单仍标注 v0.1。",
+            "en": "Tetsuo plans to use 240 H200 GPUs for training, up from 120. His screenshot showed a test run with a smaller model. At 09:17 UTC+8 on Dec 16, the project’s Bitcoin inscription manifest still listed v0.1."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "开发者的训练计划",
+                "en": "Training plan"
+              },
+              "url": "https://x.com/tetsuoai/status/2132794473746928122"
+            },
+            {
+              "label": {
+                "zh": "模型文件清单",
+                "en": "Model manifest"
+              },
+              "url": "https://brok.agenc.ag/pieces.json"
+            }
+          ]
+        },
+        {
+          "id": "brok-one-btc",
+          "time": "2026-12-15T22:12:47+08:00",
+          "title": {
+            "zh": "一笔 148,734 聪的转账让项目钱包越过 1 BTC",
+            "en": "A 148,734-satoshi deposit takes the balance past 1 BTC"
+          },
+          "body": {
+            "zh": "在比特币区块 980282 中，Etchy 为 BROK 设置的收款地址收到 148,734 聪，余额从 0.99878192 BTC 升至 1.00026926 BTC。",
+            "en": "In Bitcoin block 980282, the address Etchy lists for BROK received 148,734 satoshis. Its balance rose from 0.99878192 BTC to 1.00026926 BTC."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "比特币转账",
+                "en": "Bitcoin transaction"
+              },
+              "url": "https://blockstream.info/tx/f8f3b6e8aeb889045eb4c07692592985b141066c58cf3b467e3ba0087000ff9b"
+            },
+            {
+              "label": {
+                "zh": "Etchy 收款设置",
+                "en": "Etchy payment settings"
+              },
+              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            }
+          ]
+        },
+        {
+          "id": "brok-claim-all",
+          "time": "2026-12-16T09:47:38+08:00",
+          "title": {
+            "zh": "自动领取手续费，意味着支持哪些项目？",
+            "en": "What does “Claim All” mean for endorsements?"
+          },
+          "body": {
+            "zh": "tetsuo 说，他的程序会用「Claim All」一次领取多个社区的手续费。就 BROK 而言，他明确支持的只有 Tetsuo 旗下的 AgenC 和 Etchy 上的 BROK 社区。",
+            "en": "Tetsuo said his software uses “Claim All” to collect fees from multiple communities at once. He said his support on BROK extends only to Tetsuo Corp’s AgenC and the Etchy BROK community."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "作者说明",
+                "en": "Creator’s statement"
+              },
+              "url": "https://x.com/tetsuoai/status/2133016165928812846"
+            }
+          ]
+        },
+        {
+          "id": "brok-dec16-deposits",
+          "time": "2026-12-16T16:53:47+08:00",
+          "title": {
+            "zh": "32 笔转账合计到账 0.11780327 BTC",
+            "en": "32 deposits totaled 0.11780327 BTC"
+          },
+          "body": {
+            "zh": "按比特币区块时间，09:45 至 16:53，Etchy 列出的 BROK 收款地址收到 32 笔已确认转账，共 0.11780327 BTC，期间没有支出。16:53 已确认余额为 1.27569491 BTC。仅凭这些转账无法确认每笔都是手续费。",
+            "en": "Between 09:45 and 16:53 UTC+8, the Bitcoin address Etchy lists for BROK received 32 confirmed transfers totaling 0.11780327 BTC and recorded no spending. Its confirmed balance at 16:53 was 1.27569491 BTC. The Bitcoin records alone cannot identify every deposit as a fee."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目资料",
+                "en": "Etchy record"
+              },
+              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "比特币收款地址",
+                "en": "Bitcoin address"
+              },
+              "url": "https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy"
+            },
+            {
+              "label": {
+                "zh": "区间最大一笔",
+                "en": "Largest deposit in the window"
+              },
+              "url": "https://blockstream.info/tx/91f2e4cfc4da1cede8ef00f923521bb9aeaf696113da72e9e34c1c30f7f606c4"
+            }
+          ]
+        },
+        {
+          "id": "brok-dec17-endorsement",
+          "time": "2026-12-17T05:57:11+08:00",
+          "title": {
+            "zh": "tetsuo 收回对 Etchy 同名币的支持",
+            "en": "Tetsuo withdraws his endorsement"
+          },
+          "body": {
+            "zh": "tetsuo 说，自己发布另一个项目 TetsuoWave 后，他和他的社区遭到部分支持者攻击。他随后明确收回对同名币的支持。",
+            "en": "Tetsuo said some supporters attacked him and his community after he released another project, TetsuoWave. He withdrew his endorsement of the token."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "tetsuo 声明",
+                "en": "Statement by tetsuo"
+              },
+              "url": "https://x.com/tetsuoai/status/2133320561006973295"
+            }
+          ]
+        },
+        {
+          "id": "brok-dec17-fees",
+          "time": "2026-12-17T09:02:25+08:00",
+          "title": {
+            "zh": "Etchy 的累计分费读数继续增加",
+            "en": "Etchy’s cumulative fee counter continued to rise"
+          },
+          "body": {
+            "zh": "08:56:50 至 09:02:25，同一代币和收款地址的 sentUnits 从 173,084,106 增至 173,205,632。两次读数只能说明这段时间内的变化。",
+            "en": "Between 08:56:50 and 09:02:25 UTC+8, sentUnits rose from 173,084,106 to 173,205,632 for the same token and recipient address. The readings cover only that interval."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Etchy 分费记录",
+                "en": "Etchy fee record"
+              },
+              "url": "https://api.etchy.fun/api/fee-router/coin?mint=2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH&btc=bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy"
+            },
+            {
+              "label": {
+                "zh": "Etchy 分费说明",
+                "en": "Etchy on fees"
+              },
+              "url": "https://x.com/EtchydotFun/status/2132850155065880729"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "zh": "12 月 17 日清晨，tetsuo 说，Etchy 找到他时，同名币已经发行。他曾公开支持这枚币，现在收回了这份支持。当天稍晚，Etchy 记录的累计分费仍有增加。",
+        "en": "On Dec 17, tetsuo said the token had already launched when Etchy contacted him. He withdrew his earlier endorsement. Etchy’s cumulative fee counter continued to rise later that morning."
+      },
+      "background": {
+        "zh": "模型和代币分处两条链。有人通过 Etchy 在比特币上创建了 BROK 符文，又通过 Etchy 让它能在 Solana 交易。下方 BROK 卡片列的是 tetsuo 分享的 Solana 地址。",
+        "en": "The model lives on Bitcoin. Etchy links the BROK Rune on Bitcoin to a token on Solana. The BROK card shows the Solana address tetsuo shared."
+      },
+      "tokens": [
+        {
+          "symbol": "BROK",
+          "name": {
+            "zh": "BROK",
+            "en": "BROK"
+          },
+          "role": {
+            "zh": "作者已撤回支持",
+            "en": "Endorsement withdrawn"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+          "relation": {
+            "zh": "这是 tetsuo 此前分享的 Etchy 链接所指的 Solana 代币。12 月 17 日，他公开撤回了对这枚币的支持。",
+            "en": "This Solana token appears in the Etchy link tetsuo shared. He withdrew his endorsement on Dec 17."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "tetsuo 声明",
+                "en": "Statement by tetsuo"
+              },
+              "url": "https://x.com/tetsuoai/status/2133320561006973295"
+            },
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            },
+            {
+              "label": {
+                "zh": "Etchy 符文页",
+                "en": "Etchy Rune page"
+              },
+              "url": "https://etchy.fun/rune/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            },
+            {
+              "label": {
+                "zh": "BROK 主池小时线",
+                "en": "BROK hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+            }
+          ],
+          "marketCap": 154924,
+          "volume": 3383739.11,
+          "volumePeriod": {
+            "zh": "DEX Screener 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
+          },
+          "change24h": -94.47,
+          "liquidity": 42390.9,
+          "asOf": "2026-12-17T10:28:01+08:00",
+          "url": "https://ave.ai/token/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH-solana",
+          "marketUrl": "https://dexscreener.com/solana/2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+        },
+        {
+          "symbol": "SI-01",
+          "name": {
+            "zh": "SI-01",
+            "en": "SI-01"
+          },
+          "role": {
+            "zh": "独立社区币",
+            "en": "Independent community token"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+          "relation": {
+            "zh": "tetsuo 分享了用 SI-01 制作的音乐演示。贴出这枚独立社区币交易池的是 @SI_01_Meme，未见模型开发者参与发行的证据。",
+            "en": "Tetsuo shared a music demo made with SI-01. The community account @SI_01_Meme linked this separate token’s pool. His involvement in its launch is unconfirmed."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "社区账号贴池",
+                "en": "Community pool link"
+              },
+              "url": "https://x.com/SI_01_Meme/status/2132265415112012138"
+            },
+            {
+              "label": {
+                "zh": "SI-01 音乐演示",
+                "en": "SI-01 music demo"
+              },
+              "url": "https://x.com/tetsuoai/status/2132207000029372430"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+            },
+            {
+              "label": {
+                "zh": "SI-01 主池小时线",
+                "en": "SI-01 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+            }
+          ],
+          "marketCap": 1401,
+          "volume": 173.35,
+          "volumePeriod": {
+            "zh": "DEX Screener 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
+          },
+          "change24h": 5.21,
+          "liquidity": 1636.74,
+          "asOf": "2026-12-17T10:28:01+08:00",
+          "url": "https://ave.ai/token/BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump-solana",
+          "marketUrl": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-17",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "panels": [
+        {
+          "title": {
+            "zh": "这笔钱会用于训练吗？",
+            "en": "Will the funds pay for training?"
+          },
+          "body": {
+            "zh": "tetsuo 表示，捐款将用于训练下一版模型。12 月 16 日 09:17，项目地址的已确认余额为 1.15655851 BTC。公开记录无法确认所有入账都来自交易费，也无法核实实际训练支出。",
+            "en": "Tetsuo said donations would fund training for the next model. The address held a confirmed 1.15655851 BTC at 09:17 UTC+8 on Dec 16. The records do not establish how much came from trading fees or how much went toward training."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模型开发者原帖",
+                "en": "Model developer’s post"
+              },
+              "url": "https://x.com/tetsuoai/status/2132255683202679009"
+            },
+            {
+              "label": {
+                "zh": "Etchy 收款设置",
+                "en": "Etchy payment settings"
+              },
+              "url": "https://api.etchy.fun/api/coins/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
+            },
+            {
+              "label": {
+                "zh": "比特币收款地址",
+                "en": "Bitcoin funding address"
+              },
+              "url": "https://blockstream.info/address/bc1qvxxr42stzjm3skzwuwg5hkrkq6ds78sk9fp6wy"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "另看 SI-01，谁贴了交易池？",
+            "en": "SI-01 came from a separate community post"
+          },
+          "body": {
+            "zh": "12 月 14 日 04:12，tetsuo 分享了用 SI-01 重制《Emerald Rush》的演示。07:46，Solana 上开出 SI-01/SOL 池。08:04，社区账号 @SI_01_Meme 贴出池链接。",
+            "en": "On Dec 14 at At 04:12, tetsuo shared a remake of “Emerald Rush” made with SI-01. Its namesake SI-01/SOL pool opened at 07:46. Community account @SI_01_Meme posted the pool link at 08:04."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "SI-01 音乐演示",
+                "en": "SI-01 music demo"
+              },
+              "url": "https://x.com/tetsuoai/status/2132207000029372430"
+            },
+            {
+              "label": {
+                "zh": "社区账号贴池",
+                "en": "Community pool link"
+              },
+              "url": "https://x.com/SI_01_Meme/status/2132265415112012138"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf"
             }
           ]
         }
@@ -4368,11 +4556,11 @@ window.AVE_DEMO_DATA = {
     }
   ],
   "featured": {
-    "id": "brok",
-    "image": "assets/tokens/brok.jpeg",
+    "id": "sheep",
+    "image": "assets/tokens/three-sheep.webp",
     "alt": {
-      "zh": "Brok 橙色发光字标",
-      "en": "Brok in orange lights"
+      "zh": "祥祥、美美和善善三只小羊",
+      "en": "The three sheep Xiangxiang, Meimei and Shanshan"
     }
   }
 };
