@@ -1,0 +1,179 @@
+【Ave Evening Brief · 12-17】
+
+BTC $44,862.88 +1.64%  ETH $1,402.73 +1.80%  BNB $431.50 +0.64%  SOL $56.28 +1.48%
+DEX volume (24h): Solana $587.53M -45.03%  BSC $723.26M -16.50%  Base $1.04B +4.63%  Ethereum $1.68B +4.51%
+Binance USDT spot and pool quotes as of 17:11 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 16 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① TOYS Christmas drive lists 203 orders for children in Los Angeles
+Souvenir launched a Christmas toy drive at 13:47 for patients at Children's Hospital Los Angeles. The team reported more than 100 gifts at 15:27 and said it had bought over 200 by 16:50.
+The website tracks each fundraising round separately. At 16:59, it marked 203 of 206 charity rounds as ordered. The remaining three had no order flag. None had a delivery timestamp.
+Sources
+The toy drive  https://x.com/SouvToyDrive/status/2133438850600931601
+First 100 gifts  https://x.com/SouvToyDrive/status/2133463994409357556
+Organizers' update  https://x.com/SouvToyDrive/status/2133485043377180782
+Order records  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $377.51K · Since launch $513.60K · Liquidity $53.70K · 24h change Unavailable
+GeckoTerminal pool volume · $655,724
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ② 吉羊羊 shares a care home visit as swaps slow in the 我羊你啊 pool
+At 14:42, the 吉羊羊 community shared a video of what it described as a visit to a care home in Leiyang, Hunan. Volunteers brought supplies and spent time with residents.
+A separate token, 我羊你啊, takes its name from a red envelope pun. The Chinese words for “sheep” and “support” sound alike. Its FXIon pool recorded 985 swaps from 09:45 to 13:15 and 694 over the next three and a half hours. Swaps in the 吉羊羊 WBNB pool fell from 813 to 418 over the same intervals.
+Sources
+Community video  https://x.com/JIYangYang_BSC/status/2133452845202776253
+Red envelope pun  https://x.com/haoduoyuvujy/status/2131677039119978952
+吉羊羊 swap log  https://bscscan.com/address/0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48#events
+我羊你啊 swap log  https://bscscan.com/address/0x248D382F41C5F2983971aE58444A9Df755DcEeB1#events
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+吉羊羊 pool  https://dexscreener.com/bsc/0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+吉羊羊 (BSC)
+MCap $1.11M · Pool 24h vol $90.22K · Liquidity $129.41K · 24h change -0.23%
+Pool: 0x675C8E2c734eB7fFA3EfB7886aC7235532A72A48
+CA: `0xfc6da610e3f1a12422ab5f46e92a2f5f41127777`
+Ave: https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc
+我羊你啊 (BSC)
+MCap $607.58K · Pool 24h vol $300.28K · Liquidity $74.79K · 24h change +44.60%
+GeckoTerminal pool volume · $284,985
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ③ BEANIE mints its 200th regular collectible, with a one-off goat on the side
+The 200th bitBeanieBabies collectible was minted on Solana at 13:05. The main collection grew from 163 at 09:45 to 217 at 16:53, leaving 1,793 of its 2,010 slots open.
+The team also introduced Goatee the Goat, a one-of-a-kind gift it says it sent to PoorGoat. The site lists these Tributes separately, outside the main collection's cap.
+Sources
+Mint No. 200  https://solscan.io/tx/3V5P66hFMsVVtHcuBtJSq7Tv9eEf3G5zxg8Qpp5bTvCdeTTiBySyGN6TdaEr6iwsvrqh5uNX3X5qZuuwLEdFia95
+Collection  https://bitbeaniebabies.com/
+Goatee the Goat  https://x.com/bitBeanies/status/2133380230001647709
+Tribute rules  https://bitbeaniebabies.com/tributes
+BEANIE GeckoTerminal  https://www.geckoterminal.com/solana/pools/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $98.30K · Since launch $1.43M · Liquidity $29.15K · 24h change Unavailable
+GeckoTerminal pool volume · $1,657,980
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ④ Two ALPHA buybacks end in burns totaling 25.25 million tokens
+At 14:43:28 a wallet bought about 11.5 million ALPHA on Solana and burned the entire purchase six seconds later. The same wallet bought another 13.7 million at 14:43:42 and burned that lot four seconds later.
+The two burns totaled 25,246,738.93 ALPHA. The project said it used half of the token's creator fees to fund the buybacks.
+Sources
+Project update  https://x.com/alphapadxyz/status/2133453374070649242
+First purchase  https://solscan.io/tx/HXEL7tZ4yLCWMi259QT9p9EzASuztL1PreBwpQe4faKaudGcgpkzWkWeiXeYYAcLMRMSKC9fsPegu6uEdfjahBU
+First burn  https://solscan.io/tx/SbKHUJTSiK89RhTD3TX5uKyLRHp2fuxMkHJ9czMx33XJb4FmBcFiM2QZbPkzdHPBQsYmAhFDr4ssGbLoX4jSo3z
+Second purchase  https://solscan.io/tx/b5fZeUt2HMKkVtUPzPoaiGfozcWHmTdCmbkz2hSxxnDQuSTdGXNYvamE95EBWqnfhCcV85oM9dPZ6SEV1NvCqKA
+Second burn  https://solscan.io/tx/2zzPJg9UuLdPuog2tt4cBDhJ7S7nctXX7tt768sqgSzHyDUxdDCyXZPNPteA6dbNb5z9CDFFvuqtm7RRXoLW44uf
+ALPHA GeckoTerminal  https://www.geckoterminal.com/solana/pools/F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61
+ALPHA pool  https://dexscreener.com/solana/F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61
+ALPHA (SOL)
+MCap $31.73K · Since launch $157.63K · Liquidity $10.56K · 24h change Unavailable
+Low pool liquidity
+GeckoTerminal pool volume · $170,721
+Pool: F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61
+CA: `FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa`
+Ave: https://ave.ai/token/FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa-solana
+
+# ⑤ HandsOn badges let visitors replay an AI product test
+HandsOn uses AI to try out products. At 15:29 it introduced a badge that builders can embed on sites that pass the test. Clicking it opens the full report and replay.
+In one replay, pressing the space bar starts a game's opening sequence. At 16:49 the team said it had raised daily testing capacity from 700 to 1,200 runs.
+Sources
+Badge release  https://x.com/usehandson/status/2133464498035888271
+Game test  https://usehandson.xyz/t/sevw6ie96
+Daily capacity  https://x.com/usehandson/status/2133484751524593708
+HandsOn GeckoTerminal  https://www.geckoterminal.com/solana/pools/BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+HandsOn pool  https://dexscreener.com/solana/BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+HandsOn (SOL)
+MCap $66.32K · Since launch $416.22K · Liquidity $16.18K · 24h change Unavailable
+Low pool liquidity
+GeckoTerminal pool volume · $447,661
+Pool: BVyaS47SUqD5pyTTRmEfiogccuQoGHRnbJf4QtrX8CS5
+CA: `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+Ave: https://ave.ai/token/H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY-solana
+
+# ⑥ QUOTA opens a usage dashboard showing 804 model requests in 24 hours
+QUOTA has published a map of eight network nodes across seven countries. A new dashboard shows which coding tools use them to reach AI models.
+At 17:00 the dashboard listed ten tools and 804 model requests over the preceding 24 hours. Of those, 367 came from pi and 127 from OpenCode.
+Sources
+Dashboard announcement  https://x.com/try_quotai/status/2133472276641399038
+Tool rankings  https://quotai.io/rankings
+Network map  https://quotai.io/status
+QUOTA GeckoTerminal  https://www.geckoterminal.com/solana/pools/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA pool  https://dexscreener.com/solana/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA (SOL)
+MCap $306.45K · Pool 24h vol $1.48M · Liquidity $37.27K · 24h change +87.73%
+Observation
+GeckoTerminal pool volume · $1,647,704
+Pool: XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+CA: `BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump`
+Ave: https://ave.ai/token/BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump-solana
+
+# ⑦ Etchy reports 4,182 Rune launches in its first 66 days
+Etchy lets users launch and trade Runes, assets issued on Bitcoin. In its day 66 update at 16:50, the team reported 4,182 launches.
+The platform put lifetime trading volume at $127 million, up from the $125 million it reported this morning. The card below tracks only the main pool for the ETCHY token on Solana.
+Sources
+Day 66 update  https://x.com/EtchydotFun/status/2133485018294923729
+Morning volume update  https://x.com/EtchydotFun/status/2133296255598027040
+Platform and token  https://x.com/EtchydotFun/status/2110049811584192954
+ETCHY pool  https://dexscreener.com/solana/A17Ssu23iAdcwLx5YkZ7QxpgdLptpcsegfL9dBZJPhx2
+ETCHY (SOL)
+MCap $3.75M · Pool 24h vol $254.80K · Liquidity $168.61K · 24h change -43.45%
+Observation
+Pool: A17Ssu23iAdcwLx5YkZ7QxpgdLptpcsegfL9dBZJPhx2
+CA: `GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH`
+Ave: https://ave.ai/token/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH-solana
+
+# ⑧ Afterparty lets players search and upvote ideas in the game
+Afterparty invites players to help shape the game. Version 204, released at 16:26, adds a panel where players can search existing suggestions, filter them and upvote the ideas they like.
+Sources
+Release history  https://www.afterparty.world/api/history
+Game  https://game.afterparty.world/
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $37.61K · Pool 24h vol $123.84K · Liquidity $12.38K · 24h change +14.30%
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $132,867
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑨ Gifted Stock sets aside 100 Base mystery boxes for 50 winners
+Gifted Stock said today that the second round of its Inphinity campaign is still open. The prize pool consists of 100 mystery boxes on Base. Each of 50 winners will receive two boxes. The campaign runs through December 24.
+GoPlus did not return a sell-all check for BOX.
+Sources
+Campaign update  https://x.com/giftedstock/status/2133404929020805606
+Prize details  https://www.giftedstock.com/campaign/inphinity/0mobn
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $68.33K · Pool 24h vol $10.49K · Liquidity $32.64K · 24h change -10.96%
+Observation
+GoPlus check incomplete
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑩ LAST passes 100,000 votes in round five ahead of the 20:00 cutoff
+In Last Country Standing, the country with the most votes is eliminated. Round five went from 18,842 votes at 08:54 to 106,244 at 16:52, an increase of 87,402. Voting closes at 20:00.
+Sources
+Live tally  https://lastcountry.pages.dev/api/lcs/state
+Game rules  https://lastcountry.pages.dev/
+LAST GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST pool  https://dexscreener.com/solana/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST (SOL)
+MCap $53.33K · Pool 24h vol $258.93K · Liquidity $15.36K · 24h change -78.05%
+Observation
+Low pool liquidity
+GeckoTerminal pool volume · $289,996
+Pool: 4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA: `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave: https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+For information only. Not investment advice. · ave.ai
