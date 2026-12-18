@@ -1,6 +1,6 @@
 window.AVE_EVENT_HEAT = {
-  "asOf": "2026-12-18T18:45:04+08:00",
-  "cohortSize": 1,
+  "asOf": "2026-12-18T22:28:16+08:00",
+  "cohortSize": 39,
   "events": {
     "flock-coin": {
       "sourceCount": 0,
@@ -13,9 +13,9 @@ window.AVE_EVENT_HEAT = {
     },
     "flock-ticker": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2131483174656233876",
         "url": "https://x.com/TraderWOP/status/2131483174656233876",
@@ -25,20 +25,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 3
         },
         "publishedAt": "2026-12-12T04:16:04+08:00",
-        "sampledAt": "2026-12-18T18:43:51+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:26:59+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 16,
+          "replies": 2,
+          "reposts": 3
+        },
+        "baselineAt": "2026-12-17T22:25:21+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-ding-reply": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2131490869626769417",
         "url": "https://x.com/TraderWOP/status/2131490869626769417",
@@ -48,14 +52,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 0
         },
         "publishedAt": "2026-12-12T04:46:39+08:00",
-        "sampledAt": "2026-12-18T18:43:51+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:00+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 6,
+          "replies": 2,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:21+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-ji": {
       "sourceCount": 0,
@@ -68,9 +76,9 @@ window.AVE_EVENT_HEAT = {
     },
     "flock-packet": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2131677039119978952",
         "url": "https://x.com/haoduoyuvujy/status/2131677039119978952",
@@ -80,20 +88,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 11
         },
         "publishedAt": "2026-12-12T17:06:25+08:00",
-        "sampledAt": "2026-12-18T18:43:51+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:00+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 50,
+          "replies": 28,
+          "reposts": 11
+        },
+        "baselineAt": "2026-12-17T22:25:22+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-packet-reply": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2131681602380148907",
         "url": "https://x.com/haoduoyuvujy/status/2131681602380148907",
@@ -103,43 +115,51 @@ window.AVE_EVENT_HEAT = {
           "reposts": 1
         },
         "publishedAt": "2026-12-12T17:24:33+08:00",
-        "sampledAt": "2026-12-18T18:43:51+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:26:59+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 9,
+          "replies": 1,
+          "reposts": 1
+        },
+        "baselineAt": "2026-12-17T22:25:22+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-film": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 72,
+      "delta": 1,
       "post": {
-        "id": "2131753890316202061",
-        "url": "https://x.com/bnxiaoyv/status/2131753890316202061",
+        "id": "2131687026135118027",
+        "url": "https://x.com/sakakimay1995/status/2131687026135118027",
         "counts": {
-          "likes": 26,
-          "replies": 4,
-          "reposts": 2
+          "likes": 35,
+          "replies": 11,
+          "reposts": 9
         },
-        "publishedAt": "2026-12-12T22:11:48+08:00",
-        "sampledAt": "2026-12-18T18:43:54+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-12-12T17:46:06+08:00",
+        "sampledAt": "2026-12-18T22:27:03+08:00",
+        "delta": 1,
+        "baselineCounts": {
+          "likes": 34,
+          "replies": 11,
+          "reposts": 9
+        },
+        "baselineAt": "2026-12-17T22:25:25+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-art": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 82,
+      "delta": 3,
       "post": {
         "id": "2131923679567343893",
         "url": "https://x.com/iqEaB4oozl43429/status/2131923679567343893",
@@ -149,20 +169,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 6
         },
         "publishedAt": "2026-12-13T09:26:29+08:00",
-        "sampledAt": "2026-12-18T18:43:55+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:04+08:00",
+        "delta": 3,
+        "baselineCounts": {
+          "likes": 11,
+          "replies": 1,
+          "reposts": 5
+        },
+        "baselineAt": "2026-12-17T22:25:26+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-stickers": {
       "sourceCount": 3,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 3,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2132034863150871001",
         "url": "https://x.com/JIYangYang_BSC/status/2132034863150871001",
@@ -172,20 +196,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 0
         },
         "publishedAt": "2026-12-13T16:48:17+08:00",
-        "sampledAt": "2026-12-18T18:43:57+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:07+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 2,
+          "replies": 0,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:27+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-contact": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2132136285775233374",
         "url": "https://x.com/iqEaB4oozl43429/status/2132136285775233374",
@@ -195,14 +223,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 1
         },
         "publishedAt": "2026-12-13T23:31:18+08:00",
-        "sampledAt": "2026-12-18T18:43:58+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:07+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 25,
+          "replies": 5,
+          "reposts": 1
+        },
+        "baselineAt": "2026-12-17T22:25:29+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-volume": {
       "sourceCount": 0,
@@ -215,9 +247,9 @@ window.AVE_EVENT_HEAT = {
     },
     "flock-explainer": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2132169491882934605",
         "url": "https://x.com/JIYangYang_BSC/status/2132169491882934605",
@@ -227,20 +259,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 0
         },
         "publishedAt": "2026-12-14T01:43:15+08:00",
-        "sampledAt": "2026-12-18T18:44:01+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:10+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 5,
+          "replies": 0,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:29+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-maker": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2132252956439298090",
         "url": "https://x.com/goatcoinonbsc/status/2132252956439298090",
@@ -250,14 +286,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 4
         },
         "publishedAt": "2026-12-14T07:14:54+08:00",
-        "sampledAt": "2026-12-18T18:44:01+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:10+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 17,
+          "replies": 0,
+          "reposts": 4
+        },
+        "baselineAt": "2026-12-17T22:25:29+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "flock-nine-hours": {
       "sourceCount": 0,
@@ -279,26 +319,30 @@ window.AVE_EVENT_HEAT = {
     },
     "sheep-dec17-four": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 96,
+      "delta": 24,
       "post": {
         "id": "2133290897488175108",
         "url": "https://x.com/YearofGoat_BSC/status/2133290897488175108",
         "counts": {
-          "likes": 22,
-          "replies": 18,
+          "likes": 23,
+          "replies": 19,
           "reposts": 0
         },
         "publishedAt": "2026-12-17T03:59:19+08:00",
-        "sampledAt": "2026-12-18T18:44:02+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:11+08:00",
+        "delta": 24,
+        "baselineCounts": {
+          "likes": 10,
+          "replies": 8,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:31+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "sheep-dec17-pool": {
       "sourceCount": 0,
@@ -311,9 +355,9 @@ window.AVE_EVENT_HEAT = {
     },
     "sheep-dec17-visit": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 86,
+      "delta": 4,
       "post": {
         "id": "2133452845202776253",
         "url": "https://x.com/JIYangYang_BSC/status/2133452845202776253",
@@ -323,14 +367,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 1
         },
         "publishedAt": "2026-12-17T14:42:50+08:00",
-        "sampledAt": "2026-12-18T18:44:02+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:11+08:00",
+        "delta": 4,
+        "baselineCounts": {
+          "likes": 2,
+          "replies": 0,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:33+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "sheep-dec17-window": {
       "sourceCount": 0,
@@ -343,26 +391,30 @@ window.AVE_EVENT_HEAT = {
     },
     "sheep-dec17-split": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 96,
+      "delta": 24,
       "post": {
         "id": "2133290897488175108",
         "url": "https://x.com/YearofGoat_BSC/status/2133290897488175108",
         "counts": {
-          "likes": 22,
-          "replies": 18,
+          "likes": 23,
+          "replies": 19,
           "reposts": 0
         },
         "publishedAt": "2026-12-17T03:59:19+08:00",
-        "sampledAt": "2026-12-18T18:44:02+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:11+08:00",
+        "delta": 24,
+        "baselineCounts": {
+          "likes": 10,
+          "replies": 8,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:31+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "sheep-dec17-mian-listings": {
       "sourceCount": 0,
@@ -393,26 +445,30 @@ window.AVE_EVENT_HEAT = {
     },
     "fang-sheep-2133590424640217151": {
       "sourceCount": 4,
-      "measuredCount": 2,
-      "score": null,
-      "delta": null,
+      "measuredCount": 4,
+      "score": 89,
+      "delta": 18,
       "post": {
-        "id": "2131677039119978952",
-        "url": "https://x.com/haoduoyuvujy/status/2131677039119978952",
+        "id": "2133590035354300833",
+        "url": "https://x.com/haoduoyuvujy/status/2133590035354300833",
         "counts": {
-          "likes": 50,
-          "replies": 28,
-          "reposts": 11
+          "likes": 11,
+          "replies": 6,
+          "reposts": 1
         },
-        "publishedAt": "2026-12-12T17:06:25+08:00",
-        "sampledAt": "2026-12-18T18:43:51+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-12-17T23:47:59+08:00",
+        "sampledAt": "2026-12-18T22:27:14+08:00",
+        "delta": 18,
+        "baselineCounts": {
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T23:47:59+08:00",
+        "windowKind": "since-publication"
       },
-      "status": "sampling",
-      "reason": "incomplete-sample"
+      "status": "ranked",
+      "reason": "none"
     },
     "shan-mianmian-5384-swaps-139972790": {
       "sourceCount": 0,
@@ -426,19 +482,19 @@ window.AVE_EVENT_HEAT = {
     "sheep-puns-2133855774640382182": {
       "sourceCount": 3,
       "measuredCount": 3,
-      "score": null,
-      "delta": 0,
+      "score": 72,
+      "delta": 1,
       "post": {
         "id": "2133855774640382182",
         "url": "https://x.com/haoduoyuvujy/status/2133855774640382182",
         "counts": {
-          "likes": 0,
+          "likes": 1,
           "replies": 0,
           "reposts": 0
         },
         "publishedAt": "2026-12-18T17:23:56+08:00",
-        "sampledAt": "2026-12-18T18:44:08+08:00",
-        "delta": 0,
+        "sampledAt": "2026-12-18T22:27:18+08:00",
+        "delta": 1,
         "baselineCounts": {
           "likes": 0,
           "replies": 0,
@@ -447,10 +503,19 @@ window.AVE_EVENT_HEAT = {
         "baselineAt": "2026-12-18T17:23:56+08:00",
         "windowKind": "since-publication"
       },
-      "status": "measured",
+      "status": "ranked",
       "reason": "none"
     },
     "sheep-three-pools-20261218-1800": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
+    "sheep-ji-swaps-20261218-2200": {
       "sourceCount": 0,
       "measuredCount": 0,
       "score": null,
@@ -470,9 +535,9 @@ window.AVE_EVENT_HEAT = {
     },
     "brok-test": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2132199164234936333",
         "url": "https://x.com/tetsuoai/status/2132199164234936333",
@@ -482,14 +547,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 158
         },
         "publishedAt": "2026-12-14T03:41:09+08:00",
-        "sampledAt": "2026-12-18T18:44:08+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:18+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 1196,
+          "replies": 86,
+          "reposts": 158
+        },
+        "baselineAt": "2026-12-17T22:25:33+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "brok-link": {
       "sourceCount": 1,
@@ -511,26 +580,30 @@ window.AVE_EVENT_HEAT = {
     },
     "brok-billion": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 92,
+      "delta": 19,
       "post": {
         "id": "2132794473746928122",
         "url": "https://x.com/tetsuoai/status/2132794473746928122",
         "counts": {
-          "likes": 1222,
-          "replies": 170,
+          "likes": 1224,
+          "replies": 172,
           "reposts": 238
         },
         "publishedAt": "2026-12-15T19:06:42+08:00",
-        "sampledAt": "2026-12-18T18:44:10+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:19+08:00",
+        "delta": 19,
+        "baselineCounts": {
+          "likes": 1213,
+          "replies": 168,
+          "reposts": 234
+        },
+        "baselineAt": "2026-12-17T22:25:33+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "brok-one-btc": {
       "sourceCount": 0,
@@ -561,32 +634,36 @@ window.AVE_EVENT_HEAT = {
     },
     "brok-dec17-endorsement": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 100,
+      "delta": 103,
       "post": {
         "id": "2133320561006973295",
         "url": "https://x.com/tetsuoai/status/2133320561006973295",
         "counts": {
-          "likes": 1222,
+          "likes": 1226,
           "replies": 290,
           "reposts": 160
         },
         "publishedAt": "2026-12-17T05:57:11+08:00",
-        "sampledAt": "2026-12-18T18:44:12+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:22+08:00",
+        "delta": 103,
+        "baselineCounts": {
+          "likes": 1136,
+          "replies": 287,
+          "reposts": 150
+        },
+        "baselineAt": "2026-12-17T22:25:37+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "brok-dec17-fees": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 79,
+      "delta": 2,
       "post": {
         "id": "2132850155065880729",
         "url": "https://x.com/EtchydotFun/status/2132850155065880729",
@@ -596,14 +673,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 73
         },
         "publishedAt": "2026-12-15T22:47:58+08:00",
-        "sampledAt": "2026-12-18T18:44:13+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:22+08:00",
+        "delta": 2,
+        "baselineCounts": {
+          "likes": 349,
+          "replies": 52,
+          "reposts": 73
+        },
+        "baselineAt": "2026-12-17T22:25:37+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "gta-01": {
       "sourceCount": 2,
@@ -652,24 +733,10 @@ window.AVE_EVENT_HEAT = {
     },
     "gta-06": {
       "sourceCount": 2,
-      "measuredCount": 0,
+      "measuredCount": 1,
       "score": null,
       "delta": null,
-      "post": {
-        "id": "2123227257842057513",
-        "url": "https://x.com/DCTY_VI/status/2123227257842057513",
-        "counts": {
-          "likes": 127,
-          "replies": 28,
-          "reposts": 30
-        },
-        "publishedAt": "2026-11-19T09:30:00+08:00",
-        "sampledAt": "2026-12-18T18:44:21+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
-      },
+      "post": null,
       "status": "sampling",
       "reason": "incomplete-sample"
     },
@@ -693,26 +760,30 @@ window.AVE_EVENT_HEAT = {
     },
     "suica-02": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
-        "id": "2122922859513405587",
-        "url": "https://x.com/suicarabbitcto/status/2122922859513405587",
+        "id": "2122927269958353035",
+        "url": "https://x.com/suicarabbitcto/status/2122927269958353035",
         "counts": {
-          "likes": 435,
-          "replies": 3,
-          "reposts": 86
+          "likes": 12,
+          "replies": 0,
+          "reposts": 0
         },
-        "publishedAt": "2026-11-18T13:20:26+08:00",
-        "sampledAt": "2026-12-18T18:44:24+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-11-18T13:37:57+08:00",
+        "sampledAt": "2026-12-18T22:27:35+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 12,
+          "replies": 0,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:47+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "anthropic-01": {
       "sourceCount": 0,
@@ -725,9 +796,9 @@ window.AVE_EVENT_HEAT = {
     },
     "anthropic-02": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2122995414072762528",
         "url": "https://x.com/BinanceWallet/status/2122995414072762528",
@@ -737,14 +808,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 29
         },
         "publishedAt": "2026-11-18T18:08:44+08:00",
-        "sampledAt": "2026-12-18T18:44:25+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:35+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 311,
+          "replies": 63,
+          "reposts": 29
+        },
+        "baselineAt": "2026-12-17T22:25:49+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "anthropic-03": {
       "sourceCount": 1,
@@ -760,14 +835,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 70
         },
         "publishedAt": "2026-11-19T04:03:52+08:00",
-        "sampledAt": "2026-12-18T18:44:25+08:00",
+        "sampledAt": "2026-12-18T22:27:35+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 602,
+          "replies": 106,
+          "reposts": 70
+        },
+        "baselineAt": "2026-12-17T22:25:50+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "anthropic-04": {
       "sourceCount": 0,
@@ -792,14 +871,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 44
         },
         "publishedAt": "2026-11-11T14:17:47+08:00",
-        "sampledAt": "2026-12-18T18:44:28+08:00",
+        "sampledAt": "2026-12-18T22:27:38+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 305,
+          "replies": 169,
+          "reposts": 44
+        },
+        "baselineAt": "2026-12-17T22:25:54+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "gang-02": {
       "sourceCount": 1,
@@ -815,37 +898,45 @@ window.AVE_EVENT_HEAT = {
           "reposts": 4
         },
         "publishedAt": "2026-11-13T01:30:00+08:00",
-        "sampledAt": "2026-12-18T18:44:28+08:00",
+        "sampledAt": "2026-12-18T22:27:39+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 82,
+          "replies": 62,
+          "reposts": 4
+        },
+        "baselineAt": "2026-12-17T22:25:53+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "gang-03": {
       "sourceCount": 3,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 3,
+      "score": 0,
+      "delta": 0,
       "post": {
-        "id": "2121286974040584474",
-        "url": "https://x.com/gamelifememe/status/2121286974040584474",
+        "id": "2121644532744040757",
+        "url": "https://x.com/gamelifememe/status/2121644532744040757",
         "counts": {
-          "likes": 17,
-          "replies": 11,
-          "reposts": 0
+          "likes": 5,
+          "replies": 3,
+          "reposts": 1
         },
-        "publishedAt": "2026-11-14T01:00:00+08:00",
-        "sampledAt": "2026-12-18T18:44:28+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-11-15T00:40:49+08:00",
+        "sampledAt": "2026-12-18T22:27:42+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 5,
+          "replies": 3,
+          "reposts": 1
+        },
+        "baselineAt": "2026-12-17T22:25:57+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "gang-04": {
       "sourceCount": 0,
@@ -858,55 +949,63 @@ window.AVE_EVENT_HEAT = {
     },
     "gang-05": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
-        "id": "2122704803092742188",
-        "url": "https://x.com/gangdotfun/status/2122704803092742188",
+        "id": "2122704810185212244",
+        "url": "https://x.com/gangdotfun/status/2122704810185212244",
         "counts": {
-          "likes": 82,
-          "replies": 67,
-          "reposts": 6
+          "likes": 9,
+          "replies": 5,
+          "reposts": 0
         },
-        "publishedAt": "2026-11-17T22:53:57+08:00",
-        "sampledAt": "2026-12-18T18:44:32+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-11-17T22:53:59+08:00",
+        "sampledAt": "2026-12-18T22:27:43+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 9,
+          "replies": 5,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:25:58+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "gang-06": {
       "sourceCount": 3,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 3,
+      "score": 0,
+      "delta": 0,
       "post": {
-        "id": "2122978128871993752",
-        "url": "https://x.com/gangdotfun/status/2122978128871993752",
+        "id": "2122978129723449552",
+        "url": "https://x.com/gangdotfun/status/2122978129723449552",
         "counts": {
-          "likes": 72,
-          "replies": 65,
-          "reposts": 8
+          "likes": 11,
+          "replies": 6,
+          "reposts": 0
         },
         "publishedAt": "2026-11-18T17:00:03+08:00",
-        "sampledAt": "2026-12-18T18:44:35+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:46+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 11,
+          "replies": 6,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:26:02+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "agent-id-01": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2122489843620119026",
         "url": "https://x.com/jagerbnb_/status/2122489843620119026",
@@ -916,20 +1015,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 22
         },
         "publishedAt": "2026-11-17T08:39:47+08:00",
-        "sampledAt": "2026-12-18T18:44:36+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:47+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 65,
+          "replies": 23,
+          "reposts": 22
+        },
+        "baselineAt": "2026-12-17T22:26:02+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "agent-id-02": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 72,
+      "delta": 1,
       "post": {
         "id": "2122973166758945045",
         "url": "https://x.com/BinanceWallet/status/2122973166758945045",
@@ -939,20 +1042,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 171
         },
         "publishedAt": "2026-11-18T16:40:20+08:00",
-        "sampledAt": "2026-12-18T18:44:39+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:49+08:00",
+        "delta": 1,
+        "baselineCounts": {
+          "likes": 987,
+          "replies": 311,
+          "reposts": 171
+        },
+        "baselineAt": "2026-12-17T22:26:03+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "agent-id-03": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2122971952478580816",
         "url": "https://x.com/jagerbnb_/status/2122971952478580816",
@@ -962,43 +1069,51 @@ window.AVE_EVENT_HEAT = {
           "reposts": 11
         },
         "publishedAt": "2026-11-18T16:35:31+08:00",
-        "sampledAt": "2026-12-18T18:44:39+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:50+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 54,
+          "replies": 34,
+          "reposts": 11
+        },
+        "baselineAt": "2026-12-17T22:26:04+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "agent-id-04": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
-        "id": "2123022557188382819",
-        "url": "https://x.com/jagerbnb_/status/2123022557188382819",
+        "id": "2123044892637323395",
+        "url": "https://x.com/jagerbnb_/status/2123044892637323395",
         "counts": {
-          "likes": 47,
-          "replies": 45,
-          "reposts": 9
+          "likes": 69,
+          "replies": 33,
+          "reposts": 27
         },
-        "publishedAt": "2026-11-18T19:56:36+08:00",
-        "sampledAt": "2026-12-18T18:44:40+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-11-18T21:25:21+08:00",
+        "sampledAt": "2026-12-18T22:27:53+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 69,
+          "replies": 33,
+          "reposts": 27
+        },
+        "baselineAt": "2026-12-17T22:26:07+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "agent-id-05": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2123246671664718031",
         "url": "https://x.com/jagerbnb_/status/2123246671664718031",
@@ -1008,14 +1123,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 15
         },
         "publishedAt": "2026-11-19T10:47:09+08:00",
-        "sampledAt": "2026-12-18T18:44:43+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:54+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 71,
+          "replies": 16,
+          "reposts": 15
+        },
+        "baselineAt": "2026-12-17T22:26:08+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "agent-id-06": {
       "sourceCount": 0,
@@ -1028,26 +1147,30 @@ window.AVE_EVENT_HEAT = {
     },
     "jacket-01": {
       "sourceCount": 2,
-      "measuredCount": 0,
+      "measuredCount": 1,
       "score": null,
       "delta": null,
       "post": {
         "id": "2122726005219737649",
         "url": "https://x.com/JensenHuang/status/2122726005219737649",
         "counts": {
-          "likes": 1184534,
-          "replies": 66359,
-          "reposts": 122117
+          "likes": 1184540,
+          "replies": 66356,
+          "reposts": 122114
         },
         "publishedAt": "2026-11-18T00:18:12+08:00",
-        "sampledAt": "2026-12-18T18:44:43+08:00",
+        "sampledAt": "2026-12-18T22:27:54+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 1184646,
+          "replies": 66344,
+          "reposts": 122139
+        },
+        "baselineAt": "2026-12-17T22:26:09+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "incomplete-sample"
     },
     "jacket-02": {
       "sourceCount": 0,
@@ -1076,19 +1199,23 @@ window.AVE_EVENT_HEAT = {
         "id": "2123188895986733367",
         "url": "https://x.com/dealbook/status/2123188895986733367",
         "counts": {
-          "likes": 530,
+          "likes": 529,
           "replies": 49,
-          "reposts": 61
+          "reposts": 60
         },
         "publishedAt": "2026-11-19T06:57:34+08:00",
-        "sampledAt": "2026-12-18T18:44:46+08:00",
+        "sampledAt": "2026-12-18T22:27:57+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 531,
+          "replies": 49,
+          "reposts": 62
+        },
+        "baselineAt": "2026-12-17T22:26:11+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "jacket-05": {
       "sourceCount": 0,
@@ -1101,9 +1228,9 @@ window.AVE_EVENT_HEAT = {
     },
     "jacket-1124-mint": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2125059330374582284",
         "url": "https://x.com/donjensenx/status/2125059330374582284",
@@ -1113,20 +1240,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 1
         },
         "publishedAt": "2026-11-24T10:50:00+08:00",
-        "sampledAt": "2026-12-18T18:44:46+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:57+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 13,
+          "replies": 10,
+          "reposts": 1
+        },
+        "baselineAt": "2026-12-17T22:26:12+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "jacket-1124-reply": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2125075700281663953",
         "url": "https://x.com/fourdotmemezh/status/2125075700281663953",
@@ -1136,20 +1267,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 0
         },
         "publishedAt": "2026-11-24T11:55:03+08:00",
-        "sampledAt": "2026-12-18T18:44:46+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:58+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 4,
+          "replies": 2,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:26:13+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "jacket-1124-art": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2125138156630823169",
         "url": "https://x.com/donjensenx/status/2125138156630823169",
@@ -1159,18 +1294,22 @@ window.AVE_EVENT_HEAT = {
           "reposts": 0
         },
         "publishedAt": "2026-11-24T16:03:14+08:00",
-        "sampledAt": "2026-12-18T18:44:47+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:27:58+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 73,
+          "replies": 75,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:26:13+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "pump-01": {
       "sourceCount": 3,
-      "measuredCount": 0,
+      "measuredCount": 2,
       "score": null,
       "delta": null,
       "post": {
@@ -1179,17 +1318,21 @@ window.AVE_EVENT_HEAT = {
         "counts": {
           "likes": 612,
           "replies": 307,
-          "reposts": 68
+          "reposts": 67
         },
         "publishedAt": "2026-11-19T01:22:06+08:00",
-        "sampledAt": "2026-12-18T18:44:49+08:00",
+        "sampledAt": "2026-12-18T22:28:00+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 612,
+          "replies": 307,
+          "reposts": 68
+        },
+        "baselineAt": "2026-12-17T22:26:15+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "incomplete-sample"
     },
     "katia-01": {
       "sourceCount": 1,
@@ -1205,14 +1348,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 212
         },
         "publishedAt": "2026-11-15T18:33:51+08:00",
-        "sampledAt": "2026-12-18T18:44:50+08:00",
+        "sampledAt": "2026-12-18T22:28:02+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 1386,
+          "replies": 120,
+          "reposts": 212
+        },
+        "baselineAt": "2026-12-17T22:26:18+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "katia-02": {
       "sourceCount": 2,
@@ -1223,25 +1370,29 @@ window.AVE_EVENT_HEAT = {
         "id": "2122576221846253837",
         "url": "https://x.com/elonmusk/status/2122576221846253837",
         "counts": {
-          "likes": 36933,
+          "likes": 36938,
           "replies": 2439,
-          "reposts": 4375
+          "reposts": 4373
         },
         "publishedAt": "2026-11-17T14:23:01+08:00",
-        "sampledAt": "2026-12-18T18:44:53+08:00",
+        "sampledAt": "2026-12-18T22:28:04+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 36939,
+          "replies": 2439,
+          "reposts": 4377
+        },
+        "baselineAt": "2026-12-17T22:26:19+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "katia-03": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2122859688551498129",
         "url": "https://x.com/KatiaMemeX/status/2122859688551498129",
@@ -1251,20 +1402,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 1
         },
         "publishedAt": "2026-11-18T09:09:25+08:00",
-        "sampledAt": "2026-12-18T18:44:53+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:28:05+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 46,
+          "replies": 49,
+          "reposts": 1
+        },
+        "baselineAt": "2026-12-17T22:26:21+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "zreal-01": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2016037141827223583",
         "url": "https://x.com/ZReaL_OFFICIAL/status/2016037141827223583",
@@ -1274,18 +1429,22 @@ window.AVE_EVENT_HEAT = {
           "reposts": 46
         },
         "publishedAt": "2026-01-27T14:34:45+08:00",
-        "sampledAt": "2026-12-18T18:44:53+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:28:05+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 129,
+          "replies": 11,
+          "reposts": 46
+        },
+        "baselineAt": "2026-12-17T22:26:21+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "zreal-02": {
       "sourceCount": 2,
-      "measuredCount": 0,
+      "measuredCount": 1,
       "score": null,
       "delta": null,
       "post": {
@@ -1297,14 +1456,18 @@ window.AVE_EVENT_HEAT = {
           "reposts": 8
         },
         "publishedAt": "2026-11-18T21:36:29+08:00",
-        "sampledAt": "2026-12-18T18:44:54+08:00",
+        "sampledAt": "2026-12-18T22:28:06+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 47,
+          "replies": 2,
+          "reposts": 9
+        },
+        "baselineAt": "2026-12-17T22:26:22+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "incomplete-sample"
     },
     "venice-01": {
       "sourceCount": 1,
@@ -1320,20 +1483,24 @@ window.AVE_EVENT_HEAT = {
           "reposts": 50
         },
         "publishedAt": "2026-11-16T01:51:56+08:00",
-        "sampledAt": "2026-12-18T18:44:56+08:00",
+        "sampledAt": "2026-12-18T22:28:08+08:00",
         "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "baselineCounts": {
+          "likes": 733,
+          "replies": 43,
+          "reposts": 50
+        },
+        "baselineAt": "2026-12-17T22:26:22+08:00",
+        "windowKind": "previous-observation"
       },
       "status": "sampling",
-      "reason": "missing-baseline"
+      "reason": "counter-decrease"
     },
     "venice-02": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2122405122001223717",
         "url": "https://x.com/AskVenice/status/2122405122001223717",
@@ -1343,37 +1510,45 @@ window.AVE_EVENT_HEAT = {
           "reposts": 38
         },
         "publishedAt": "2026-11-17T03:03:08+08:00",
-        "sampledAt": "2026-12-18T18:44:57+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:28:09+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 248,
+          "replies": 24,
+          "reposts": 38
+        },
+        "baselineAt": "2026-12-17T22:26:25+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "venice-03": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
-        "id": "2122815571658158468",
-        "url": "https://x.com/AskVenice/status/2122815571658158468",
+        "id": "2122848048649031796",
+        "url": "https://x.com/AskVenice/status/2122848048649031796",
         "counts": {
-          "likes": 136,
-          "replies": 20,
-          "reposts": 16
+          "likes": 96,
+          "replies": 4,
+          "reposts": 10
         },
-        "publishedAt": "2026-11-18T06:14:06+08:00",
-        "sampledAt": "2026-12-18T18:44:57+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-11-18T08:23:10+08:00",
+        "sampledAt": "2026-12-18T22:28:10+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 96,
+          "replies": 4,
+          "reposts": 10
+        },
+        "baselineAt": "2026-12-17T22:26:26+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "grokia-1124-pool": {
       "sourceCount": 1,
@@ -1395,9 +1570,9 @@ window.AVE_EVENT_HEAT = {
     },
     "nohr-1124-skit": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 0,
+      "delta": 0,
       "post": {
         "id": "2125146653669941308",
         "url": "https://x.com/nohrfun/status/2125146653669941308",
@@ -1407,43 +1582,51 @@ window.AVE_EVENT_HEAT = {
           "reposts": 0
         },
         "publishedAt": "2026-11-24T16:37:00+08:00",
-        "sampledAt": "2026-12-18T18:45:01+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:28:13+08:00",
+        "delta": 0,
+        "baselineCounts": {
+          "likes": 11,
+          "replies": 8,
+          "reposts": 0
+        },
+        "baselineAt": "2026-12-17T22:26:29+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "jimmy-1124-community": {
       "sourceCount": 2,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 2,
+      "score": 86,
+      "delta": 4,
       "post": {
-        "id": "2125068540386639883",
-        "url": "https://x.com/JimmyRustlesSOL/status/2125068540386639883",
+        "id": "2124990920072499212",
+        "url": "https://x.com/JimmyRustlesSOL/status/2124990920072499212",
         "counts": {
-          "likes": 39,
-          "replies": 8,
-          "reposts": 7
+          "likes": 784,
+          "replies": 160,
+          "reposts": 190
         },
-        "publishedAt": "2026-11-24T11:26:36+08:00",
-        "sampledAt": "2026-12-18T18:45:04+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "publishedAt": "2026-11-24T06:18:10+08:00",
+        "sampledAt": "2026-12-18T22:28:16+08:00",
+        "delta": 4,
+        "baselineCounts": {
+          "likes": 782,
+          "replies": 160,
+          "reposts": 188
+        },
+        "baselineAt": "2026-12-17T22:26:32+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     },
     "jimmy-1124-mint": {
       "sourceCount": 1,
-      "measuredCount": 0,
-      "score": null,
-      "delta": null,
+      "measuredCount": 1,
+      "score": 72,
+      "delta": 1,
       "post": {
         "id": "2125137344001151429",
         "url": "https://x.com/JimmyRustlesSOL/status/2125137344001151429",
@@ -1453,15 +1636,19 @@ window.AVE_EVENT_HEAT = {
           "reposts": 10
         },
         "publishedAt": "2026-11-24T16:00:00+08:00",
-        "sampledAt": "2026-12-18T18:45:04+08:00",
-        "delta": null,
-        "baselineCounts": null,
-        "baselineAt": null,
-        "windowKind": null
+        "sampledAt": "2026-12-18T22:28:16+08:00",
+        "delta": 1,
+        "baselineCounts": {
+          "likes": 71,
+          "replies": 13,
+          "reposts": 10
+        },
+        "baselineAt": "2026-12-17T22:26:33+08:00",
+        "windowKind": "previous-observation"
       },
-      "status": "sampling",
-      "reason": "missing-baseline"
+      "status": "ranked",
+      "reason": "none"
     }
   },
-  "catalogSha256": "ba67b146bff285cbee2cb905f299d04668ee578cc91fbdd3f0c216d871997566"
+  "catalogSha256": "74e60ec787a94794c2ab6e93a347625f336e3a01272713720ceb3f058c41db45"
 };
