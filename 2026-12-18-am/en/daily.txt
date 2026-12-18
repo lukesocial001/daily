@@ -1,0 +1,186 @@
+【Ave Morning Brief · 12-18】
+
+BTC $45,306.43 +1.71%  ETH $1,450.79 +5.27%  BNB $439.50 +1.67%  SOL $56.38 +3.43%
+DEX volume (24h): Solana $407.38M -64.13%  BSC $425.23M -41.21%  Base $1.06B +2.40%  Ethereum $1.31B -22.20%
+Binance USDT spot and pool quotes as of 09:20 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 17 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① Several BSC tokens share a name with a Spring Festival Gala mascot
+Last night, CCTV introduced the three sheep mascots for its 2027 Spring Festival Gala. Their names are Mei Mianmian, Xiang Mianmian and Shan Mianmian. Several community tokens on BSC adopted the name Shan Mianmian.
+The token below has a contract starting with 0x5384. Its community listing on Flap links to a separate CCTV News report. Its main pool, paired with POPMARTB, recorded 35,394 swaps from the first one at 18:32 yesterday through 08:55 today.
+Sources
+CCTV News  https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml
+Community listing  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+First swap  https://bscscan.com/tx/0xced0e95413bdb935e972d6dd783776a526fb9b538e9a95ce06a0f27a665aa7ca
+Pool events  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $1.07M · Since launch $3.03M · Liquidity $108.36K · 24h change Unavailable
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ② The red envelope joke gets a sequel and a new contract
+The red envelope meme 我羊你啊 played on a movie line meaning “I’ll support you.” The character for sheep, 羊, replaced the similar-sounding 养. At 23:47 last night the same account riffed on the switch from the Year of the Horse to the Year of the Sheep. The phrase 你放羊过来 swaps “horse” for “sheep” in an expression meaning “bring it on.”
+At 23:49 the author posted a new contract in a reply. Its main pool saw 2,561 swaps from midnight to 04:00 and 175 from 04:00 to 08:00. The original 我羊你啊 pool recorded 407 and 159 swaps in those same windows.
+GoPlus did not return a sell-all check for 你放羊过来.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+New Year post  https://x.com/haoduoyuvujy/status/2133590035354300833
+Contract in reply  https://x.com/haoduoyuvujy/status/2133590424640217151
+Original listing  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+New pool events  https://bscscan.com/address/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5#events
+Original pool events  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+你放羊过来 pool  https://dexscreener.com/bsc/0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+你放羊过来 (BSC)
+MCap $23.43K · Since launch $171.49K · Liquidity $13.26K · 24h change Unavailable
+GoPlus check incomplete
+Low pool liquidity
+Sell-all check unavailable.
+Pool: 0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+CA: `0xce257a2d3af5b854c918781309bb57e1bff47777`
+Ave: https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc
+我羊你啊 (BSC)
+MCap $353.85K · Pool 24h vol $512.14K · Liquidity $57.44K · 24h change -30.68%
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ③ Two e/opt listings link to the same David Holz post
+At 06:32, David Holz joked on X about starting a cult called “effective optimism.” Elon Musk replied with a fire emoji at 07:06.
+Two different wallets created Solana tokens called e/opt at 06:32 and 08:42. Both listings linked to Holz’s post. Neither post mentions a token launch. The card tracks the earlier mint, which starts with C4KL.
+Sources
+Original post  https://x.com/DavidSHolz/status/2133691787747393778
+Musk’s reply  https://x.com/elonmusk/status/2133700468841033761
+Earlier listing  https://pump.fun/coin/C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump
+Later listing  https://pump.fun/coin/FLPGd9uXxKQVTgPASFYkdziYYT6GS9DrtsXsaUH3pump
+e/opt GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp
+e/opt pool  https://dexscreener.com/solana/EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp
+e/opt (SOL)
+MCap $76.65K · Since launch $599.34K · Liquidity $17.91K · 24h change Unavailable
+Low pool liquidity
+09:20 GeckoTerminal volume · $657,214
+Pool: EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp
+CA: `C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump`
+Ave: https://ave.ai/token/C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump-solana
+
+# ④ TwoStrangers adds offline messages for friends
+At 04:09 the TwoStrangers team announced offline messages for friends, with a 14-day chat history.
+Unread badges help people catch up when they return. The mobile redesign also makes it easier to move between Friends, Chat and Profile.
+Sources
+Release notes  https://x.com/TwoStrangersX/status/2133655912795791611
+TwoStrangers  https://twostrangers.social/
+TWO GeckoTerminal  https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO pool  https://dexscreener.com/solana/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+TWO (SOL)
+MCap $1.94M · Pool 24h vol $612.15K · Liquidity $128.76K · 24h change -40.51%
+09:20 GeckoTerminal volume · $689,233
+Pool: HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo
+CA: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Ave: https://ave.ai/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump-solana
+
+# ⑤ RATS pays 18 prizes to 16 addresses in a single transaction
+RATS Frenzy awarded prizes for trading, referrals and a draw. Two entries appeared twice on the winners list. The prizes added up to 277 USDT for lucky6 and 188 USDT for 0xe02e…28da.
+A single BSC transaction at 05:58 distributed 1,998 USDT. Combining the awards for each double winner brought the total to 16 transfers for 18 prizes.
+Sources
+Contest  https://rats.finance/frenzy
+Prize list  https://x.com/RATSBNB/status/2133595815402733677
+Payout post  https://x.com/RATSBNB/status/2133684448436572657
+BSC transaction  https://bscscan.com/tx/0xf4ceea1888e28d631ef752d38cd58502d450c38d78b6222cba80f8f3f1365280
+RATS pool  https://dexscreener.com/bsc/0xC87F80FfD7847c0E4F4Aca38C6810608fE5A2461
+RATS (BSC)
+MCap $877.13K · Pool 24h vol $293.81K · Liquidity $140.72K · 24h change -0.61%
+Pool: 0xC87F80FfD7847c0E4F4Aca38C6810608fE5A2461
+CA: `0x69c98386f337109d5e3afc734a8c07c4251f6666`
+Ave: https://ave.ai/token/0x69c98386f337109d5e3afc734a8c07c4251f6666-bsc
+
+# ⑥ LAST adds reply threads to individual voting comments
+Players in Last Country Standing vote countries off a map. The site showed day seven at 08:56. Argentina went out in round five with 36,998 votes. England followed in round six with 33,997.
+At 08:29 the developer announced that players can now reply to each other’s reasons for voting. Each reason opens a separate thread.
+Sources
+Game map  https://lastcountry.pages.dev/
+Round results  https://lastcountry.pages.dev/api/lcs/state
+Developer update  https://x.com/divikkk1/status/2133721213520552248
+LAST GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST pool  https://dexscreener.com/solana/4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+LAST (SOL)
+MCap $71.27K · Pool 24h vol $66.70K · Liquidity $18.04K · 24h change +3.34%
+Observation
+Low pool liquidity
+09:20 GeckoTerminal volume · $74,479
+Pool: 4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV
+CA: `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+Ave: https://ave.ai/token/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump-solana
+
+# ⑦ BEANIE adds a wallet lookup as the main collection passes 250
+The bitBeanieBabies team said Phantom sometimes puts new collections in its Hidden list. At 05:55 it unveiled Find My Beanies, a lookup that needs only a wallet address.
+The 250th Beanie in the main collection was minted at 06:25. By 08:55 the count had reached 275, up 58 from 16:53 yesterday.
+Sources
+Wallet lookup  https://x.com/bitBeanies/status/2133682454342914340
+Collection  https://bitbeaniebabies.com/
+Mint 250  https://solscan.io/tx/3AmD3hXEJbnQ7ziBBoD1ACgYjgWkcVbfg77Nmv1VUnYQd5Ab1B1DDEbnkDGCah6YtDnChu2DXL6dt1A4pXkDxNbf
+Minting account  https://solscan.io/account/6n18nf5vfKcQFfjUL72LGvNRme2ue1He3PLVaHsBf9rr
+BEANIE GeckoTerminal  https://www.geckoterminal.com/solana/pools/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $62.76K · Pool 24h vol $315.18K · Liquidity $23.22K · 24h change -24.42%
+Observation
+09:20 GeckoTerminal volume · $340,930
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑧ A wallet with 15 tickets wins Snowball’s Charizard GX draw
+Snowball used Solana slot 482,731,627 for its 04:00 Charizard GX draw. The draw page lists 2,999 tickets across 297 wallets. At 08:02, the team named the winning wallet, which held 15 tickets.
+The team also launched Snow X-Ray, a tool for checking mint and freeze permissions on Solana tokens.
+Sources
+Draw record  https://snowball.fun/api/draw
+Winner announcement  https://x.com/LetsSnowball/status/2133714462490136662
+Solana block  https://solscan.io/block/482731627
+Snow X-Ray  https://snowball.fun/xray
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball pool  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball (SOL)
+MCap $236.12K · Pool 24h vol $66.90K · Liquidity $79.66K · 24h change -26.90%
+Observation
+09:20 GeckoTerminal volume · $71,181
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑨ One QUOTA account burns 1,217,595 tokens in two transactions
+At 04:25:36 a Solana token account burned 361,168 QUOTA. At 04:30:52 it burned another 856,427.
+The two burns were 5 minutes and 16 seconds apart. They removed a combined 1,217,595 QUOTA from supply. The project reported both figures at 04:40.
+Sources
+Project post  https://x.com/try_quotai/status/2133663706341158990
+First burn  https://solscan.io/tx/4xKgreCTaByeaRLCB4trGS9m3KQJkAmhYmyvL4jVb3XsA7wTr31HLnXnwNWSrvUmzV4GqEdNMBqzHVnDHL45oGg9
+Second burn  https://solscan.io/tx/55jpfGvF7neWmCcgtXWU1m6Uz72AUuwnEkyoNfMEkwBrD9CfGSBCrEUM9n3VFoifmw29hbFgeiyJKpsPFJ6zUcTK
+QUOTA GeckoTerminal  https://www.geckoterminal.com/solana/pools/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA pool  https://dexscreener.com/solana/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA (SOL)
+MCap $244.10K · Pool 24h vol $288.02K · Liquidity $33.59K · 24h change -24.58%
+Observation
+09:20 GeckoTerminal volume · $316,130
+Pool: XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+CA: `BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump`
+Ave: https://ave.ai/token/BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump-solana
+
+# ⑩ Worgl opens a town square with badges for holders
+At 08:59 Worgl announced that its town square was open. According to the announcement, visitors can chat in real time, view profiles and send tokens to one another.
+Holders can display a badge. The announcement lists the Solana mint shown below.
+Sources
+Launch post  https://x.com/worgldev/status/2133728790534902061
+Town square  https://worgl.fun/chat
+Listing  https://pump.fun/coin/CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump
+Worgl GeckoTerminal  https://www.geckoterminal.com/solana/pools/CKCGrrwTopcoFbKcRYsHdg8MTimyef63xsdV2XNTDC3S
+Worgl pool  https://dexscreener.com/solana/CKCGrrwTopcoFbKcRYsHdg8MTimyef63xsdV2XNTDC3S
+Worgl (SOL)
+MCap $64.98K · Since launch $459.78K · Liquidity $16.18K · 24h change Unavailable
+Observation
+Low pool liquidity
+09:20 GeckoTerminal volume · $494,926
+Pool: CKCGrrwTopcoFbKcRYsHdg8MTimyef63xsdV2XNTDC3S
+CA: `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
+Ave: https://ave.ai/token/CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump-solana
+
+For information only. Not investment advice. · ave.ai
