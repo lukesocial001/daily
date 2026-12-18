@@ -1,29 +1,29 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-17T22:19:34.350954+08:00",
+  "asOf": "2026-12-18T09:32:35.925068+08:00",
   "topics": [
     {
       "id": "sheep",
       "title": {
-        "zh": "吉羊羊少了 16 次兑换，「我羊你啊」少了 1,057 次",
-        "en": "Swaps fall by 16 for 吉羊羊 and by 1,057 for 我羊你啊"
+        "zh": "两枚币共用「善绵绵」代号，创建相隔 32 秒",
+        "en": "Two tokens with the Shan Mianmian ticker were created 32 seconds apart"
       },
       "shortName": {
-        "zh": "吉羊羊与红包梗",
-        "en": "吉羊羊 and the red envelope"
+        "zh": "「善绵绵」与「我羊你啊」",
+        "en": "Shan Mianmian and 我羊你啊"
       },
       "category": {
         "zh": "羊年梗",
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "对比北京时间 18 点至 20 点和 20 点至 22 点，吉羊羊主池的兑换次数从 566 次降至 550 次。「我羊你啊」从 1,504 次降至 447 次，第二个时段比吉羊羊少了 103 次。",
-        "en": "吉羊羊 recorded 566 swaps in its main pool from 18:00 to 20:00 Beijing time and 550 in the next two hours. 我羊你啊 fell from 1,504 to 447 swaps, trailing by 103 in the second period."
+        "zh": "羊年春晚的三只吉祥物里，有一只叫善绵绵。BSC 上多枚社区币用了这个代号，其中两枚在 Flap 上的创建时间只差 32 秒。分享过「我羊你啊」红包图的网友，也接出了一句「你放羊过来」。",
+        "en": "Shan Mianmian is one of three sheep mascots for the Spring Festival Gala. Several BSC tokens use that name as a ticker. Two of them were created on Flap just 32 seconds apart. The author of the 我羊你啊 red envelope post also shared a new sheep pun."
       },
       "background": {
-        "zh": "丁未取自纪念币上的题字，吉羊羊用生肖形象，「我羊你啊」来自红包上的谐音。「祥祥美美善善」把祝福写进三只小羊的名字里。每张卡都对应一份独立合约和交易池。",
-        "en": "丁未 draws on a commemorative coin, 吉羊羊 uses a zodiac mascot and 我羊你啊 plays on a red-envelope greeting. 祥祥美美善善 names three sheep after good wishes. Each card identifies a separate contract and pool."
+        "zh": "羊年梗有两条线。一条借名字，从贺岁币上的「丁未」到春晚的「善绵绵」。另一条玩谐音。把「我养你啊」的「养」换成「羊」，就有了红包上的「我羊你啊」。下方各币都有独立合约和交易池。",
+        "en": "Some tokens borrow names from seasonal symbols, from 丁未 on a commemorative coin to Gala mascot Shan Mianmian. Others play on sound. The red envelope joke swaps 养, “to support,” for 羊, “sheep.” Each token has a separate contract and pool."
       },
-      "updated": "2026-12-17T22:00:00+08:00",
+      "updated": "2026-12-18T08:55:14+08:00",
       "chains": [
         "BSC"
       ],
@@ -631,6 +631,76 @@ window.AVE_DEMO_DATA = {
           ]
         },
         {
+          "id": "sheep-dec17-mian-listings",
+          "time": "2026-12-17T18:23:40+08:00",
+          "title": {
+            "zh": "Flap 上两枚币用了同一个代号",
+            "en": "Two tokens share the 善绵绵 ticker"
+          },
+          "body": {
+            "zh": "18:23:08，Flap 记录了「善绵绵」的创建时间，合约以 0x5384 开头。32 秒后，一枚名为「星星人」的币也用了「善绵绵」作代号，合约以 0x9b97 开头。两枚币都与 POPMARTB 配对，交易池各自独立。",
+            "en": "Flap lists the creation time for 0x5384 at 18:23:08 Beijing time. A second token, 星星人 (0x9b97), was created 32 seconds later with the same ticker. Both trade against POPMARTB in separate pools."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "善绵绵发行页 · 0x5384",
+                "en": "Flap listing · 0x5384"
+              },
+              "url": "https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777"
+            },
+            {
+              "label": {
+                "zh": "星星人发行页 · 0x9b97",
+                "en": "星星人 listing · 0x9b97"
+              },
+              "url": "https://flap.sh/bnb/0x9b972910289fe7e4a6d708773697befc7dbe7777"
+            },
+            {
+              "label": {
+                "zh": "0x5384 首次铸币",
+                "en": "First mint · 0x5384"
+              },
+              "url": "https://bscscan.com/tx/0x08a6e4cff61ca436fa6d21f176d32c2d3fee7ebf7984ebca8b01d02b285b299e"
+            },
+            {
+              "label": {
+                "zh": "0x9b97 首次铸币",
+                "en": "First mint · 0x9b97"
+              },
+              "url": "https://bscscan.com/tx/0x7a6e16136f8da03eeb16ff2c364772149ce66ef972adb865f43163621a80dd62"
+            }
+          ]
+        },
+        {
+          "id": "sheep-dec17-tv-mascots",
+          "time": "2026-12-17T19:23:00+08:00",
+          "title": {
+            "zh": "美绵绵、祥绵绵、善绵绵一同亮相",
+            "en": "Meet the three Gala mascots"
+          },
+          "body": {
+            "zh": "央视网 19:23 更新的《新闻联播》报道介绍了总台羊年春晚的三只吉祥物。0x5384 这枚社区币的发行页链接了央视新闻客户端。央视网这篇报道的文字中没有提到发行代币。",
+            "en": "The CCTV report, updated at 19:23 Beijing time, names the 2027 Spring Festival Gala mascots Mei Mianmian, Xiang Mianmian and Shan Mianmian. The 0x5384 listing links to the CCTV News app. The text on the CCTV website makes no mention of a token launch."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "央视《新闻联播》",
+                "en": "CCTV news report"
+              },
+              "url": "https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml"
+            },
+            {
+              "label": {
+                "zh": "善绵绵发行页 · 0x5384",
+                "en": "Flap listing · 0x5384"
+              },
+              "url": "https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777"
+            }
+          ]
+        },
+        {
           "id": "sheep-dec17-1800-2200",
           "time": "2026-12-17T22:00:00+08:00",
           "title": {
@@ -664,67 +734,144 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/address/0x8768c8969e177575e37435b8295afa2dfb231c86#events"
             }
           ]
+        },
+        {
+          "id": "fang-sheep-2133590424640217151",
+          "time": "2026-12-17T23:49:32.084000+08:00",
+          "title": {
+            "zh": "红包帖作者又贴出一个合约",
+            "en": "The red envelope author shares a second contract"
+          },
+          "body": {
+            "zh": "23:47，分享「我羊你啊」红包图的网友写下「2026我踏马走了，2027你放羊过来」。23:49，发帖人又在回复里贴出以 0xce25 开头的合约。「我羊你啊」的合约则以 0xdc3d 开头。",
+            "en": "At 23:47 Beijing time, the account that shared the 我羊你啊 red envelope used a pun to bid farewell to the Year of the Horse and welcome the Year of the Sheep. A reply at 23:49 linked 你放羊过来 to 0xce25. The earlier token starts with 0xdc3d."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "跨年原帖",
+                "en": "Year-end pun"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2133590035354300833"
+            },
+            {
+              "label": {
+                "zh": "原作者回复新合约",
+                "en": "Reply with the new contract"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2133590424640217151"
+            },
+            {
+              "label": {
+                "zh": "红包原帖",
+                "en": "Red envelope post"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131677039119978952"
+            },
+            {
+              "label": {
+                "zh": "原作者贴出的旧合约",
+                "en": "First contract reply"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2131681602380148907"
+            }
+          ]
+        },
+        {
+          "id": "shan-mianmian-5384-swaps-139972790",
+          "time": "2026-12-18T08:55:14+08:00",
+          "title": {
+            "zh": "「善绵绵」0x5384 主池累计 35,394 次兑换",
+            "en": "35,394 swaps in the 0x5384 pool"
+          },
+          "body": {
+            "zh": "从昨晚 18:32 的首笔兑换到今早 08:55，0x5384 与 POPMARTB 的主池共录得 35,394 次兑换。从零点到凌晨 4 点有 3,246 次，随后四小时有 734 次。",
+            "en": "The main 0x5384 pool recorded 35,394 swaps against POPMARTB from its first swap at 18:32 on Dec 17 through 08:55 on Dec 18, Beijing time. It saw 3,246 swaps from midnight to 04:00 and 734 in the next four hours."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "0x5384 主池记录",
+                "en": "Pool logs for 0x5384"
+              },
+              "url": "https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events"
+            },
+            {
+              "label": {
+                "zh": "0x5384 主池首笔兑换",
+                "en": "First swap for 0x5384"
+              },
+              "url": "https://bscscan.com/tx/0xced0e95413bdb935e972d6dd783776a526fb9b538e9a95ce06a0f27a665aa7ca"
+            },
+            {
+              "label": {
+                "zh": "善绵绵发行页 · 0x5384",
+                "en": "Flap listing · 0x5384"
+              },
+              "url": "https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777"
+            }
+          ]
         }
       ],
       "tokens": [
         {
-          "symbol": "吉羊羊",
+          "symbol": "善绵绵",
           "name": {
-            "zh": "吉羊羊",
-            "en": "吉羊羊"
+            "zh": "善绵绵",
+            "en": "善绵绵"
           },
           "role": {
-            "zh": "生肖形象",
-            "en": "Zodiac character"
+            "zh": "春晚同名社区币",
+            "en": "Mascot namesake"
           },
           "type": "subject",
           "chain": "BSC",
-          "address": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777",
+          "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
           "relation": {
-            "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
-            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
+            "zh": "这枚社区币与春晚吉祥物同名。发行页链接了央视新闻客户端，主池以 POPMARTB 报价。",
+            "en": "This community token shares its name with the mascot. The listing links to the CCTV News app. The main pool trades against POPMARTB."
           },
-          "marketCap": 1089922,
-          "volume": 66993.1,
-          "volumePeriod": {
-            "zh": "DEX Screener 主池 24h 成交",
-            "en": "DEX Screener · 24h volume"
-          },
-          "change24h": -4.06,
-          "liquidity": 128975,
-          "asOf": "2026-12-17T22:19:34.197340+08:00",
-          "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
-          "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
+          "url": "https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
           "sources": [
             {
               "label": {
-                "zh": "吉羊羊 发行页",
-                "en": "吉羊羊 listing"
+                "zh": "善绵绵发行页 · 0x5384",
+                "en": "Flap listing · 0x5384"
               },
-              "url": "https://flap.sh/bnb/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
+              "url": "https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777"
+            },
+            {
+              "label": {
+                "zh": "央视《新闻联播》",
+                "en": "CCTV news report"
+              },
+              "url": "https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml"
+            },
+            {
+              "label": {
+                "zh": "0x5384 主池首笔兑换",
+                "en": "First swap for 0x5384"
+              },
+              "url": "https://bscscan.com/tx/0xced0e95413bdb935e972d6dd783776a526fb9b538e9a95ce06a0f27a665aa7ca"
             },
             {
               "label": {
                 "zh": "DEX Screener 主池",
                 "en": "DEX Screener pool"
               },
-              "url": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
-            },
-            {
-              "label": {
-                "zh": "吉羊羊 小时线",
-                "en": "吉羊羊 hourly chart"
-              },
-              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
-            },
-            {
-              "label": {
-                "zh": "吉羊羊账号与合约",
-                "en": "Account and contract"
-              },
-              "url": "https://x.com/JIYangYang_BSC"
+              "url": "https://dexscreener.com/bsc/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78"
             }
-          ]
+          ],
+          "marketCap": 972007,
+          "liquidity": 100482.31,
+          "asOf": "2026-12-18T09:32:30.034225+08:00",
+          "volume": 3036411.33,
+          "change24h": null,
+          "volumePeriod": {
+            "zh": "DEX Screener 主池开池以来成交",
+            "en": "DEX Screener · volume since launch"
+          }
         },
         {
           "symbol": "我羊你啊",
@@ -740,18 +887,18 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777",
           "relation": {
-            "zh": "红包上的「我羊你啊」取自「我养你啊」的谐音。发布红包图的作者在回复里贴出了这份完整合约。",
-            "en": "The red envelope replaces 养 (support) with the similar-sounding 羊 (sheep). The person who posted the design shared this contract address in a reply."
+            "zh": "红包上的「我羊你啊」取自「我养你啊」的谐音。发布红包图的作者在回复里贴出了这份完整合约。09:26 的 GoPlus 检测未给出买卖税率和能否全部卖出的结果。",
+            "en": "The red envelope replaces 养 (support) with the similar-sounding 羊 (sheep). The person who posted the design shared this contract address in a reply. At 09:26 Beijing time, GoPlus returned no buy or sell tax rates and no result for selling the full balance."
           },
-          "marketCap": 429852,
-          "volume": 476114.08,
+          "marketCap": 365944,
+          "volume": 492487.14,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 8.24,
-          "liquidity": 63555.42,
-          "asOf": "2026-12-17T22:19:34.350954+08:00",
+          "change24h": -33.87,
+          "liquidity": 58416.84,
+          "asOf": "2026-12-18T09:32:31.256439+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -803,6 +950,138 @@ window.AVE_DEMO_DATA = {
                 "en": "我羊你啊 hourly chart"
               },
               "url": "https://www.geckoterminal.com/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 检测入口",
+                "en": "GoPlus security check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+            }
+          ]
+        },
+        {
+          "symbol": "你放羊过来",
+          "name": {
+            "zh": "你放羊过来",
+            "en": "你放羊过来"
+          },
+          "role": {
+            "zh": "跨年谐音",
+            "en": "New Year pun"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xce257a2d3af5b854c918781309bb57e1bff47777",
+          "relation": {
+            "zh": "跨年帖作者在回复中贴出这份合约。GoPlus 在 08:58 未给出卖出税率和能否全部卖出的结果，09:26 复查时两项已补齐。检测结果无法保证实际成交。",
+            "en": "The original poster shared this contract in a reply. GoPlus returned the sell tax and full-balance sale check at 09:26 Beijing time. Both were missing at 08:58. The checks cannot guarantee execution."
+          },
+          "url": "https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5",
+          "sources": [
+            {
+              "label": {
+                "zh": "跨年原帖",
+                "en": "Year-end pun"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2133590035354300833"
+            },
+            {
+              "label": {
+                "zh": "原作者回复新合约",
+                "en": "Reply with the new contract"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2133590424640217151"
+            },
+            {
+              "label": {
+                "zh": "你放羊过来发行页",
+                "en": "New token listing"
+              },
+              "url": "https://flap.sh/bnb/0xce257a2d3af5b854c918781309bb57e1bff47777"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 检测入口",
+                "en": "GoPlus security check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xce257a2d3af5b854c918781309bb57e1bff47777"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5"
+            }
+          ],
+          "marketCap": 20217,
+          "liquidity": 12318.62,
+          "asOf": "2026-12-18T09:32:32.250871+08:00",
+          "volume": 172780.78,
+          "change24h": null,
+          "volumePeriod": {
+            "zh": "DEX Screener 主池开池以来成交",
+            "en": "DEX Screener · volume since launch"
+          }
+        },
+        {
+          "symbol": "吉羊羊",
+          "name": {
+            "zh": "吉羊羊",
+            "en": "吉羊羊"
+          },
+          "role": {
+            "zh": "生肖形象",
+            "en": "Zodiac character"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777",
+          "relation": {
+            "zh": "吉羊羊的发行页用一只系红围巾的羊讲 2027 年生肖，主池以 WBNB 报价。",
+            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB."
+          },
+          "marketCap": 1102604,
+          "volume": 105212.77,
+          "volumePeriod": {
+            "zh": "DEX Screener 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
+          },
+          "change24h": 1.93,
+          "liquidity": 130320.64,
+          "asOf": "2026-12-18T09:32:33.436670+08:00",
+          "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
+          "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
+          "sources": [
+            {
+              "label": {
+                "zh": "吉羊羊 发行页",
+                "en": "吉羊羊 listing"
+              },
+              "url": "https://flap.sh/bnb/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊 小时线",
+                "en": "吉羊羊 hourly chart"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+            },
+            {
+              "label": {
+                "zh": "吉羊羊账号与合约",
+                "en": "Account and contract"
+              },
+              "url": "https://x.com/JIYangYang_BSC"
             }
           ]
         },
@@ -820,55 +1099,48 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x49966c09341957669dcd21532a3f891f3c6fffff",
           "relation": {
-            "zh": "项目账号公布的是 Four.meme 这份合约。开池以来的成交额按每次兑换前最近的 FXIon 对 USDT 价格估算，统计至北京时间 22:19。北京时间 16:54 核查时，GoPlus 未提供能否全部卖出的检测结果。",
-            "en": "The project identified this Four.meme contract. Estimated volume from launch through 22:19 Beijing time uses the latest FXIon/USDT price before each swap. The 16:54 Beijing time GoPlus check returned no result for selling the full position."
+            "zh": "项目帖写明这份 Four.meme 合约，代号是「祥祥美美善善」。09:26 的 GoPlus 检测未提供能否全部卖出的结果。",
+            "en": "The project posted this Four.meme contract for 祥祥美美善善. At 09:26 Beijing time, GoPlus had no result for selling the full balance."
           },
-          "marketCap": 4830,
-          "volume": 397001.89,
+          "marketCap": 3235,
+          "volume": 81825.57,
           "volumePeriod": {
-            "zh": "开池以来成交估值",
-            "en": "Est. volume since launch"
+            "zh": "DEX Screener 主池 24h 成交",
+            "en": "DEX Screener · 24h volume"
           },
-          "change24h": null,
-          "liquidity": 5701.34,
-          "asOf": "2026-12-17T22:19:34.341489+08:00",
+          "change24h": -98.72,
+          "liquidity": 4615.27,
+          "asOf": "2026-12-18T09:32:34.676812+08:00",
           "url": "https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc",
-          "marketUrl": "https://dexscreener.com/bsc/0x52b9D0d0b68cd06e8B231B5308783A039CcBB6A2",
+          "marketUrl": "https://dexscreener.com/bsc/0x52b9d0d0b68cd06e8b231b5308783a039ccbb6a2",
           "sources": [
             {
               "label": {
-                "zh": "三羊项目原帖",
-                "en": "Project post"
+                "zh": "社区项目原帖",
+                "en": "Community post"
               },
               "url": "https://x.com/YearofGoat_BSC/status/2133290897488175108"
             },
             {
               "label": {
-                "zh": "建池交易",
-                "en": "Pool creation"
+                "zh": "主池首笔兑换",
+                "en": "First swap"
               },
               "url": "https://bscscan.com/tx/0xf24affd90199cbd3d838ee801d54e3372925c9c76fd566bad86ca04e4f776842"
             },
             {
               "label": {
-                "zh": "Four.meme 版主池",
-                "en": "Four.meme pool"
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
               },
-              "url": "https://bscscan.com/address/0x52b9d0d0b68cd06e8b231b5308783a039ccbb6a2#events"
+              "url": "https://dexscreener.com/bsc/0x52b9d0d0b68cd06e8b231b5308783a039ccbb6a2"
             },
             {
               "label": {
-                "zh": "FXIon 折算池",
-                "en": "FXIon/USDT pool"
+                "zh": "GoPlus 检测入口",
+                "en": "GoPlus security check"
               },
-              "url": "https://bscscan.com/address/0x8768c8969e177575e37435b8295afa2dfb231c86#events"
-            },
-            {
-              "label": {
-                "zh": "12 月 17 日早报",
-                "en": "Dec 17 morning brief"
-              },
-              "url": "https://daily.aveai.trade/2026-12-17-am/"
+              "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x49966c09341957669dcd21532a3f891f3c6fffff"
             }
           ]
         },
@@ -889,15 +1161,15 @@ window.AVE_DEMO_DATA = {
             "zh": "社区取贺岁纪念币图案上的「丁未」作代号。这枚 BSC 代币的发行页引用了取名帖。",
             "en": "A community token takes its name from the characters 丁未 on the commemorative coin. The listing cites the naming post."
           },
-          "marketCap": 45569,
-          "volume": 14960.66,
+          "marketCap": 32621,
+          "volume": 18993.13,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -13.34,
-          "liquidity": 19097.74,
-          "asOf": "2026-12-17T22:19:34.071390+08:00",
+          "change24h": -45.38,
+          "liquidity": 16150.28,
+          "asOf": "2026-12-18T09:32:35.925068+08:00",
           "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
           "sources": [
@@ -948,6 +1220,11 @@ window.AVE_DEMO_DATA = {
       ],
       "issues": [
         {
+          "date": "2026-12-18",
+          "slot": "am",
+          "en": true
+        },
+        {
           "date": "2026-12-17",
           "slot": "pm",
           "en": true
@@ -976,60 +1253,67 @@ window.AVE_DEMO_DATA = {
       "panels": [
         {
           "title": {
-            "zh": "一字之差，怎么对上合约？",
-            "en": "How do we know which token the pun refers to?"
+            "zh": "两句谐音，怎么分辨合约？",
+            "en": "Which pun goes with which contract?"
           },
           "body": {
-            "zh": "红包图能解释名字。发图者随后在自己的帖子下贴出了完整合约。发行页也链接了这条红包帖。",
-            "en": "The artwork explains the name. The original poster replied with the full address. The listing also links back to the post."
+            "zh": "发红包图时，作者在回复里写的是「我羊你啊」的地址。后来发跨年文案，作者贴的是「你放羊过来」的地址。跨年梗把「放马过来」的「马」换成了「羊」。",
+            "en": "The reply to the red envelope post identifies 我羊你啊. The reply to the year-end post identifies 你放羊过来. The new joke swaps “horse” for “sheep” in a phrase meaning “bring it on.”"
           },
           "sources": [
             {
               "label": {
-                "zh": "红包设计原帖",
+                "zh": "红包原帖",
                 "en": "Red envelope post"
               },
               "url": "https://x.com/haoduoyuvujy/status/2131677039119978952"
             },
             {
               "label": {
-                "zh": "红包发帖人回复合约",
-                "en": "Original poster’s reply with contract"
+                "zh": "原作者贴出的旧合约",
+                "en": "First contract reply"
               },
               "url": "https://x.com/haoduoyuvujy/status/2131681602380148907"
             },
             {
               "label": {
-                "zh": "我羊你啊 发行页",
-                "en": "我羊你啊 listing"
+                "zh": "跨年原帖",
+                "en": "Year-end pun"
               },
-              "url": "https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777"
+              "url": "https://x.com/haoduoyuvujy/status/2133590035354300833"
+            },
+            {
+              "label": {
+                "zh": "原作者回复新合约",
+                "en": "Reply with the new contract"
+              },
+              "url": "https://x.com/haoduoyuvujy/status/2133590424640217151"
             }
           ]
         },
         {
           "title": {
-            "zh": "周日哪个时段成交最集中？",
-            "en": "When was trading busiest?"
+            "zh": "「祥祥美美善善」和春晚三只吉羊是什么关系？",
+            "en": "Where does 祥祥美美善善 fit in?"
           },
           "body": {
-            "zh": "北京时间 15:00 至 16:00，「我羊你啊」和吉羊羊主池分别成交约 20.75 万和 12.76 万美元，都是各自当天成交最高的一小时。",
-            "en": "Both pools were busiest from 15:00 to 16:00 Beijing time on Sunday. 我羊你啊 traded about $207,500 in that hour and 吉羊羊 about $127,600."
+            "zh": "12 月 17 日凌晨，一个社区项目把三只小羊叫作祥祥、美美和善善，帖中写明了 Four.meme 合约。当晚央视报道中的三个名字都以「绵绵」结尾。",
+            "en": "Early on Dec 17, a community project named its sheep Xiangxiang, Meimei and Shanshan and posted a Four.meme contract. The three names in the CCTV report that evening all end in Mianmian."
           },
           "sources": [
             {
               "label": {
-                "zh": "我羊你啊 小时线",
-                "en": "我羊你啊 hourly chart"
+                "zh": "社区项目原帖",
+                "en": "Community post"
               },
-              "url": "https://www.geckoterminal.com/bsc/pools/0x248d382f41c5f2983971ae58444a9df755dceeb1"
+              "url": "https://x.com/YearofGoat_BSC/status/2133290897488175108"
             },
             {
               "label": {
-                "zh": "吉羊羊 小时线",
-                "en": "吉羊羊 hourly chart"
+                "zh": "央视《新闻联播》",
+                "en": "CCTV news report"
               },
-              "url": "https://www.geckoterminal.com/bsc/pools/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48"
+              "url": "https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml"
             }
           ]
         }
@@ -4730,10 +5014,10 @@ window.AVE_DEMO_DATA = {
   ],
   "featured": {
     "id": "sheep",
-    "image": "assets/tokens/ji-yang-yang.jpeg",
+    "image": "assets/tokens/shan-mian-mian.png",
     "alt": {
-      "zh": "系红围巾的吉羊羊",
-      "en": "The 吉羊羊 sheep wearing a red scarf"
+      "zh": "善绵绵社区币头像，红底上一个穿羊装的小人",
+      "en": "The Shan Mianmian token icon shows a figure in a sheep costume against a red background"
     }
   }
 };
