@@ -1,14 +1,14 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-19T18:20:14.197425+08:00",
+  "asOf": "2026-12-19T22:23:26+08:00",
   "topics": [
     {
       "id": "sheep",
       "title": {
-        "zh": "「善绵绵」新池流动性从约 13.59 万美元降至 6,943 美元",
-        "en": "Liquidity in the new Shan Mianmian pool falls from $135,880 to $6,943"
+        "zh": "同名「善绵绵」的两个主池，半小时分别兑换 1 次和 756 次",
+        "en": "Two Shan Mianmian tokens, 1 and 756 swaps in their main pools in 30 minutes"
       },
       "shortName": {
-        "zh": "两枚同名「善绵绵」",
+        "zh": "两枚「善绵绵」",
         "en": "Two Shan Mianmian tokens"
       },
       "category": {
@@ -16,14 +16,14 @@ window.AVE_DEMO_DATA = {
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "12 月 19 日，北京时间 17:18 至 18:20，BSC 上新合约 0xcc19 的 USDT 主池流动性下降约 95%。这枚币与早报跟踪的 0x5384 同名。两者在新池开盘半小时内分别有 2,644 次和 42 次兑换。",
-        "en": "Between 17:18 and 18:20 Beijing time on Dec 19, liquidity fell about 95% in the USDT pool for 0xcc19 on BSC. In its first half hour, this pool saw 2,644 swaps. The pool for 0x5384, a separate token with the same name, saw 42."
+        "zh": "12 月 19 日北京时间 21:30 至 22:00，BSC 上合约以 0xcc19 开头的「善绵绵」在 USDT 池仅有一笔兑换，金额约 0.02 USDT。另一枚同名币（0x5384 开头）在 POPMARTB 池有 738 笔交易，共 756 次兑换。",
+        "en": "From 21:30 to 22:00 Beijing time on Dec 19, the USDT pool for the BSC token beginning with 0xcc19 recorded a single swap worth about 0.02 USDT. The POPMARTB pool for the other token, 0x5384, recorded 756 swaps across 738 transactions."
       },
       "background": {
         "zh": "羊年梗有两条线。一条借名字，从贺岁币上的「丁未」到春晚的「善绵绵」。另一条玩谐音。把「我养你啊」的「养」换成「羊」，就有了红包上的「我羊你啊」。下方各币都有独立合约和交易池。",
         "en": "Some tokens borrow names from seasonal symbols, from 丁未 on a commemorative coin to Gala mascot Shan Mianmian. Others play on sound. The red envelope joke swaps 养, “to support,” for 羊, “sheep.” Each token has a separate contract and pool."
       },
-      "updated": "2026-12-19T16:53:20+08:00",
+      "updated": "2026-12-19T22:00:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -1119,6 +1119,48 @@ window.AVE_DEMO_DATA = {
               "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=1501595895836981158&channelId=1119"
             }
           ]
+        },
+        {
+          "id": "sheep-shanmian-swaps-20261219-2200",
+          "time": "2026-12-19T22:00:00+08:00",
+          "title": {
+            "zh": "北京时间 21:30 至 22:00，两枚同名币的主池有什么不同？",
+            "en": "How did the main pools of these same-name tokens differ from 21:30 to 22:00 Beijing time?"
+          },
+          "body": {
+            "zh": "12 月 19 日北京时间 21:30 至 22:00，0xcc19 的 USDT 池有 1 次兑换，0x5384 的 POPMARTB 池有 756 次。当天下午，USDT 池于 16:23 开池。开池不久的 16:30 至 17:00，两池分别有 2,579 次和 54 次兑换。每条 Swap 日志计一次兑换。一笔交易可以包含多次兑换，无法据此判断有多少人交易或资金是否在两池间转移。",
+            "en": "From 21:30 to 22:00 Beijing time on Dec 19, the USDT pool for 0xcc19 recorded one swap. The POPMARTB pool for 0x5384 recorded 756. The USDT pool opened at 16:23 that afternoon. From 16:30 to 17:00, the two pools recorded 2,579 and 54 swaps respectively. Each Swap event counts once. A transaction may contain several swaps. The counts alone cannot establish how many people traded or whether funds moved between the pools."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "0xcc19 池兑换日志",
+                "en": "0xcc19 pool logs"
+              },
+              "url": "https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events"
+            },
+            {
+              "label": {
+                "zh": "0x5384 池兑换日志",
+                "en": "0x5384 pool logs"
+              },
+              "url": "https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events"
+            },
+            {
+              "label": {
+                "zh": "USDT 池晚间时段唯一一笔兑换",
+                "en": "Only USDT pool swap in the evening sample"
+              },
+              "url": "https://bscscan.com/tx/0xdf82f4b695a51b846e8909e3d591bed57f4d5da3f277d22775c2c58cbe1ac9a3"
+            },
+            {
+              "label": {
+                "zh": "USDT 池创建记录",
+                "en": "USDT pool creation"
+              },
+              "url": "https://bscscan.com/tx/0x782808db77ed83d1f36da3db050fc87a3a32f5c427f873b20401ac290a497d49"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -1136,8 +1178,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777",
           "relation": {
-            "zh": "18:20 这份合约的 USDT 主池流动性仅约 6,943 美元。这枚社区币与春晚吉祥物同名。合约以 0xcc19 开头，12 月 19 日在 BSC 上开出 USDT 池。Flap 发行页列出的创建地址与 0x5384 不同。北京时间 16:58，GoPlus 显示买入税率为 0%，卖出税率为 1%。检测结果无法保证实际成交。",
-            "en": "At 18:20 Beijing time, this USDT pool held just $6,943 in liquidity. Named after a Spring Festival Gala mascot, this BSC token (0xcc19) opened a USDT pool on Dec 19. Flap lists a different creator address for the earlier token (0x5384). At 16:58 Beijing time, GoPlus reported a 0% buy tax and a 1% sell tax. These checks cannot guarantee execution."
+            "zh": "12 月 19 日 22:23，USDT 池流动性约 4,252 美元。同名的两份合约在 Flap 上登记了不同的创建地址。北京时间 16:58，GoPlus 显示买入税率为 0%，卖出税率为 1%。检测结果无法保证实际成交。",
+            "en": "At 22:23 Beijing time on Dec 19, liquidity in the USDT pool was about $4,252. Flap lists different creator addresses for the two tokens with the same name. At 16:58 Beijing time, GoPlus reported a 0% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
           "marketUrl": "https://dexscreener.com/bsc/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482",
           "url": "https://ave.ai/token/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777-bsc",
@@ -1185,10 +1227,10 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777"
             }
           ],
-          "asOf": "2026-12-19T18:20:11.520027+08:00",
-          "marketCap": 5668,
-          "liquidity": 6942.53,
-          "volume": 1716949.31,
+          "asOf": "2026-12-19T22:23:25+08:00",
+          "marketCap": 2165,
+          "liquidity": 4252.3,
+          "volume": 1719370.4,
           "change24h": null,
           "volumePeriod": {
             "zh": "DEX Screener 主池建池以来成交",
@@ -1209,8 +1251,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
           "relation": {
-            "zh": "这枚与春晚吉祥物同名的社区币于 12 月 17 日建池。合约以 0x5384 开头，主池以 POPMARTB 报价。它与 12 月 19 日建池的 0xcc19 是两枚独立的代币。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
-            "en": "This community token shares its name with a Spring Festival Gala mascot. Its main pool opened on Dec 17 and trades against POPMARTB. The 0x5384 contract is separate from the 0xcc19 token that launched on Dec 19. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
+            "zh": "12 月 19 日北京时间 22:23，DEX Screener 为这枚「善绵绵」列出 30 个池。本文只统计其中流动性最高的 POPMARTB 池，采样时流动性约 17.23 万美元。Flap 登记的创建地址与 0xcc19 不同。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
+            "en": "At 22:23 Beijing time on Dec 19, DEX Screener listed 30 pools for this token. We count swaps only in its most liquid pool, paired with POPMARTB, which held about $172,318 in liquidity. Flap lists a different creator address from that of 0xcc19. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
           },
           "url": "https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
@@ -1251,11 +1293,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x5384d176485abf7bfa98c97092771c6db24e7777"
             }
           ],
-          "marketCap": 880834,
-          "liquidity": 95477.76,
-          "asOf": "2026-12-19T18:20:11.399025+08:00",
-          "volume": 528060.06,
-          "change24h": -16.12,
+          "marketCap": 2639013,
+          "liquidity": 172318.01,
+          "asOf": "2026-12-19T22:23:25+08:00",
+          "volume": 1714559.7,
+          "change24h": 128,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -1278,15 +1320,15 @@ window.AVE_DEMO_DATA = {
             "zh": "「我羊你啊」谐音「我养你啊」。分享红包图的账号在原帖下回复了这份合约地址。北京时间 16:56，GoPlus 显示买入税率为 0%，卖出税率为 0.99%。检测结果无法保证实际成交。",
             "en": "The red envelope replaces 养 (support) with the similar-sounding 羊 (sheep). The account that shared the image posted this contract address in a reply. At 16:56 Beijing time, GoPlus reported a 0% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 394636,
-          "volume": 133712.03,
+          "marketCap": 453811,
+          "volume": 207242.22,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 3.44,
-          "liquidity": 61355.12,
-          "asOf": "2026-12-19T18:20:11.627786+08:00",
+          "change24h": 21.1,
+          "liquidity": 65997.04,
+          "asOf": "2026-12-19T22:23:25+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -1404,11 +1446,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://dexscreener.com/bsc/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5"
             }
           ],
-          "marketCap": 6398,
-          "liquidity": 6944.3,
-          "asOf": "2026-12-19T18:20:12.913837+08:00",
-          "volume": 6968.86,
-          "change24h": -52.26,
+          "marketCap": 7531,
+          "liquidity": 7531.42,
+          "asOf": "2026-12-19T22:23:25+08:00",
+          "volume": 5020.85,
+          "change24h": -18.96,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -1431,15 +1473,15 @@ window.AVE_DEMO_DATA = {
             "zh": "吉羊羊发行页写有「2027，一只不一样的羊」，头像是系红围巾的白羊，主池以 WBNB 报价。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
             "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 773356,
-          "volume": 366228.27,
+          "marketCap": 652659,
+          "volume": 105014.23,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -27.47,
-          "liquidity": 111617.9,
-          "asOf": "2026-12-19T18:20:12.915902+08:00",
+          "change24h": -27.29,
+          "liquidity": 102667.81,
+          "asOf": "2026-12-19T22:23:26+08:00",
           "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
           "sources": [
@@ -1497,15 +1539,15 @@ window.AVE_DEMO_DATA = {
             "zh": "社区账号 @YearofGoat_BSC 贴出了这份「祥祥美美善善」合约。北京时间 16:56，GoPlus 显示买入税率为 0%，卖出税率为 0%。本次未返回能否全部卖出的结果。检测结果无法保证实际成交。",
             "en": "The community account @YearofGoat_BSC posted this contract for 祥祥美美善善. At 16:56 Beijing time, GoPlus reported a 0% buy tax and a 0% sell tax. It did not report whether the full balance could be sold. These checks cannot guarantee execution."
           },
-          "marketCap": 2479,
-          "volume": 465.63,
+          "marketCap": 2503,
+          "volume": 504.42,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -25.86,
-          "liquidity": 4062.35,
-          "asOf": "2026-12-19T18:20:13.127473+08:00",
+          "change24h": -20.32,
+          "liquidity": 4079.68,
+          "asOf": "2026-12-19T22:23:26+08:00",
           "url": "https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x52b9d0d0b68cd06e8b231b5308783a039ccbb6a2",
           "sources": [
@@ -1556,15 +1598,15 @@ window.AVE_DEMO_DATA = {
             "zh": "@TraderWOP 发帖称币上写着「丁未」，提议用这两个字作代号，随后在原帖下回复了这份合约地址。Flap 发行页引用了原帖。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
             "en": "@TraderWOP suggested 丁未 as the ticker, saying the characters appeared on a coin. The account posted this contract address in a reply. The Flap listing links to the original post. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 35897,
-          "volume": 5787.09,
+          "marketCap": 31495,
+          "volume": 5830.85,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -3.56,
-          "liquidity": 17037.67,
-          "asOf": "2026-12-19T18:20:14.197425+08:00",
+          "change24h": -19.51,
+          "liquidity": 15948.13,
+          "asOf": "2026-12-19T22:23:26+08:00",
           "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
           "sources": [
