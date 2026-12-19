@@ -29,5 +29,6 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "solana:Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump": "assets/tokens/nohr.png",
   "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw": "assets/anthropic.png",
   "solana:TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo": "assets/tokens/ttwo.png",
-  "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "assets/pump.png"
+  "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "assets/pump.png",
+  "bsc:0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777": "assets/tokens/shan-mian-mian-usdt.jpeg"
 });
