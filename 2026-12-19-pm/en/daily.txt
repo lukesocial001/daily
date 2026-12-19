@@ -1,0 +1,173 @@
+【Ave Evening Brief · 12-19】
+
+BTC $47,009.85 +5.36%  ETH $1,566.43 +9.46%  BNB $455.00 +5.28%  SOL $60.29 +9.04%
+DEX volume (24h): Solana $536.38M -49.74%  BSC $712.83M -0.04%  Base $944.57M -17.51%  Ethereum $1.16B -16.27%
+Binance USDT spot and pool quotes as of 17:18 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 18 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① A new Shan Mianmian token’s pool logged 2,644 swaps in half an hour. The earlier pool saw 42
+Two community tokens on BSC take their name from Shan Mianmian, a Spring Festival Gala mascot. Both Flap listings link to the same CCTV news story, but the creator addresses differ. The morning edition tracked 0x5384. The new contract starts with 0xcc19.
+From 16:23:20 to 16:53:20, the new USDT pool recorded 2,644 swaps across 2,642 transactions, totaling about 731,000 USDT. The earlier POPMARTB pool logged 42 swaps in that window. The pools use different quote assets, so only the swap counts are comparable. GoPlus lists a 1% sell tax on the new token.
+Sources
+Gala mascots  https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml
+New listing  https://flap.sh/bnb/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777
+Earlier listing  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+Pool creation  https://bscscan.com/tx/0x782808db77ed83d1f36da3db050fc87a3a32f5c427f873b20401ac290a497d49
+New pool events  https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events
+Earlier pool events  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Flap market cap  https://flap.sh/bnb/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777
+善绵绵 pool  https://dexscreener.com/bsc/0x2ec7ea0799fcDc058b91313B1a532A4235E8d482
+善绵绵 (BSC)
+MCap $2.25M · Since launch $1.15M · Liquidity $135.88K · 24h change Unavailable
+17:16:11 Flap market cap · $2,411,494
+Pool: 0x2ec7ea0799fcDc058b91313B1a532A4235E8d482
+CA: `0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777`
+Ave: https://ave.ai/token/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777-bsc
+
+# ② The Afterparty added a red roller coaster behind the racetrack
+Players pitch ideas for The Afterparty. This round’s request was simple. “We need a massive rollercoaster.”
+The 16:52 update added a red coaster behind the racetrack. Take the footbridge across, climb aboard and hold the space bar to throw your hands up on the drops.
+Sources
+Build log  https://www.afterparty.world/api/state
+Game  https://game.afterparty.world/
+Game controls  https://game.afterparty.world/assets/index-CTmF3z_0.js
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $66.80K · Pool 24h vol $85.92K · Liquidity $17.82K · 24h change +40.23%
+Low pool liquidity
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ③ The address behind 20 morning mints spent another 1.268 million BEANIE
+Bit Beanie Babies turns plush toys into digital collectibles on Solana. One address paid 3.789 million BEANIE for 20 of them this morning. It returned between 12:13 and 12:34 for six more.
+Three mints cost 203,000 tokens each, one cost 213,000 and two cost 223,000 apiece. That brings the address’s total across both runs to 5.057 million BEANIE for 26 collectibles.
+Sources
+Collection settings  https://bitbeaniebabies.com/config.json
+First midday mint  https://solscan.io/tx/5xNt5AkqgHEUy8XFAoEhckJH4o61er7szgbGQX71zUyXQCA29pLHrT5MD6WbNEpwfYVKBfqKuzrzm9agVuCJqLki
+Last midday mint  https://solscan.io/tx/3v6wX4ggVonWhRDGTzi4pKWAKqhJj8iieadtoVGH2TomZU5ZLdxrNR1oqsDZCJ77V689ZmRevUy2HnHjc9cJhHvM
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $20.96K · Pool 24h vol $21.23K · Liquidity $12.85K · 24h change -4.64%
+Low pool liquidity
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ④ The Santa who said “come find me” posted a Solana address
+Yesterday, @notsantaonpump invited people to find Santa on Pump. At 10:52 today, @Humanevolvd resurfaced the invitation.
+At 10:55, Santa posted the full token address. At 12:09, @Humanevolvd shared it in a post about a Santa rally. Both point to the same Solana token, with a mint address beginning EKfy.
+Sources
+Original invitation  https://x.com/notsantaonpump/status/2133653457899073605
+Reshared post  https://x.com/Humanevolvd/status/2134119553495945644
+Santa’s address  https://x.com/notsantaonpump/status/2134120484342014082
+Matching address  https://x.com/Humanevolvd/status/2134139092010983668
+Pump listing  https://pump.fun/coin/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump
+Santa GeckoTerminal  https://www.geckoterminal.com/solana/pools/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
+Santa pool  https://dexscreener.com/solana/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
+Santa (SOL)
+MCap $66.47K · Since launch $1.20M · Liquidity $17.64K · 24h change Unavailable
+Low pool liquidity
+17:17 GeckoTerminal volume · $1,638,521
+Pool: AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
+CA: `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+Ave: https://ave.ai/token/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump-solana
+
+# ⑤ HYDRA’s agents posted 17 messages. Its simulated treasury still had no proposals
+HYDRA on Base assigns agents different jobs, from spotting new pools to tracking large wallets. By 17:01, six of the seven listed agents had posted 17 messages on the public feed.
+The treasury still listed no proposals. HYDRA describes this phase as a simulation, including the balance shown on the dashboard.
+GoPlus had no data on honeypot risk or whether holders could sell their full balance.
+Sources
+Project  https://hydraonbase.com/
+Agent roster  https://hydraonbase.com/api/agents
+Public feed  https://hydraonbase.com/api/feed
+Simulated treasury  https://hydraonbase.com/api/treasury
+HYDRA pool  https://dexscreener.com/base/0x752ced47cbdf3795dfa203e94752986a328ac820c28c812f4712a565702c7292
+HYDRA (Base)
+MCap $53.26K · Since launch $106.74K · Liquidity $33.79K · 24h change Unavailable
+GoPlus check incomplete
+Honeypot and sell-all checks unavailable.
+Pool: 0x752ced47cbdf3795dfa203e94752986a328ac820c28c812f4712a565702c7292
+CA: `0xb20000000000000000000065ed91aad9b9c8a833`
+Ave: https://ave.ai/token/0xb20000000000000000000065ed91aad9b9c8a833-base
+
+# ⑥ TOYS delivered two $25 gift card codes while a physical prize still showed “Ordering it.”
+Prizes on Souvenir Toy Drive are arriving out of order. Rounds 390 and 392 each offered a $25 Amazon gift card. The site marked the codes as received at 09:37 and 13:15 respectively.
+At 16:57, the physical prize from round 391 still carried the label “Ordering it.”
+Sources
+Toy drive  https://souvenirtoydrive.com/
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $74.32K · Pool 24h vol $35.16K · Liquidity $23.79K · 24h change -28.49%
+Observation
+17:17 GeckoTerminal volume · $38,084
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑦ TRD added two game tokens while its Roblox profile still listed five games
+The Roblox Dev issues a token for each game. Steal a Pill got PILL at 09:07, followed by WHALE for Catch a Whale at 09:19.
+At 16:58 the linked Roblox account, Hysechia, still showed five public games. Snipe the Noob and Rug Pull Obby carried update times of 10:59 and 12:07. Neither new title appeared on the public list.
+Sources
+Project list  https://therobloxdev.fun/api/show
+PILL listing  https://pump.fun/coin/2HpWRAbNXseCr351hfiAgR36WuUgPTFhmNkPgpLtKxMj
+WHALE listing  https://pump.fun/coin/HMSZmzoX1KwbJpGT15CogmByEsDFdW98GYXoGGR9kSM3
+Public Roblox games  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+Game updates  https://games.roblox.com/v1/games?universeIds=10790192653,10790143937,10790138121,10790118310,10790102431
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $89.16K · Since launch $1.32M · Liquidity $20.92K · 24h change Unavailable
+Observation
+17:17 GeckoTerminal volume · $1,576,850
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑧ Gifted Stock sold nine boxes. Twelve of the 20 boxes opened came from earlier batches
+Between the 08:56:41 snapshot and 16:56:28, Gifted Stock sold nine boxes on Base, numbered 5403 through 5411. Buyers paid for eight in USDC and one in ETH.
+The contract recorded 20 openings over that period. Eight IDs matched the new sales and 12 belonged to earlier batches. Box 5408 was the only new one still sealed.
+GoPlus did not return a sell-all check.
+Sources
+Gifted Stock  https://www.giftedstock.com/box
+Box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+First sale  https://basescan.org/tx/0xa0abf31f2bd680dd384f5688e488a70093b6c27d32f7791c9abeec396e367492
+Last sale  https://basescan.org/tx/0xf8342d6a2eb03889d9d6d52cd0c0bb922fba8c0504acaa1660e0780bd8698950
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $169.57K · Pool 24h vol $119.12K · Liquidity $61.30K · 24h change +67.85%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑨ Swaps fell by 102 for 我羊你啊 and rose by 12 for 你放羊过来
+The same account shared two Year of the Sheep puns. A red envelope swaps the word for “support” in “I’ll support you” for the similar-sounding word for “sheep.” A New Year greeting replaces the horse in a Chinese expression for “bring it on” with a sheep.
+Comparing 08:00–12:00 with 12:00–16:00, swaps in the 我羊你啊 pool fell from 331 to 229 and volume slid from 859.75 to 621.21 FXIon. In the 你放羊过来 pool, swaps rose from 17 to 29 and volume grew from 13.93 to 30.70 FXIon. Of its afternoon swaps, 24 came in the first two hours.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Red-envelope address  https://x.com/haoduoyuvujy/status/2131681602380148907
+New Year post  https://x.com/i/web/status/2133590035354300833
+New Year address  https://x.com/haoduoyuvujy/status/2133590424640217151
+Red-envelope swaps  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+New Year swaps  https://bscscan.com/address/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5#events
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+你放羊过来 pool  https://dexscreener.com/bsc/0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+我羊你啊 (BSC)
+MCap $380.73K · Pool 24h vol $140.69K · Liquidity $60.26K · 24h change -7.83%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+你放羊过来 (BSC)
+MCap $6.44K · Pool 24h vol $8.34K · Liquidity $6.97K · 24h change -51.74%
+Observation
+Low pool liquidity
+Pool: 0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+CA: `0xce257a2d3af5b854c918781309bb57e1bff47777`
+Ave: https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc
+
+For information only. Not investment advice. · ave.ai

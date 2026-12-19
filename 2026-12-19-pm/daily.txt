@@ -1,0 +1,173 @@
+【Ave 晚报 · 12-19】
+
+BTC $47,009.85 +5.36%  ETH $1,566.43 +9.46%  BNB $455.00 +5.28%  SOL $60.29 +9.04%
+链上温度（24h DEX 成交）：Solana $536.38M -49.74%  BSC $712.83M -0.04%  Base $944.57M -17.51%  Ethereum $1.16B -16.27%
+北京时间 17:18 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 18 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① 又一枚「善绵绵」开池，半小时兑换 2,644 次，原池同期 42 次
+春晚吉祥物「善绵绵」在 BSC 上又有了同名社区币。两份 Flap 发行页都引用了同一篇央视新闻报道，创建地址却不同。早报跟踪的合约以 0x5384 开头，下午这份以 0xcc19 开头。
+16:23:20 至 16:53:20，新币的 USDT 主池在 2,642 笔交易中发生 2,644 次兑换，买卖两边合计约 73.10 万 USDT。老币的 POPMARTB 主池同期有 42 次兑换。两池计价币不同，这里只比较兑换次数。GoPlus 对新合约标出的卖出税为 1%。
+资料
+春晚吉祥物  https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml
+新币发行页  https://flap.sh/bnb/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777
+原币发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+建池交易  https://bscscan.com/tx/0x782808db77ed83d1f36da3db050fc87a3a32f5c427f873b20401ac290a497d49
+新池记录  https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events
+原池记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Flap 市值  https://flap.sh/bnb/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777
+善绵绵 主池  https://dexscreener.com/bsc/0x2ec7ea0799fcDc058b91313B1a532A4235E8d482
+善绵绵（BSC）
+市值 $2.25M · 主池成立以来 $1.15M · 流动性 $135.88K · 24h涨跌 暂缺
+17:16:11 Flap 市值 $2,411,494。
+行情池：0x2ec7ea0799fcDc058b91313B1a532A4235E8d482
+CA：`0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777`
+Ave：https://ave.ai/token/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777-bsc
+
+# ② 玩家想坐过山车，The Afterparty 把红色轨道铺到了赛道后面
+The Afterparty 让玩家提点子，再把选中的玩法做进游戏。这轮的题目是「我们得有一座巨型过山车」。
+16:52 的更新记录写明，红色过山车就建在赛道后面，走过人行桥就能找到。坐上车后按住空格键，角色会在俯冲时举起双手。
+资料
+游戏进度  https://www.afterparty.world/api/state
+游戏入口  https://game.afterparty.world/
+按键说明  https://game.afterparty.world/assets/index-CTmF3z_0.js
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $66.80K · 主池24h成交 $85.92K · 流动性 $17.82K · 24h涨跌 +40.23%
+池内流动性偏低
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ③ 上午铸了 20 只玩偶的地址，午间又花了 126.8 万枚 BEANIE
+Bit Beanie Babies 把毛绒玩偶做成了 Solana 上的数字藏品。早上为 20 只玩偶支付了 378.9 万枚 BEANIE 的地址，12:13 至 12:34 又付了六笔。
+这次有三笔各用 20.3 万枚，一笔用了 21.3 万枚，另外两笔各用 22.3 万枚。合起来，这个地址两批共花了 505.7 万枚 BEANIE，铸出 26 只玩偶。
+资料
+系列合约  https://bitbeaniebabies.com/config.json
+午间首笔  https://solscan.io/tx/5xNt5AkqgHEUy8XFAoEhckJH4o61er7szgbGQX71zUyXQCA29pLHrT5MD6WbNEpwfYVKBfqKuzrzm9agVuCJqLki
+午间末笔  https://solscan.io/tx/3v6wX4ggVonWhRDGTzi4pKWAKqhJj8iieadtoVGH2TomZU5ZLdxrNR1oqsDZCJ77V689ZmRevUy2HnHjc9cJhHvM
+BEANIE 主池  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE（SOL）
+市值 $20.96K · 主池24h成交 $21.23K · 流动性 $12.85K · 24h涨跌 -4.64%
+池内流动性偏低
+行情池：7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA：`jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave：https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ④ 「来 Pump 找我」的圣诞老人，今天贴出了 Santa 合约
+昨天凌晨，@notsantaonpump 留下一句「来 Pump 找我」。今天 10:52，@Humanevolvd 又把这条寻人帖翻了出来。
+10:55，原帖账号直接贴出了 Santa 的完整合约。12:09，@Humanevolvd 发起圣诞行情话题时，也贴出了相同地址。两条帖都指向 Solana 上以 EKfy 开头的这枚 Santa。
+资料
+寻人原帖  https://x.com/notsantaonpump/status/2133653457899073605
+转发  https://x.com/Humanevolvd/status/2134119553495945644
+原帖账号公布地址  https://x.com/notsantaonpump/status/2134120484342014082
+另一账号贴出地址  https://x.com/Humanevolvd/status/2134139092010983668
+发行页  https://pump.fun/coin/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump
+Santa GeckoTerminal  https://www.geckoterminal.com/solana/pools/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
+Santa 主池  https://dexscreener.com/solana/AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
+Santa（SOL）
+市值 $66.47K · 主池成立以来 $1.20M · 流动性 $17.64K · 24h涨跌 暂缺
+池内流动性偏低
+17:17 GeckoTerminal 同池成交 $1,638,521。
+行情池：AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od
+CA：`EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+Ave：https://ave.ai/token/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump-solana
+
+# ⑤ HYDRA 的讨论区有 17 条消息，模拟金库还没有提案
+Base 上的 HYDRA 把智能体分成不同角色，有的盯新池，有的看大户动向。到 17:01，名册列出 7 个智能体，其中 6 个在公开讨论区发了 17 条消息。
+讨论区里的观察还没变成提案。项目把这一阶段的金库标为模拟环境，页面显示的余额是模拟数字。
+GoPlus 暂缺蜜罐及能否全部卖出的检测结果。
+资料
+项目说明  https://hydraonbase.com/
+角色名册  https://hydraonbase.com/api/agents
+公开讨论  https://hydraonbase.com/api/feed
+模拟金库  https://hydraonbase.com/api/treasury
+HYDRA 主池  https://dexscreener.com/base/0x752ced47cbdf3795dfa203e94752986a328ac820c28c812f4712a565702c7292
+HYDRA（Base）
+市值 $53.26K · 主池成立以来 $106.74K · 流动性 $33.79K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+蜜罐与全部卖出检测暂缺。
+行情池：0x752ced47cbdf3795dfa203e94752986a328ac820c28c812f4712a565702c7292
+CA：`0xb20000000000000000000065ed91aad9b9c8a833`
+Ave：https://ave.ai/token/0xb20000000000000000000065ed91aad9b9c8a833-base
+
+# ⑥ TOYS 发出两张 25 美元礼品卡，中间那轮实物还在下单
+Souvenir Toy Drive 的开奖页上，奖品到手的顺序和开出的顺序不一样。第 390 轮和第 392 轮都是 25 美元的亚马逊礼品卡，系统分别在 09:37 和 13:15 标记为中奖者已收到卡码。
+截至 16:57，夹在中间的第 391 轮实物奖品还显示「正在下单」。
+资料
+活动页  https://souvenirtoydrive.com/
+各轮状态  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS 主池  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS（SOL）
+市值 $74.32K · 主池24h成交 $35.16K · 流动性 $23.79K · 24h涨跌 -28.49%
+观察
+17:17 GeckoTerminal 同池成交 $38,084。
+行情池：GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA：`Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave：https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑦ TRD 又给两款游戏发了币，Roblox 公开列表仍是五款
+The Roblox Dev 给游戏逐款发币。09:07 和 09:19，开发者又为 Steal a Pill 和 Catch a Whale 分别发了 PILL 和 WHALE。
+到 16:58，项目所链接的 Roblox 账号 Hysechia 仍只公开列出五款游戏。其中 Snipe the Noob 和 Rug Pull Obby 的最近更新时间分别变成 10:59 和 12:07，两款新名字还没出现在公开列表里。
+资料
+项目清单  https://therobloxdev.fun/api/show
+PILL 发行页  https://pump.fun/coin/2HpWRAbNXseCr351hfiAgR36WuUgPTFhmNkPgpLtKxMj
+WHALE 发行页  https://pump.fun/coin/HMSZmzoX1KwbJpGT15CogmByEsDFdW98GYXoGGR9kSM3
+Roblox 公开列表  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+更新时间  https://games.roblox.com/v1/games?universeIds=10790192653,10790143937,10790138121,10790118310,10790102431
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD 主池  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD（SOL）
+市值 $89.16K · 主池成立以来 $1.32M · 流动性 $20.92K · 24h涨跌 暂缺
+观察
+17:17 GeckoTerminal 同池成交 $1,576,850。
+行情池：HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA：`Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave：https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑧ Gifted Stock 新售 9 个礼盒，20 次开盒中有 12 个来自早前批次
+从 08:56:41 的早间快照到 16:56:28，Gifted Stock 在 Base 上售出 9 个礼盒，编号从 5403 到 5411。其中 8 个用 USDC 支付，1 个用 ETH 支付。
+同一时段有 20 个礼盒被打开。按盒号逐个看，8 个来自这批新盒，12 个来自更早的批次。新盒里只剩 5408 号还没拆。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+礼盒页面  https://www.giftedstock.com/box
+礼盒记录  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+首笔购买  https://basescan.org/tx/0xa0abf31f2bd680dd384f5688e488a70093b6c27d32f7791c9abeec396e367492
+末笔购买  https://basescan.org/tx/0xf8342d6a2eb03889d9d6d52cd0c0bb922fba8c0504acaa1660e0780bd8698950
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $169.57K · 主池24h成交 $119.12K · 流动性 $61.30K · 24h涨跌 +67.85%
+观察
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑨ 「我羊你啊」下午少了 102 次兑换，「你放羊过来」多了 12 次
+一个把「我养你啊」印成羊年红包上的「我羊你啊」，另一个把「你放马过来」改成了跨年用的「你放羊过来」。两个梗由同一账号分享，下午的链上动静却不一样。
+对比 08:00 至 12:00 和 12:00 至 16:00 两段时间，「我羊你啊」主池从 331 次兑换降到 229 次，成交从 859.75 降到 621.21 FXIon。「你放羊过来」主池从 17 次增至 29 次，成交从 13.93 增至 30.70 FXIon。其中 24 次集中在下午头两个小时。
+资料
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+红包币地址  https://x.com/haoduoyuvujy/status/2131681602380148907
+跨年原帖  https://x.com/i/web/status/2133590035354300833
+跨年币地址  https://x.com/haoduoyuvujy/status/2133590424640217151
+我羊你啊兑换记录  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+你放羊过来兑换记录  https://bscscan.com/address/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5#events
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+你放羊过来 主池  https://dexscreener.com/bsc/0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+我羊你啊（BSC）
+市值 $380.73K · 主池24h成交 $140.69K · 流动性 $60.26K · 24h涨跌 -7.83%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+你放羊过来（BSC）
+市值 $6.44K · 主池24h成交 $8.34K · 流动性 $6.97K · 24h涨跌 -51.74%
+观察
+池内流动性偏低
+行情池：0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+CA：`0xce257a2d3af5b854c918781309bb57e1bff47777`
+Ave：https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai
