@@ -1,0 +1,167 @@
+【Ave 早报 · 12-19】
+
+BTC $46,318.26 +2.31%  ETH $1,546.11 +6.58%  BNB $447.70 +2.03%  SOL $59.03 +4.72%
+链上温度（24h DEX 成交）：Solana $418.50M -60.79%  BSC $400.87M -43.79%  Base $925.12M -19.21%  Ethereum $1.14B -17.61%
+北京时间 09:15 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 18 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① Gifted Stock 在 54 秒内铸出 1,400 个免费礼盒，另有 634 个付费盒全部打开
+今天 04:29:59 至 04:30:53，Gifted Stock 在 Base 上分七笔铸出 1,400 个免费礼盒，每笔 200 个。截至 08:56，这批盒子都还没打开。
+从周五 16:29:55 的周报快照到今天 08:56:41，另有 97 笔付费订单，共 634 盒，已全部打开。其中 93 笔用 USDC 支付，4 笔用 ETH 支付。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+礼盒项目  https://www.giftedstock.com/box
+首笔免费铸造  https://basescan.org/tx/0xf3d39f4964df66a71253c2ee4d6e2f10b6eb4e137ea95f09b9879322faf4baa5
+末笔免费铸造  https://basescan.org/tx/0xb82f6d03e6699d1ba71b43389e6589e74241fffac615aa14ed5b71b648471d48
+付费订单示例  https://basescan.org/tx/0xf1cf980626f2f170cb0c5028730ae65303d3881376a34b82ab4486264b99681e
+礼盒合约  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $114.49K · 主池24h成交 $79.82K · 流动性 $47.71K · 24h涨跌 +21.63%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ② 做五款 Roblox 游戏，连更新活动也有一枚币
+The Roblox Dev 自称一边直播开发 Roblox 游戏，一边给游戏配币。今天 05:29 至 08:05，同一地址在 Solana 的 Pump 上创建了七枚代币。
+TRD 代表项目本身，另五枚分别对应《Snipe the Noob》等五款游戏。还有一枚叫 RAGE，项目把它留给了同时更新多款游戏的 RAGEPROMPT 活动。
+资料
+项目原帖  https://x.com/RobloxDevSOLANA/status/2134038194706374967
+项目清单  https://therobloxdev.fun/api/show
+TRD 发行页  https://pump.fun/coin/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump
+活动币发行页  https://pump.fun/coin/7LcTqPxm7LT8Ui1ZTzh65oWeKwfnra96yJFCi2uRAqPH
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD 主池  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD（SOL）
+市值 $276.76K · 主池成立以来 $981.08K · 流动性 $36.08K · 24h涨跌 暂缺
+09:15 GeckoTerminal 同池成交 $1,193,219。
+行情池：HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA：`Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave：https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ③ 拖动放大镜，在 ANGELS 的模糊照片里找人
+今早 08:03，Solana Angels 在 Pump 上发行。七分钟后，项目账号贴出了完整合约地址。项目把四个人物放进同一张模糊照片，玩家拖动放大镜，依次寻找 Sakura、Claudia、Laura Sats 和 SI-01。
+页面列出五条线索。前四条各对应一个人物，第五条揭晓四人在楼顶的合影。
+资料
+项目公告  https://x.com/thesolangelz/status/2134078929002725733
+找图游戏  https://solangelz.site
+发行资料  https://pump.fun/coin/DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump
+ANGELS 主池  https://dexscreener.com/solana/3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ
+ANGELS（SOL）
+市值 $201.33K · 主池成立以来 $461.95K · 流动性 $28.91K · 24h涨跌 暂缺
+行情池：3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ
+CA：`DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+Ave：https://ave.ai/token/DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump-solana
+
+# ④ 同一地址用 378.9 万枚 BEANIE 支付了 20 次铸造
+今天 05:55:44 至 06:57:41，Bit Beanie Babies 连续铸出 20 只数字玩偶。每次都是同一个地址用 BEANIE 付款，共 3,789,000 枚。
+07:11，系列里另一只玩偶被销毁。到 08:56，系列累计铸造 306 只，链上现存 305 只。销毁的是玩偶，不计入 BEANIE 代币销毁量。
+资料
+系列配置  https://bitbeaniebabies.com/config.json
+首笔  https://solscan.io/tx/5mD2soKQ3qehhoKSnbuwJB5CRBAg7g6S7r3cTN9vGPeLkteHM9jP4qySJ97jR3uCSv5fuDokXAGeDqvHDhbb5PXa
+末笔  https://solscan.io/tx/5UFv6YEuR7RU33ncQHKE9AqPL3qZJXE7N8vV4Ui7Tbzz4PpfBWvu65zKgGTYzW8ojrWpXyRJZS6hF48gQwnkDLjc
+玩偶销毁  https://solscan.io/tx/B9D4BQYZSEbeXWPRFvaUijeWKvm4ZZmSq9ykUSgGAgeKJJ9vBjf6dY7SEzuwhKBxA1yMiz3pmtmWVsVX44RrrFq
+BEANIE GeckoTerminal  https://www.geckoterminal.com/solana/pools/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE 主池  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE（SOL）
+市值 $25.96K · 主池24h成交 $38.44K · 流动性 $14.43K · 24h涨跌 -59.34%
+池内流动性偏低
+09:15 GeckoTerminal 同池成交 $41,785。
+行情池：7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA：`jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave：https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑤ Four 开放锚定版 ZEC 配对，ANON 从铸币到建池用了 28 分钟
+周五 20:13，Four 宣布支持用币安锚定版 ZEC 作为报价币。山羊题材的 Goat Anonymous（ANON）于 22:11:15 在 BSC 首次铸币，28 分 17 秒后，PancakeSwap 上的 ANON/ZEC 池完成首笔兑换。
+从首笔到午夜，这个池子发生 8,419 次兑换，合计约 598.25 枚锚定版 ZEC。今天零点至 04:00 有 1,833 次兑换，随后四小时降至 433 次。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+Four 公告  https://x.com/Four_FORM_/status/2133898438458945549
+首铸  https://bscscan.com/tx/0xf9f566c74419da87a7e230fec87a4c2c771dcbc3a302ea82346a27cee0874776#eventlog
+首笔兑换  https://bscscan.com/tx/0x5f08bfbd4a139e5f63a4cb2f80a4954407b36fdbcb13c5064c398e2679a4d031#eventlog
+主池事件  https://bscscan.com/address/0xb8d98ddfffa751b97a06e29c048880cce624dd3c#events
+ANON 主池  https://dexscreener.com/bsc/0xB8D98ddFfFa751b97A06E29c048880CCE624DD3c
+ANON（BSC）
+市值 $21.92K · 主池成立以来 $487.20K · 流动性 $12.80K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+池内流动性偏低
+能否全部卖出暂无检测结果。
+行情池：0xB8D98ddFfFa751b97A06E29c048880CCE624DD3c
+CA：`0xa1496185ccd9618b35531f48a205488a5683ffff`
+Ave：https://ave.ai/token/0xa1496185ccd9618b35531f48a205488a5683ffff-bsc
+
+# ⑥ 同一账号发的两句羊年梗，清晨主池分别有 170 次和 16 次兑换
+「我羊你啊」是羊年红包上「我养你啊」的谐音梗。「你放羊过来」则接在「我踏马走了」之后，拿马年交棒羊年开玩笑。同一账号发了这两条文案，随后分别在回复里贴出了两枚社区币的合约地址。
+今天 04:00 至 08:00，两枚币在 BSC 的 FXIon 主池分别有 170 次和 16 次兑换。后者的 16 次里，14 次卖出，2 次买入。
+资料
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+跨年原帖  https://x.com/i/web/status/2133590035354300833
+我羊你啊主池  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+你放羊过来主池  https://bscscan.com/address/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5#events
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+你放羊过来 主池  https://dexscreener.com/bsc/0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+我羊你啊（BSC）
+市值 $365.59K · 主池24h成交 $161.07K · 流动性 $58.92K · 24h涨跌 +1.93%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+你放羊过来（BSC）
+市值 $8.12K · 主池24h成交 $35.91K · 流动性 $7.82K · 24h涨跌 -68.66%
+观察
+池内流动性偏低
+行情池：0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+CA：`0xce257a2d3af5b854c918781309bb57e1bff47777`
+Ave：https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc
+
+# ⑦ GitWorth 让两个 GitHub 账号比身价，作者回应社区支持
+GitWorth 把 GitHub 账号变成了小游戏。输入一个用户名就能看分数，选两个账号还能比高低。页面用美元显示分数，玩家看的是游戏排名。
+周五 18:46，Solana 上出现同名币。网站列出的合约与社区随后贴出的地址一致。19:49，作者 Avinash 发帖感谢支持，表示计划把收到的资金用于改进产品、开发新功能。
+资料
+项目页  https://my.gitworth.workers.dev/
+社区贴出的地址  https://x.com/Devcall2026/status/2133887422018568348
+作者回应  https://x.com/avinxshKD/status/2133892429480939850
+发行资料  https://pump.fun/coin/DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump
+gitworth GeckoTerminal  https://www.geckoterminal.com/solana/pools/CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk
+gitworth 主池  https://dexscreener.com/solana/CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk
+gitworth（SOL）
+市值 $13.47K · 主池成立以来 $527.44K · 流动性 $6.90K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+09:15 GeckoTerminal 同池成交 $598,808。
+行情池：CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk
+CA：`DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
+Ave：https://ave.ai/token/DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump-solana
+
+# ⑧ 春晚吉祥物同名币「善绵绵」，清晨四小时兑换次数减半
+美绵绵、祥绵绵和善绵绵是羊年春晚的三只吉祥物。BSC 上有几枚社区币都叫「善绵绵」，这里跟踪的是在 Flap 发行、合约以 0x5384 开头的那枚。
+今天零点至 04:00，它在 POPMARTB 主池有 493 次兑换，成交 3,971.20 枚 POPMARTB。04:00 至 08:00，兑换降到 239 次，成交 2,012.68 枚 POPMARTB。
+资料
+央视报道  https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml
+发行资料  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+兑换记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵（BSC）
+市值 $912.65K · 主池24h成交 $717.98K · 流动性 $97.02K · 24h涨跌 -14.00%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ Snowball 抽出大奶罐卡牌，钱包数与上期相同
+今天 04:00，Snowball 开出大奶罐（Miltank）卡牌。项目记录显示，297 个钱包合计持有 2,988 张抽奖券，开奖对应 Solana 的 483128840 号区块。
+上期喷火龙 GX 也是 297 个钱包，共 2,999 张券。这次少了 11 张。
+资料
+抽奖记录  https://snowball.fun/api/draw
+开奖区块  https://solscan.io/block/483128840
+代币资料  https://snowball.fun/xray
+snowball 主池  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball（SOL）
+市值 $251.13K · 主池24h成交 $24.39K · 流动性 $84.06K · 24h涨跌 +4.34%
+观察
+行情池：4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA：`Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave：https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai

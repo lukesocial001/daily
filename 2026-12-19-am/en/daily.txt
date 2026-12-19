@@ -1,0 +1,167 @@
+【Ave Morning Brief · 12-19】
+
+BTC $46,318.26 +2.31%  ETH $1,546.11 +6.58%  BNB $447.70 +2.03%  SOL $59.03 +4.72%
+DEX volume (24h): Solana $418.50M -60.79%  BSC $400.87M -43.79%  Base $925.12M -19.21%  Ethereum $1.14B -17.61%
+Binance USDT spot and pool quotes as of 09:15 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 18 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① Gifted Stock minted 1,400 free boxes in 54 seconds. All 634 new paid boxes were opened
+Gifted Stock minted 1,400 free boxes on Base in seven batches of 200 between 04:29:59 and 04:30:53. All were still sealed at 08:56.
+Between Friday’s 16:29:55 snapshot and 08:56:41 today, buyers paid for 634 boxes in 97 orders. They used USDC for 93 orders and ETH for four. All 634 paid boxes had been opened.
+GoPlus did not return a sell-all check.
+Sources
+Gifted Stock  https://www.giftedstock.com/box
+First free batch  https://basescan.org/tx/0xf3d39f4964df66a71253c2ee4d6e2f10b6eb4e137ea95f09b9879322faf4baa5
+Last free batch  https://basescan.org/tx/0xb82f6d03e6699d1ba71b43389e6589e74241fffac615aa14ed5b71b648471d48
+Paid order  https://basescan.org/tx/0xf1cf980626f2f170cb0c5028730ae65303d3881376a34b82ab4486264b99681e
+Gift contract  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $114.49K · Pool 24h vol $79.82K · Liquidity $47.71K · 24h change +21.63%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ② Five Roblox games get a token each, and so does an update
+The Roblox Dev says it streams its work on Roblox games and pairs them with tokens. Between 05:29 and 08:05, one address created seven tokens on Pump on Solana.
+TRD represents the project itself. Five tokens are tied to individual games, including Snipe the Noob. The remaining token, RAGE, marks the RAGEPROMPT event, when the developer updated several games at once.
+Sources
+Project post  https://x.com/RobloxDevSOLANA/status/2134038194706374967
+Project list  https://therobloxdev.fun/api/show
+TRD on Pump  https://pump.fun/coin/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump
+Event token  https://pump.fun/coin/7LcTqPxm7LT8Ui1ZTzh65oWeKwfnra96yJFCi2uRAqPH
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $276.76K · Since launch $981.08K · Liquidity $36.08K · 24h change Unavailable
+09:15 GeckoTerminal volume · $1,193,219
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ③ ANGELS hides four characters in a blurred photo
+Solana Angels launched on Pump at 08:03. The project posted the token address seven minutes later. Its website turns a blurred photo into a game of hide-and-seek. Players move a magnifying glass across the picture to find Sakura, Claudia, Laura Sats and SI-01.
+Each character gets a clue. The fifth shows all four together on a rooftop.
+Sources
+Launch post  https://x.com/thesolangelz/status/2134078929002725733
+Photo hunt  https://solangelz.site
+Pump listing  https://pump.fun/coin/DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump
+ANGELS pool  https://dexscreener.com/solana/3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ
+ANGELS (SOL)
+MCap $201.33K · Since launch $461.95K · Liquidity $28.91K · 24h change Unavailable
+Pool: 3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ
+CA: `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+Ave: https://ave.ai/token/DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump-solana
+
+# ④ One address spent 3.789 million BEANIE on 20 mints
+One address paid 3,789,000 BEANIE for 20 consecutive Bit Beanie Babies mints between 05:55:44 and 06:57:41.
+A different collectible in the series was burned at 07:11. By 08:56, the collection had minted 306 items and 305 remained. The burn removed a collectible from the series.
+Sources
+Collection settings  https://bitbeaniebabies.com/config.json
+First mint  https://solscan.io/tx/5mD2soKQ3qehhoKSnbuwJB5CRBAg7g6S7r3cTN9vGPeLkteHM9jP4qySJ97jR3uCSv5fuDokXAGeDqvHDhbb5PXa
+Last mint  https://solscan.io/tx/5UFv6YEuR7RU33ncQHKE9AqPL3qZJXE7N8vV4Ui7Tbzz4PpfBWvu65zKgGTYzW8ojrWpXyRJZS6hF48gQwnkDLjc
+Collectible burn  https://solscan.io/tx/B9D4BQYZSEbeXWPRFvaUijeWKvm4ZZmSq9ykUSgGAgeKJJ9vBjf6dY7SEzuwhKBxA1yMiz3pmtmWVsVX44RrrFq
+BEANIE GeckoTerminal  https://www.geckoterminal.com/solana/pools/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $25.96K · Pool 24h vol $38.44K · Liquidity $14.43K · 24h change -59.34%
+Low pool liquidity
+09:15 GeckoTerminal volume · $41,785
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑤ ANON gets a Binance-Peg ZEC pool 28 minutes after minting
+Four added Binance-Peg ZEC as a quote asset at 20:13 on Friday. Goat Anonymous (ANON) was first minted on BSC at 22:11:15. Its PancakeSwap pool recorded its first swap against pegged ZEC 28 minutes and 17 seconds later.
+By midnight, the pool had recorded 8,419 swaps totaling about 598.25 Binance-Peg ZEC. Swaps fell from 1,833 between midnight and 04:00 to 433 over the next four hours.
+GoPlus did not return a sell-all check.
+Sources
+Four announcement  https://x.com/Four_FORM_/status/2133898438458945549
+First mint  https://bscscan.com/tx/0xf9f566c74419da87a7e230fec87a4c2c771dcbc3a302ea82346a27cee0874776#eventlog
+First swap  https://bscscan.com/tx/0x5f08bfbd4a139e5f63a4cb2f80a4954407b36fdbcb13c5064c398e2679a4d031#eventlog
+Pool events  https://bscscan.com/address/0xb8d98ddfffa751b97a06e29c048880cce624dd3c#events
+ANON pool  https://dexscreener.com/bsc/0xB8D98ddFfFa751b97A06E29c048880CCE624DD3c
+ANON (BSC)
+MCap $21.92K · Since launch $487.20K · Liquidity $12.80K · 24h change Unavailable
+GoPlus check incomplete
+Low pool liquidity
+Sell-all check unavailable.
+Pool: 0xB8D98ddFfFa751b97A06E29c048880CCE624DD3c
+CA: `0xa1496185ccd9618b35531f48a205488a5683ffff`
+Ave: https://ave.ai/token/0xa1496185ccd9618b35531f48a205488a5683ffff-bsc
+
+# ⑥ Two Year of the Goat puns from one author drew 170 swaps and 16
+The red-envelope joke 我羊你啊 plays on “I’ll take care of you.” The same account followed it with 你放羊过来, a New Year pun that hands the baton from the Horse to the Goat. The account also posted a different token address in reply to each joke.
+From 04:00 to 08:00, their main FXIon pools on BSC recorded 170 and 16 swaps, respectively. The second pool saw 14 sells and two buys.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+New Year post  https://x.com/i/web/status/2133590035354300833
+First pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+Second pool  https://bscscan.com/address/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5#events
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+你放羊过来 pool  https://dexscreener.com/bsc/0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+我羊你啊 (BSC)
+MCap $365.59K · Pool 24h vol $161.07K · Liquidity $58.92K · 24h change +1.93%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+你放羊过来 (BSC)
+MCap $8.12K · Pool 24h vol $35.91K · Liquidity $7.82K · 24h change -68.66%
+Observation
+Low pool liquidity
+Pool: 0x4Ff7962f0CaD98A8FF8372971Ef3510212BBaFD5
+CA: `0xce257a2d3af5b854c918781309bb57e1bff47777`
+Ave: https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc
+
+# ⑦ GitWorth lets two GitHub profiles face off
+GitWorth turns GitHub profiles into a game. Enter one username for a playful dollar score or pit two accounts against each other. The scores determine the game’s ranking.
+A namesake token appeared on Solana at 18:46 on Friday. Its address matches both the website and a subsequent community post. At 19:49, creator Avinash said he planned to use the funds to improve GitWorth and build new features.
+Sources
+GitWorth  https://my.gitworth.workers.dev/
+Community post  https://x.com/Devcall2026/status/2133887422018568348
+Creator’s reply  https://x.com/avinxshKD/status/2133892429480939850
+Pump listing  https://pump.fun/coin/DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump
+gitworth GeckoTerminal  https://www.geckoterminal.com/solana/pools/CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk
+gitworth pool  https://dexscreener.com/solana/CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk
+gitworth (SOL)
+MCap $13.47K · Since launch $527.44K · Liquidity $6.90K · 24h change Unavailable
+Observation
+Low pool liquidity
+09:15 GeckoTerminal volume · $598,808
+Pool: CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk
+CA: `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
+Ave: https://ave.ai/token/DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump-solana
+
+# ⑧ Shan Mianmian swaps fell by half in the early hours
+Shan Mianmian is one of three mascots for the Year of the Goat Spring Festival Gala. Several community tokens on BSC share its name, 善绵绵. This one launched on Flap and its contract starts with 0x5384.
+Its main pool recorded 493 swaps totaling 3,971.20 POPMARTB between midnight and 04:00. The next four hours brought 239 swaps totaling 2,012.68 POPMARTB.
+Sources
+CCTV  https://tv.cctv.com/2026/12/17/VIDEmfGw2f4LEiTTkFYyCsJe261217.shtml
+Flap listing  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+Swap log  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $912.65K · Pool 24h vol $717.98K · Liquidity $97.02K · 24h change -14.00%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ Miltank draw matches Charizard GX in wallet count
+Snowball drew a Miltank card at 04:00. Its draw record lists 2,988 tickets across 297 wallets and points to Solana slot 483128840.
+The previous Charizard GX draw had 2,999 tickets across 297 wallets. That puts the Miltank draw 11 tickets behind with the same wallet count.
+Sources
+Draw results  https://snowball.fun/api/draw
+Draw block  https://solscan.io/block/483128840
+Token details  https://snowball.fun/xray
+snowball pool  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball (SOL)
+MCap $251.13K · Pool 24h vol $24.39K · Liquidity $84.06K · 24h change +4.34%
+Observation
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+For information only. Not investment advice. · ave.ai
