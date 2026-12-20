@@ -1,0 +1,176 @@
+【Ave Morning Brief · 12-20】
+
+BTC $46,999.43 +1.51%  ETH $1,564.88 +1.22%  BNB $453.30 +1.30%  SOL $60.25 +2.03%
+DEX volume (24h): Solana $321.06M -68.35%  BSC $353.94M -50.35%  Base $919.62M -2.64%  Ethereum $890.96M -23.27%
+Binance USDT spot and pool quotes as of 09:14 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 19 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① Who will put Instar together? The AI picks the parts and leaves assembly to humans
+Lamport Robotics asked its AI, Instar, to design a body for itself. The team joked that Pincer1, a robot that already has a body, was watching Instar pick a knee. At 08:55 a visitor asked if it would handle assembly, too.
+Instar said it picks parts and writes test programs. People at Lamport place orders, fit parts on a bench and send the test results back. The first motors were on order and had yet to arrive, it said.
+The ankle motor test is on its fourth revision. The project logged a dry run on a Mac. Assembly had yet to begin.
+Sources
+Instar Q&A and journal  https://instar.lamportrobotics.com/api/state
+Ankle test revision  https://github.com/Lamport-Robotics/instar/commit/89a1e5436e65fdc84aa3d74a4ce62b273d60bc3c
+Lamport Robotics  https://x.com/LamportRobotics/status/2134388356343877792
+Pump listing  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $638.04K · Since launch $2.28M · Liquidity $59.29K · 24h change Unavailable
+09:12 GeckoTerminal volume · $2,655,684
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Two Shan Mian Mian pools logged 236 swaps and one swap in the same hour
+Several community tokens borrow the name of Shan Mian Mian (善绵绵), a Year of the Sheep Spring Festival Gala mascot. Two contracts tracked last night even show a similar white sheep on a red background.
+From 08:00 to 09:00, the 0x5384 contract logged 236 swaps across 235 transactions in its POPMARTB pool. The 0xcc19 contract saw one swap in its USDT pool. The pool paid out 15.92 USDT at 08:37. The card below tracks 0x5384.
+Sources
+Gala mascots  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+0x5384 listing  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+0xcc19 listing  https://flap.sh/bnb/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777
+POPMARTB pool logs  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+USDT pool logs  https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events
+08:37 swap  https://bscscan.com/tx/0x09912f53dc8e931719be10304f75aa6021c71891654bbadac6c7bfc8f8231a95
+Flap market cap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $3.20M · Pool 24h vol $1.77M · Liquidity $190.15K · 24h change +250.00%
+Flap market cap · $3,366,311
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ③ Of 293 BOX gifts opened overnight, 250 came from earlier giveaways
+Gifted Stock lets recipients open boxes long after they get them. Between 21:45 last night and 08:35 this morning, 293 boxes were opened. Earlier giveaways accounted for 250 and previous purchases for 22.
+All 21 boxes purchased during the window were opened as well. From 01:01 to 01:49, rewards from the free batch went to 25 addresses, ten boxes apiece.
+GoPlus did not return a sell-all check.
+Sources
+Gifted Stock  https://www.giftedstock.com/box
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+Free batch 5000  https://basescan.org/tx/0x0028de79bf35c644e4020afd5b97dfdf329de84c1da8f50854bec5ae99da9b26
+Free batch 5200  https://basescan.org/tx/0xb82f6d03e6699d1ba71b43389e6589e74241fffac615aa14ed5b71b648471d48
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $159.22K · Pool 24h vol $76.38K · Liquidity $59.10K · 24h change +38.86%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ The Afterparty follows its roller coaster with a zipline
+The Afterparty builds features from player pitches. Yesterday it put a red roller coaster behind the track. A zipline won round 34.
+The site marked the ride as shipped in version 416 at 03:55. The in-game instructions give riders a target. Build up a swing, let go and land on another player.
+Sources
+Game updates  https://www.afterparty.world/api/state
+Game  https://game.afterparty.world/
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $94.58K · Pool 24h vol $80.11K · Liquidity $21.50K · 24h change +47.45%
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ The Roblox Dev pits green bulls against red bears
+Bulls vs Bears turns market jargon into team colors. Players join either the green bulls or the red bears.
+Two games appeared on the developer's public Roblox list since yesterday afternoon, Bulls vs Bears and Steal a Pillrot. Rug Pull Obby dropped off the list. The total rose from five games to six.
+Sources
+Project site  https://therobloxdev.fun/
+Roblox games  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+Bulls vs Bears  https://www.roblox.com/games/92423480924650/Bulls-vs-Bears
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $42.98K · Pool 24h vol $547.71K · Liquidity $14.48K · 24h change -84.60%
+Low pool liquidity
+09:12 GeckoTerminal volume · $621,438
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑥ Santana wakes up in a Santa hat with six answers ready
+Santana woke up on a snowy night already wearing a Santa hat, according to the account that introduced her. Her namesake Solana token appeared on Pump at 07:26.
+The site gives visitors six questions to choose from. Santana describes her lavender hair and red hat in one answer. Ask if she is an AI and the reply explains that the chat is a scripted FAQ.
+Sources
+Character introduction  https://x.com/TheSantanaCoin/status/2134401934136389916
+FAQ  https://www.santanacoin.lol/
+Pump listing  https://pump.fun/coin/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump
+SANTANA pool  https://dexscreener.com/solana/DqxedS7YfCLYGbLrMYYgm3PHLFb3r31oUc98rPaLu27f
+SANTANA (SOL)
+MCap $180.00K · Since launch $391.59K · Liquidity $27.68K · 24h change Unavailable
+Observation
+Pool: DqxedS7YfCLYGbLrMYYgm3PHLFb3r31oUc98rPaLu27f
+CA: `EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
+Ave: https://ave.ai/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump-solana
+
+# ⑦ Six weeks with the in-laws? Who's Right puts it to a vote
+Case 130 on Who's Right features a parent who says the in-laws booked a six-week visit for after the birth of a baby. One week would be plenty, the author says. The husband says his mother plans to cook and help with night feeds.
+Readers see both accounts before voting on whether the author is right. The site links to WHOSRIGHT, whose main SOL pool opened at 18:35 yesterday.
+Sources
+Case and poll  https://sowhosright.com
+Pump listing  https://pump.fun/coin/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump
+WHOSRIGHT GeckoTerminal  https://www.geckoterminal.com/solana/pools/FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+WHOSRIGHT pool  https://dexscreener.com/solana/FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+WHOSRIGHT (SOL)
+MCap $89.36K · Since launch $1.12M · Liquidity $20.54K · 24h change Unavailable
+Observation
+09:12 GeckoTerminal volume · $1,251,957
+Pool: FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+CA: `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
+Ave: https://ave.ai/token/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump-solana
+
+# ⑧ Both snowball draws had 297 entries, with 13 addresses new to the second list
+At 04:00 yesterday snowball drew a winner for a Miltank card. Today at the same hour the prize was an Alolan Dugtrio card. Both lists had 297 addresses. Of those, 284 appeared twice, leaving 13 new entries this morning.
+The total rose from 2,988 tickets to 4,624.5. The winning address listed by the project held 7.5 tickets in today's draw.
+Sources
+Draw history  https://snowball.fun/api/draw
+Earlier list  https://snowball.fun/api/draw?list=2026-12-18
+Latest list  https://snowball.fun/api/draw?list=2026-12-19
+Solana block  https://solscan.io/block/483527228
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball pool  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball (SOL)
+MCap $208.38K · Pool 24h vol $17.22K · Liquidity $77.52K · 24h change -16.20%
+Observation
+09:12 GeckoTerminal volume · $19,949
+Pool: 4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA: `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave: https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑨ One address spent another 2.56 million BEANIE to mint ten collectibles
+Bit Beanie Babies featured Humphrey in a post this morning. Across the collection, ten more items were minted overnight. The address tracked yesterday, J3zg…Y4Uo, paid 2.56 million BEANIE for all ten.
+Four were minted between 04:05 and 04:08. Two older collectibles were burned separately. By 08:52 the collection had 322 lifetime mints and 319 items still in circulation.
+Sources
+Project post  https://x.com/bitBeanies/status/2134390355634380833
+Collection and token  https://bitbeaniebabies.com/config.json
+Mint receipt  https://solscan.io/tx/4c5iyKi5pwfDjfYS2thLEpggfiVUSjxYfpDxx2aKhhFuEZdiGnMkLYzqaiL3E6tgQzhoB3bTTpXy2y9CSQd55BY1
+Burn receipt  https://solscan.io/tx/511bCrvKYTxKS7v67c988ETqGzR7LW4xfCU8yvjRFnZ7K4vgYYtA5CQUvRjBRUGWoRGM49b5EMHLBEHo3j8gbtFC
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $20.99K · Pool 24h vol $6.96K · Liquidity $12.86K · 24h change -19.38%
+Observation
+Low pool liquidity
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑩ TOYS says it bought over 400 gifts for children at a Los Angeles hospital
+At 18:27 yesterday the TOYS drive said it had purchased more than 400 gifts for children at Children's Hospital Los Angeles.
+Separately, its round history shows that rounds 412, 414 and 416 each issued a $25 Amazon gift card code between 07:19 and 07:46 this morning.
+Sources
+Project post  https://x.com/SouvToyDrive/status/2134234182788292707
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+Toy drive  https://souvenir.gg/coin/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $69.13K · Pool 24h vol $18.25K · Liquidity $22.90K · 24h change -4.21%
+Observation
+09:12 GeckoTerminal volume · $22,189
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+For information only. Not investment advice. · ave.ai

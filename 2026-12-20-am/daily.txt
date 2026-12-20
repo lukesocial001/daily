@@ -1,0 +1,176 @@
+【Ave 早报 · 12-20】
+
+BTC $46,999.43 +1.51%  ETH $1,564.88 +1.22%  BNB $453.30 +1.30%  SOL $60.25 +2.03%
+链上温度（24h DEX 成交）：Solana $321.06M -68.35%  BSC $353.94M -50.35%  Base $919.62M -2.64%  Ethereum $890.96M -23.27%
+北京时间 09:14 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 19 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。
+
+# ① 谁来给 AI 装上第一双脚？Instar 说自己挑零件，人类来组装
+Instar 是 Lamport Robotics 做的一个 AI，任务是为自己设计一副机器人身体。凌晨，团队发帖打趣，已经有了身体的机器人 Pincer1 正看着 Instar 挑膝盖。今早 08:55，有人在官网问它，组装也能自己来吗？
+Instar 回答说，它负责选零件、写测试程序。Lamport 的人负责下单、装配和运行测试，再把结果传回来。按它当时的说法，第一批电机已下单，还没到货。
+代码库里，脚踝电机测试程序已写到第四版。项目记录的是在 Mac 上模拟运行，机器人还没装起来。
+资料
+Instar 问答与日志  https://instar.lamportrobotics.com/api/state
+脚踝测试代码  https://github.com/Lamport-Robotics/instar/commit/89a1e5436e65fdc84aa3d74a4ce62b273d60bc3c
+团队原帖  https://x.com/LamportRobotics/status/2134388356343877792
+发行页  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $638.04K · 主池成立以来 $2.28M · 流动性 $59.29K · 24h涨跌 暂缺
+09:12 GeckoTerminal 同池成交 $2,655,684。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② 两枚「善绵绵」再对比，今早一小时主池分别兑换 236 次和 1 次
+羊年春晚吉祥物「善绵绵」被做成了多枚同名社区币。昨晚跟踪的两份合约连头像都很像，都是红底白羊。
+今早 08:00 至 09:00，0x5384 开头的合约在 POPMARTB 主池有 236 次兑换，分布在 235 笔交易里。0xcc19 开头的合约在 USDT 主池只有 1 次，发生在 08:37，主池转出 15.92 USDT。下方币卡对应 0x5384。
+资料
+春晚吉祥物  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+0x5384 发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+0xcc19 发行页  https://flap.sh/bnb/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777
+POPMARTB 池记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+USDT 池记录  https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events
+08:37 兑换  https://bscscan.com/tx/0x09912f53dc8e931719be10304f75aa6021c71891654bbadac6c7bfc8f8231a95
+Flap 市值  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵（BSC）
+市值 $3.20M · 主池24h成交 $1.77M · 流动性 $190.15K · 24h涨跌 +250.00%
+Flap 另报市值 $3,366,311。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ③ BOX 开了 293 盒，250 盒来自此前的免费批次
+Gifted Stock 的 BOX 礼盒可以在买到或领到之后再拆。昨晚 21:45 至今早 08:35，链上记录了 293 个开盒编号，其中 250 个来自此前的免费批次，22 个来自更早的付费订单。
+同期新购的 21 盒也都已拆开。凌晨 01:01 至 01:49，免费批次的奖励分到 25 个地址，每个地址对应 10 盒。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+礼盒页面  https://www.giftedstock.com/box
+合约目录  https://docs.giftedstock.com/docs/developers/contracts
+开盒记录  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+免费批次 5000  https://basescan.org/tx/0x0028de79bf35c644e4020afd5b97dfdf329de84c1da8f50854bec5ae99da9b26
+免费批次 5200  https://basescan.org/tx/0xb82f6d03e6699d1ba71b43389e6589e74241fffac615aa14ed5b71b648471d48
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $159.22K · 主池24h成交 $76.38K · 流动性 $59.10K · 24h涨跌 +38.86%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ 过山车之后，The Afterparty 玩家又等来了滑索
+The Afterparty 每轮从玩家提案里选玩法。昨天赛道后面多了一座红色过山车，第 34 轮选中的是滑索。
+今晨 03:55，官网把滑索标为已上线，对应第 416 版。游戏给的玩法提示是顺着滑索荡起来，看准时机松手，落到另一名玩家身上。
+资料
+游戏进展  https://www.afterparty.world/api/state
+游戏  https://game.afterparty.world/
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $94.58K · 主池24h成交 $80.11K · 流动性 $21.50K · 24h涨跌 +47.45%
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ 绿牛对战红熊，TRD 开发者把多空对决搬进 Roblox
+在《Bulls vs Bears》里，多头和空头穿上了队服。玩家选好绿牛队或红熊队，就能进场对战。
+对照昨天下午的公开列表，TRD 开发者名下多了这款游戏和《Steal a Pillrot》，《Rug Pull Obby》则没有再列出。公开游戏从 5 款增至 6 款。
+资料
+项目网站  https://therobloxdev.fun/
+Roblox 公开列表  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+游戏页面  https://www.roblox.com/games/92423480924650/Bulls-vs-Bears
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD 主池  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD（SOL）
+市值 $42.98K · 主池24h成交 $547.71K · 流动性 $14.48K · 24h涨跌 -84.60%
+池内流动性偏低
+09:12 GeckoTerminal 同池成交 $621,438。
+行情池：HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA：`Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave：https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑥ SANTANA 戴着圣诞帽醒来，官网给她写好了六个回答
+按项目账号今早讲的故事，SANTANA 在一个雪夜醒来，头上已经戴着圣诞帽。07:26，Solana 上的发行页登记了这枚同名代币。
+网站上可以选六个问题。问起身世，她会介绍自己的紫发和红帽子。问她是不是 AI，回答里就写明，这个小窗口用的是预先写好的问答。
+资料
+角色介绍  https://x.com/TheSantanaCoin/status/2134401934136389916
+问答页  https://www.santanacoin.lol/
+发行页  https://pump.fun/coin/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump
+SANTANA 主池  https://dexscreener.com/solana/DqxedS7YfCLYGbLrMYYgm3PHLFb3r31oUc98rPaLu27f
+SANTANA（SOL）
+市值 $180.00K · 主池成立以来 $391.59K · 流动性 $27.68K · 24h涨跌 暂缺
+观察
+行情池：DqxedS7YfCLYGbLrMYYgm3PHLFb3r31oUc98rPaLu27f
+CA：`EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
+Ave：https://ave.ai/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump-solana
+
+# ⑦ 孩子出生后，公婆想来住六周。Who's Right 请网友评理
+Who's Right 把日常分歧做成投票。首页第 130 号案例里，发帖人说公婆已经订好机票，想在孩子出生后来住六周，自己只接受一周。丈夫则说，母亲会帮忙做饭，晚上还可以起来喂奶。
+网站把两边的话放在一起，让读者判断发帖人有没有道理。页面的代币入口指向 WHOSRIGHT，配对 SOL 的主池昨晚 18:35 建立。
+资料
+案例与投票  https://sowhosright.com
+发行页  https://pump.fun/coin/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump
+WHOSRIGHT GeckoTerminal  https://www.geckoterminal.com/solana/pools/FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+WHOSRIGHT 主池  https://dexscreener.com/solana/FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+WHOSRIGHT（SOL）
+市值 $89.36K · 主池成立以来 $1.12M · 流动性 $20.54K · 24h涨跌 暂缺
+观察
+09:12 GeckoTerminal 同池成交 $1,251,957。
+行情池：FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn
+CA：`DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
+Ave：https://ave.ai/token/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump-solana
+
+# ⑧ 连续两次都是 297 个地址，snowball 新名单换了 13 个
+snowball 连续两天凌晨 04:00 抽取卡牌。昨天抽的是大奶罐，今天轮到阿罗拉三地鼠。两轮名单各有 297 个地址，其中 284 个重复，今早有 13 个地址换了进来。
+两轮总票数也不同，从 2,988 票增至 4,624.5 票。项目公布的本轮中奖地址有 7.5 票。
+资料
+卡牌记录  https://snowball.fun/api/draw
+上轮名单  https://snowball.fun/api/draw?list=2026-12-18
+本轮名单  https://snowball.fun/api/draw?list=2026-12-19
+对应区块  https://solscan.io/block/483527228
+snowball GeckoTerminal  https://www.geckoterminal.com/solana/pools/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball 主池  https://dexscreener.com/solana/4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+snowball（SOL）
+市值 $208.38K · 主池24h成交 $17.22K · 流动性 $77.52K · 24h涨跌 -16.20%
+观察
+09:12 GeckoTerminal 同池成交 $19,949。
+行情池：4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS
+CA：`Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+Ave：https://ave.ai/token/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump-solana
+
+# ⑨ 同一地址又拿 256 万枚 BEANIE 铸了 10 只玩偶
+Bit Beanie Babies 今早发帖介绍了玩偶 Humphrey。同一系列从昨晚到今早又铸出 10 件藏品，付款的仍是昨天下午跟踪的 J3zg…Y4Uo 地址，合计花了 256 万枚 BEANIE。
+其中 4 件集中在 04:05 至 04:08 铸出。另有两件旧藏品被销毁。截至 08:52，系列累计铸造 322 件，现存 319 件。
+资料
+项目原帖  https://x.com/bitBeanies/status/2134390355634380833
+系列与代币  https://bitbeaniebabies.com/config.json
+铸造记录  https://solscan.io/tx/4c5iyKi5pwfDjfYS2thLEpggfiVUSjxYfpDxx2aKhhFuEZdiGnMkLYzqaiL3E6tgQzhoB3bTTpXy2y9CSQd55BY1
+销毁记录  https://solscan.io/tx/511bCrvKYTxKS7v67c988ETqGzR7LW4xfCU8yvjRFnZ7K4vgYYtA5CQUvRjBRUGWoRGM49b5EMHLBEHo3j8gbtFC
+BEANIE 主池  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE（SOL）
+市值 $20.99K · 主池24h成交 $6.96K · 流动性 $12.86K · 24h涨跌 -19.38%
+观察
+池内流动性偏低
+行情池：7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA：`jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave：https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑩ TOYS 称已为洛杉矶儿童医院的孩子买了 400 多份礼物
+昨晚 18:27，玩具募捐项目 TOYS 发帖说，已为洛杉矶儿童医院的孩子们购买 400 多份礼物。
+项目的逐轮记录另列了礼品卡发码进度。今早 07:19 至 07:46，第 412、414 和 416 轮各发出一张面值 25 美元的亚马逊礼品卡码。
+资料
+项目原帖  https://x.com/SouvToyDrive/status/2134234182788292707
+轮次明细  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+活动页面  https://souvenir.gg/coin/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS 主池  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS（SOL）
+市值 $69.13K · 主池24h成交 $18.25K · 流动性 $22.90K · 24h涨跌 -4.21%
+观察
+09:12 GeckoTerminal 同池成交 $22,189。
+行情池：GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA：`Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave：https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+内容仅供参考，不构成投资建议 · ave.ai
