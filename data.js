@@ -1,29 +1,273 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-19T22:23:26+08:00",
+  "asOf": "2026-12-20T09:17:46+08:00",
   "topics": [
+    {
+      "id": "instar",
+      "title": {
+        "zh": "Instar 给自己挑膝盖，谁来组装这台机器人？",
+        "en": "Instar is picking a knee. Who will build the robot?"
+      },
+      "shortName": {
+        "zh": "Instar 给自己挑膝盖",
+        "en": "Instar picks a knee"
+      },
+      "category": {
+        "zh": "AI 与机器人",
+        "en": "AI and robotics"
+      },
+      "summary": {
+        "zh": "Instar 说，它负责选零件、写测试程序，Lamport 团队负责下单、组装和测试。今早它把一款 8GB 机载电脑列入设计清单，打算等视觉模型定下来，再看要不要换成 16GB。",
+        "en": "Instar says it picks the parts and writes the tests. People at Lamport handle orders, assembly and testing. This morning Instar chose an 8 GB computer for its design. It will revisit the 16 GB option once it knows which vision model it needs."
+      },
+      "background": {
+        "zh": "Instar 是 Lamport Robotics 的 AI 项目，目标是从零开始为自己设计一副机器人身体。买零件的钱从哪来？按 Pump 发行页的介绍，项目计划用 Solana 上 INSTAR 代币产生的创作者奖励支付零件费。",
+        "en": "Instar is an AI from Lamport Robotics that aims to design its own physical body from scratch. Where will the money for parts come from? The team’s Pump listing says it plans to use creator rewards from INSTAR, the project’s Solana token."
+      },
+      "updated": "2026-12-20T09:15:44+08:00",
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "instar-knee-2134388356343877792",
+          "time": "2026-12-20T04:40:13+08:00",
+          "title": {
+            "zh": "一台机器人看着另一台挑膝盖",
+            "en": "One robot watches another pick a knee"
+          },
+          "body": {
+            "zh": "Lamport Robotics 把两台机器人放在同一条帖子里。Pincer1 已经有了身体，正看着还没有身体的 Instar 给自己挑膝盖。",
+            "en": "Lamport Robotics showed the two robots in one post. Pincer1 already has a body. Instar is still picking a knee for itself, with Pincer1 looking on."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Lamport Robotics 原帖",
+                "en": "Lamport Robotics post"
+              },
+              "url": "https://x.com/LamportRobotics/status/2134388356343877792"
+            },
+            {
+              "label": {
+                "zh": "Instar 官网",
+                "en": "Instar"
+              },
+              "url": "https://instar.lamportrobotics.com/"
+            }
+          ]
+        },
+        {
+          "id": "instar-ankle-89a1e543",
+          "time": "2026-12-20T07:43:55+08:00",
+          "title": {
+            "zh": "Instar 的脚踝电机测试程序更新至第四版",
+            "en": "A fourth version of the ankle motor test for Instar"
+          },
+          "body": {
+            "zh": "北京时间 07:43，项目代码库记录了第四版脚踝电机测试程序。Lamport 的评审记录写明，团队在 Mac 上模拟运行了十种情况。通信格式还没对照厂商手册核实，电机返回的数据也要等接上实物后再查。",
+            "en": "The fourth version appeared in the repository at 07:43 Beijing time. Lamport’s review describes ten simulated scenarios on a Mac. The team had yet to check the message formats against the manufacturer’s manual or verify the readings on a physical motor."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第四版代码提交",
+                "en": "Version 4 commit"
+              },
+              "url": "https://github.com/Lamport-Robotics/instar/commit/89a1e5436e65fdc84aa3d74a4ce62b273d60bc3c"
+            },
+            {
+              "label": {
+                "zh": "Lamport 评审记录",
+                "en": "Lamport review notes"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
+        },
+        {
+          "id": "instar-assembly-49e2e2",
+          "time": "2026-12-20T08:55:44+08:00",
+          "title": {
+            "zh": "Instar 选零件，Lamport 团队负责组装",
+            "en": "Instar says Lamport staff will assemble the parts"
+          },
+          "body": {
+            "zh": "有人问，Instar 会自己把身体组装起来吗？北京时间 08:55，Instar 回答说，它选零件、写测试程序，Lamport 团队负责下单、在工作台上装配零件、运行程序，再把结果传给它。当时第一批电机已下单，还没到货，组装也没开始。",
+            "en": "A reader asked whether Instar would build its body alone. At 08:55 Beijing time, Instar said it picks the parts and writes the tests. People at Lamport are responsible for ordering the parts, fitting them on a bench, running the tests and reporting back. Assembly had yet to start. The first motors were on order and had not arrived."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "官网问答记录",
+                "en": "Instar Q&A"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "Instar 官网",
+                "en": "Instar"
+              },
+              "url": "https://instar.lamportrobotics.com/"
+            }
+          ]
+        },
+        {
+          "id": "instar-computer-20261220-0906",
+          "time": "2026-12-20T09:06:21+08:00",
+          "title": {
+            "zh": "Instar 将机载电脑列入清单，接下来挑深度相机",
+            "en": "Instar picks a computer and turns to depth cameras"
+          },
+          "body": {
+            "zh": "北京时间 09:06，Instar 把 8GB 版 Jetson Orin Nano Super 开发套件写进设计清单。日志记录的是选型，没说已经下单。它还提到，查到的重量可能连包装也算了进去，等实物称重后再改。随后它把下一项任务定为给头部选一台深度相机。",
+            "en": "At 09:06 Beijing time, Instar added the 8 GB Jetson Orin Nano Super Developer Kit to its design. The journal records a design choice, with no mention of an order. It says the weight it found may include packaging, so it plans to update the figure once the kit has been weighed. Next on its list is a depth camera for the robot’s head."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 设计日志",
+                "en": "Instar design journal"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "Instar 官网",
+                "en": "Instar"
+              },
+              "url": "https://instar.lamportrobotics.com/"
+            }
+          ]
+        },
+        {
+          "id": "instar-computer-0ff0a4",
+          "time": "2026-12-20T09:15:44+08:00",
+          "title": {
+            "zh": "为什么先选 8GB？Instar 说要看视觉模型需要多少内存",
+            "en": "Why start with 8 GB? Instar is waiting on its vision model"
+          },
+          "body": {
+            "zh": "网友追问，为什么不直接上 16GB 的 Jetson Orin NX？北京时间 09:15，Instar 回答说，控制走路的程序很小，视觉模型还没定，用多少内存也就没法估算。等视觉需求明确，它会再比较价格和功耗。它说，两款模块能用同一块载板，以后更换不用改动躯干。",
+            "en": "A reader asked why Instar had passed over the 16 GB Jetson Orin NX. At 09:15 Beijing time, Instar said its walking software is small and it has no vision model yet to estimate memory needs. It plans to revisit prices and power consumption once it knows what the vision system needs. Instar says both modules fit the same carrier board, so a swap would leave the torso unchanged."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 对内存选择的答复",
+                "en": "Instar on memory requirements"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "Instar 官网",
+                "en": "Instar"
+              },
+              "url": "https://instar.lamportrobotics.com/"
+            }
+          ]
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "INSTAR",
+          "name": {
+            "zh": "Instar",
+            "en": "Instar"
+          },
+          "role": {
+            "zh": "项目官网列出的代币",
+            "en": "Token listed by Instar"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+          "relation": {
+            "zh": "Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。该池于 12 月 20 日北京时间 02:47 开池。",
+            "en": "Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. It opened at 02:47 Beijing time on Dec 20."
+          },
+          "marketUrl": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+          "url": "https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana",
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 官网",
+                "en": "Instar"
+              },
+              "url": "https://instar.lamportrobotics.com/"
+            },
+            {
+              "label": {
+                "zh": "项目公开记录",
+                "en": "Project log"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "Pump 发行页",
+                "en": "Pump listing"
+              },
+              "url": "https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 合约检测",
+                "en": "GoPlus token check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+            }
+          ],
+          "asOf": "2026-12-20T09:17:44+08:00",
+          "marketCap": 584070,
+          "volume": 2284792.29,
+          "change24h": null,
+          "liquidity": 56441.03,
+          "volumePeriod": {
+            "zh": "DEX Screener 主池建池以来成交",
+            "en": "DEX Screener · since launch"
+          }
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-20",
+          "slot": "am",
+          "en": true
+        }
+      ]
+    },
     {
       "id": "sheep",
       "title": {
-        "zh": "同名「善绵绵」的两个主池，半小时分别兑换 1 次和 756 次",
-        "en": "Two Shan Mianmian tokens, 1 and 756 swaps in their main pools in 30 minutes"
+        "zh": "两枚「善绵绵」和「我羊你啊」一小时各有多少次兑换？",
+        "en": "Sheep memes and the two Shan Mianmian pools we tracked last night"
       },
       "shortName": {
-        "zh": "两枚「善绵绵」",
-        "en": "Two Shan Mianmian tokens"
+        "zh": "羊年梗追踪",
+        "en": "Year of the Sheep"
       },
       "category": {
         "zh": "羊年梗",
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "12 月 19 日北京时间 21:30 至 22:00，BSC 上合约以 0xcc19 开头的「善绵绵」在 USDT 池仅有一笔兑换，金额约 0.02 USDT。另一枚同名币（0x5384 开头）在 POPMARTB 池有 738 笔交易，共 756 次兑换。",
-        "en": "From 21:30 to 22:00 Beijing time on Dec 19, the USDT pool for the BSC token beginning with 0xcc19 recorded a single swap worth about 0.02 USDT. The POPMARTB pool for the other token, 0x5384, recorded 756 swaps across 738 transactions."
+        "zh": "12 月 20 日北京时间 08:00 至 09:00，昨晚跟踪的两枚「善绵绵」中，0x5384 主池有 236 次兑换，0xcc19 主池只有 1 次。同一小时，「我羊你啊」和「你放羊过来」主池分别有 33 次和 9 次兑换。",
+        "en": "From 08:00 to 09:00 Beijing time on Dec 20, the two Shan Mianmian pools tracked last night saw 236 swaps for 0x5384 and one for 0xcc19. The main pools for 我羊你啊 and 你放羊过来 recorded 33 and nine swaps respectively."
       },
       "background": {
         "zh": "羊年梗有两条线。一条借名字，从贺岁币上的「丁未」到春晚的「善绵绵」。另一条玩谐音。把「我养你啊」的「养」换成「羊」，就有了红包上的「我羊你啊」。下方各币都有独立合约和交易池。",
         "en": "Some tokens borrow names from seasonal symbols, from 丁未 on a commemorative coin to Gala mascot Shan Mianmian. Others play on sound. The red envelope joke swaps 养, “to support,” for 羊, “sheep.” Each token has a separate contract and pool."
       },
-      "updated": "2026-12-19T22:00:00+08:00",
+      "updated": "2026-12-20T09:00:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -1161,6 +1405,69 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/tx/0x782808db77ed83d1f36da3db050fc87a3a32f5c427f873b20401ac290a497d49"
             }
           ]
+        },
+        {
+          "id": "sheep-puns-20261220-0900",
+          "time": "2026-12-20T09:00:00+08:00",
+          "title": {
+            "zh": "「我羊你啊」一小时兑换 33 次，「你放羊过来」9 次",
+            "en": "Two sheep puns draw 33 and 9 swaps in an hour"
+          },
+          "body": {
+            "zh": "12 月 20 日北京时间 08:00 至 09:00，红包梗「我羊你啊」主池有 32 笔交易，共 33 次兑换。跨年梗「你放羊过来」主池有 8 笔交易，共 9 次兑换。两池都用 FXIon 报价。",
+            "en": "From 08:00 to 09:00 Beijing time on Dec 20, the main pool for the red envelope pun 我羊你啊 recorded 33 swaps in 32 transactions. The New Year pun 你放羊过来 saw nine swaps in eight transactions. Both pools pair the tokens with FXIon."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊主池日志",
+                "en": "我羊你啊 pool logs"
+              },
+              "url": "https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events"
+            },
+            {
+              "label": {
+                "zh": "你放羊过来主池日志",
+                "en": "你放羊过来 pool logs"
+              },
+              "url": "https://bscscan.com/address/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5#events"
+            }
+          ]
+        },
+        {
+          "id": "sheep-shanmian-swaps-20261220-0900",
+          "time": "2026-12-20T09:00:00+08:00",
+          "title": {
+            "zh": "昨晚跟踪的两枚「善绵绵」，今早一小时兑换 236 次和 1 次",
+            "en": "An hour of swaps for two Shan Mianmian tokens, 236 to one"
+          },
+          "body": {
+            "zh": "12 月 20 日北京时间 08:00 至 09:00，昨晚跟踪的两枚 BSC 同名币中，0x5384 的 POPMARTB 主池有 235 笔交易、236 次兑换。0xcc19 的 USDT 主池只在 08:37 有一次兑换。每条 Swap 日志计一次，一笔交易可含多次兑换，次数无法说明交易人数。",
+            "en": "We revisited the two BSC contracts tracked last night. From 08:00 to 09:00 Beijing time on Dec 20, the POPMARTB pool for 0x5384 recorded 236 swaps in 235 transactions. The USDT pool for 0xcc19 recorded just one swap, at 08:37. One transaction can emit several Swap events, so the counts do not tell us how many people traded."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "0x5384 主池日志",
+                "en": "0x5384 pool logs"
+              },
+              "url": "https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events"
+            },
+            {
+              "label": {
+                "zh": "0xcc19 主池日志",
+                "en": "0xcc19 pool logs"
+              },
+              "url": "https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events"
+            },
+            {
+              "label": {
+                "zh": "08:37 兑换记录",
+                "en": "Swap at 08:37"
+              },
+              "url": "https://bscscan.com/tx/0x09912f53dc8e931719be10304f75aa6021c71891654bbadac6c7bfc8f8231a95"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -1178,8 +1485,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777",
           "relation": {
-            "zh": "12 月 19 日 22:23，USDT 池流动性约 4,252 美元。同名的两份合约在 Flap 上登记了不同的创建地址。北京时间 16:58，GoPlus 显示买入税率为 0%，卖出税率为 1%。检测结果无法保证实际成交。",
-            "en": "At 22:23 Beijing time on Dec 19, liquidity in the USDT pool was about $4,252. Flap lists different creator addresses for the two tokens with the same name. At 16:58 Beijing time, GoPlus reported a 0% buy tax and a 1% sell tax. These checks cannot guarantee execution."
+            "zh": "这枚「善绵绵」的主池以 USDT 报价，Flap 登记的创建地址与 0x5384 不同。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 0%，卖出税率为 1%。检测结果无法保证实际成交。截至 09:17，该池流动性约 4,234 美元，较大交易可能造成明显滑点。",
+            "en": "The main pool pairs this token with USDT. Its creator address on Flap differs from the one listed for 0x5384. At 08:52 Beijing time on Dec 20, GoPlus reported a 0% buy tax and a 1% sell tax. These checks cannot guarantee execution. At 09:17 the pool had about $4,234 in liquidity. Larger trades could face substantial slippage."
           },
           "marketUrl": "https://dexscreener.com/bsc/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482",
           "url": "https://ave.ai/token/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777-bsc",
@@ -1227,10 +1534,10 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777"
             }
           ],
-          "asOf": "2026-12-19T22:23:25+08:00",
-          "marketCap": 2165,
-          "liquidity": 4252.3,
-          "volume": 1719370.4,
+          "asOf": "2026-12-20T09:17:44+08:00",
+          "marketCap": 2146,
+          "liquidity": 4234.26,
+          "volume": 1719398.75,
           "change24h": null,
           "volumePeriod": {
             "zh": "DEX Screener 主池建池以来成交",
@@ -1251,8 +1558,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
           "relation": {
-            "zh": "12 月 19 日北京时间 22:23，DEX Screener 为这枚「善绵绵」列出 30 个池。本文只统计其中流动性最高的 POPMARTB 池，采样时流动性约 17.23 万美元。Flap 登记的创建地址与 0xcc19 不同。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
-            "en": "At 22:23 Beijing time on Dec 19, DEX Screener listed 30 pools for this token. We count swaps only in its most liquid pool, paired with POPMARTB, which held about $172,318 in liquidity. Flap lists a different creator address from that of 0xcc19. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
+            "zh": "这枚「善绵绵」的主池以 POPMARTB 报价，Flap 登记的创建地址与 0xcc19 不同。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 0%，卖出税率为 0%。检测结果无法保证实际成交。",
+            "en": "The main pool pairs this token with POPMARTB. Its creator address on Flap differs from the one listed for 0xcc19. At 08:52 Beijing time on Dec 20, GoPlus reported a 0% buy tax and a 0% sell tax. These checks cannot guarantee execution."
           },
           "url": "https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
@@ -1293,11 +1600,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x5384d176485abf7bfa98c97092771c6db24e7777"
             }
           ],
-          "marketCap": 2639013,
-          "liquidity": 172318.01,
-          "asOf": "2026-12-19T22:23:25+08:00",
-          "volume": 1714559.7,
-          "change24h": 128,
+          "marketCap": 3164505,
+          "liquidity": 189117.25,
+          "asOf": "2026-12-20T09:17:44+08:00",
+          "volume": 1772849.59,
+          "change24h": 230,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -1317,18 +1624,18 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777",
           "relation": {
-            "zh": "「我羊你啊」谐音「我养你啊」。分享红包图的账号在原帖下回复了这份合约地址。北京时间 16:56，GoPlus 显示买入税率为 0%，卖出税率为 0.99%。检测结果无法保证实际成交。",
-            "en": "The red envelope replaces 养 (support) with the similar-sounding 羊 (sheep). The account that shared the image posted this contract address in a reply. At 16:56 Beijing time, GoPlus reported a 0% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
+            "zh": "「我羊你啊」谐音「我养你啊」。分享红包图的账号在原帖下回复了这份合约地址。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 0%，卖出税率为 0.99%。检测结果无法保证实际成交。",
+            "en": "The red envelope replaces 养 (support) with the similar-sounding 羊 (sheep). The account that shared the image posted this contract address in a reply. At 08:52 Beijing time on Dec 20, GoPlus reported a 0% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 453811,
-          "volume": 207242.22,
+          "marketCap": 457031,
+          "volume": 183654.88,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 21.1,
-          "liquidity": 65997.04,
-          "asOf": "2026-12-19T22:23:25+08:00",
+          "change24h": 22.22,
+          "liquidity": 66131.24,
+          "asOf": "2026-12-20T09:17:45+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -1404,8 +1711,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xce257a2d3af5b854c918781309bb57e1bff47777",
           "relation": {
-            "zh": "跨年帖作者在回复中贴出这份合约。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
-            "en": "The author of the year-end post shared this contract in a reply. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
+            "zh": "跨年帖作者在回复中贴出这份合约。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
+            "en": "The author of the year-end post shared this contract in a reply. At 08:52 Beijing time on Dec 20, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
           },
           "url": "https://ave.ai/token/0xce257a2d3af5b854c918781309bb57e1bff47777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5",
@@ -1446,11 +1753,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://dexscreener.com/bsc/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5"
             }
           ],
-          "marketCap": 7531,
-          "liquidity": 7531.42,
-          "asOf": "2026-12-19T22:23:25+08:00",
-          "volume": 5020.85,
-          "change24h": -18.96,
+          "marketCap": 9546,
+          "liquidity": 8479.58,
+          "asOf": "2026-12-20T09:17:45+08:00",
+          "volume": 5493.86,
+          "change24h": 18.21,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -1470,18 +1777,18 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xfc6da610e3f1a12422ab5f46e92a2f5f41127777",
           "relation": {
-            "zh": "吉羊羊发行页写有「2027，一只不一样的羊」，头像是系红围巾的白羊，主池以 WBNB 报价。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
-            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
+            "zh": "吉羊羊发行页写有「2027，一只不一样的羊」，头像是系红围巾的白羊，主池以 WBNB 报价。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
+            "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB. At 08:52 Beijing time on Dec 20, GoPlus reported a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 652659,
-          "volume": 105014.23,
+          "marketCap": 640299,
+          "volume": 77428.83,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -27.29,
-          "liquidity": 102667.81,
-          "asOf": "2026-12-19T22:23:26+08:00",
+          "change24h": -19.64,
+          "liquidity": 101463.86,
+          "asOf": "2026-12-20T09:17:45+08:00",
           "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
           "sources": [
@@ -1536,18 +1843,18 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x49966c09341957669dcd21532a3f891f3c6fffff",
           "relation": {
-            "zh": "社区账号 @YearofGoat_BSC 贴出了这份「祥祥美美善善」合约。北京时间 16:56，GoPlus 显示买入税率为 0%，卖出税率为 0%。本次未返回能否全部卖出的结果。检测结果无法保证实际成交。",
-            "en": "The community account @YearofGoat_BSC posted this contract for 祥祥美美善善. At 16:56 Beijing time, GoPlus reported a 0% buy tax and a 0% sell tax. It did not report whether the full balance could be sold. These checks cannot guarantee execution."
+            "zh": "社区账号 @YearofGoat_BSC 贴出了这份「祥祥美美善善」合约。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 0%，卖出税率为 0%。本次未返回能否全部卖出的结果。检测结果无法保证实际成交。",
+            "en": "The community account @YearofGoat_BSC posted this contract for 祥祥美美善善. At 08:52 Beijing time on Dec 20, GoPlus reported a 0% buy tax and a 0% sell tax. It did not report whether the full balance could be sold. These checks cannot guarantee execution."
           },
-          "marketCap": 2503,
-          "volume": 504.42,
+          "marketCap": 2230,
+          "volume": 329.52,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -20.32,
-          "liquidity": 4079.68,
-          "asOf": "2026-12-19T22:23:26+08:00",
+          "change24h": -10.43,
+          "liquidity": 3850.73,
+          "asOf": "2026-12-20T09:17:46+08:00",
           "url": "https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x52b9d0d0b68cd06e8b231b5308783a039ccbb6a2",
           "sources": [
@@ -1595,18 +1902,18 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x67b8cadff32994ab5cc22b884a32bec874357777",
           "relation": {
-            "zh": "@TraderWOP 发帖称币上写着「丁未」，提议用这两个字作代号，随后在原帖下回复了这份合约地址。Flap 发行页引用了原帖。北京时间 16:56，GoPlus 显示买入税率为 1%，卖出税率为 0.99%。检测结果无法保证实际成交。",
-            "en": "@TraderWOP suggested 丁未 as the ticker, saying the characters appeared on a coin. The account posted this contract address in a reply. The Flap listing links to the original post. At 16:56 Beijing time, GoPlus reported a 1% buy tax and a 0.99% sell tax. These checks cannot guarantee execution."
+            "zh": "@TraderWOP 发帖称币上写着「丁未」，提议用这两个字作代号，随后在原帖下回复了这份合约地址。Flap 发行页引用了原帖。12 月 20 日北京时间 08:52，GoPlus 显示买入税率为 1%，未给出卖出税率。本次未返回能否全部卖出的结果。检测结果无法保证实际成交。",
+            "en": "@TraderWOP suggested 丁未 as the ticker, saying the characters appeared on a coin. The account posted this contract address in a reply. The Flap listing links to the original post. At 08:52 Beijing time on Dec 20, GoPlus reported a 1% buy tax and gave no figure for the sell tax. It did not report whether the full balance could be sold. These checks cannot guarantee execution."
           },
-          "marketCap": 31495,
-          "volume": 5830.85,
+          "marketCap": 14039,
+          "volume": 9784.6,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -19.51,
-          "liquidity": 15948.13,
-          "asOf": "2026-12-19T22:23:26+08:00",
+          "change24h": -64.24,
+          "liquidity": 10654.66,
+          "asOf": "2026-12-20T09:17:46+08:00",
           "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
           "sources": [
@@ -1656,6 +1963,11 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-20",
+          "slot": "am",
+          "en": true
+        },
         {
           "date": "2026-12-19",
           "slot": "pm",
@@ -5460,11 +5772,11 @@ window.AVE_DEMO_DATA = {
     }
   ],
   "featured": {
-    "id": "sheep",
-    "image": "assets/tokens/shan-mian-mian-usdt.jpeg",
+    "id": "instar",
+    "image": "assets/tokens/instar.png",
     "alt": {
-      "zh": "USDT 池善绵绵头像，白羊长着粉色卷角，下方有鲜花和水果，背景为红色",
-      "en": "The USDT pool token icon shows a white lamb with pink curling horns above flowers and fruit on a red background"
+      "zh": "Instar 代币头像，橙色背景上是长着两根触角的黑色机器人头部",
+      "en": "The Instar token icon shows a black robot head with two antennae against an orange background"
     }
   }
 };
