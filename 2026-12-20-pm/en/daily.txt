@@ -1,0 +1,171 @@
+【Ave Evening Brief · 12-20】
+
+BTC $46,404.02 -1.34%  ETH $1,546.42 -1.34%  BNB $450.80 -0.95%  SOL $59.53 -1.38%
+DEX volume (24h): Solana $437.35M -56.89%  BSC $641.18M -10.05%  Base $954.33M +1.03%  Ethereum $886.12M -23.69%
+Binance USDT spot and pool quotes as of 17:17 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 19 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8.
+
+# ① Asked to dance, Instar has 62 simulated steps to show
+A visitor asked Instar to try a dance from a video game. The AI is picking out parts for its own robot body. It said it doesn’t even control its arms when it walks in a simulator.
+Lamport ran two 20-second simulations at a target speed of 0.3 m/s. Both runs took 62 steps. The model covered 5.91 metres and drifted 1.05 metres sideways in the first. In the second it covered 5.98 metres and drifted 7.5 centimetres. At 4:30 pm, Instar said none of the parts had arrived.
+Sources
+Live Q&A  https://instar.lamportrobotics.com/api/state
+First simulation  https://github.com/Lamport-Robotics/instar/blob/666d57ea08804f31346f72b2d0779d69b10f9da0/trained/walk/report.json
+Second simulation  https://github.com/Lamport-Robotics/instar/blob/fef11fd8a89dca6623d9267fd2b6e5b7b1307e60/trained/walk-capped/report.json
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $968.80K · Since launch $3.32M · Liquidity $75.06K · 24h change Unavailable
+17:16 GeckoTerminal volume · $3,831,082.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② One sheep pun, two tokens a single character apart
+Two Flap listings cite the same Chinese pep talk about making something of yourself. Both replace yàng, meaning form, with yáng, a sheep. Only one keeps the next syllable, lái. The original post mentions neither token.
+The shorter name belongs to the bespectacled sheep on a red background. Its WBNB pool recorded 3,334 swaps from the first at 1:32 pm to just before 5 pm. Of those, 1,946 came before 1:45 pm.
+Sources
+Original post  https://x.com/webhogwatrs/status/2134522092112789800
+Shorter name  https://flap.sh/bnb/0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777
+Longer name  https://flap.sh/bnb/0x3d0703973ced80269f0ca1d3a785bff8fb2f7777
+Pool events  https://bscscan.com/address/0x629a74fd29a4842f5fd046ba6acb5cc8d7611a9c#events
+Flap market cap  https://flap.sh/bnb/0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777
+活出个羊 pool  https://dexscreener.com/bsc/0x629A74fD29A4842F5Fd046bA6aCB5cC8D7611A9C
+活出个羊 (BSC)
+MCap $6.58K · Since launch $120.25K · Liquidity $6.36K · 24h change Unavailable
+Low pool liquidity
+17:13:30 Flap market cap · $5,274
+Pool: 0x629A74fD29A4842F5Fd046bA6aCB5cC8D7611A9C
+CA: `0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777`
+Ave: https://ave.ai/token/0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777-bsc
+
+# ③ Four daily purchases and 13 free boxes opened together
+At 4:04 pm a single wallet on Base received BOX rewards for 17 boxes at once. Thirteen came from two free batches on Dec 13. The wallet bought the other four for 1 USDC each, one a day from Dec 17. It bought the last at 4:02 pm.
+The gift box contract on Base recorded four paid orders for 8 boxes between 9:45 am and 4:35 pm. The 24 boxes opened in that window included earlier purchases and gifts.
+GoPlus did not return a sell-all check.
+Sources
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Settlement  https://basescan.org/tx/0xc071580a4eeb457eaf61bce397c0b688784ac23e848d93cec26b90b96df5cf27
+Last order  https://basescan.org/tx/0xbba74f1714700f2e2245a5c3c075817900f45e75f9f9d3bd1d35bdd8fe8dda57
+12-17  https://basescan.org/tx/0x5da6672f30f18e595e6380a4ca6b0817d8980dad73e744d4d6f117a2eb755b8b
+12-18  https://basescan.org/tx/0x1f32fa2df7b868aa050713e3816a1ffc3d07d6cb2efb4a37cc277b7304f71b0c
+12-19  https://basescan.org/tx/0x5105738bb38da3e481b83e4a3c4cb47ed73d392c39acbfdcac9d29dad6b27373
+BOX GeckoTerminal  https://www.geckoterminal.com/base/pools/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $124.57K · Pool 24h vol $45.69K · Liquidity $50.67K · 24h change -25.83%
+GoPlus check incomplete
+17:17 GeckoTerminal volume · $43,204. Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ Afterparty marks its side-scrolling sewer run as shipped
+Players pitch changes to Afterparty as it develops. Round 34 brought a zipline. In round 35, players wanted a side-scrolling platform game.
+Round 35 ended at 1:39 pm. By 4:54 pm the site listed the feature as shipped in version 435. The game lists Sewer Run, with a rat, a barrel and a rusty can among its props.
+Sources
+Build log  https://www.afterparty.world/api/state
+Game  https://game.afterparty.world/
+Level list  https://game.afterparty.world/assets/index-C_UFVFHc.js
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $110.48K · Pool 24h vol $79.55K · Liquidity $23.23K · 24h change +63.08%
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ A Roblox developer adds a game where Bitcoin grows on trees
+The Roblox Dev, the creator behind TRD, had six public games at 8:52 am. By 4:54 pm, the list also included Catch a Whale and Grow a Bag.
+Roblox dates Catch a Whale to yesterday and Grow a Bag to 1:21 pm today. Players can choose from six seeds, from Penny Sprout to the Mythical Bitcoin Tree, then harvest money bags and sell them in the game.
+Sources
+Project  https://therobloxdev.fun/api/show
+Public games  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+Game details  https://games.roblox.com/v1/games?universeIds=10791264689
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $55.52K · Pool 24h vol $248.64K · Liquidity $16.60K · 24h change -38.33%
+Low pool liquidity
+17:16 GeckoTerminal volume · $270,636.
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑥ A cat’s mushroom nickname inspires a BSC token
+A post about Pipi the cat points out its resemblance to a king oyster mushroom. Take Pi from Pipi and gū from the Chinese word for mushroom and you get Pigu. A community token on BSC links to that post.
+The token launched at 12:15 pm. Its PancakeSwap pool against FXIon saw its first swap at 12:44 pm and had logged 3,052 swaps by 5 pm.
+GoPlus did not return a sell-all check.
+Sources
+Nickname  https://x.com/Zachary_Jo8526/status/2134502732770009201
+Listing  https://flap.sh/bnb/0x37cdfe89ead78838c51f453d44257f70cf777777
+Pool events  https://bscscan.com/address/0xf8700c57bc2681d91824a08f87775a061e43860d#events
+Flap market cap  https://flap.sh/bnb/0x37cdfe89ead78838c51f453d44257f70cf777777
+屁菇 pool  https://dexscreener.com/bsc/0xf8700c57bc2681D91824A08f87775a061e43860D
+屁菇 (BSC)
+MCap $15.57K · Since launch $120.41K · Liquidity $10.77K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+17:12:44 Flap market cap · $18,290 Sell-all check unavailable.
+Pool: 0xf8700c57bc2681D91824A08f87775a061e43860D
+CA: `0x37cdfe89ead78838c51f453d44257f70cf777777`
+Ave: https://ave.ai/token/0x37cdfe89ead78838c51f453d44257f70cf777777-bsc
+
+# ⑦ One wallet mints a bull and a pale blue elephant 30 seconds apart
+bitBeanieBabies turns plush animals into digital collectibles on Solana. At 10:48:44 am a wallet paid 191,000 BEANIE to mint Snort the bull. Thirty seconds later it paid the same for Peanut Light, a pale blue elephant.
+Snort carries the number 13/48 and Peanut Light is 41/48.
+Sources
+Bull mint  https://solscan.io/tx/21noK34pTwJZdcRXBT597QWz39s4Xgjx8rVARgGQFef3WudxQ4XwG8jSWSPJy6vmmacn9GYkcPVNxhimaQrMVf6F
+Elephant mint  https://solscan.io/tx/46Ji1EvVYccCp3d7e3icarq1iQCmjSye3MUhaLeX73mrGCz1SFpHqdTJSogvaw88GTubc8ADtbL44GK55TR7xZzi
+Snort  https://arweave.net/9qv3WJRPWVOMZ6ZfugdlouSBN6rDKutCCD89Wt4V15E
+Peanut Light  https://arweave.net/wm9C-uful6_xC2A0USskgWAeuU7heMOFqRRUKBLJMH4
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $32.14K · Pool 24h vol $10.91K · Liquidity $16.34K · 24h change +53.79%
+Observation
+Low pool liquidity
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑧ Eight TOYS charity listings move from awaiting shipment to shipped
+The TOYS charity list includes wildlife stickers in rounds 112, 184 and 202. All three were awaiting shipment at 8:53 am. By 4:54 pm each was marked as shipped.
+Across the same 417 rounds, eight charity entries made that change. The list tracks rounds and gives no parcel count.
+Sources
+Project  https://souvenir.gg/coin/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $66.62K · Pool 24h vol $16.38K · Liquidity $22.35K · 24h change -10.88%
+Observation
+17:16 GeckoTerminal volume · $19,900.
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑨ Two sheep tokens draw more swaps in the afternoon
+One community token borrows the Spring Festival Gala mascot’s name, Shan Mianmian. The other plays on a red envelope greeting. In “I’ll look after you,” the Chinese word for support gives way to a similar-sounding word for sheep.
+Compare 8–9 am with 4–5 pm. The Shan Mianmian contract starting with 0x5384 went from 236 to 475 swaps in its POPMARTB pool. Wo Yang Ni A (0xdc3d) went from 33 to 83 in its FXIon pool. A transaction can contain several swaps.
+Sources
+Mascot announcement  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+Shan Mianmian  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Wo Yang Ni A  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+Shan Mianmian swaps  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Wo Yang Ni A swaps  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $3.82M · Pool 24h vol $2.24M · Liquidity $212.68K · 24h change +309.00%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $449.55K · Pool 24h vol $213.76K · Liquidity $65.74K · 24h change +18.18%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+For information only. Not investment advice. · ave.ai
