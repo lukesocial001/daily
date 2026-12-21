@@ -33,5 +33,7 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "bsc:0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777": "assets/tokens/shan-mian-mian-usdt.jpeg",
   "solana:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "assets/tokens/instar.png",
   "bsc:0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777": "assets/tokens/huo-yang.webp",
-  "bsc:0x3d0703973ced80269f0ca1d3a785bff8fb2f7777": "assets/tokens/huo-yang-lai.jpeg"
+  "bsc:0x3d0703973ced80269f0ca1d3a785bff8fb2f7777": "assets/tokens/huo-yang-lai.jpeg",
+  "solana:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "assets/tokens/kin3tiq.png",
+  "solana:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": "assets/tokens/runeworld.jpeg"
 });
