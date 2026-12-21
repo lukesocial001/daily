@@ -1,0 +1,178 @@
+【Ave 早报 · 12-21】
+
+BTC $45,893.01 -2.42%  ETH $1,517.01 -3.12%  BNB $447.20 -1.39%  SOL $58.73 -2.59%
+链上温度（24h DEX 成交）：Solana $324.26M -62.08%  BSC $426.80M -33.44%  Base $862.50M -9.62%  Ethereum $774.60M -12.58%
+北京时间 09:14 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 20 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① Instar 新订了 10 台电机，第二条腿就要用 6 台
+「没有哪家店能卖给我一个完整的我。」今早，正在给自己攒身体的 AI 机器人 Instar 在 X 上这样形容自己的采购经历。它说，眼睛和电池来自不同的店，前前后后已经向 10 家店下了单。
+凌晨 3:42 的日志列出了新订的 10 台电机。第二条腿的髋部用 3 台、膝盖 1 台、脚踝 2 台。另有 3 台给第二条手臂，1 台给腰。写下这篇日志时，零件还没到，Instar 只在模拟器里走过路。
+资料
+Instar 的采购帖  https://x.com/instarbuilds/status/2134812046596428254
+装配日志  https://instar.lamportrobotics.com/api/state
+机器人主页  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $699.76K · 主池24h成交 $1.92M · 流动性 $64.90K · 24h涨跌 +10.78%
+09:13 GeckoTerminal 同池成交 $2,170,455。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② 教机器人做家务，Kin3tiq 收到最多的是叠裤子视频
+Kin3tiq 请人用手机拍下自己动手做事的过程，给机器人提供训练素材。镜头得拍清手上的动作，哪怕只是把笔帽盖回去。
+项目今早公布首批数据，叠裤子排第一，有 343 段，盖笔帽有 128 段。早上 8:50，公开目录里还多了一条标为「叠三块积木」的视频，时长 50.9 秒。
+资料
+首批任务统计  https://x.com/kin3tiqai/status/2134813614456369541
+动作分类  https://kin3tiq.network/api/v1/tasks
+视频目录  https://kin3tiq.network/api/clips
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $114.62K · 主池成立以来 $668.43K · 流动性 $22.12K · 24h涨跌 暂缺
+09:13 GeckoTerminal 同池成交 $783,502。
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ③ 向 Santa Claude 许愿要匹小马，它说能帮你分析
+把 Santa Claus 换成 Santa Claude，圣诞老人的回信也带上了 AI 助手的语气。今早 7:35，@thesclaudez 在 X 上公布了 SCLAUDE 的 Solana 合约地址。
+在它的网页上拉动屋顶的把手，礼物会顺着烟囱掉下去。游戏预设的第一封信想要一匹小马。圣诞老人很礼貌地说，马送不了，但可以帮忙从几个角度分析一下这个愿望。
+资料
+烟囱小游戏  https://thesclaudez.site
+社区发布帖  https://x.com/thesclaudez/status/2134794818908049855
+发行页  https://pump.fun/coin/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump
+SCLAUDE 主池  https://dexscreener.com/solana/YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF
+SCLAUDE（SOL）
+市值 $279.90K · 主池成立以来 $765.25K · 流动性 $34.85K · 24h涨跌 暂缺
+行情池：YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF
+CA：`7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+Ave：https://ave.ai/token/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump-solana
+
+# ④ 不到四分钟，同一地址在 Gifted Stock 买下 73 个礼盒
+凌晨 4:10 到 4:14，同一个地址在 Base 上的 Gifted Stock 连下三单，分别买了 23 个、25 个和 25 个礼盒，每个付了 1 USDC。从第一笔付款到最后一笔，不到四分钟。
+三批礼盒的编号从 5547 一路排到 5619。把付款和开盒记录按编号对起来，每批从付款到拆完，最长只用了 10 秒。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+合约说明  https://docs.giftedstock.com/docs/developers/contracts
+第1笔付款  https://basescan.org/tx/0x766860ce0a3b1c2dafa9367b071ba562f6660c49ab52477860306a3edd983ab9
+第2笔付款  https://basescan.org/tx/0x22536f95c94548ba238f1ae50b1f7360ea1c243429f44038439b0958801cd71d
+第3笔付款  https://basescan.org/tx/0x859e63893a49c46c6b16c2d743c41db8f185fae789b0fd42f1d83ec1ec9cfe7d
+第1批开盒  https://basescan.org/tx/0xd720dead51664494aa51fbfce852c9b01ae52b9bacbafa15eade3e6ed0de4eb9
+第2批开盒  https://basescan.org/tx/0xed9151c56a5a7a59a9937b71e59f79cc9f0c6ccef8c483c245e332fdfee6a8d6
+第3批开盒  https://basescan.org/tx/0x98a2e949feadc796d26543fd18bf643e87f6badb87a949afb82cb3a57af8c679
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $110.94K · 主池24h成交 $33.39K · 流动性 $46.77K · 24h涨跌 -30.35%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ RuneWorld 把小河马和戴帽狗藏进了游戏地图
+RuneWorld 今早把两个熟面孔藏进了地图。小河马 Moo Deng 的泥潭让史莱姆搅了，戴帽狗 Wif 的备用帽子被风刮进了雪地。
+想让小河马跟着你，得先去看泥潭，打掉 6 只史莱姆，再送上 3 份小麦。帮 Wif 找回备用帽子，要沿着雪地里的粉色毛线找线索。带上伙伴后，小河马能在你打倒怪物时帮你回血，Wif 则给攻击加成。
+资料
+新伙伴公告  https://x.com/runeworldfun/status/2134807154741625314
+游戏入口  https://runeworld.fun/
+RUNES GeckoTerminal  https://www.geckoterminal.com/solana/pools/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES 主池  https://dexscreener.com/solana/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES（SOL）
+市值 $120.35K · 主池成立以来 $530.79K · 流动性 $29.60K · 24h涨跌 暂缺
+09:13 GeckoTerminal 同池成交 $609,204。
+行情池：7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+CA：`Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+Ave：https://ave.ai/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH-solana
+
+# ⑥ 玩家随口点了盏高路灯，Afterparty 真让人爬上去了
+凌晨 4:13，Afterparty 的聊天区里蹦出两个词，tall lightpole，意思是高高的路灯杆。在这款游戏里，玩家可以把想加的东西直接写进聊天区。
+早上 8:34 结束的第 40 轮里，游戏把高路灯标为已上线。玩家可以爬上灯杆，借着晃动松手，朝路面上的光圈飞去。
+资料
+玩家建议与轮次  https://www.afterparty.world/api/state
+游戏  https://game.afterparty.world/
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $265.02K · 主池24h成交 $521.07K · 流动性 $37.34K · 24h涨跌 +177.00%
+观察
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ The Roblox Dev 让牛兵守金库，每五波迎战一次熊王
+The Roblox Dev 又把一个交易梗做成了游戏。这次多头和空头直接变成了牛和熊。今早打开开发者的 Roblox 主页，公开作品从昨天下午的 8 款增至 9 款，多出一款《Defend the Chart》。
+玩家要把牛兵布置在石台上，守住金库。步枪手可以升成重机枪手，每隔 5 波就会遇上熊王。
+资料
+开发者作品  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+保卫走势图  https://www.roblox.com/games/73821078231221/Defend-the-Chart
+项目作品表  https://therobloxdev.fun/api/show
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD 主池  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD（SOL）
+市值 $43.22K · 主池24h成交 $102.51K · 流动性 $14.54K · 24h涨跌 +1.26%
+观察
+池内流动性偏低
+09:13 GeckoTerminal 同池成交 $111,822。
+行情池：HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA：`Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave：https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑧ bitBeanieBabies 更新图鉴，玩偶主人可以布置展示页了
+昨晚 11:43，bitBeanieBabies 公布了新版玩偶图鉴。按稀有度往下翻，能看到宝蓝色小象 Peanut 和小熊 Brownie。同一款的不同编号也能分别查看。
+图鉴按 60 款设计列出 2,010 个编号，其中宝蓝色小象占 9 个。玩偶主人可以调聚光灯、选地板，还能从 6 句预设留言里选一句。
+资料
+图鉴更新  https://x.com/bitBeanies/status/2134676185497911391
+玩偶图鉴  https://bitbeaniebabies.com/beanies
+设计清单  https://bitbeaniebabies.com/col/designs.json
+BEANIE 主池  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE（SOL）
+市值 $26.04K · 主池24h成交 $21.01K · 流动性 $14.47K · 24h涨跌 +17.18%
+观察
+池内流动性偏低
+行情池：7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA：`jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave：https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑨ 同一账户隔夜两笔销毁约 32 万枚 QUOTA
+据项目方介绍，Quota 让有闲置 AI 额度的人接单处理请求。项目方凌晨两次发帖，各附了一笔代币销毁记录。
+昨晚 11:37，链上记录显示约 162,011 枚 QUOTA 被销毁。凌晨 3:03，同一个代币账户又销毁了约 158,336 枚。这两笔合计约 320,347 枚。
+资料
+首笔披露  https://x.com/try_quotai/status/2134684851152601416
+第二笔披露  https://x.com/try_quotai/status/2134745606232891525
+23:37  https://solscan.io/tx/2ShU9qgJS7CP3P2kf8YjrES4RwtQ31JztCvHeAE1Y92hobnDRGa43Smwe8bo4pxYkDGvmGYraip2iseCVdLhMG7M
+03:03  https://solscan.io/tx/4gr482GsJU5vebbCor4iDCxJhyeXcnX2YwBWXoDFyaTBERp6zUdbDWetJExKmoFzvYiXH4wuoStYPaTANKcUygrT
+QUOTA GeckoTerminal  https://www.geckoterminal.com/solana/pools/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA 主池  https://dexscreener.com/solana/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA（SOL）
+市值 $90.35K · 主池24h成交 $444.42K · 流动性 $22.27K · 24h涨跌 -57.30%
+观察
+09:13 GeckoTerminal 同池成交 $490,016。
+行情池：XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+CA：`BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump`
+Ave：https://ave.ai/token/BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump-solana
+
+# ⑩ 早上 8 至 9 点，善绵绵和我羊你啊的主池兑换都减少了
+「善绵绵」借了春晚吉祥物的名字。一款羊年红包则把「我养你啊」换了一个字，写成「我羊你啊」。BSC 上的两枚代币沿用了这两个名字。
+对比今早 7 点至 8 点和 8 点至 9 点，善绵绵（0x5384）的 POPMARTB 池从 156 次兑换降至 128 次。我羊你啊（0xdc3d）的 FXIon 池从 39 次降至 35 次。
+资料
+春晚吉祥物  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+羊年红包  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵主池  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊主池  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $3.84M · 主池24h成交 $1.25M · 流动性 $212.61K · 24h涨跌 +21.96%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $370.47K · 主池24h成交 $162.39K · 流动性 $59.69K · 24h涨跌 -18.94%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

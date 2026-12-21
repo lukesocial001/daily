@@ -1,0 +1,178 @@
+【Ave Morning Brief · 12-21】
+
+BTC $45,893.01 -2.42%  ETH $1,517.01 -3.12%  BNB $447.20 -1.39%  SOL $58.73 -2.59%
+DEX volume (24h): Solana $324.26M -62.08%  BSC $426.80M -33.44%  Base $862.50M -9.62%  Ethereum $774.60M -12.58%
+Binance USDT spot and pool quotes as of 09:14 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 20 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Instar orders ten motors, six for its second leg
+“No shop sells a whole me.” That’s how Instar, an AI piecing together a robot body, described its shopping list this morning. It has ordered parts from ten shops so far.
+Its 3:42 am journal entry lists ten new motors. Six go into the second leg, with three at the hip, one at the knee and two at the ankle. The second arm gets three and the waist gets one. At the time of the entry, no parts had arrived. Instar has only walked in simulation.
+Sources
+Instar’s post  https://x.com/instarbuilds/status/2134812046596428254
+Build log  https://instar.lamportrobotics.com/api/state
+Project  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $699.76K · Pool 24h vol $1.92M · Liquidity $64.90K · 24h change +10.78%
+09:13 GeckoTerminal volume · $2,170,455.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Folding trousers tops Kin3tiq’s robot training library
+Kin3tiq asks people to film their hands doing everyday tasks so robots can learn from the footage. Even capping a pen qualifies if the hand movement is clear.
+Folding trousers led the first batch with 343 clips, followed by 128 showing how to cap a pen. The public index also lists a 50.9-second clip labelled “Stack 3 blocks”, added at 8:50 am.
+Sources
+First batch  https://x.com/kin3tiqai/status/2134813614456369541
+Task counts  https://kin3tiq.network/api/v1/tasks
+Clip index  https://kin3tiq.network/api/clips
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $114.62K · Since launch $668.43K · Liquidity $22.12K · 24h change Unavailable
+09:13 GeckoTerminal volume · $783,502.
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ③ Ask Santa Claude for a pony and get an offer to think it over
+Santa Claude borrows a few letters from Santa Claus and the careful manners of an AI assistant. At 7:35 am, @thesclaudez posted the Solana address for SCLAUDE.
+Pull a lever on the rooftop and a present drops down the chimney. The first scripted letter asks for a pony. Santa Claude politely explains that delivering one is out of the question, then offers to consider the request from several angles.
+Sources
+Chimney game  https://thesclaudez.site
+Launch post  https://x.com/thesclaudez/status/2134794818908049855
+Token page  https://pump.fun/coin/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump
+SCLAUDE pool  https://dexscreener.com/solana/YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF
+SCLAUDE (SOL)
+MCap $279.90K · Since launch $765.25K · Liquidity $34.85K · 24h change Unavailable
+Pool: YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF
+CA: `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+Ave: https://ave.ai/token/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump-solana
+
+# ④ One wallet buys 73 Gifted Stock boxes in under four minutes
+Between 4:10 and 4:14 am, a wallet on Base bought 23 Gifted Stock boxes, then two more batches of 25. Each box cost 1 USDC. Less than four minutes separated the first and last payments.
+The boxes ran from number 5547 through 5619. Matching those numbers to the opening transactions shows that every batch was opened within ten seconds of payment.
+GoPlus did not return a sell-all check.
+Sources
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Order 1  https://basescan.org/tx/0x766860ce0a3b1c2dafa9367b071ba562f6660c49ab52477860306a3edd983ab9
+Order 2  https://basescan.org/tx/0x22536f95c94548ba238f1ae50b1f7360ea1c243429f44038439b0958801cd71d
+Order 3  https://basescan.org/tx/0x859e63893a49c46c6b16c2d743c41db8f185fae789b0fd42f1d83ec1ec9cfe7d
+Opening 1  https://basescan.org/tx/0xd720dead51664494aa51fbfce852c9b01ae52b9bacbafa15eade3e6ed0de4eb9
+Opening 2  https://basescan.org/tx/0xed9151c56a5a7a59a9937b71e59f79cc9f0c6ccef8c483c245e332fdfee6a8d6
+Opening 3  https://basescan.org/tx/0x98a2e949feadc796d26543fd18bf643e87f6badb87a949afb82cb3a57af8c679
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $110.94K · Pool 24h vol $33.39K · Liquidity $46.77K · 24h change -30.35%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ RuneWorld hides Moo Deng and Wif in its forests and snowfields
+RuneWorld added two companions this morning. Slimes spoiled Moo Deng’s favourite pool, and a gust of wind blew Wif’s spare hat into the snow.
+To recruit the pygmy hippo, inspect the pool, defeat six slimes and deliver three bundles of wheat. A trail of pink wool leads to clues about Wif’s missing hat. Moo Deng can restore health after a kill, while Wif boosts damage against monsters.
+Sources
+New companions  https://x.com/runeworldfun/status/2134807154741625314
+Game  https://runeworld.fun/
+RUNES GeckoTerminal  https://www.geckoterminal.com/solana/pools/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES pool  https://dexscreener.com/solana/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES (SOL)
+MCap $120.35K · Since launch $530.79K · Liquidity $29.60K · 24h change Unavailable
+09:13 GeckoTerminal volume · $609,204.
+Pool: 7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+CA: `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+Ave: https://ave.ai/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH-solana
+
+# ⑥ A tall streetlight goes from Afterparty chat to a climbable prop
+At 4:13 am, a player typed “tall lightpole” into Afterparty chat. That’s where players pitch ideas for the game.
+Round 40 ended at 8:34 am with the idea marked as shipped. Players can climb the pole, build up a swing and launch themselves towards a lit ring on the road.
+Sources
+Chat and rounds  https://www.afterparty.world/api/state
+Game  https://game.afterparty.world/
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $265.02K · Pool 24h vol $521.07K · Liquidity $37.34K · 24h change +177.00%
+Observation
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ Bull troopers guard a vault against waves of bears on Roblox
+The Roblox Dev turned another trading joke into a game. In Defend the Chart, bulls and bears face off at a vault. It’s the ninth public game on the creator’s Roblox profile, up from eight yesterday afternoon.
+Players place bull troopers on stone platforms and can upgrade riflemen to heavy gunners. The Bear King joins the attack every fifth wave.
+Sources
+Creator’s games  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+Defend the Chart  https://www.roblox.com/games/73821078231221/Defend-the-Chart
+Project list  https://therobloxdev.fun/api/show
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $43.22K · Pool 24h vol $102.51K · Liquidity $14.54K · 24h change +1.26%
+Observation
+Low pool liquidity
+09:13 GeckoTerminal volume · $111,822.
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑧ Beanie owners can customise the lights and floor in a new gallery
+At 11:43 pm yesterday, bitBeanieBabies announced a gallery update. Browse by rarity to find Peanut the royal blue elephant or Brownie the bear, then open an individual copy.
+The catalogue covers 2,010 numbered slots across 60 designs, including nine slots for the royal blue elephant. Owners can choose a spotlight, a floor and one of six preset notes.
+Sources
+Gallery update  https://x.com/bitBeanies/status/2134676185497911391
+Gallery  https://bitbeaniebabies.com/beanies
+Design list  https://bitbeaniebabies.com/col/designs.json
+BEANIE pool  https://dexscreener.com/solana/7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+BEANIE (SOL)
+MCap $26.04K · Pool 24h vol $21.01K · Liquidity $14.47K · 24h change +17.18%
+Observation
+Low pool liquidity
+Pool: 7w4o9vvZa4iBYBt55jeuibKBtb9FZUs8uojRsM7WuzAW
+CA: `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+Ave: https://ave.ai/token/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump-solana
+
+# ⑨ Two burns remove about 320,000 QUOTA from the same account
+Quota says it lets people use spare AI capacity to handle paid requests. The project shared two transactions overnight showing tokens being burned.
+The first removed about 162,011 QUOTA at 11:37 pm. At 3:03 am, another 158,336 came out of the same token account. The two burns totalled about 320,347 QUOTA.
+Sources
+First post  https://x.com/try_quotai/status/2134684851152601416
+Second post  https://x.com/try_quotai/status/2134745606232891525
+23:37  https://solscan.io/tx/2ShU9qgJS7CP3P2kf8YjrES4RwtQ31JztCvHeAE1Y92hobnDRGa43Smwe8bo4pxYkDGvmGYraip2iseCVdLhMG7M
+03:03  https://solscan.io/tx/4gr482GsJU5vebbCor4iDCxJhyeXcnX2YwBWXoDFyaTBERp6zUdbDWetJExKmoFzvYiXH4wuoStYPaTANKcUygrT
+QUOTA GeckoTerminal  https://www.geckoterminal.com/solana/pools/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA pool  https://dexscreener.com/solana/XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+QUOTA (SOL)
+MCap $90.35K · Pool 24h vol $444.42K · Liquidity $22.27K · 24h change -57.30%
+Observation
+09:13 GeckoTerminal volume · $490,016.
+Pool: XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7
+CA: `BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump`
+Ave: https://ave.ai/token/BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump-solana
+
+# ⑩ Swaps slow in both Shan Mianmian and Wo Yang Ni A pools
+Shan Mianmian takes its name from a Spring Festival Gala mascot. Wo Yang Ni A comes from a Lunar New Year envelope that swaps the Chinese character for “support” in “I’ll support you” for the similar-sounding word for sheep. Both names now appear on BSC tokens.
+From 7–8 am to 8–9 am, swaps in Shan Mianmian’s POPMARTB pool fell from 156 to 128. Wo Yang Ni A’s FXIon pool went from 39 swaps to 35.
+Sources
+Gala mascots  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Shan Mianmian pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Wo Yang Ni A pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $3.84M · Pool 24h vol $1.25M · Liquidity $212.61K · 24h change +21.96%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $370.47K · Pool 24h vol $162.39K · Liquidity $59.69K · 24h change -18.94%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+For information only. Not investment advice. · ave.ai
