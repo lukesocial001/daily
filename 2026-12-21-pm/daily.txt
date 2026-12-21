@@ -1,0 +1,182 @@
+【Ave 晚报 · 12-21】
+
+BTC $45,419.80 -2.20%  ETH $1,498.47 -3.24%  BNB $443.60 -1.66%  SOL $58.04 -2.63%
+链上温度（24h DEX 成交）：Solana $466.69M -45.43%  BSC $651.70M +1.64%  Base $902.52M -5.43%  Ethereum $797.46M -10.01%
+北京时间 17:18 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 20 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 同样弯着膝盖挨一推，Instar 第七版倒了，第八版站住了
+今早，Instar 给第二条腿订了 6 台电机。实物还没装好，下午先在模拟器里试试能不能站稳。第八版模型的脚掌长 20 厘米，手臂与肩关节对齐。
+下午 3 点 34 分，Lamport 发回测试记录。模型屈膝站立，胸口受到 40 牛顿向后的推力，身体晃了 9.1 度，没有倒。用同样的姿势和推力重测第七版，旧模型倒了。
+资料
+Lamport 模拟记录  https://instar.lamportrobotics.com/api/state
+第八版模型  https://github.com/Lamport-Robotics/instar/commit/f860f6bc4cf727ebc0798ccb051f52ab27f941de
+第七版模型  https://github.com/Lamport-Robotics/instar/commit/9e837aef24065ba643646c225acb77293a783099
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $686.62K · 主池24h成交 $1.19M · 流动性 $64.53K · 24h涨跌 -32.84%
+17:18 GeckoTerminal 同池成交 $1,336,493。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Afterparty 把玩家点的舞台搭好了，踩准鼓点能跳得更远
+昨天，玩家 ShadyLemon 给 Afterparty 留了个点子，想在游戏里办现场演出。今天下午 4 点 37 分，游戏把这座舞台列进了第 42 轮正式更新。
+独自站进聚光灯，你的名字就会亮起来。从台前跳下去，观众会接住你。要是刚好踩准节拍，人群还会把你往前托得更远。
+资料
+玩家提议  https://www.afterparty.world/api/state
+版本记录  https://www.afterparty.world/api/history
+游戏  https://game.afterparty.world/
+舞台玩法  https://game.afterparty.world/assets/index-FY7teNci.js
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $266.73K · 主池24h成交 $613.39K · 流动性 $37.46K · 24h涨跌 +140.00%
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ③ Lamport 寄出首批 Pincer1，每个盒子里还藏了一份礼物
+Lamport 说首批机器人钱包 Pincer1 已经发货。据官网介绍，用户要把手放在它的触控板上才能签名。
+团队在下午 3 点 44 分的发货帖里透露，每个盒子里都放了一份小礼物。打开包装还能找到使用指南的二维码。
+资料
+发货原帖  https://x.com/LamportRobotics/status/2134917926784516172
+产品说明  https://lamportrobotics.com/
+LAMPORT GeckoTerminal  https://www.geckoterminal.com/solana/pools/2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7
+LAMPORT 主池  https://dexscreener.com/solana/2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7
+LAMPORT（SOL）
+市值 $657.99K · 主池24h成交 $707.71K · 流动性 $62.74K · 24h涨跌 -43.98%
+17:18 GeckoTerminal 同池成交 $777,489。
+行情池：2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7
+CA：`D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun`
+Ave：https://ave.ai/token/D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun-solana
+
+# ④ 善绵绵十分钟内换了 616 次，超过下午 3 点到 4 点的总数
+善绵绵借用了春晚吉祥物的名字，我羊你啊接的是一张羊年红包设计上的谐音梗。今天下午，两枚币在 BSC 上的兑换次数一降一升。
+从 2 点到 3 点，善绵绵主池有 1,797 次兑换，光是 2 点 10 分到 2 点 20 分这十分钟就有 616 次。接下来 3 点到 4 点，整整一小时只有 449 次。我羊你啊主池在这两个小时里分别有 71 次和 80 次兑换。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+央视网吉祥物报道  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+红包设计原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵主池事件  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊主池事件  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $5.28M · 主池24h成交 $1.32M · 流动性 $252.43K · 24h涨跌 +37.79%
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $471.31K · 主池24h成交 $176.67K · 流动性 $67.91K · 24h涨跌 +4.84%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑤ 一笔百盒订单，约 18.9 万枚 BOX 进了销毁地址
+下午 3 点 24 分，一个地址在 Base 上用 ETH 一次买下 100 个 Gifted Stock 礼盒，编号从 6678 到 6777。
+同一笔交易里，礼盒合约从主池买入约 85.3 万枚 BOX，其中约 18.9 万枚转入销毁地址。9.6 秒后，这 100 个礼盒在另一笔交易里全部拆开。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+礼盒订单和转账  https://basescan.org/tx/0x4c7fcf7f851abae6b9ac2f67cff3a522b5768e7d0d5b4f83e53b9c97b28a409a
+开盒记录  https://basescan.org/tx/0xc23c83822dcd3fe421defe15a15cca66cdacc9e2bad5829a8664e5ced3ad9461
+合约说明  https://docs.giftedstock.com/docs/developers/contracts
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $103.66K · 主池24h成交 $26.55K · 流动性 $44.65K · 24h涨跌 -16.87%
+观察
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ 教机器人泡茶，Kin3tiq 已收录 11 段示范
+早上看 Kin3tiq 的机器人训练素材，数量最多的是叠裤子的视频。下午再看，任务栏里多了泡茶。拿手机从自己的视角拍下手上的动作，把茶包放入杯中，倒水，再搅一搅。
+截至下午 4 点 58 分，任务表里已经有 11 段泡茶示范。其中一段在 4 点 47 分收录，时长 53.8 秒。
+资料
+泡茶任务原帖  https://x.com/kin3tiqai/status/2134909207665164304
+任务表  https://kin3tiq.network/api/v1/tasks
+示范列表  https://kin3tiq.network/api/clips
+项目说明  https://kin3tiq.network/docs
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $44.99K · 主池成立以来 $759.83K · 流动性 $13.78K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+17:18 GeckoTerminal 同池成交 $882,338。
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑦ RuneWorld 把赛道铺上冰面，连穿 12 道光环才算跑完
+下午 4 点 36 分，RuneWorld 宣布扩建雪地。水晶洞以东的冰面上多了一条极光赛道。点亮金色信标，穿过第一道光环才开始计时，接着得按顺序穿完剩下的 11 道。
+两个游戏世界的玩家排在同一张周榜上。每周前三名各得一把极光剑，奖励归角色所有，不能交易。
+资料
+雪地扩建公告  https://x.com/runeworldfun/status/2134931030968590388
+RuneWorld 入口  https://runeworld.fun/
+计时赛规则  https://runeworld.fun/assets/index-cHeaRSUY.js
+RUNES GeckoTerminal  https://www.geckoterminal.com/solana/pools/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES 主池  https://dexscreener.com/solana/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES（SOL）
+市值 $93.59K · 主池成立以来 $610.52K · 流动性 $25.93K · 24h涨跌 暂缺
+观察
+17:18 GeckoTerminal 同池成交 $695,107。
+行情池：7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+CA：`Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+Ave：https://ave.ai/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH-solana
+
+# ⑧ Solana Classic 公布主网，16:58 跨链桥显示转账关闭
+如果另起一条网络，沿用 Solana 的历史证明机制，会是什么样？开发者 YokaiCapital 把这个想法做成了独立项目 Solana Classic。
+上午 10 点 20 分，开发者宣布主网和钱包上线，称当时由一个验证节点运行。下午 4 点 58 分，项目的跨链桥接口显示 SOLC 转账关闭。
+资料
+项目由来  https://x.com/YokaiCapital/status/2134807499664654492
+主网公告  https://x.com/YokaiCapital/status/2134836341829452272
+跨链桥状态  https://solanaclassic.io/api/bridge/status
+项目主页  https://solanaclassic.io/
+SOLC GeckoTerminal  https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC 主池  https://dexscreener.com/solana/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC（SOL）
+市值 $761.23K · 主池成立以来 $1.50M · 流动性 $60.74K · 24h涨跌 暂缺
+观察
+17:18 GeckoTerminal 同池成交 $1,985,333。
+行情池：3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+CA：`9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+Ave：https://ave.ai/token/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC-solana
+
+# ⑨ TOYS 有 81 轮实物奖品从待发货变成了已发货
+Souvenir Toy Drive 把每一轮玩具的进度都记在清单里。拿第 421 轮的贴纸画来说，早上 8 点 52 分还显示已经下单、等待发货。下午 4 点 52 分再看，已经在路上了。
+对照早上已有的 421 轮记录，有 81 轮实物奖品出现了同样的变化。这份清单显示的是发货进度，收件人是否签收还得等后续记录。
+资料
+玩具项目  https://souvenirtoydrive.com/
+逐轮记录  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS 主池  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS（SOL）
+市值 $55.99K · 主池24h成交 $9.85K · 流动性 $20.12K · 24h涨跌 -18.54%
+观察
+17:18 GeckoTerminal 同池成交 $10,773。
+行情池：GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA：`Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave：https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑩ The Roblox Dev 预告《Dig It》，挖到宝石就能换大铲子
+The Roblox Dev 把新作《Dig It》列进了开发日程。这回玩家拿起铲子，从泥土往下挖，穿过岩石和水晶洞，最深处是岩浆层。
+按项目介绍，卖掉挖出的宝石就能换更大的铲子。游戏仍在开发中。
+资料
+开发进度  https://therobloxdev.fun/
+项目代币资料  https://therobloxdev.fun/api/show
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD 主池  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD（SOL）
+市值 $31.60K · 主池24h成交 $73.83K · 流动性 $12.25K · 24h涨跌 -41.36%
+观察
+池内流动性偏低
+17:18 GeckoTerminal 同池成交 $80,007。
+行情池：HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA：`Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave：https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai

@@ -1,0 +1,181 @@
+【Ave Evening Brief · 12-21】
+
+BTC $45,419.80 -2.20%  ETH $1,498.47 -3.24%  BNB $443.60 -1.66%  SOL $58.04 -2.63%
+DEX volume (24h): Solana $466.69M -45.43%  BSC $651.70M +1.64%  Base $902.52M -5.43%  Ethereum $797.46M -10.01%
+Binance USDT spot and pool quotes as of 17:18 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 20 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① A shove toppled Instar’s old model. The new one stayed up.
+Instar ordered six motors for its second leg this morning. While the parts are on order, Lamport has been testing the new body in simulation. Version 8 has 20 cm feet and arms aligned with the shoulder joints.
+In a test reported at 15:34, the model bent its knees and took a 40-newton push to the chest that sent it swaying backward by 9.1 degrees. It stayed on its feet. When the team repeated the test on version 7, the older model fell. The physical robot has yet to be assembled.
+Sources
+Lamport test log  https://instar.lamportrobotics.com/api/state
+Model v8  https://github.com/Lamport-Robotics/instar/commit/f860f6bc4cf727ebc0798ccb051f52ab27f941de
+Model v7  https://github.com/Lamport-Robotics/instar/commit/9e837aef24065ba643646c225acb77293a783099
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $686.62K · Pool 24h vol $1.19M · Liquidity $64.53K · 24h change -32.84%
+17:18 GeckoTerminal volume · $1,336,493.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Afterparty built the stage a player asked for
+Yesterday, ShadyLemon asked Afterparty for a place to put on live shows. The stage made it into the game’s round 42 release at 16:37 today.
+Take the spotlight solo and your name lights up. Jump off the front of the stage and the crowd catches you. Time it to the beat and they carry you farther.
+Sources
+Player suggestion  https://www.afterparty.world/api/state
+Release history  https://www.afterparty.world/api/history
+Game  https://game.afterparty.world/
+Stage mechanics  https://game.afterparty.world/assets/index-FY7teNci.js
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $266.73K · Pool 24h vol $613.39K · Liquidity $37.46K · 24h change +140.00%
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ③ Lamport says the first Pincer1 wallets have shipped
+Lamport says its first batch of Pincer1 robot wallets has shipped. Signing a transaction requires a hand on the touch pad, according to the product page.
+In its 15:44 announcement the team revealed that each box contains a small gift and a QR code for the user guide.
+Sources
+Shipping announcement  https://x.com/LamportRobotics/status/2134917926784516172
+Product page  https://lamportrobotics.com/
+LAMPORT GeckoTerminal  https://www.geckoterminal.com/solana/pools/2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7
+LAMPORT pool  https://dexscreener.com/solana/2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7
+LAMPORT (SOL)
+MCap $657.99K · Pool 24h vol $707.71K · Liquidity $62.74K · 24h change -43.98%
+17:18 GeckoTerminal volume · $777,489.
+Pool: 2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7
+CA: `D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun`
+Ave: https://ave.ai/token/D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun-solana
+
+# ④ Ten minutes of swaps in 善绵绵 beat the entire 3 p.m. hour
+One BSC token takes its name from a Spring Festival Gala mascot, Shan Mianmian (善绵绵). The other, Wo Yang Ni A (我羊你啊), comes from a Year of the Goat red envelope. Its designer swapped 养 (to support) for the similar-sounding 羊 (sheep).
+The main 善绵绵 pool logged 1,797 swaps between 14:00 and 15:00. Ten minutes alone, from 14:10 to 14:20, accounted for 616. The entire next hour saw 449. Over the same two hours, swaps in the main 我羊你啊 pool edged up from 71 to 80.
+GoPlus did not return a sell-all check.
+Sources
+Gala mascots  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+Red envelope design  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵 pool events  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 pool events  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $5.28M · Pool 24h vol $1.32M · Liquidity $252.43K · 24h change +37.79%
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $471.31K · Pool 24h vol $176.67K · Liquidity $67.91K · 24h change +4.84%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑤ A 100-box order sent about 189,000 BOX to the burn address
+At 15:24 a wallet paid in ETH for 100 Gifted Stock boxes on Base, numbered 6678 through 6777.
+In the same transaction, the contract bought about 853,000 BOX from the main pool and sent roughly 189,000 to the burn address. Another transaction opened all 100 boxes 9.6 seconds later.
+GoPlus did not return a sell-all check.
+Sources
+Order and transfers  https://basescan.org/tx/0x4c7fcf7f851abae6b9ac2f67cff3a522b5768e7d0d5b4f83e53b9c97b28a409a
+Opening transaction  https://basescan.org/tx/0xc23c83822dcd3fe421defe15a15cca66cdacc9e2bad5829a8664e5ced3ad9461
+Contract directory  https://docs.giftedstock.com/docs/developers/contracts
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $103.66K · Pool 24h vol $26.55K · Liquidity $44.65K · 24h change -16.87%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ Kin3tiq has collected 11 clips of people making tea
+This morning, folding trousers led Kin3tiq’s library of first-person videos for robot training. By late afternoon the task list included making tea. Film your hands putting a tea bag in a cup, pouring water and stirring.
+The task list showed 11 clips at 16:58. One entry, logged at 16:47, ran for 53.8 seconds.
+Sources
+Tea task announcement  https://x.com/kin3tiqai/status/2134909207665164304
+Task counts  https://kin3tiq.network/api/v1/tasks
+Recent clips  https://kin3tiq.network/api/clips
+How it works  https://kin3tiq.network/docs
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $44.99K · Since launch $759.83K · Liquidity $13.78K · 24h change Unavailable
+Observation
+Low pool liquidity
+17:18 GeckoTerminal volume · $882,338.
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑦ RuneWorld’s new ice race takes players through 12 rings
+At 16:36 RuneWorld announced an expansion to Frosthaven, including an ice race east of Crystal Caverns. Click the gold beacon to enter the Aurora Run on ice. The clock starts when you cross the first ring. Clear the other eleven in order.
+Players in both worlds compete on one weekly leaderboard. Each of the three fastest racers gets an Aurora Blade, a personal trophy that can’t be traded.
+Sources
+Frosthaven update  https://x.com/runeworldfun/status/2134931030968590388
+RuneWorld  https://runeworld.fun/
+Game rules  https://runeworld.fun/assets/index-cHeaRSUY.js
+RUNES GeckoTerminal  https://www.geckoterminal.com/solana/pools/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES pool  https://dexscreener.com/solana/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES (SOL)
+MCap $93.59K · Since launch $610.52K · Liquidity $25.93K · 24h change Unavailable
+Observation
+17:18 GeckoTerminal volume · $695,107.
+Pool: 7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+CA: `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+Ave: https://ave.ai/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH-solana
+
+# ⑧ Solana Classic announced mainnet. At 16:58 its bridge showed transfers closed.
+What would a separate network built around Solana’s Proof of History look like? YokaiCapital’s answer is Solana Classic, an independent project.
+At 10:20 the developer announced the mainnet and wallet, saying the network was running with a single validator. At 16:58 the project’s bridge status endpoint showed SOLC transfers closed.
+Sources
+Project background  https://x.com/YokaiCapital/status/2134807499664654492
+Mainnet announcement  https://x.com/YokaiCapital/status/2134836341829452272
+Bridge status  https://solanaclassic.io/api/bridge/status
+Project site  https://solanaclassic.io/
+SOLC GeckoTerminal  https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC pool  https://dexscreener.com/solana/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC (SOL)
+MCap $761.23K · Since launch $1.50M · Liquidity $60.74K · 24h change Unavailable
+Observation
+17:18 GeckoTerminal volume · $1,985,333.
+Pool: 3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+CA: `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+Ave: https://ave.ai/token/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC-solana
+
+# ⑨ TOYS marked prizes from 81 rounds as shipped
+Souvenir Toy Drive tracks prizes round by round. At 08:52 the sticker art in round 421 was on order and awaiting shipment. By 16:52 it was on its way.
+Across the 421 rounds already on the board this morning, 81 entries for physical prizes made the same move to “shipped.” The entries don’t yet confirm delivery.
+Sources
+Toy drive  https://souvenirtoydrive.com/
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $55.99K · Pool 24h vol $9.85K · Liquidity $20.12K · 24h change -18.54%
+Observation
+17:18 GeckoTerminal volume · $10,773.
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑩ The Roblox Dev previews Dig It, a mining game with bigger shovels
+The Roblox Dev previewed a mining game on its development page. In Dig It, players will dig through soil, rock and a crystal cave to reach the magma core. Selling gems will pay for bigger shovels. The game is still in development.
+Sources
+Development page  https://therobloxdev.fun/
+Developer token  https://therobloxdev.fun/api/show
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $31.60K · Pool 24h vol $73.83K · Liquidity $12.25K · 24h change -41.36%
+Observation
+Low pool liquidity
+17:18 GeckoTerminal volume · $80,007.
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+For information only. Not investment advice. · ave.ai
