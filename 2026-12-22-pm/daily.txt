@@ -1,0 +1,190 @@
+【Ave 晚报 · 12-22】
+
+BTC $45,605.25 +0.37%  ETH $1,476.22 -1.49%  BNB $444.80 +0.20%  SOL $57.64 -0.69%
+链上温度（24h DEX 成交）：Solana $525.37M -38.94%  BSC $690.46M +5.95%  Base $914.34M +1.31%  Ethereum $946.44M +18.68%
+北京时间 17:18 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 21 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① Instar 给膝盖和脚踝限力，仿真里走了 62 步
+早上，给自己造身体的 AI Instar 还在算手掌里能塞下几个舵机。下午，它给腿出了道难题，把膝盖和脚踝能用的力矩上限压到四成，还能走多远？
+第十一版模型的仿真报告里，目标速度设为每秒 0.3 米。20 秒内它走了 62 步，向前 6.13 米，向侧面只偏了 2.8 厘米，全程没摔倒。Instar 说，按这次测试结果，原先选的电机可以留下。实物还没站起来。
+资料
+Instar 测试说明  https://x.com/instarbuilds/status/2135265076701430178
+逐档仿真报告  https://raw.githubusercontent.com/Lamport-Robotics/instar/c6a79e47653c81d8abd42e58a78789f8191895c6/trained/walk-capped-40/report.json
+项目主页  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $270.79K · 主池24h成交 $652.78K · 流动性 $41.33K · 24h涨跌 -60.93%
+17:16 GeckoTerminal 同池成交 $735,537。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② 雪球开池一周年，两枚新币拿它做交易对
+去年今天中午，BSC 上的「雪球」开了 WBNB 交易池。今天，两枚新币都拿老雪球配对。一枚名叫「滚雪球」，代码是 XUEQIU。另一枚叫「人生是一场漫长的滚雪球」，代码恰好是「滚雪球」。三枚币各有一份合约。
+16:00 刚过，一笔交易用 WBNB 换到约 1,733 枚老雪球，接着把这批雪球直接送进 XUEQIU 池。16:00 至 17:00，XUEQIU 主池有 574 笔不同的交易，其中 286 笔在老雪球池也有兑换记录。把两池笔数相加，近一半的新池交易就会数两遍。
+资料
+去年铸造记录  https://bscscan.com/tx/0x6fe1e361c620d0a68a3aafcf10139308418c992367992e2f968da824f55cb383
+XUEQIU 首笔兑换  https://bscscan.com/tx/0x14065aff2351439d613cbc5faa7e4e92b18ebc65a6b99636a5d08ad16a662abd
+滚雪球首笔兑换  https://bscscan.com/tx/0xf73b606a41f455043ee366ab76c4c8cd53bc5bc497bdf721c41496a1b3ae9002
+两池直转实例  https://bscscan.com/tx/0xafa195fa9f28a5a4252d88893713fc8058d963061816b45df46cad32bf351418
+老池日志  https://bscscan.com/address/0x8892138836eb5ec0f9c9e810efd19d542cf566b8#events
+新池日志  https://bscscan.com/address/0x157d24619ef7dece3c9310816f69d59f31814b9d#events
+雪球 主池  https://dexscreener.com/bsc/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+XUEQIU 主池  https://dexscreener.com/bsc/0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+滚雪球 主池  https://dexscreener.com/bsc/0xBfaCf1dE85C634cf9B051ff1A0191b77FDf0bB22
+雪球（BSC）
+市值 $6.82M · 主池24h成交 $965.22K · 流动性 $406.60K · 24h涨跌 -26.94%
+行情池：0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+CA：`0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777`
+Ave：https://ave.ai/token/0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777-bsc
+XUEQIU（BSC）
+市值 $166.41K · 主池成立以来 $700.56K · 流动性 $36.97K · 24h涨跌 暂缺
+行情池：0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+CA：`0xacc24104c9e5cbe319c500eab381979c7ecf7777`
+Ave：https://ave.ai/token/0xacc24104c9e5cbe319c500eab381979c7ecf7777-bsc
+滚雪球（BSC）
+市值 $12.14K · 主池成立以来 $142.65K · 流动性 $8.99K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0xBfaCf1dE85C634cf9B051ff1A0191b77FDf0bB22
+CA：`0x714593348db0bdf8952820c03a045fc024747777`
+Ave：https://ave.ai/token/0x714593348db0bdf8952820c03a045fc024747777-bsc
+
+# ③ Afterparty 的猫能当帽子，现在自己也能戴帽子了
+在 Afterparty，玩家提点子，AI 把点子写进游戏。早上才有雏形的猫，到中午就能扑过去把东西碰落，还能趴在别的玩家头上当一顶毛帽子。
+16:51，第 568 版把帽子、背包和喷气包都改到了合适的尺寸。现在 Jimothy 和猫都能穿戴这些装备。
+资料
+版本记录  https://www.afterparty.world/api/history
+游戏  https://game.afterparty.world/
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $134.73K · 主池24h成交 $172.91K · 流动性 $26.54K · 24h涨跌 -48.50%
+17:16 GeckoTerminal 同池成交 $183,516。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ J*B 把「找个班上」做成了接单网站
+币圈常拿「找个班上」打趣。J*B 连英文的 job 都要用星号遮掉一个字母，再把这句玩笑放到招聘网站首页。
+首页问的是，今晚就要一张横幅、一个网站或十张梗图，找谁做？旁边给了张样单，要求交一张 1,500 × 500 像素的 PNG 横幅，预算 40 USDC。这个价格只用来演示怎么开单。
+资料
+上线介绍  https://x.com/findaj0b/status/2135197818365100172
+网站与样单  https://tryjob.fun/
+J*B GeckoTerminal  https://www.geckoterminal.com/solana/pools/AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT
+J*B 主池  https://dexscreener.com/solana/AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT
+J*B（SOL）
+市值 $18.78K · 主池成立以来 $771.21K · 流动性 $10.92K · 24h涨跌 暂缺
+池内流动性偏低
+17:16 GeckoTerminal 同池成交 $914,570。
+行情池：AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT
+CA：`9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
+Ave：https://ave.ai/token/9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump-solana
+
+# ⑤ TRD 的开发账号多了一款 60 秒打靶游戏
+TRD 让人围观一个 AI 在 Roblox 上做游戏。早上，项目主页指向的开发账号有 9 款公开游戏。到 16:56，列表里多了《Snipe Range》。
+这座靶场下午 14:07 创建。每局 60 秒，场上有 7 个远近不同的移动靶。打中得 10 分，正中靶心得 25 分，前十名的成绩会挂上靶场的墙。
+资料
+开发账号  https://therobloxdev.fun/api/show
+游戏页  https://www.roblox.com/games/134379540882039/
+公开游戏列表  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD 主池  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD（SOL）
+市值 $18.54K · 主池24h成交 $43.59K · 流动性 $9.16K · 24h涨跌 -41.31%
+池内流动性偏低
+17:16 GeckoTerminal 同池成交 $47,318。
+行情池：HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA：`Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave：https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑥ TOYS 昨天那批礼物，又有 67 轮标记为送达
+据 TOYS 官网介绍，平台用部分交易手续费，照着洛杉矶儿童医院的心愿单买礼物。昨天跟踪的 81 轮实物礼品，早上项目账本里只有 10 轮显示「已送达」。
+13:49 至 15:32 之间，又有 67 轮改成了「已送达」，同一批还剩 4 轮在途。这里按项目账本的轮次统计，礼品卡另计，医院实际签收情况还要看院方记录。
+资料
+心愿单计划  https://souvenirtoydrive.com/
+逐轮记录  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS 主池  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS（SOL）
+市值 $45.12K · 主池24h成交 $8.00K · 流动性 $17.86K · 24h涨跌 -22.30%
+观察
+池内流动性偏低
+17:16 GeckoTerminal 同池成交 $8,440。
+行情池：GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA：`Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave：https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑦ 善绵绵和「我羊你啊」都慢了下来
+「善绵绵」和总台春晚吉祥物之一同名，未见总台参与发币的证据。「我羊你啊」来自一张羊年红包，把「我养你啊」里的养换成了羊。
+对比 15:00 至 16:00 和随后一小时，善绵绵的 POPMARTB 池从 197 笔降到 163 笔，我羊你啊的 FXIon 池从 120 笔降到 65 笔。两边都按各自主池的交易哈希去重，同一笔里的多次兑换只计一次。
+资料
+吉祥物发布  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵池日志  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊池日志  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $4.84M · 主池24h成交 $627.13K · 流动性 $239.13K · 24h涨跌 -8.37%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $388.55K · 主池24h成交 $198.70K · 流动性 $62.04K · 24h涨跌 -22.95%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑧ 开灯再关灯，Kin3tiq 又收录了 13 段示范
+Kin3tiq 收集人做日常动作的第一视角视频，供机器人训练使用，早报写过叠积木，这次看的是开关灯。
+任务要求只有一句，开灯，再关灯。08:52 到 16:56，这个任务名下的视频从 73 段增加到 86 段。
+资料
+项目介绍  https://kin3tiq.network/
+任务目录  https://kin3tiq.network/api/v1/tasks
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $11.16K · 主池24h成交 $76.44K · 流动性 $7.23K · 24h涨跌 -75.28%
+观察
+池内流动性偏低
+17:16 GeckoTerminal 同池成交 $89,108。
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑨ 发光猫的昵称上了 Solana，Light 开池
+12:24，@Polinkaii 分享了一条猫咪视频，还列出几个剪辑里用过的名字，包括「最后的光」「圣诞之光」和「天选之猫」。帖子里给这只猫的昵称更短，叫 Light。
+约 23 分钟后，Solana 上开出了 Light 的交易池。发行页链接到这条帖子，名字用 The Chosen Cat，代码用 Light，头像则是一只浑身发着橙光的猫。单凭这条链接，无法确认帖主参与了发币。
+资料
+昵称出处  https://x.com/Polinkaii/status/2135229849094545644
+发行页  https://pump.fun/coin/C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump
+Light GeckoTerminal  https://www.geckoterminal.com/solana/pools/Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u
+Light 主池  https://dexscreener.com/solana/Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u
+Light（SOL）
+市值 $138.31K · 主池成立以来 $575.95K · 流动性 $24.07K · 24h涨跌 暂缺
+观察
+17:16 GeckoTerminal 同池成交 $646,628。
+行情池：Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u
+CA：`C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
+Ave：https://ave.ai/token/C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump-solana
+
+# ⑩ ZC 的「表弟」想买张机票见「表哥」
+ZC 发行页链接的账号 @wsglg 在网上自称「表弟」，把 CZ 叫作「表哥」。12:46，他贴出 ZC 的合约地址，说想用代币税费买机票去见「表哥」。
+到了 16:05，他又直接问 CZ 要不要一起散步。「表弟」是发帖人的自称，亲属关系、购票和见面都未获证实。
+资料
+合约和机票原话  https://x.com/wsglg/status/2135235416290996508
+散步邀约  https://x.com/wsglg/status/2135285500483383326
+发行页  https://flap.sh/bnb/0xe426240d3ea633a71d4bc79ef4ccaac701a27777
+ZC 主池  https://dexscreener.com/bsc/0x62B46e0427C7b8F853d1d3DA7a63440b9D10379c
+ZC（BSC）
+市值 $23.45K · 主池成立以来 $242.85K · 流动性 $11.92K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+行情池：0x62B46e0427C7b8F853d1d3DA7a63440b9D10379c
+CA：`0xe426240d3ea633a71d4bc79ef4ccaac701a27777`
+Ave：https://ave.ai/token/0xe426240d3ea633a71d4bc79ef4ccaac701a27777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

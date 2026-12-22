@@ -1,0 +1,190 @@
+【Ave Evening Brief · 12-22】
+
+BTC $45,605.25 +0.37%  ETH $1,476.22 -1.49%  BNB $444.80 +0.20%  SOL $57.64 -0.69%
+DEX volume (24h): Solana $525.37M -38.94%  BSC $690.46M +5.95%  Base $914.34M +1.31%  Ethereum $946.44M +18.68%
+Binance USDT spot and pool quotes as of 17:18 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 21 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Instar’s virtual robot takes 62 steps on limited power
+Instar, the AI designing its own robot body, spent the morning fitting motors into a palm. Then it put its virtual legs to a test. Could it still walk with knee and ankle torque capped at 40%?
+At a target speed of 0.3 m/s, the version 11 model took 62 steps in 20 seconds. It covered 6.13 meters, drifted just 2.8 centimeters sideways and stayed upright. Instar says it will keep the motors it chose. The physical robot has yet to stand up.
+Sources
+Instar on the test  https://x.com/instarbuilds/status/2135265076701430178
+Simulation results  https://raw.githubusercontent.com/Lamport-Robotics/instar/c6a79e47653c81d8abd42e58a78789f8191895c6/trained/walk-capped-40/report.json
+Instar  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $270.79K · Pool 24h vol $652.78K · Liquidity $41.33K · 24h change -60.93%
+17:16 GeckoTerminal volume · $735,537.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Two new tokens pair with 雪球 on its WBNB pool’s first anniversary
+The original 雪球 (Snowball) opened its WBNB pool on BSC a year ago today. Two new tokens now trade against it. One is named 滚雪球 (Rolling a Snowball) and uses the ticker XUEQIU. The other takes 滚雪球 as its ticker. All three have separate contracts.
+Just after 16:00, a swap turned WBNB into about 1,733 Snowballs and sent them straight to the XUEQIU pool. Between 16:00 and 17:00, 286 of the 574 distinct transactions in that pool also swapped through the original WBNB pair. Adding the two counts would count almost half the new pool’s transactions twice.
+Sources
+Original mint  https://bscscan.com/tx/0x6fe1e361c620d0a68a3aafcf10139308418c992367992e2f968da824f55cb383
+First XUEQIU swap  https://bscscan.com/tx/0x14065aff2351439d613cbc5faa7e4e92b18ebc65a6b99636a5d08ad16a662abd
+First 滚雪球 swap  https://bscscan.com/tx/0xf73b606a41f455043ee366ab76c4c8cd53bc5bc497bdf721c41496a1b3ae9002
+A swap through both pools  https://bscscan.com/tx/0xafa195fa9f28a5a4252d88893713fc8058d963061816b45df46cad32bf351418
+Original pool events  https://bscscan.com/address/0x8892138836eb5ec0f9c9e810efd19d542cf566b8#events
+XUEQIU pool events  https://bscscan.com/address/0x157d24619ef7dece3c9310816f69d59f31814b9d#events
+雪球 pool  https://dexscreener.com/bsc/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+XUEQIU pool  https://dexscreener.com/bsc/0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+滚雪球 pool  https://dexscreener.com/bsc/0xBfaCf1dE85C634cf9B051ff1A0191b77FDf0bB22
+雪球 (BSC)
+MCap $6.82M · Pool 24h vol $965.22K · Liquidity $406.60K · 24h change -26.94%
+Pool: 0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+CA: `0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777`
+Ave: https://ave.ai/token/0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777-bsc
+XUEQIU (BSC)
+MCap $166.41K · Since launch $700.56K · Liquidity $36.97K · 24h change Unavailable
+Pool: 0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+CA: `0xacc24104c9e5cbe319c500eab381979c7ecf7777`
+Ave: https://ave.ai/token/0xacc24104c9e5cbe319c500eab381979c7ecf7777-bsc
+滚雪球 (BSC)
+MCap $12.14K · Since launch $142.65K · Liquidity $8.99K · 24h change Unavailable
+Low pool liquidity
+Pool: 0xBfaCf1dE85C634cf9B051ff1A0191b77FDf0bB22
+CA: `0x714593348db0bdf8952820c03a045fc024747777`
+Ave: https://ave.ai/token/0x714593348db0bdf8952820c03a045fc024747777-bsc
+
+# ③ Afterparty’s cat can be a hat and wear one too
+Players pitch ideas in Afterparty and AI builds them into the game. This morning the playable cat was a rough prototype. By lunchtime it could pounce, knock things over and curl up on another player’s head like a furry hat.
+Version 568 arrived at 16:51. Hats, bags and jetpacks now fit both Jimothy and the cat.
+Sources
+Release history  https://www.afterparty.world/api/history
+Play Afterparty  https://game.afterparty.world/
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $134.73K · Pool 24h vol $172.91K · Liquidity $26.54K · 24h change -48.50%
+17:16 GeckoTerminal volume · $183,516.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ J*B turns “get a job” into a job board for meme makers
+“Get a job” is a familiar jab in crypto circles. J*B treats the word like profanity, swaps the vowel for an asterisk and puts the joke above an actual job board.
+The homepage asks who can deliver a banner, a website or ten memes by tonight. Its example asks for a 1,500 × 500 pixel PNG banner and offers 40 USDC. The figure illustrates how to set a budget.
+Sources
+Launch post  https://x.com/findaj0b/status/2135197818365100172
+Job board and sample brief  https://tryjob.fun/
+J*B GeckoTerminal  https://www.geckoterminal.com/solana/pools/AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT
+J*B pool  https://dexscreener.com/solana/AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT
+J*B (SOL)
+MCap $18.78K · Since launch $771.21K · Liquidity $10.92K · 24h change Unavailable
+Low pool liquidity
+17:16 GeckoTerminal volume · $914,570.
+Pool: AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT
+CA: `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
+Ave: https://ave.ai/token/9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump-solana
+
+# ⑤ The developer behind TRD adds a 60-second shooting range
+TRD follows an AI making games on Roblox. The developer account linked from the project listed nine public games this morning. By 16:56 it had a tenth, Snipe Range.
+Created at 14:07, the new game gives players 60 seconds to shoot at seven moving targets at different distances. A hit earns 10 points and a bullseye earns 25. The top ten scores go up on the range wall.
+Sources
+Developer profile  https://therobloxdev.fun/api/show
+Snipe Range  https://www.roblox.com/games/134379540882039/
+Public games  https://games.roblox.com/v2/users/3126906385/games?accessFilter=Public&sortOrder=Desc&limit=50
+TRD GeckoTerminal  https://www.geckoterminal.com/solana/pools/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD pool  https://dexscreener.com/solana/HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+TRD (SOL)
+MCap $18.54K · Pool 24h vol $43.59K · Liquidity $9.16K · 24h change -41.31%
+Low pool liquidity
+17:16 GeckoTerminal volume · $47,318.
+Pool: HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+CA: `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+Ave: https://ave.ai/token/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump-solana
+
+# ⑥ TOYS marks 67 more of yesterday’s 81 gift rounds as delivered
+TOYS says it uses a share of trading fees to buy gifts from the Children’s Hospital Los Angeles wish list. Of the 81 physical gift rounds we tracked yesterday, ten showed as delivered this morning.
+The project marked another 67 as delivered between 13:49 and 15:32, leaving four in transit. These are status updates in the project ledger. The count excludes gift cards and does not establish receipt by the hospital.
+Sources
+Toy drive  https://souvenirtoydrive.com/
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $45.12K · Pool 24h vol $8.00K · Liquidity $17.86K · 24h change -22.30%
+Observation
+Low pool liquidity
+17:16 GeckoTerminal volume · $8,440.
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑦ Trading slows for both sheep tokens
+善绵绵 shares its name with a Spring Festival Gala mascot. There is no evidence linking the broadcaster to the token. 我羊你啊 comes from a red envelope pun. In Mandarin, “sheep” sounds close to the verb in “I’ll take care of you.”
+From the hour ending at 16:00 to the one ending at 17:00, transactions fell from 197 to 163 in the 善绵绵/POPMARTB pool and from 120 to 65 in the 我羊你啊/FXIon pool. Multiple swaps within one transaction count once per pool.
+Sources
+Mascot announcement  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+Red envelope post  https://x.com/haoduoyuvujy/status/2131677039119978952
+POPMARTB pair events  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+FXIon pair events  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $4.84M · Pool 24h vol $627.13K · Liquidity $239.13K · 24h change -8.37%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $388.55K · Pool 24h vol $198.70K · Liquidity $62.04K · 24h change -22.95%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑧ Kin3tiq adds 13 more clips of a light switch in action
+Kin3tiq collects first-person footage of everyday tasks for robot training. After this morning’s look at stacking blocks, we checked how people demonstrate using a light switch.
+The instruction is simple. Turn a light on, then off. The task went from 73 clips at 08:52 to 86 at 16:56.
+Sources
+Kin3tiq  https://kin3tiq.network/
+Task list  https://kin3tiq.network/api/v1/tasks
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $11.16K · Pool 24h vol $76.44K · Liquidity $7.23K · 24h change -75.28%
+Observation
+Low pool liquidity
+17:16 GeckoTerminal volume · $89,108.
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑨ A Solana token takes its ticker from a glowing cat
+At 12:24, @Polinkaii shared a cat video and listed names people were using in edits, including “The Last Light,” “The Christmas Light” and “The Chosen Cat.” The post gave the cat a shorter nickname too, Light.
+About 23 minutes later, a Solana pool opened for a token whose launch page links to that post. It uses The Chosen Cat for the name, Light for the ticker and a glowing orange cat for the icon. The link alone does not establish that the poster helped launch the token.
+Sources
+The nicknames  https://x.com/Polinkaii/status/2135229849094545644
+Launch page  https://pump.fun/coin/C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump
+Light GeckoTerminal  https://www.geckoterminal.com/solana/pools/Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u
+Light pool  https://dexscreener.com/solana/Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u
+Light (SOL)
+MCap $138.31K · Since launch $575.95K · Liquidity $24.07K · 24h change Unavailable
+Observation
+17:16 GeckoTerminal volume · $646,628.
+Pool: Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u
+CA: `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
+Ave: https://ave.ai/token/C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump-solana
+
+# ⑩ ZC’s self-styled “little cousin” has a plane ticket in mind
+The account linked on ZC’s launch page, @wsglg, calls himself the “little cousin” and addresses CZ as his “big cousin.” At 12:46 he posted the ZC contract and said he wanted to use token fees to buy a plane ticket to meet CZ.
+At 16:05 he asked CZ to go for a walk. The nickname is self-styled. No family tie, ticket purchase or meeting has been confirmed.
+Sources
+Contract and airfare post  https://x.com/wsglg/status/2135235416290996508
+Invitation  https://x.com/wsglg/status/2135285500483383326
+Launch page  https://flap.sh/bnb/0xe426240d3ea633a71d4bc79ef4ccaac701a27777
+ZC pool  https://dexscreener.com/bsc/0x62B46e0427C7b8F853d1d3DA7a63440b9D10379c
+ZC (BSC)
+MCap $23.45K · Since launch $242.85K · Liquidity $11.92K · 24h change Unavailable
+Observation
+Low pool liquidity
+Pool: 0x62B46e0427C7b8F853d1d3DA7a63440b9D10379c
+CA: `0xe426240d3ea633a71d4bc79ef4ccaac701a27777`
+Ave: https://ave.ai/token/0xe426240d3ea633a71d4bc79ef4ccaac701a27777-bsc
+
+For information only. Not investment advice. · ave.ai
