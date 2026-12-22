@@ -380,6 +380,42 @@ window.AVE_EVENT_HEAT = {
       "status": "ranked",
       "reason": "none"
     },
+    "instar-hop-b0ae064a286a": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
+    "instar-v12-gait-replay-20261222-180526": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
+    "instar-v12-walk-cef4bb2bc72e": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
+    "instar-ankle-decision-20261222-194759": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
     "flock-coin": {
       "sourceCount": 0,
       "measuredCount": 0,
@@ -1208,6 +1244,24 @@ window.AVE_EVENT_HEAT = {
       "status": "no-post",
       "reason": "no-post"
     },
+    "sheep-woyangni-20261222-2140-2200": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
+    "sheep-shanmianmian-20261222-2140-2200": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
     "kin3tiq-tasks-2134813614456369541": {
       "sourceCount": 1,
       "measuredCount": 1,
@@ -1308,6 +1362,15 @@ window.AVE_EVENT_HEAT = {
       "reason": "no-post"
     },
     "kin3tiq-switch-20261222-165516": {
+      "sourceCount": 0,
+      "measuredCount": 0,
+      "score": null,
+      "delta": null,
+      "post": null,
+      "status": "no-post",
+      "reason": "no-post"
+    },
+    "kin3tiq-flip-switch-20261222-224619": {
       "sourceCount": 0,
       "measuredCount": 0,
       "score": null,
@@ -2550,5 +2613,5 @@ window.AVE_EVENT_HEAT = {
       "reason": "none"
     }
   },
-  "catalogSha256": "481dc38cda54293f83173b56d0aa9dc3efa01a4d6ae41656b453a807426cd948"
+  "catalogSha256": "38825204373b3d3ac4abc022d24f870896418f72c27f19d14946b19741a2e0e6"
 };
