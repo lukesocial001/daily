@@ -1,0 +1,165 @@
+【Ave 早报 · 12-22】
+
+BTC $44,863.30 -2.41%  ETH $1,480.11 -2.58%  BNB $440.00 -1.70%  SOL $57.64 -2.02%
+链上温度（24h DEX 成交）：Solana $398.33M -53.71%  BSC $408.79M -37.27%  Base $880.21M -2.47%  Ethereum $886.04M +11.11%
+北京时间 09:11 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 21 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 为了像人一样握杯子，Instar 给六个舵机排好了位置
+两根夹爪也能夹杯子，Instar 想像人一样用手握住。这个给自己设计身体的 AI 今早画出了第一版手掌。掌宽只有 60 毫米，四个舵机排在靠手腕的一侧，扣掉两侧的壁厚，横向只剩 3.1 毫米。拇指还要用两个，索性平放在手背靠近指根的地方。拇指底座和走线还没画完，手掌也还没打印。
+资料
+为什么要手指  https://x.com/instarbuilds/status/2135118360094642519
+设计日志  https://instar.lamportrobotics.com/api/state
+项目主页  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $298.10K · 主池24h成交 $855.77K · 流动性 $43.15K · 24h涨跌 -57.10%
+09:10 GeckoTerminal 同池成交 $948,651。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② “词元”当选年度国内词，当晚成了 BSC 代币简称
+“汉语盘点 2026”昨天选出的年度国内词是“词元”。在 AI 里，模型读写文本时拆出的小单元就叫词元，英文是 token。到了晚上，这个词又用上了加密圈熟悉的那层意思。BSC 上有枚代币名叫 Token，简称“词元”。发行页同时引了新华社报道和一条讨论评选结果的 X 帖。帖子发于 21:24:27，代币创建于 21:24:33，两者相隔 6 秒。现有资料看不出这枚币与评选方或新华社有官方关系。
+资料
+新华社原文  https://www.news.cn/20261221/7824716c387d400585c60387307db7b5/c.html
+发行页所引帖子  https://x.com/Narra_Creator/status/2135003466850357384
+发行资料  https://flap.sh/bnb/0x6fe3f8b0492f778545c99431c77d3d180f147777
+创建交易  https://bscscan.com/tx/0x20f56fa7eadc1453c38d701e74b80705a29799c941a7d3e759df0a6f696738ac
+词元 主池  https://dexscreener.com/bsc/0xbf159DC7b334B2a9F32e3C1C51aD48929F3Df302
+词元（BSC）
+市值 $33.27K · 主池成立以来 $699.10K · 流动性 $17.02K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0xbf159DC7b334B2a9F32e3C1C51aD48929F3Df302
+CA：`0x6fe3f8b0492f778545c99431c77d3d180f147777`
+Ave：https://ave.ai/token/0x6fe3f8b0492f778545c99431c77d3d180f147777-bsc
+
+# ③ 橘猫撞脸老虎，Chad Cheese 又给它配了副墨镜
+按项目官网的说法，有人把橘猫 Cheese 和老虎并排放在一张图上，开玩笑说它们是“同一血统”。今晨在 Solana 开池的 Chad Cheese 又借来方下巴、满脸自信的 Chad。官网的制图工具让你挑张猫脸，把墨镜拖到合适的位置，配好上下两行字就能导出。
+资料
+角色来历  https://x.com/TheChadCheese/status/2135081500106477835
+制图工具  https://www.chadcheese.lol/
+发行页  https://pump.fun/coin/9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump
+CC 主池  https://dexscreener.com/solana/DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r
+CC（SOL）
+市值 $485.40K · 主池成立以来 $1.13M · 流动性 $46.06K · 24h涨跌 暂缺
+行情池：DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r
+CA：`9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
+Ave：https://ave.ai/token/9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump-solana
+
+# ④ SOLC 跨链桥从暂停转账变为开放转入
+Solana Classic 有自己的网络，SOLC 桥连接它与 Solana。昨天 16:58，项目状态页还写着转账已关闭。今早 08:52，同一代币的转入开关已打开，页面标注双向一比一。这里的一比一是项目标注的兑换比例，不保证两边的市场价格相同。实际到账以链上记录为准。
+资料
+桥状态  https://solanaclassic.io/api/bridge/status
+项目主页  https://solanaclassic.io/
+SOLC GeckoTerminal  https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC 主池  https://dexscreener.com/solana/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC（SOL）
+市值 $1.87M · 主池24h成交 $8.30M · 流动性 $109.36K · 24h涨跌 +6861.00%
+09:10 GeckoTerminal 同池成交 $12,808,934。 两家同池成交额差异较大，原因未明。
+行情池：3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+CA：`9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+Ave：https://ave.ai/token/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC-solana
+
+# ⑤ 一个地址分出 250 只免费礼盒，每个地址正好收 10 只
+Gifted Stock 的礼盒能转手，打开后才知道能拿到多少 BOX。凌晨 01:01 至 01:15，Base 上一个地址把 250 只礼盒分给 25 个地址，每个地址各收 10 只。按礼盒编号追到 01:36，其中 240 只已开出奖励。这批礼盒都在 12 月 19 日免费铸造。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+合约说明  https://docs.giftedstock.com/docs/developers/contracts
+免费铸造  https://basescan.org/tx/0xbc2af17aeb4ffd92424557f6ec2c1e586a4273a0c80e981660755d9460f0a730
+首笔分发  https://basescan.org/tx/0xe5b22426215a0db66f1d1541d7b3d84c8c7729fd31d09c5c1641e34cdc6355e2
+开盒记录  https://basescan.org/tx/0x39d8916d76ffa6f8003e3221912fb3bc9a8bf28e460895ea63f9c5053115dc0e
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $85.55K · 主池24h成交 $22.22K · 流动性 $39.25K · 24h涨跌 -23.03%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ 善绵绵主池兑换减少，我羊你啊从 52 次增至 66 次
+一只羊借的是春晚吉祥物“善绵绵”的名字，另一只来自羊年红包，把“我养你啊”写成了“我羊你啊”。今早从 7 点到 8 点、8 点到 9 点，BSC 上善绵绵的 POPMARTB 池从 139 次兑换降至 101 次，我羊你啊的 FXIon 池从 52 次升至 66 次。同一笔交易可以有多次兑换，不能据此推算参与人数。两枚币均未见官方授权信息。
+资料
+春晚吉祥物  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+红包上的谐音  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵主池  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊主池  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $4.46M · 主池24h成交 $1.12M · 流动性 $232.86K · 24h涨跌 +15.92%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $382.86K · 主池24h成交 $245.30K · 流动性 $61.48K · 24h涨跌 +3.73%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑦ 玩家说想当猫，Afterparty 做出了会扑会叫的试玩版
+Afterparty 让玩家提点子，由 AI 把选中的想法做进游戏。第 47 轮选中的建议很简单，让玩家变成一只猫。今早 07:44，第一版猫角色出现在免费菜单里。按 B 可以找到它，Q 往前扑，V 学猫叫。这一轮还在开发中。
+资料
+开发记录  https://www.afterparty.world/api/history
+游戏  https://game.afterparty.world/
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $167.73K · 主池24h成交 $252.93K · 流动性 $29.66K · 24h涨跌 -36.38%
+观察
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑧ RuneWorld 把纽约搬进游戏，过布鲁克林大桥只给 5.7 秒
+RuneWorld 开发者说，原本只想加个宠物 Cupsey，最后做了一座纽约城。新关卡里，Pengu 冻住了曼哈顿的末班车，玩家得找回地铁保险丝、给中央车站的大钟上发条。到了布鲁克林大桥，绿灯一亮只有 5.7 秒冲过终点。过桥后还要和 Cupsey 一起上屋顶迎战 Pengu。
+资料
+项目原帖  https://x.com/runeworldfun/status/2135153788151345395
+游戏入口  https://runeworld.fun/
+RUNES GeckoTerminal  https://www.geckoterminal.com/solana/pools/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES 主池  https://dexscreener.com/solana/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES（SOL）
+市值 $19.16K · 主池24h成交 $184.44K · 流动性 $10.79K · 24h涨跌 -84.51%
+观察
+池内流动性偏低
+09:10 GeckoTerminal 同池成交 $201,901。
+行情池：7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+CA：`Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+Ave：https://ave.ai/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH-solana
+
+# ⑨ 叠三块积木，Kin3tiq 一夜多收了 158 段视频
+据 Kin3tiq 介绍，项目收集人手做日常动作的视频，用于机器人训练。其中一项任务是把三块积木或小盒子叠成塔。从昨晚 22:20 到今早 08:52，同一任务下的视频从 172 段增至 330 段。
+资料
+任务列表  https://kin3tiq.network/api/v1/tasks
+采集说明  https://kin3tiq.network/
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $18.31K · 主池24h成交 $161.42K · 流动性 $8.97K · 24h涨跌 -84.41%
+观察
+池内流动性偏低
+09:10 GeckoTerminal 同池成交 $179,627。
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑩ OpenRattle 在 Base 发币，官网用三人分小费演示代码测试
+Base 上的社区项目 OpenRattle 把代码测试做成了网页。以三人分小费为例，先写清分账规则，再让程序换不同的输入试算。首页示例显示试了 65,536 组输入。项目自称独立运营，与 Anthropic 无隶属关系，也未获其背书。站方披露，RATTLE 买卖各收 1.5% 费用，以 ANTc 结算。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+测试示例  https://openrattle.dev
+费率说明  https://openrattle.dev/token
+创建交易  https://basescan.org/tx/0x10ccc4604d313309d7b49409c550fea8d334e7b73d5a0e2ef29da46fde37d999
+RATTLE 主池  https://dexscreener.com/base/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE（Base）
+市值 $180.10K · 主池成立以来 $521.24K · 流动性 $50.69K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+站方称买卖各收 1.5% ANTc 费用。 能否全部卖出暂无检测结果。
+行情池：0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+CA：`0xe103f172387c19f515e605d4fb64da1dbe0dcccc`
+Ave：https://ave.ai/token/0xe103f172387c19f515e605d4fb64da1dbe0dcccc-base
+
+内容仅供参考，不构成投资建议 · ave.ai

@@ -1,0 +1,165 @@
+【Ave Morning Brief · 12-22】
+
+BTC $44,863.30 -2.41%  ETH $1,480.11 -2.58%  BNB $440.00 -1.70%  SOL $57.64 -2.02%
+DEX volume (24h): Solana $398.33M -53.71%  BSC $408.79M -37.27%  Base $880.21M -2.47%  Ethereum $886.04M +11.11%
+Binance USDT spot and pool quotes as of 09:11 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 21 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Instar finds room for six servos in a hand designed to hold a cup
+Instar, an AI designing its own robot body, wants to wrap fingers around a cup. Its first palm drawing shows the squeeze. Four servos sit side by side near the wrist, leaving just 3.1 mm to spare inside a 60 mm palm once the walls are accounted for. The two that move the thumb lie flat across the back near the knuckles. The thumb mount and wiring still need work. Nothing has been printed yet.
+Sources
+Why fingers  https://x.com/instarbuilds/status/2135118360094642519
+Design log  https://instar.lamportrobotics.com/api/state
+Instar  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $298.10K · Pool 24h vol $855.77K · Liquidity $43.15K · 24h change -57.10%
+09:10 GeckoTerminal volume · $948,651.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② China’s domestic word of the year turns up on BSC
+Ciyuan, the Chinese term for a chunk of text an AI model processes, won the domestic word category in China’s annual language review yesterday. By evening the word had picked up a second meaning on BSC. The coin’s listing links to both the Xinhua story and an X post about the result. The post went up at 9:24:27 pm Beijing time. The creation transaction followed six seconds later. Neither link establishes an official tie to Xinhua or the organizers.
+Sources
+Xinhua  https://www.news.cn/20261221/7824716c387d400585c60387307db7b5/c.html
+Linked post  https://x.com/Narra_Creator/status/2135003466850357384
+Listing  https://flap.sh/bnb/0x6fe3f8b0492f778545c99431c77d3d180f147777
+Creation  https://bscscan.com/tx/0x20f56fa7eadc1453c38d701e74b80705a29799c941a7d3e759df0a6f696738ac
+词元 pool  https://dexscreener.com/bsc/0xbf159DC7b334B2a9F32e3C1C51aD48929F3Df302
+词元 (BSC)
+MCap $33.27K · Since launch $699.10K · Liquidity $17.02K · 24h change Unavailable
+Low pool liquidity
+Pool: 0xbf159DC7b334B2a9F32e3C1C51aD48929F3Df302
+CA: `0x6fe3f8b0492f778545c99431c77d3d180f147777`
+Ave: https://ave.ai/token/0x6fe3f8b0492f778545c99431c77d3d180f147777-bsc
+
+# ③ Chad Cheese puts shades on the tabby that looks like a tiger
+The project tells a story about a picture of Cheese the orange tabby alongside a tiger. The caption joked that the two shared a bloodline. Chad Cheese, whose Solana pool opened early this morning, adds the square jaw and swagger of the Chad meme. Its Meme Lab lets you choose a face, drag the sunglasses into place, add captions and save the image.
+Sources
+Character  https://x.com/TheChadCheese/status/2135081500106477835
+Meme Lab  https://www.chadcheese.lol/
+Listing  https://pump.fun/coin/9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump
+CC pool  https://dexscreener.com/solana/DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r
+CC (SOL)
+MCap $485.40K · Since launch $1.13M · Liquidity $46.06K · 24h change Unavailable
+Pool: DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r
+CA: `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
+Ave: https://ave.ai/token/9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump-solana
+
+# ④ Solana Classic’s bridge shows deposits are open
+Solana Classic runs a separate network linked to Solana by the SOLC bridge. At 4:58 pm yesterday the bridge reported transfers closed. At 8:52 am today it showed deposits enabled and quoted a one-for-one rate in both directions. The quoted rate says nothing about market prices. Individual transfers still need on-chain confirmation.
+Sources
+Bridge status  https://solanaclassic.io/api/bridge/status
+Solana Classic  https://solanaclassic.io/
+SOLC GeckoTerminal  https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC pool  https://dexscreener.com/solana/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+SOLC (SOL)
+MCap $1.87M · Pool 24h vol $8.30M · Liquidity $109.36K · 24h change +6861.00%
+09:10 GeckoTerminal volume · $12,808,934. Large unexplained volume gap.
+Pool: 3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC
+CA: `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+Ave: https://ave.ai/token/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC-solana
+
+# ⑤ One wallet sends 250 free gift boxes to 25 addresses
+Gifted Stock boxes can change hands before anyone opens them to reveal the BOX reward. Between 1:01 and 1:15 am, one Base wallet sent 250 boxes to 25 addresses, ten apiece. By 1:36 am, 240 of them had been opened. All 250 were minted for free on Dec 19.
+GoPlus did not return a sell-all check.
+Sources
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Free mint  https://basescan.org/tx/0xbc2af17aeb4ffd92424557f6ec2c1e586a4273a0c80e981660755d9460f0a730
+First transfer  https://basescan.org/tx/0xe5b22426215a0db66f1d1541d7b3d84c8c7729fd31d09c5c1641e34cdc6355e2
+Opening  https://basescan.org/tx/0x39d8916d76ffa6f8003e3221912fb3bc9a8bf28e460895ea63f9c5053115dc0e
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $85.55K · Pool 24h vol $22.22K · Liquidity $39.25K · 24h change -23.03%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ Swaps slow for Shan Mianmian and pick up for Wo Yang Ni A
+Shan Mianmian borrows its name from a Spring Festival Gala mascot. Wo Yang Ni A comes from a red envelope pun that swaps a character in “I’ll support you” for its homophone meaning “sheep.” Comparing 7–8 am with 8–9 am Beijing time, swaps in the first token’s POPMARTB pool fell from 139 to 101. In the second token’s FXIon pool they rose from 52 to 66. One transaction can contain several swaps, so these counts tell us little about the number of people involved. Neither token shows evidence of an official tie.
+Sources
+Gala mascots  https://news.cctv.com/2026/12/17/ARTI4e6uTbLMPnD4jketKfAy261217.shtml
+Envelope pun  https://x.com/haoduoyuvujy/status/2131677039119978952
+Shan Mianmian pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Wo Yang Ni A pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $4.46M · Pool 24h vol $1.12M · Liquidity $232.86K · 24h change +15.92%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $382.86K · Pool 24h vol $245.30K · Liquidity $61.48K · 24h change +3.73%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑦ Afterparty players asked to be cats. Now they can pounce and meow.
+In Afterparty, players pitch ideas for an AI to build into the game. Round 47 picked a simple request. Let us play as cats. An early version landed at 7:44 am. Press B to find the free cat, Q to pounce and V to meow. Work on the round continues.
+Sources
+Build log  https://www.afterparty.world/api/history
+Game  https://game.afterparty.world/
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $167.73K · Pool 24h vol $252.93K · Liquidity $29.66K · 24h change -36.38%
+Observation
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑧ RuneWorld gives players 5.7 seconds to cross the Brooklyn Bridge
+RuneWorld’s developer says a plan to add a pet called Cupsey grew into a whole New York City map. In Midnight Express, Pengu has frozen the last train out of Manhattan. Players hunt for a subway fuse and wind the clock at Grand Central. When the light turns green, they get 5.7 seconds to cross the Brooklyn Bridge. Cupsey joins them for a rooftop fight with Pengu.
+Sources
+Developer post  https://x.com/runeworldfun/status/2135153788151345395
+Game  https://runeworld.fun/
+RUNES GeckoTerminal  https://www.geckoterminal.com/solana/pools/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES pool  https://dexscreener.com/solana/7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+RUNES (SOL)
+MCap $19.16K · Pool 24h vol $184.44K · Liquidity $10.79K · 24h change -84.51%
+Observation
+Low pool liquidity
+09:10 GeckoTerminal volume · $201,901.
+Pool: 7g6HQkEYv4y6K4zAyfyooNwCWGTquT7zNgcqDpDaNJzg
+CA: `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+Ave: https://ave.ai/token/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH-solana
+
+# ⑨ Kin3tiq adds 158 clips of people stacking three blocks
+Kin3tiq says it collects footage of hands doing everyday tasks for robot training. One assignment asks people to stack three blocks or boxes into a tower. The task listed 172 clips at 10:20 pm yesterday and 330 at 8:52 am today.
+Sources
+Task list  https://kin3tiq.network/api/v1/tasks
+Project  https://kin3tiq.network/
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $18.31K · Pool 24h vol $161.42K · Liquidity $8.97K · 24h change -84.41%
+Observation
+Low pool liquidity
+09:10 GeckoTerminal volume · $179,627.
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑩ OpenRattle launches a token on Base and shows how to test a tip split
+OpenRattle is an independent community project on Base. Its browser demo takes a rule for splitting tips three ways and tests the code with 65,536 inputs. The project says it is neither affiliated with nor endorsed by Anthropic. Its token page lists a 1.5% fee on each purchase or sale of RATTLE, charged in ANTc.
+GoPlus did not return a sell-all check.
+Sources
+Demo  https://openrattle.dev
+Fees  https://openrattle.dev/token
+Launch  https://basescan.org/tx/0x10ccc4604d313309d7b49409c550fea8d334e7b73d5a0e2ef29da46fde37d999
+RATTLE pool  https://dexscreener.com/base/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE (Base)
+MCap $180.10K · Since launch $521.24K · Liquidity $50.69K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Project fee · 1.5% each way in ANTc. Sell-all check unavailable.
+Pool: 0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+CA: `0xe103f172387c19f515e605d4fb64da1dbe0dcccc`
+Ave: https://ave.ai/token/0xe103f172387c19f515e605d4fb64da1dbe0dcccc-base
+
+For information only. Not investment advice. · ave.ai
