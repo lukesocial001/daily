@@ -1,0 +1,139 @@
+【Ave 晚报 · 12-23】
+
+BTC $47,367.93 +3.96%  ETH $1,523.75 +3.18%  BNB $452.40 +1.75%  SOL $59.13 +2.60%
+链上温度（24h DEX 成交）：Solana $825.27M -13.69%  BSC $866.42M +25.48%  Base $1.07B +16.70%  Ethereum $1.31B +38.89%
+北京时间 17:15 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 22 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① Monkey 开池不到四分钟，发起地址向 2,000 个地址转出近 8 亿枚
+16:12:32，BSC 上的 MonkeyCoin 开出 Monkey/USDT 池。发行页挂的是昨晚一条玩梗帖，把「2027 年囤活猴」接成了 Monkey Coin。
+创建交易里铸出的 10 亿枚 Monkey，2 亿枚进了池子，8 亿枚到了发起地址。过了 85 秒，这个地址开始分币。到 16:16 整，10 笔交易把约 7.997 亿枚转到了 2,000 个不同地址，每笔各有 200 个收款地址。
+这些记录能数清收款地址，无法据此判断有多少人买过 Monkey。
+资料
+最初的帖子  https://x.com/0xmidcrv/status/2135217235350462680
+猴子梗  https://x.com/IceManDrakee/status/2135397521249939689
+发行页  https://flap.sh/bnb/0x2448fd440204348a86a218ff0c99bc4084437777
+创建交易  https://bscscan.com/tx/0x656f17d4af1638df6fed325cb96683651b52d2dcd452c86bfdb9abeef7a1e5cc
+首批转账  https://bscscan.com/tx/0x8638b97e0beb54d6bc076159ccb93f9647086c3a4dffee369b5c0094d13619b9
+第十批转账  https://bscscan.com/tx/0x23923be65c14bac8c492342a78ee4f479cbaffe781918a7ddf394bc7d251e8f6
+Flap 市值  https://flap.sh/bnb/0x2448fd440204348a86a218ff0c99bc4084437777
+Monkey 主池  https://dexscreener.com/bsc/0x3627EC59D592E6fd55a0c099b3bce327dA0313Fc
+Monkey（BSC）
+市值 $4.67M · 主池成立以来 $1.36M · 流动性 $195.66K · 24h涨跌 暂缺
+17:15:23 Flap 市值 $5,051,380。
+行情池：0x3627EC59D592E6fd55a0c099b3bce327dA0313Fc
+CA：`0x2448fd440204348a86a218ff0c99bc4084437777`
+Ave：https://ave.ai/token/0x2448fd440204348a86a218ff0c99bc4084437777-bsc
+
+# ② Instar 给手指改了出线口，画册里多了一只玩具鸟
+Instar 今天发现，手指的塑料件虽然不会互相顶住，拉线却走错了地方。每半度算一次，旧图里的关节弯到 8.5° 就到头了。
+12:08，这个给自己造身体的 AI 请 Lamport 拿一根打印好的手指，把出线口移到转轴前方 4 毫米试试。13:59 的计算结果显示，改过的关节在模型里能弯到 90°，实物测试还没有结果。
+在 Instar 新上线的画板上，访客可以用手指作画。16:59 翻开画册，头三幅依次是玩具鸟、嫩芽和一颗被箭穿过的心。画册保留了每一笔的轨迹，机械手能否照着画还得等。
+资料
+设计日志  https://instar.lamportrobotics.com/mind
+手指设计记录  https://instar.lamportrobotics.com/api/state
+项目代码  https://instar.lamportrobotics.com/api/code
+画板  https://instar.lamportrobotics.com/draw/
+画册  https://instar.lamportrobotics.com/draw/book
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $208.26K · 主池24h成交 $231.50K · 流动性 $37.11K · 24h涨跌 -22.59%
+17:15 GeckoTerminal 同池成交 $257,868。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ③ Gifted Stock 免费铸出 1,500 盒，800 盒转入活动奖池
+12:48 至 12:49，Gifted Stock 在 Base 上免费铸出 1,500 个 BOX 礼盒。13:07，其中编号 7539 至 8338 的 800 盒分四笔转入活动奖池。这些礼盒用 BOX 代币发奖。转入奖池只说明礼盒入库，获奖者领取另有记录。
+从 09:45 到 16:50 前，另有 3 个付费盒，每盒 1 USDC。按盒号追踪，这 3 盒都已打开，同期免费铸出的 1,500 盒还没有开盒记录。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+官方合约清单  https://docs.giftedstock.com/docs/developers/contracts
+免费铸造  https://basescan.org/tx/0xd8acf4bc15b44dd49153561d156af4706bf7a1e0e03eaccf0969ad3ccc9e58e3
+转入奖池  https://basescan.org/tx/0x3bcdc7723fe609f255f8372b8df7603b52b9e2ac1df9bdf4a3aa8e4d9e61fe7e
+付费铸造  https://basescan.org/tx/0xc6aa4086c24b5babe1495f399c3c2ceeb75d5b5bad65edb351a1bfe3f3ecd612
+开盒记录  https://basescan.org/tx/0xce54fba87491b1cd78f27c31bd6102860f7592386e6973d18fb7cfca340a666e
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $74.37K · 主池24h成交 $18.44K · 流动性 $36.14K · 24h涨跌 -9.37%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ 官网列出的钱包十次买入 GCAT，每次在 8 秒内等量销毁
+12:05，NoahB 说，Genesis Cat 的原型是他曾经养过的一只猫。三分钟后，Solana Genesis 官网列出的钱包开始了第一组交易。到 13:39，一共能找到十组这样的交易。先从主池买入猫币 Genesis Cat，再用同一个钱包销毁刚买入的数量。两笔交易相隔最短 5 秒，最长 8 秒。
+最后一组，13:39:30 买入约 454 万枚 GCAT，13:39:35 全数销毁。官网列出的十组合计销毁约 3,171 万枚。交易记录能对上数量，资金来源和后续频率仍不确定。
+资料
+原型和合约  https://x.com/noahbrenowitz/status/2135587648970314233
+项目页面  https://solanagenesis.io/gcat
+项目列出的交易  https://solanagenesis.io/api/gcat/status
+最后一笔买入  https://solscan.io/tx/5JoDDogMeX65sgxeK2ARkPQv562CktskgV3mSWMagkg6oFZP7yt3XGCb1dqTxJ5wgCrQQFPpig8PkWDN6bf1YpSn
+对应销毁  https://solscan.io/tx/54PNszVbWDRr3bF2qiQfCpsYLPU3SkNVTzy19YutdQr4rxvjfXteDaS1sURV7AZ2FUgh56TatjDJCKymzqBXxGMm
+GCAT GeckoTerminal  https://www.geckoterminal.com/solana/pools/94DsphGj5iCfpkREiQbzPyKtwGXvUSD8vHFTX68PVLYz
+GCAT 主池  https://dexscreener.com/solana/94DsphGj5iCfpkREiQbzPyKtwGXvUSD8vHFTX68PVLYz
+GCAT（SOL）
+市值 $7.76K · 主池成立以来 $412.89K · 流动性 $4.97K · 24h涨跌 暂缺
+池内流动性偏低
+17:15 GeckoTerminal 同池成交 $469,864。
+行情池：94DsphGj5iCfpkREiQbzPyKtwGXvUSD8vHFTX68PVLYz
+CA：`8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump`
+Ave：https://ave.ai/token/8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump-solana
+
+# ⑤ Afterparty 采纳玩家点子，舞池边添了自行车
+13:33，Afterparty 第 57 轮抽中了玩家的点子，骑一辆自行车绕地图。这个游戏让玩家提议，再由 AI 把点子做进游戏里。
+14:27，舞池边多了车架，玩家可以取车出发。不到半小时，沿途有了十个能领游戏币的发光路标。16:03 的更新又给车装上了灯，游戏里天一黑，前灯和红色尾灯就亮起来。
+资料
+游戏主页  https://www.afterparty.world/
+第 57 轮和更新记录  https://www.afterparty.world/api/history
+发行页  https://pump.fun/coin/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $145.65K · 主池24h成交 $107.42K · 流动性 $28.20K · 24h涨跌 +7.79%
+17:15 GeckoTerminal 同池成交 $114,467。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑥ 16 点至 17 点，善绵绵主池增至 227 笔，我羊你啊降至 76 笔
+比较 15:00 至 16:00 和 16:00 至 17:00 两个时段，善绵绵与 POPMARTB 配对的池子从 141 笔增至 227 笔。我羊你啊与 FXIon 配对的池子则从 86 笔降至 76 笔。每个池内按交易哈希去重。
+善绵绵借了羊年春晚吉祥物的名字。我羊你啊来自一张红包设计图，把「我养你啊」里的「养」换成了「羊」。现有资料没有显示春晚主办方或红包设计者为代币背书。
+资料
+吉祥物报道  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+红包设计  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵池记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊池记录  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $3.66M · 主池24h成交 $403.02K · 流动性 $211.42K · 24h涨跌 -24.10%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $519.03K · 主池24h成交 $188.88K · 流动性 $72.64K · 24h涨跌 +33.21%
+观察
+17:15 GeckoTerminal 同池成交 $163,535。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑦ 雪球老池 15 点头五分钟有 614 笔交易，16 点整小时只有 196 笔
+15:00 到 15:05，BSC 上的雪球/WBNB 池就有 614 笔交易，占 15 点这一小时 1,858 笔的约三分之一。到了 16 点到 17 点，整小时只有 196 笔。
+这里数的是老雪球池里发生兑换的交易，同一笔里有多次兑换也只算一次。
+资料
+发行页  https://flap.sh/bnb/0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777
+雪球池记录  https://bscscan.com/address/0x8892138836eb5ec0f9c9e810efd19d542cf566b8#events
+雪球 主池  https://dexscreener.com/bsc/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+雪球（BSC）
+市值 $5.95M · 主池24h成交 $583.95K · 流动性 $384.34K · 24h涨跌 -12.63%
+观察
+行情池：0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+CA：`0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777`
+Ave：https://ave.ai/token/0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai
