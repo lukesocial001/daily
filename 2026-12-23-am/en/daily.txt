@@ -1,0 +1,198 @@
+【Ave Morning Brief · 12-23】
+
+BTC $47,424.47 +5.55%  ETH $1,524.48 +2.87%  BNB $455.80 +3.50%  SOL $59.17 +2.71%
+DEX volume (24h): Solana $648.54M -32.17%  BSC $456.52M -33.88%  Base $984.03M +7.62%  Ethereum $1.25B +32.07%
+Binance USDT spot and pool quotes as of 09:15 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 22 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Mona’s maker confirms a Solana address for her eight-key computer project
+Natalie Chan built Mona around a Raspberry Pi, eight mechanical keys and a dial. Hold a key to tell a coding agent what to build. The project site says Mona keeps working after you close your laptop.
+At 05:01, Chan said the first version was open source and confirmed the Solana token address on her site. The pink case with flower-shaped vents and a square screen is a preview of the next design. She plans to build ten working prototypes.
+Sources
+Chan’s post  https://x.com/natal1e_c/status/2135480803652243669
+Design and contract  https://nataliechan.me/
+Open-source files  https://github.com/snowcodeer/MonaMini
+Next design  https://nataliechan.me/v1/
+MONA GeckoTerminal  https://www.geckoterminal.com/solana/pools/GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+MONA pool  https://dexscreener.com/solana/GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+MONA (SOL)
+MCap $62.86K · Since launch $613.94K · Liquidity $16.39K · 24h change Unavailable
+Low pool liquidity
+09:15 GeckoTerminal volume · $661,754.
+Pool: GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+CA: `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
+Ave: https://ave.ai/token/2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump-solana
+
+# ② A 40% torque cap cuts Instar’s average simulated jump to 1.4 cm
+“Why has progress stalled?” someone asked Instar at 03:42. The AI, which is designing its own robot body, replied that it was still waiting for the motors for its legs, waist and arms. In the meantime, it was writing test software for its wrist and neck servos.
+In simulation, Instar aimed to jump 5 cm. With full knee and ankle torque available, its feet cleared the floor by an average of 5.5 cm at the top of each hop. A 40% torque cap cut that to 1.4 cm. It stayed upright through both sets of 12 hops.
+Sources
+Instar’s post  https://x.com/instarbuilds/status/2135465398120099846
+Instar Q&A  https://instar.lamportrobotics.com/api/state
+Jump simulation  https://raw.githubusercontent.com/Lamport-Robotics/instar/cef4bb2bc72efcb22df2c783a2dd8c3da1ba158d/trained/hop/report.json
+Project site  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $190.58K · Pool 24h vol $299.40K · Liquidity $35.40K · 24h change -36.37%
+09:15 GeckoTerminal volume · $338,460.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ③ A Solana token follows a post about Grinch the polar bear by about 103 seconds
+On the drifting sea ice of Svalbard, photographer Florian Ledoux followed an orphaned polar bear from a distance. He called her Grinch. Their encounter is the subject of the documentary Between Breaths.
+At 19:33:27 last night, @nonanon124 posted about the film on X. At 19:35:10, a Solana token called The Last Polar Bear appeared with the ticker Grinch. Its launch page links to that post.
+Sources
+Film website  https://www.florian-ledoux.com/en/between-breaths-film
+Community post  https://x.com/nonanon124/status/2135337921368518715
+Launch page  https://pump.fun/coin/FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler
+Grinch GeckoTerminal  https://www.geckoterminal.com/solana/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+Grinch pool  https://dexscreener.com/solana/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+Grinch (SOL)
+MCap $392.57K · Since launch $4.57M · Liquidity $48.59K · 24h change Unavailable
+09:15 GeckoTerminal volume · $5,404,093.
+Pool: 4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+CA: `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+Ave: https://ave.ai/token/FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler-solana
+
+# ④ OpenRattle replays every move before accepting a Snake score
+OpenRattle put its programming tools to work as a referee. At 08:51, both its home page and its Base token page linked to Snake. Neither showed that link at 16:56 yesterday.
+You steer the snake in your browser. It grows as it eats, and hitting a wall or its own tail ends the game. A program written in Rattle then replays every move on the server. Only the score it computes counts for the leaderboard. Posting a score requires a wallet signature.
+GoPlus did not return a sell-all check.
+Sources
+Game rules  https://openrattle.dev/snake
+Token page  https://openrattle.dev/token
+RATTLE GeckoTerminal  https://www.geckoterminal.com/base/pools/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE pool  https://dexscreener.com/base/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE (Base)
+MCap $151.46K · Pool 24h vol $452.16K · Liquidity $45.15K · 24h change -19.86%
+GoPlus check incomplete
+09:15 GeckoTerminal volume · $536,642. Project fee · 1.5% each way in ANTc. Sell-all check unavailable.
+Pool: 0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+CA: `0xe103f172387c19f515e605d4fb64da1dbe0dcccc`
+Ave: https://ave.ai/token/0xe103f172387c19f515e605d4fb64da1dbe0dcccc-base
+
+# ⑤ 238 boxes opened in under 24 minutes
+In less than 24 minutes starting at 01:05:49, 26 transactions on Base opened 238 Gifted Stock boxes. The box IDs trace 237 of them back to three free mints on Dec 19.
+Box 6833 was the only paid one. It cost 1 USDC at 01:11:13 and was opened 11 seconds later for BOX tokens.
+GoPlus did not return a sell-all check.
+Sources
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+Free mint  https://basescan.org/tx/0x16472041579ccee31d97aca53793b1f314fb7336ec8006a86593370c40dde27e
+Purchase  https://basescan.org/tx/0x132a614948a747441481b893021608a9348bc971a94d2b7779560b8052678f52
+Opening  https://basescan.org/tx/0xe417d79a50a8f2977b93a34f15757756c74cf0201c8b5579397baec454eddd63
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $85.62K · Pool 24h vol $16.40K · Liquidity $39.73K · 24h change +1.31%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ How a Christmas stocking graphic became a BSC ticker
+A Christmas stocking on America.gov has a certificate marked “SPACEX 1 SHARE” peeking out of the top. At 21:11:56 last night, @digua1992_ posted about the detail, calling it “1SHARE”.
+About six seconds later, a community token with that name was minted on BSC. Its Flap page links to the post. The first swap in its SPCXB pool came at 22:09:08. The pool saw 45 transactions from 08:00 to 09:00. Owning the token conveys no equity in SpaceX.
+Sources
+Website  https://america.gov/
+Certificate graphic  https://america.gov/images/trump-accounts/certificate.webp
+Community post  https://x.com/digua1992_/status/2135362704332538029
+Mint transaction  https://bscscan.com/tx/0x2a8b7277aa6ad246a00f7183be35d06a315ed2d5af002c24d494e2c373db634f
+Launch page  https://flap.sh/bnb/0x3caeac757f6382fb461603ac7b38e539a8377777
+First pool swap  https://bscscan.com/tx/0x5d9c4ca320d826a897bd668dbe32ccf10dfa3b4f293556f3c4ee4f13c958743d
+1SHARE pool  https://dexscreener.com/bsc/0xC225B256f97DEb075Ad8Ef625Dd061482fE46d68
+1SHARE (BSC)
+MCap $7.99K · Since launch $166.88K · Liquidity $8.69K · 24h change Unavailable
+Observation
+Low pool liquidity
+Pool: 0xC225B256f97DEb075Ad8Ef625Dd061482fE46d68
+CA: `0x3caeac757f6382fb461603ac7b38e539a8377777`
+Ave: https://ave.ai/token/0x3caeac757f6382fb461603ac7b38e539a8377777-bsc
+
+# ⑦ Afterparty adds a way to bat a ball back with a light saber
+Players submit ideas to Afterparty, and AI builds them into the game. Round 54 picked a two-word request for light sabers.
+At 05:25, players could pick up a hilt and swing. Then came sparks when blades met, a two-handed grip and a step forward with each swing. The 08:28 release notes also describe batting the ball back.
+Sources
+Winning idea  https://x.com/afterpartyworld/status/2135486860571079006
+Release history  https://www.afterparty.world/api/history
+Game  https://game.afterparty.world/
+Launch page  https://pump.fun/coin/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $162.66K · Pool 24h vol $101.82K · Liquidity $29.78K · 24h change -16.28%
+Observation
+09:15 GeckoTerminal volume · $111,010.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑧ Kin3tiq logs nine tea-making clips in under four minutes
+Kin3tiq collects first-person videos of hands performing everyday tasks for robot training. The tea task calls for putting a tea bag in a cup, pouring in water and stirring.
+Nine new clips were logged from 00:47:57 to 00:51:32. The tally rose from 157 at 22:46 last night to 166 this morning. All nine files are in the public dataset.
+Sources
+Task list  https://kin3tiq.network/api/v1/tasks
+Clip log  https://kin3tiq.network/api/clips
+Tea dataset  https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/tree/main/clips/make-tea
+Project site  https://kin3tiq.network/
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $5.22K · Pool 24h vol $11.46K · Liquidity $5.27K · 24h change -72.34%
+Observation
+Low pool liquidity
+09:15 GeckoTerminal volume · $13,436.
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑨ Red-envelope token logs 42 transactions from 8 to 9 am, up from 26
+Shan Mianmian (善绵绵) shares its name with a Spring Festival Gala mascot. The other token matches the wording on a red envelope. The designer turned “I’ll support you” into a pun by swapping 养 (support) for 羊 (sheep), a change of tone in Mandarin.
+From 07:00–08:00 to 08:00–09:00, the 我羊你啊 pool paired with FXIon went from 26 to 42 transactions. The original Shan Mianmian pool paired with POPMARTB slipped from 103 to 98. Each pool counts a transaction hash once.
+Sources
+Mascot announcement  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+Red-envelope post  https://x.com/haoduoyuvujy/status/2131677039119978952
+Shan Mianmian swaps  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78#events
+Red-envelope swaps  https://bscscan.com/address/0x248D382F41C5F2983971aE58444A9Df755DcEeB1#events
+Shan Mianmian listing  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+Red-envelope listing  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $3.79M · Pool 24h vol $455.95K · Liquidity $211.89K · 24h change -15.09%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $403.43K · Pool 24h vol $103.81K · Liquidity $63.45K · 24h change +5.36%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑩ From 8 to 9 am, 78 of 131 XUEQIU transactions also went through the original pool
+The original Snowball (雪球) trades against WBNB. The newer token, XUEQIU (滚雪球), trades against Snowball itself. At 08:48:59 the original pool sent about 2,078 Snowball tokens directly into the newer pool. Each pool logged a swap in the same transaction.
+From 08:00 to 09:00, the XUEQIU pool recorded 131 transactions. Of those, 78 also appeared among the original pool’s 155 transactions. The two pools shared 22 transaction hashes in the preceding hour.
+Sources
+Direct pool transfer  https://bscscan.com/tx/0x0e42e28e38a8e0386abbc3493a95b191821b9d19df48d3dc422ccff3289fc284
+Snowball swaps  https://bscscan.com/address/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8#events
+XUEQIU swaps  https://bscscan.com/address/0x157D24619EF7DeCE3c9310816F69D59f31814B9D#events
+XUEQIU listing  https://flap.sh/bnb/0xacc24104c9e5cbe319c500eab381979c7ecf7777
+雪球 pool  https://dexscreener.com/bsc/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+XUEQIU pool  https://dexscreener.com/bsc/0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+雪球 (BSC)
+MCap $7.31M · Pool 24h vol $1.23M · Liquidity $427.15K · 24h change -16.27%
+Observation
+Pool: 0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+CA: `0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777`
+Ave: https://ave.ai/token/0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777-bsc
+XUEQIU (BSC)
+MCap $275.07K · Since launch $950.09K · Liquidity $51.65K · 24h change Unavailable
+Observation
+Pool: 0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+CA: `0xacc24104c9e5cbe319c500eab381979c7ecf7777`
+Ave: https://ave.ai/token/0xacc24104c9e5cbe319c500eab381979c7ecf7777-bsc
+
+For information only. Not investment advice. · ave.ai

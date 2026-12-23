@@ -1,0 +1,198 @@
+【Ave 早报 · 12-23】
+
+BTC $47,424.47 +5.55%  ETH $1,524.48 +2.87%  BNB $455.80 +3.50%  SOL $59.17 +2.71%
+链上温度（24h DEX 成交）：Solana $648.54M -32.17%  BSC $456.52M -33.88%  Base $984.03M +7.62%  Ethereum $1.25B +32.07%
+北京时间 09:15 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 22 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 八键小电脑 Mona，开发者在官网贴出合约
+Natalie Chan 给 AI 编程助手做了台小电脑，叫 Mona。按官网介绍，初版用树莓派，配八颗机械键和一个旋钮。按住键说出想做的东西，合上笔记本，它还能接着跑。
+今早 05:01，她发帖说，初版已经开源，并确认了官网上的 MONA 合约。网站上那台带小花散热孔、换了方屏的粉色机子是下一版设计图。她接下来想做出十台能用的样机。
+资料
+开发者原帖  https://x.com/natal1e_c/status/2135480803652243669
+Mona 设计和合约  https://nataliechan.me/
+初版开源图纸  https://github.com/snowcodeer/MonaMini
+下一版设计  https://nataliechan.me/v1/
+MONA GeckoTerminal  https://www.geckoterminal.com/solana/pools/GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+MONA 主池  https://dexscreener.com/solana/GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+MONA（SOL）
+市值 $62.86K · 主池成立以来 $613.94K · 流动性 $16.39K · 24h涨跌 暂缺
+池内流动性偏低
+09:15 GeckoTerminal 同池成交 $661,754。
+行情池：GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+CA：`2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
+Ave：https://ave.ai/token/2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump-solana
+
+# ② 膝踝扭矩上限调到四成，Instar 在仿真里跳了 1.4 厘米
+「你进度怎么停了？」凌晨 03:42，有人追问正在给自己造身体的 AI Instar。它回道，腿、腰和手臂的电机都已下单，还没到货。它正在写手腕和颈部的舵机测试程序。
+昨晚的仿真报告里，Instar 做了两组起跳测试。目标都是离地 5 厘米，每组跳 12 次。膝盖和脚踝能用满峰值扭矩时，双脚每次离地的最大高度平均为 5.5 厘米。把上限压到四成，平均只剩 1.4 厘米。两组都没摔倒。
+资料
+Instar 原帖  https://x.com/instarbuilds/status/2135465398120099846
+Instar 问答  https://instar.lamportrobotics.com/api/state
+起跳仿真报告  https://raw.githubusercontent.com/Lamport-Robotics/instar/cef4bb2bc72efcb22df2c783a2dd8c3da1ba158d/trained/hop/report.json
+项目主页  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $190.58K · 主池24h成交 $299.40K · 流动性 $35.40K · 24h涨跌 -36.37%
+09:15 GeckoTerminal 同池成交 $338,460。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ③ 网友讲起小北极熊 Grinch，约 103 秒后同名币出现
+在斯瓦尔巴群岛的浮冰上，摄影师 Florian Ledoux 远远跟拍一只过早失去母亲的小北极熊。他给它取名 Grinch。这段相遇后来拍成了纪录片《Between Breaths》。
+昨晚 19:33:27，@nonanon124 在 X 上讲起这只小熊。19:35:10，Solana 上创建了代号 Grinch 的 The Last Polar Bear。这枚社区币的发行页把那条影帖列为社交链接。
+资料
+影片官网  https://www.florian-ledoux.com/en/between-breaths-film
+社区影帖  https://x.com/nonanon124/status/2135337921368518715
+发行页  https://pump.fun/coin/FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler
+Grinch GeckoTerminal  https://www.geckoterminal.com/solana/pools/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+Grinch 主池  https://dexscreener.com/solana/4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+Grinch（SOL）
+市值 $392.57K · 主池成立以来 $4.57M · 流动性 $48.59K · 24h涨跌 暂缺
+09:15 GeckoTerminal 同池成交 $5,404,093。
+行情池：4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+CA：`FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+Ave：https://ave.ai/token/FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler-solana
+
+# ④ OpenRattle 的贪吃蛇要把整局重走一遍
+OpenRattle 给自己的编程工具找了个小游戏当考场。对比昨天下午 16:56 的页面，今早 08:51 的首页和 Base 代币页都多了贪吃蛇入口。
+玩家在浏览器里控制小蛇，吃到食物就长大。撞墙或咬到自己，游戏结束。接下来轮到服务器上用 Rattle 写的程序当裁判，按刚才的每一步重走整局。榜单只认它算出的分数，登榜还需用钱包签名。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+游戏规则  https://openrattle.dev/snake
+项目代币页  https://openrattle.dev/token
+RATTLE GeckoTerminal  https://www.geckoterminal.com/base/pools/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE 主池  https://dexscreener.com/base/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE（Base）
+市值 $151.46K · 主池24h成交 $452.16K · 流动性 $45.15K · 24h涨跌 -19.86%
+GoPlus 检测信息不完整
+09:15 GeckoTerminal 同池成交 $536,642。 站方称买卖各收 1.5% ANTc 费用。 能否全部卖出暂无检测结果。
+行情池：0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+CA：`0xe103f172387c19f515e605d4fb64da1dbe0dcccc`
+Ave：https://ave.ai/token/0xe103f172387c19f515e605d4fb64da1dbe0dcccc-base
+
+# ⑤ 不到 24 分钟，238 个礼盒被拆开
+凌晨 01:05:49 至 01:29:45，Base 上的 Gifted Stock 接连开出 238 个礼盒，合计 26 笔开盒交易。按盒号往前找，其中 237 个来自 12 月 19 日的三次免费铸造。
+唯一付费的是 6833 号盒。01:11:13，有人花 1 USDC 买下它。11 秒后，这个盒子就拆开了，开出的是 BOX 代币。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+项目合约  https://docs.giftedstock.com/docs/developers/contracts
+礼盒记录  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+赠盒示例  https://basescan.org/tx/0x16472041579ccee31d97aca53793b1f314fb7336ec8006a86593370c40dde27e
+购买记录  https://basescan.org/tx/0x132a614948a747441481b893021608a9348bc971a94d2b7779560b8052678f52
+开盒记录  https://basescan.org/tx/0xe417d79a50a8f2977b93a34f15757756c74cf0201c8b5579397baec454eddd63
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $85.62K · 主池24h成交 $16.40K · 流动性 $39.73K · 24h涨跌 +1.31%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ 圣诞袜里露出的字样，成了 BSC 币名
+America.gov 首页有一只圣诞袜，袜口露出一张印着「SPACEX 1 SHARE」的凭证图。昨晚 21:11:56，@digua1992_ 把这处细节发上 X，写下「1SHARE」。
+约 6 秒后，BSC 上铸出了同名社区币，Flap 发行页链接到这条帖子。主池首笔兑换在 22:09:08。今早 8 点到 9 点，它和 SPCXB 的交易池有 45 笔交易。这里的 1SHARE 是代币名称，持币不代表持有 SpaceX 股票。
+资料
+网页插图  https://america.gov/
+图案原件  https://america.gov/images/trump-accounts/certificate.webp
+社区帖  https://x.com/digua1992_/status/2135362704332538029
+铸造记录  https://bscscan.com/tx/0x2a8b7277aa6ad246a00f7183be35d06a315ed2d5af002c24d494e2c373db634f
+发行页  https://flap.sh/bnb/0x3caeac757f6382fb461603ac7b38e539a8377777
+主池首笔兑换  https://bscscan.com/tx/0x5d9c4ca320d826a897bd668dbe32ccf10dfa3b4f293556f3c4ee4f13c958743d
+1SHARE 主池  https://dexscreener.com/bsc/0xC225B256f97DEb075Ad8Ef625Dd061482fE46d68
+1SHARE（BSC）
+市值 $7.99K · 主池成立以来 $166.88K · 流动性 $8.69K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+行情池：0xC225B256f97DEb075Ad8Ef625Dd061482fE46d68
+CA：`0x3caeac757f6382fb461603ac7b38e539a8377777`
+Ave：https://ave.ai/token/0x3caeac757f6382fb461603ac7b38e539a8377777-bsc
+
+# ⑦ Afterparty 更新光剑玩法，挥剑能把球打回去
+Afterparty 让玩家写下点子，再由 AI 往游戏里加东西。第 54 轮抽到的点子只有两个英文单词，意思是「光剑」。
+今早 05:25 的更新先让人拿起剑柄挥砍。接下来，剑刃相撞会溅出火花，角色改用双手握剑，挥剑时还会向前迈一步。08:28 发布的版本把球打回去也列进了玩法。
+资料
+玩家点子入选  https://x.com/afterpartyworld/status/2135486860571079006
+更新记录  https://www.afterparty.world/api/history
+游戏  https://game.afterparty.world/
+发行页  https://pump.fun/coin/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $162.66K · 主池24h成交 $101.82K · 流动性 $29.78K · 24h涨跌 -16.28%
+观察
+09:15 GeckoTerminal 同池成交 $111,010。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑧ 泡茶视频接连入录，Kin3tiq 四分钟内记下九段
+Kin3tiq 收集第一视角的手部动作，给机器人训练用。泡茶这道题要求把茶包放进杯子，倒水，再搅拌。
+凌晨 00:47:57 到 00:51:32，项目记录里接连出现 9 段泡茶视频。昨晚 22:46 任务页还列着 157 段，今早已有 166 段。新增的 9 个视频文件都能在公开数据集里找到。
+资料
+任务清单  https://kin3tiq.network/api/v1/tasks
+入录记录  https://kin3tiq.network/api/clips
+泡茶数据集  https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/tree/main/clips/make-tea
+项目主页  https://kin3tiq.network/
+KIN3TIQ GeckoTerminal  https://www.geckoterminal.com/solana/pools/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $5.22K · 主池24h成交 $11.46K · 流动性 $5.27K · 24h涨跌 -72.34%
+观察
+池内流动性偏低
+09:15 GeckoTerminal 同池成交 $13,436。
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑨ 「我羊你啊」一小时交易从 26 笔增至 42 笔
+「善绵绵」和羊年春晚吉祥物同名。「我羊你啊」则和一张红包设计图上的文案相同，设计者把台词「我养你啊」里的「养」换成了「羊」。
+今早 7 点到 8 点、8 点到 9 点这两个小时，「我羊你啊」与 FXIon 配对的主池从 26 笔交易增至 42 笔。善绵绵与 POPMARTB 配对的老池从 103 笔降至 98 笔。同一池内按交易哈希去重。
+资料
+吉祥物介绍  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵池  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78#events
+我羊你啊池  https://bscscan.com/address/0x248D382F41C5F2983971aE58444A9Df755DcEeB1#events
+善绵绵发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊发行页  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $3.79M · 主池24h成交 $455.95K · 流动性 $211.89K · 24h涨跌 -15.09%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $403.43K · 主池24h成交 $103.81K · 流动性 $63.45K · 24h涨跌 +5.36%
+观察
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑩ 早上 8 点到 9 点，新雪球的 131 笔交易里有 78 笔也走了老池
+老「雪球」和 WBNB 配对。新币「滚雪球」用的代号是 XUEQIU，配的恰好是老雪球。早上 08:48:59，老池把约 2,078 枚雪球直接转进了新池。同一笔交易里，两边各发生了一次兑换。
+8 点到 9 点，XUEQIU 主池有 131 笔交易，其中 78 笔也出现在老雪球主池的 155 笔交易里。上一小时，两池重合的只有 22 笔。
+资料
+两池直转  https://bscscan.com/tx/0x0e42e28e38a8e0386abbc3493a95b191821b9d19df48d3dc422ccff3289fc284
+雪球池  https://bscscan.com/address/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8#events
+滚雪球池  https://bscscan.com/address/0x157D24619EF7DeCE3c9310816F69D59f31814B9D#events
+滚雪球发行页  https://flap.sh/bnb/0xacc24104c9e5cbe319c500eab381979c7ecf7777
+雪球 主池  https://dexscreener.com/bsc/0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+XUEQIU 主池  https://dexscreener.com/bsc/0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+雪球（BSC）
+市值 $7.31M · 主池24h成交 $1.23M · 流动性 $427.15K · 24h涨跌 -16.27%
+观察
+行情池：0x8892138836eB5EC0F9c9e810eFD19D542CF566b8
+CA：`0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777`
+Ave：https://ave.ai/token/0x36f2fd027f5f27c59b8c6d64df64bcc8e8c97777-bsc
+XUEQIU（BSC）
+市值 $275.07K · 主池成立以来 $950.09K · 流动性 $51.65K · 24h涨跌 暂缺
+观察
+行情池：0x157D24619EF7DeCE3c9310816F69D59f31814B9D
+CA：`0xacc24104c9e5cbe319c500eab381979c7ecf7777`
+Ave：https://ave.ai/token/0xacc24104c9e5cbe319c500eab381979c7ecf7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai
