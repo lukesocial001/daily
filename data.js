@@ -1,29 +1,29 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-23T09:26:29+08:00",
+  "asOf": "2026-12-23T17:35:15+08:00",
   "topics": [
     {
       "id": "instar",
       "title": {
-        "zh": "Instar 拒写代币宣传稿，回应电机到货进度",
-        "en": "Instar declines a token pitch and says its motors are still on order"
+        "zh": "Instar 还在改手指图纸，画册里先有了一只玩具鸟",
+        "en": "Instar revises a finger design and opens its sketchbook with a toy bird"
       },
       "shortName": {
-        "zh": "Instar 拒写代币宣传稿",
-        "en": "Instar declines a token pitch"
+        "zh": "Instar 画册里的玩具鸟",
+        "en": "A toy bird in Instar’s sketchbook"
       },
       "category": {
         "zh": "AI 与机器人",
         "en": "AI and robotics"
       },
       "summary": {
-        "zh": "给自己造身体的 AI Instar 在 12 月 23 日凌晨答复网友，腿、腰和手臂的电机都还没到。有人请它给代币写宣传稿，它拒绝了，只介绍了机器人的设计和仿真进度。",
-        "en": "Early on Dec 23, Instar, the AI designing its own robot body, said it was waiting for its leg, waist and arm motors. It declined to pitch the token and shared an update on its design and simulations."
+        "zh": "给自己造身体的 AI Instar 正在改一根手指的拉线。12 月 23 日北京时间 16:59，官网画板已经开放，访客可以画出涂鸦，再让它动起来。画册按顺序保留每一笔，供机械手将来学画。",
+        "en": "Instar, an AI designing its own robot body, is reworking the tendon in a finger. By 16:59 Beijing time on Dec 23, visitors could animate their sketches on the project’s drawing page. The sketchbook saves the strokes in order so the robot’s hands can learn from them one day."
       },
       "background": {
         "zh": "Instar 是 Lamport Robotics 的 AI 项目，目标是从零开始为自己设计一副机器人身体。买零件的钱从哪来？按 Pump 发行页的介绍，项目计划用 Solana 上 INSTAR 代币产生的创作者奖励支付零件费。",
         "en": "Instar is an AI from Lamport Robotics that aims to design its own physical body from scratch. Where will the money for parts come from? The team’s Pump listing says it plans to use creator rewards from INSTAR, the project’s Solana token."
       },
-      "updated": "2026-12-23T05:31:59+08:00",
+      "updated": "2026-12-23T16:30:11+08:00",
       "chains": [
         "Solana"
       ],
@@ -1119,6 +1119,111 @@ window.AVE_DEMO_DATA = {
               "url": "https://instar.lamportrobotics.com/"
             }
           ]
+        },
+        {
+          "id": "instar-v13-deferred-20261223",
+          "time": "2026-12-23T11:44:05+08:00",
+          "title": {
+            "zh": "Instar 暂缓更新身体模型，先等零件过秤",
+            "en": "Instar puts its next model on hold until it can weigh parts"
+          },
+          "body": {
+            "zh": "12 月 23 日北京时间 11:44，Instar 决定暂缓编写第 13 版身体模型。当天 03:42，它还说接下来就要更新，但手和外壳的重量还靠估算，电源板也没称过。第 13 版要等首批打印件和电源板过秤后再写。",
+            "en": "At 11:44 Beijing time on Dec 23, Instar put version 13 of its robot model on hold. It had announced plans for the update at 03:42. The weights of the hands and covers were still estimates. Version 13 will wait until the first printed parts and the power board can be weighed."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 工作日志",
+                "en": "Instar’s journal"
+              },
+              "url": "https://instar.lamportrobotics.com/mind"
+            },
+            {
+              "label": {
+                "zh": "带时间的原始记录",
+                "en": "Timestamped project log"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "第 12 版仿真模型",
+                "en": "Version 12 simulation model"
+              },
+              "url": "https://raw.githubusercontent.com/Lamport-Robotics/instar/6992866fe55504da553cddb0e4fb4168101cf243/written/sim/instar.xml"
+            }
+          ]
+        },
+        {
+          "id": "instar-finger-path-20261223",
+          "time": "2026-12-23T13:59:04+08:00",
+          "title": {
+            "zh": "Instar 算出手指拉线的新位置，模型里的关节能弯到 90 度",
+            "en": "Instar finds a tendon path that lets a simulated knuckle bend 90 degrees"
+          },
+          "body": {
+            "zh": "12 月 23 日北京时间 12:08，Instar 同意了 Lamport 的提议，先在一根打印好的手指上试改。13:59，它公布了每半度算一次的结果。按第 3 版图纸计算，拉线只能把关节带弯 8.5 度。把出线口设在转轴前方 4 毫米处，假设拉线笔直且不受阻，模型里的关节就能弯到 90 度。Instar 说，还得用实物试。",
+            "en": "At 12:08 Beijing time on Dec 23, Instar accepted Lamport’s offer to try the change on one printed finger. At 13:59, it shared a calculation in half-degree steps. In the model, the version 3 tendon path let the knuckle bend just 8.5 degrees. With the exit 4 mm ahead of the pivot, the model reached 90 degrees, assuming a straight, unobstructed tendon. Instar said the design still needed a physical test."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 工作日志",
+                "en": "Instar’s journal"
+              },
+              "url": "https://instar.lamportrobotics.com/mind"
+            },
+            {
+              "label": {
+                "zh": "手指拉线计算程序",
+                "en": "Finger tendon model"
+              },
+              "url": "https://instar.lamportrobotics.com/api/code"
+            },
+            {
+              "label": {
+                "zh": "旧版零件的干涉检查",
+                "en": "Clearance check on the previous design"
+              },
+              "url": "https://raw.githubusercontent.com/Lamport-Robotics/instar/6992866fe55504da553cddb0e4fb4168101cf243/print/finger-v3/check.json"
+            }
+          ]
+        },
+        {
+          "id": "instar-draw-6992866fe55504da",
+          "time": "2026-12-23T16:30:11+08:00",
+          "title": {
+            "zh": "Instar 开放涂鸦画板，画册第一幅是玩具鸟",
+            "en": "Instar opens a drawing page. A toy bird is first in the sketchbook"
+          },
+          "body": {
+            "zh": "Instar 公开代码库里的画板代码，提交时间为 12 月 23 日北京时间 16:30。16:59 查看时，官网已能打开画板。访客可以打开相机，用手指在桌面上画，也可以选纸张模式，再让涂鸦动起来。当时画册里共有三幅画，依次是玩具鸟、嫩芽和一颗被箭穿过的心。画册说明里写道，机械手将来会照着这些笔画学画。",
+            "en": "The drawing page in Instar’s public repository carries a commit time of 16:30 Beijing time on Dec 23. By 16:59 the page was live. Visitors could use the camera to sketch on a table with a finger or choose paper mode, then animate their drawings. The sketchbook then had three entries, a toy bird, a seedling and a heart pierced by an arrow. The sketchbook says the strokes are intended to teach the robot’s hands to draw one day."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "画板代码提交",
+                "en": "Drawing page commit"
+              },
+              "url": "https://github.com/Lamport-Robotics/instar/commit/6992866fe55504da553cddb0e4fb4168101cf243"
+            },
+            {
+              "label": {
+                "zh": "打开画板",
+                "en": "Try the drawing page"
+              },
+              "url": "https://instar.lamportrobotics.com/draw/"
+            },
+            {
+              "label": {
+                "zh": "查看画册",
+                "en": "View the sketchbook"
+              },
+              "url": "https://instar.lamportrobotics.com/draw/book"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -1136,8 +1241,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
           "relation": {
-            "zh": "Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。该池于 12 月 20 日北京时间 02:47 开池。12 月 22 日北京时间 16:55，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. It opened at 02:47 Beijing time on Dec 20. At 16:55 Beijing time on Dec 22, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
+            "zh": "Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 22 日北京时间 16:55，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 16:55 Beijing time on Dec 22, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
           },
           "marketUrl": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
           "url": "https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana",
@@ -1178,11 +1283,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
             }
           ],
-          "asOf": "2026-12-23T09:26:19+08:00",
-          "marketCap": 207416,
-          "volume": 301572.28,
-          "change24h": -34.84,
-          "liquidity": 37070.82,
+          "asOf": "2026-12-23T17:35:04+08:00",
+          "marketCap": 202756,
+          "volume": 228457.09,
+          "change24h": -18.13,
+          "liquidity": 36547.92,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -1190,6 +1295,11 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-23",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-23",
           "slot": "am",
@@ -1230,11 +1340,11 @@ window.AVE_DEMO_DATA = {
     {
       "id": "sheep",
       "title": {
-        "zh": "「我羊你啊」FXIon 池每小时交易从 26 笔增至 42 笔，「善绵绵」POPMARTB 池从 103 笔降至 98 笔",
-        "en": "Hourly trades rise from 26 to 42 in 我羊你啊/FXIon and fall from 103 to 98 in 善绵绵/POPMARTB"
+        "zh": "「善绵绵」0x5384 的 POPMARTB 池每小时交易从 141 笔增至 227 笔，「我羊你啊」FXIon 池从 86 笔降至 76 笔",
+        "en": "Hourly transactions rise from 141 to 227 in 善绵绵 (0x5384)/POPMARTB and fall from 86 to 76 in 我羊你啊/FXIon"
       },
       "shortName": {
-        "zh": "链上观察｜两个羊群交易池",
+        "zh": "链上观察｜羊群的两个交易池",
         "en": "Two sheep pools on-chain"
       },
       "category": {
@@ -1242,14 +1352,14 @@ window.AVE_DEMO_DATA = {
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "12 月 23 日北京时间 08:00 至 09:00，「我羊你啊」的 FXIon 池交易从上一小时的 26 笔增至 42 笔。合约以 0x5384 开头的「善绵绵」在 POPMARTB 池从 103 笔降到 98 笔。统计仅限所列交易池，按各池的交易哈希去重，未计入其他同名币。",
-        "en": "From 08:00 to 09:00 Beijing time on Dec 23, the 我羊你啊/FXIon pool saw 42 trades, up from 26 the previous hour. The 善绵绵/POPMARTB pool for the token starting with 0x5384 went from 103 to 98. Counts cover only the named pools, with each transaction hash counted once per pool per hour. Other tokens with the same name are excluded."
+        "zh": "12 月 23 日北京时间 16:00 至 17:00，「善绵绵」0x5384 的 POPMARTB 池含兑换的交易从上一小时的 141 笔增至 227 笔，「我羊你啊」的 FXIon 池从 86 笔降至 76 笔。只统计这两个池，每小时按交易哈希去重。",
+        "en": "From 16:00 to 17:00 Beijing time on Dec 23, the 善绵绵 (0x5384)/POPMARTB pool recorded 227 swap transactions, up from 141 the previous hour. The 我羊你啊/FXIon pool fell from 86 to 76. The figures cover only these two pools and count distinct transaction hashes per pool per hour."
       },
       "background": {
         "zh": "羊年梗有两条线。一条借名字，从贺岁币上的「丁未」到春晚的「善绵绵」。另一条玩谐音。把「我养你啊」的「养」换成「羊」，就有了红包上的「我羊你啊」。下方各币都有独立合约和交易池。",
         "en": "Some tokens borrow names from seasonal symbols, from 丁未 on a commemorative coin to Gala mascot Shan Mianmian. Others play on sound. The red envelope joke swaps 养, “to support,” for 羊, “sheep.” Each token has a separate contract and pool."
       },
-      "updated": "2026-12-23T09:00:00+08:00",
+      "updated": "2026-12-23T17:00:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -3045,6 +3155,62 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events"
             }
           ]
+        },
+        {
+          "id": "sheep-woyangni-tx-20261223-1700",
+          "time": "2026-12-23T17:00:00+08:00",
+          "title": {
+            "zh": "链上观察｜「我羊你啊」FXIon 池每小时交易从 86 笔降至 76 笔",
+            "en": "On-chain watch | Hourly swap transactions fall from 86 to 76 in the 我羊你啊/FXIon pool"
+          },
+          "body": {
+            "zh": "12 月 23 日北京时间 15:00 至 16:00，「我羊你啊」的 FXIon 池有 86 笔含兑换的交易，16:00 至 17:00 降至 76 笔。同一个小时里，一笔交易包含多次兑换也只计一次。",
+            "en": "The 我羊你啊/FXIon pool recorded 86 transactions containing swaps from 15:00 to 16:00 Beijing time on Dec 23 and 76 from 16:00 to 17:00. Each transaction hash counts once per hour, even if it covers several swaps."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "我羊你啊的 FXIon 池",
+                "en": "The 我羊你啊/FXIon pool"
+              },
+              "url": "https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events"
+            },
+            {
+              "label": {
+                "zh": "后一小时首笔交易",
+                "en": "First transaction of the second hour"
+              },
+              "url": "https://bscscan.com/tx/0x3d12486819ac32e3fe7a91c05ed34debdf289a7f8fa0774a7a649d1ad978089b"
+            }
+          ]
+        },
+        {
+          "id": "sheep-shanmianmian-tx-20261223-1700",
+          "time": "2026-12-23T17:00:00+08:00",
+          "title": {
+            "zh": "链上观察｜「善绵绵」0x5384 的 POPMARTB 池每小时交易从 141 笔增至 227 笔",
+            "en": "On-chain watch | Hourly swap transactions rise from 141 to 227 in the 善绵绵 (0x5384)/POPMARTB pool"
+          },
+          "body": {
+            "zh": "12 月 23 日北京时间 15:00 至 16:00，合约以 0x5384 开头的「善绵绵」在 POPMARTB 池有 141 笔含兑换的交易，16:00 至 17:00 增至 227 笔。另一枚同名币的合约以 0xcc19 开头，其 USDT 池在这两小时都没有兑换。各池按每小时的交易哈希分别去重。",
+            "en": "On Dec 23, the 善绵绵 token with an address starting in 0x5384 recorded 141 transactions containing swaps against POPMARTB from 15:00 to 16:00 Beijing time and 227 in the following hour. A different token of the same name, starting in 0xcc19, saw no swaps in its USDT pool in either hour. Each pool counts distinct transaction hashes per hour."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "0x5384 的 POPMARTB 池",
+                "en": "POPMARTB pool for 0x5384"
+              },
+              "url": "https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events"
+            },
+            {
+              "label": {
+                "zh": "0xcc19 的 USDT 池",
+                "en": "USDT pool for 0xcc19"
+              },
+              "url": "https://bscscan.com/address/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482#events"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -3109,23 +3275,16 @@ window.AVE_DEMO_DATA = {
                 "en": "Same pool on GeckoTerminal"
               },
               "url": "https://www.geckoterminal.com/bsc/pools/0x2ec7ea0799fcdc058b91313b1a532a4235e8d482"
-            },
-            {
-              "label": {
-                "zh": "DEX Screener 同池行情",
-                "en": "DEX Screener data for this pool"
-              },
-              "url": "https://api.dexscreener.com/token-pairs/v1/bsc/0xcc1911b79a9ee0789cb2c7cb2ea69def148d7777"
             }
           ],
-          "asOf": "2026-12-23T09:26:21+08:00",
-          "marketCap": 2134,
-          "liquidity": 4223.56,
-          "volume": 0.15,
-          "change24h": -0.01,
+          "asOf": "2026-12-23T17:35:07+08:00",
+          "marketCap": null,
+          "liquidity": 4303.3664,
+          "volume": 0.0,
+          "change24h": 0.0,
           "volumePeriod": {
-            "zh": "DEX Screener 主池 24h 成交",
-            "en": "DEX Screener · 24h volume"
+            "zh": "GeckoTerminal 同池 24h 成交",
+            "en": "GeckoTerminal · 24h pool volume"
           }
         },
         {
@@ -3184,14 +3343,14 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x5384d176485abf7bfa98c97092771c6db24e7777"
             }
           ],
-          "marketCap": 3770991,
-          "liquidity": 211391.39,
-          "asOf": "2026-12-23T09:26:22+08:00",
-          "volume": 452274.03,
-          "change24h": -13.49,
+          "marketCap": 3596608,
+          "liquidity": 209520.85,
+          "asOf": "2026-12-23T17:35:07+08:00",
+          "volume": 401083.28,
+          "change24h": -24.25,
           "volumePeriod": {
-            "zh": "DEX Screener 主池 24h 成交",
-            "en": "DEX Screener · 24h volume"
+            "zh": "DEX Screener 本池 24h 成交",
+            "en": "DEX Screener · 24h pool volume"
           }
         },
         {
@@ -3211,15 +3370,15 @@ window.AVE_DEMO_DATA = {
             "zh": "「我羊你啊」谐音「我养你啊」。分享红包图的账号在原帖下回复了这份合约地址。12 月 22 日北京时间 16:56，GoPlus 估算买入税率为 0%，卖出税率为 0.99%。Flap 在 16:55 标注的买入税率为 0%，卖出税率为 1%。检测结果无法保证实际成交。",
             "en": "The red envelope replaces 养 (support) with the similar-sounding 羊 (sheep). The account that shared the image posted this contract address in a reply. At 16:56 Beijing time on Dec 22, GoPlus estimated a 0% buy tax and a 0.99% sell tax. At 16:55, Flap listed a 0% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 392192,
-          "volume": 103155.85,
+          "marketCap": 523934,
+          "volume": 188409.82,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 4.21,
-          "liquidity": 62585.67,
-          "asOf": "2026-12-23T09:26:23+08:00",
+          "change24h": 27.57,
+          "liquidity": 72973.45,
+          "asOf": "2026-12-23T17:35:08+08:00",
           "url": "https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x248d382f41c5f2983971ae58444a9df755dceeb1",
           "sources": [
@@ -3337,11 +3496,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://dexscreener.com/bsc/0x4ff7962f0cad98a8ff8372971ef3510212bbafd5"
             }
           ],
-          "marketCap": 11186,
-          "liquidity": 9275.08,
-          "asOf": "2026-12-23T09:26:24+08:00",
-          "volume": 2112.87,
-          "change24h": -39.16,
+          "marketCap": 11811,
+          "liquidity": 9572.25,
+          "asOf": "2026-12-23T17:35:09+08:00",
+          "volume": 978.68,
+          "change24h": -5.18,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -3364,15 +3523,15 @@ window.AVE_DEMO_DATA = {
             "zh": "吉羊羊发行页写有「2027，一只不一样的羊」，头像是系红围巾的白羊，主池以 WBNB 报价。12 月 22 日北京时间 17:01，GoPlus 估算买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
             "en": "The listing ties its red-scarfed sheep to the 2027 zodiac. The main pool pairs it with WBNB. At 17:01 Beijing time on Dec 22, GoPlus estimated a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 768202,
-          "volume": 23307.37,
+          "marketCap": 789036,
+          "volume": 24287.18,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": -11.32,
-          "liquidity": 111605.29,
-          "asOf": "2026-12-23T09:26:24+08:00",
+          "change24h": -7.57,
+          "liquidity": 112594.84,
+          "asOf": "2026-12-23T17:35:10+08:00",
           "url": "https://ave.ai/token/0xfc6da610e3f1a12422ab5f46e92a2f5f41127777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x675c8e2c734eb7ffa3efb7886ac7235532a72a48",
           "sources": [
@@ -3430,15 +3589,15 @@ window.AVE_DEMO_DATA = {
             "zh": "社区账号 @YearofGoat_BSC 贴出了这份「祥祥美美善善」合约。12 月 22 日北京时间 17:01，GoPlus 估算买入税率为 0%，卖出税率为 0%。本次未返回能否全部卖出的结果。检测结果无法保证实际成交。",
             "en": "The community account @YearofGoat_BSC posted this contract for 祥祥美美善善. At 17:01 Beijing time on Dec 22, GoPlus estimated a 0% buy tax and a 0% sell tax. GoPlus did not report whether the full balance could be sold. These checks cannot guarantee execution."
           },
-          "marketCap": 2072,
-          "volume": 40.61,
+          "marketCap": 2078,
+          "volume": 36.64,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 0.41,
-          "liquidity": 3741.58,
-          "asOf": "2026-12-23T09:26:25+08:00",
+          "change24h": 0.43,
+          "liquidity": 3781.97,
+          "asOf": "2026-12-23T17:35:11+08:00",
           "url": "https://ave.ai/token/0x49966c09341957669dcd21532a3f891f3c6fffff-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x52b9d0d0b68cd06e8b231b5308783a039ccbb6a2",
           "sources": [
@@ -3489,15 +3648,15 @@ window.AVE_DEMO_DATA = {
             "zh": "@TraderWOP 发帖称币上写着「丁未」，提议用这两个字作代号，随后在原帖下回复了这份合约地址。Flap 发行页引用了原帖。12 月 22 日北京时间 17:01，GoPlus 估算买入税率为 1%，卖出税率为 0.99%。Flap 在 17:01 标注的买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
             "en": "@TraderWOP suggested 丁未 as the ticker, saying the characters appeared on a coin. The account posted this contract address in a reply. The Flap listing links to the original post. At 17:01 Beijing time on Dec 22, GoPlus estimated a 1% buy tax and a 0.99% sell tax. At 17:01, Flap listed a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
-          "marketCap": 30381,
-          "volume": 11812.79,
+          "marketCap": 24831,
+          "volume": 11135.82,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           },
-          "change24h": 66.16,
-          "liquidity": 15843.62,
-          "asOf": "2026-12-23T09:26:26+08:00",
+          "change24h": -8.87,
+          "liquidity": 14407.05,
+          "asOf": "2026-12-23T17:35:12+08:00",
           "url": "https://ave.ai/token/0x67b8cadff32994ab5cc22b884a32bec874357777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0x36777c299eec7b6ac16ddef816a1334d6ce1bb4e",
           "sources": [
@@ -3559,8 +3718,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777",
           "relation": {
-            "zh": "红底图上，白羊戴着红框眼镜，上方写着「活出个样来」。代号把「样」换成「羊」。这份合约对应 PancakeSwap 的 WBNB 池。12 月 22 日北京时间 16:55，GoPlus 估算买入税率为 1%，卖出税率为 1.2%。Flap 在 16:55 标注的买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
-            "en": "A white sheep wears red glasses on a red background beneath the words 活出个样来. The ticker swaps 样 for the similar-sounding 羊 (sheep). This token trades against WBNB on PancakeSwap. At 16:55 Beijing time on Dec 22, GoPlus estimated a 1% buy tax and a 1.2% sell tax. At 16:55, Flap listed a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
+            "zh": "代币头像是红底，白羊戴着红框眼镜，上方写着「活出个样来」。代号把「样」换成「羊」。这份合约对应 PancakeSwap 的 WBNB 池。12 月 22 日北京时间 16:55，GoPlus 估算买入税率为 1%，卖出税率为 1.2%。Flap 在 16:55 标注的买入税率为 1%，卖出税率为 1%。检测结果无法保证实际成交。",
+            "en": "The token icon shows a white sheep wearing red glasses on a red background beneath the words 活出个样来. The ticker swaps 样 for the similar-sounding 羊 (sheep). This token trades against WBNB on PancakeSwap. At 16:55 Beijing time on Dec 22, GoPlus estimated a 1% buy tax and a 1.2% sell tax. At 16:55, Flap listed a 1% buy tax and a 1% sell tax. These checks cannot guarantee execution."
           },
           "marketUrl": "https://dexscreener.com/bsc/0x629a74fd29a4842f5fd046ba6acb5cc8d7611a9c",
           "url": "https://ave.ai/token/0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777-bsc",
@@ -3574,8 +3733,8 @@ window.AVE_DEMO_DATA = {
             },
             {
               "label": {
-                "zh": "原帖",
-                "en": "Original post"
+                "zh": "发行页引用的文字原帖",
+                "en": "Text post cited by the listing"
               },
               "url": "https://x.com/webhogwatrs/status/2134522092112789800"
             },
@@ -3601,11 +3760,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777"
             }
           ],
-          "asOf": "2026-12-23T09:26:27+08:00",
-          "marketCap": 3655,
-          "volume": 567.58,
-          "change24h": 9.57,
-          "liquidity": 4784.3,
+          "asOf": "2026-12-23T17:35:13+08:00",
+          "marketCap": 3395,
+          "volume": 440.32,
+          "change24h": -9.73,
+          "liquidity": 4583.62,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -3625,8 +3784,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x3d0703973ced80269f0ca1d3a785bff8fb2f7777",
           "relation": {
-            "zh": "紫底图上是橙色羊角头盔，下方写着「活出个羊来 给自己看」。12 月 21 日北京时间 17:20，PancakeSwap 的 WBNB 池记录了添加流动性和兑换。本卡只统计该池。12 月 22 日北京时间 16:55，GoPlus 估算买入税率为 2%，卖出税率为 2%。检测结果无法保证实际成交。",
-            "en": "An orange helmet with curled horns appears against purple above the words 活出个羊来 给自己看. The PancakeSwap WBNB pool recorded a liquidity deposit and a swap at 17:20 Beijing time on Dec 21. This card covers that pool alone. At 16:55 Beijing time on Dec 22, GoPlus estimated a 2% buy tax and a 2% sell tax. These checks cannot guarantee execution."
+            "zh": "代币头像是紫底，画着橙色羊角头盔，下方写着「活出个羊来 给自己看」。12 月 21 日北京时间 17:20，PancakeSwap 的 WBNB 池记录了添加流动性和兑换。本卡只统计该池。12 月 22 日北京时间 16:55，GoPlus 估算买入税率为 2%，卖出税率为 2%。检测结果无法保证实际成交。",
+            "en": "The token icon shows an orange helmet with curled horns against a purple background above the words 活出个羊来 给自己看. The PancakeSwap WBNB pool recorded a liquidity deposit and a swap at 17:20 Beijing time on Dec 21. This card covers that pool alone. At 16:55 Beijing time on Dec 22, GoPlus estimated a 2% buy tax and a 2% sell tax. These checks cannot guarantee execution."
           },
           "marketUrl": "https://dexscreener.com/bsc/0x99ebda246a10e1619fd89d93db8ab230e734f862",
           "url": "https://ave.ai/token/0x3d0703973ced80269f0ca1d3a785bff8fb2f7777-bsc",
@@ -3640,8 +3799,8 @@ window.AVE_DEMO_DATA = {
             },
             {
               "label": {
-                "zh": "原帖",
-                "en": "Original post"
+                "zh": "发行页引用的文字原帖",
+                "en": "Text post cited by the listing"
               },
               "url": "https://x.com/webhogwatrs/status/2134522092112789800"
             },
@@ -3681,11 +3840,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://dexscreener.com/bsc/0x8022309a41094c48c267ce315d346e78dd02a296"
             }
           ],
-          "asOf": "2026-12-23T09:26:28+08:00",
-          "marketCap": 2813,
-          "volume": 9363.1,
-          "change24h": -71.32,
-          "liquidity": 4183.95,
+          "asOf": "2026-12-23T17:35:13+08:00",
+          "marketCap": 2788,
+          "volume": 3025.76,
+          "change24h": -11.89,
+          "liquidity": 4143.21,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
@@ -3693,6 +3852,11 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-23",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-23",
           "slot": "am",
@@ -3848,22 +4012,22 @@ window.AVE_DEMO_DATA = {
         "Solana"
       ],
       "title": {
-        "zh": "Kin3tiq 任务库新增 10 段视频，其中 9 段是泡茶示范",
-        "en": "Nine of the ten new Kin3tiq clips show how to make tea"
+        "zh": "Kin3tiq 泡茶示范增至 167 段，新收录的一段长 44.5 秒",
+        "en": "A 44.5-second clip brings Kin3tiq’s tea-making collection to 167"
       },
       "shortName": {
-        "zh": "Kin3tiq 多了 9 段泡茶示范",
-        "en": "Nine more tea-making clips"
+        "zh": "Kin3tiq 多了一段泡茶示范",
+        "en": "One more tea-making clip"
       },
       "summary": {
-        "zh": "把茶包放进杯子，倒水，再搅拌。这是 Kin3tiq 给泡茶任务写的三个步骤。12 月 22 日北京时间 22:46 至 23 日 08:51 的两次采样之间，泡茶视频从 157 段增至 166 段。新增 9 段的记录时间都在 23 日 00:47 至 00:51 之间。",
-        "en": "Put a tea bag in a cup, pour in water and stir. Those are the steps Kin3tiq asks people to demonstrate. The count rose from 157 at 22:46 on Dec 22 to 166 at 08:51 on Dec 23, Beijing time. All nine additional tea clips carry timestamps between 00:47 and 00:51 on Dec 23."
+        "zh": "12 月 23 日北京时间 08:51 至 16:55，Kin3tiq 任务表里的泡茶示范从 166 段增至 167 段。新视频在 15:37 录入，公开数据集里也能找到对应文件。",
+        "en": "Kin3tiq’s tea-making count rose from 166 at 08:51 to 167 at 16:55 Beijing time on Dec 23. The catalogue lists the new clip at 15:37, and the matching file appears in the public dataset."
       },
       "background": {
         "zh": "机器人怎么知道一条裤子要从哪里折？Kin3tiq 收集人们用手完成日常动作的视频，按任务分类，供机器人训练使用。",
         "en": "How does a robot know where to fold a pair of trousers? Kin3tiq groups videos of everyday hand movements by task for use in robot training."
       },
-      "updated": "2026-12-23T08:51:21+08:00",
+      "updated": "2026-12-23T15:37:28+08:00",
       "timeline": [
         {
           "id": "kin3tiq-tasks-2134813614456369541",
@@ -4095,6 +4259,41 @@ window.AVE_DEMO_DATA = {
               "url": "https://kin3tiq.network/api/clips"
             }
           ]
+        },
+        {
+          "id": "kin3tiq-clip-6b2b7a2ce59cd639d1a0cf59",
+          "time": "2026-12-23T15:37:28+08:00",
+          "title": {
+            "zh": "Kin3tiq 收录一段 44.5 秒的泡茶示范",
+            "en": "Kin3tiq adds a 44.5-second tea-making clip"
+          },
+          "body": {
+            "zh": "12 月 23 日北京时间 15:37，Kin3tiq 的视频目录录入一段 44.5 秒的泡茶示范。对比 08:51 和 16:55 的任务表，43 项任务合计从 1,671 段视频增至 1,672 段，只有泡茶这一项增加。",
+            "en": "The Kin3tiq catalogue lists a 44.5-second tea-making clip at 15:37 Beijing time on Dec 23. Between the 08:51 and 16:55 checks, the total across 43 tasks rose from 1,671 to 1,672 clips. Tea-making was the only task whose count changed."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目视频目录",
+                "en": "Project clip catalogue"
+              },
+              "url": "https://kin3tiq.network/api/clips"
+            },
+            {
+              "label": {
+                "zh": "公开数据集中的视频文件",
+                "en": "Clip in the public dataset"
+              },
+              "url": "https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/blob/main/clips/make-tea/6b2b7a2ce59cd639d1a0cf59.mp4"
+            },
+            {
+              "label": {
+                "zh": "任务表",
+                "en": "Task list"
+              },
+              "url": "https://kin3tiq.network/api/v1/tasks"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -4154,11 +4353,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://x.com/kin3tiqai/status/2134909207665164304"
             }
           ],
-          "asOf": "2026-12-23T09:26:29+08:00",
-          "marketCap": 5216,
-          "volume": 11414.19,
-          "change24h": -72.46,
-          "liquidity": 5271.11,
+          "asOf": "2026-12-23T17:35:14+08:00",
+          "marketCap": 4959,
+          "volume": 5677.44,
+          "change24h": -53.14,
+          "liquidity": 4616.19,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
