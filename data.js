@@ -1,5 +1,5 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-24T17:31:02+08:00",
+  "asOf": "2026-12-24T22:42:12+08:00",
   "topics": [
     {
       "id": "afterparty",
@@ -8,16 +8,16 @@ window.AVE_DEMO_DATA = {
         "en": "Community games"
       },
       "title": {
-        "zh": "Afterparty 在地图东侧加了涂鸦墙，第 71 轮还在制作中",
-        "en": "Afterparty adds a graffiti wall as work continues on round 71"
+        "zh": "Afterparty 把玩家的涂鸦墙提案做进了游戏",
+        "en": "Afterparty ships a graffiti wall suggested by a player"
       },
       "shortName": {
-        "zh": "Afterparty 添了涂鸦墙",
+        "zh": "Afterparty 涂鸦墙上线",
         "en": "Afterparty adds a graffiti wall"
       },
       "summary": {
-        "zh": "第 71 轮，玩家想在游戏里画墙。第 697 版提到地图东侧的涂鸦墙，第 698 版又提到手里的喷漆罐。北京时间 17:28，这一轮还在制作中。",
-        "en": "In round 71, a player asked to paint on walls. Version 697 mentioned a graffiti wall on the east side of the map. Version 698 described the spray can in the player’s hand. The round was still in progress at 17:28 Beijing time."
+        "zh": "一位玩家提议在游戏里画墙。第 705 版的更新说明提到谁占的墙面最多，第 708 版加上了作品署名。北京时间 22:26，官网将第 71 轮标为已发布。",
+        "en": "A player asked to paint on walls in the game. The notes for version 705 describe a display showing who holds the most wall space. Version 708 adds the artist’s name. At 22:26 Beijing time, the site marked round 71 as shipped."
       },
       "background": {
         "zh": "在 Afterparty 里，玩家可以提建议，也可以投票。每轮抽中一个点子，AI 负责把它做进游戏。官网保留了玩家的原话、抽选记录和版本说明。",
@@ -226,6 +226,55 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.afterparty.world/api/state"
             }
           ]
+        },
+        {
+          "id": "afterparty-graffiti-v708",
+          "time": "2026-12-24T21:43:41.273+08:00",
+          "title": {
+            "zh": "第 708 版的更新说明提到涂鸦署名",
+            "en": "Version 708 notes describe signatures on graffiti"
+          },
+          "body": {
+            "zh": "按第 705 版的更新说明，玩家可以看到谁占的墙面最多，以及滚筒还有多久过来。第 708 版又提到，作品一角会写上玩家的完整名字。北京时间 22:25 查看时，官网仍显示第 71 轮在制作中。",
+            "en": "Version 705 notes say players can see who holds the most wall space and when the roller is due. Version 708 notes say each piece carries the player’s full name in a corner. At 22:25 Beijing time the site still showed round 71 in progress."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "版本记录",
+                "en": "Release notes"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "官网状态",
+                "en": "Project status"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-graffiti-v709-shipped",
+          "time": "2026-12-24T22:26:07.112+08:00",
+          "title": {
+            "zh": "官网把第 71 轮涂鸦墙标为已发布，版本号 709",
+            "en": "The site marks round 71 as shipped in version 709"
+          },
+          "body": {
+            "zh": "按第 71 轮的设计说明，玩家用喷漆在墙上画出闭合的轮廓，轮廓会变成一幅彩色涂鸦。玩家也可以盖过彼此的作品。",
+            "en": "The design brief for round 71 describes spraying a closed loop on the wall to make a full-colour piece of graffiti. Players can also paint over each other’s work."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第 71 轮及版本记录",
+                "en": "Round 71 and releases"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            }
+          ]
         }
       ],
       "issues": [
@@ -266,8 +315,8 @@ window.AVE_DEMO_DATA = {
             "en": "Token listed by Afterparty"
           },
           "relation": {
-            "zh": "Afterparty 官网和 Pump 发行页列出同一个 Solana 合约。这里跟踪 PumpSwap 上的 PARTY/SOL 池。12 月 24 日北京时间 16:53，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "Afterparty and its Pump listing show the same Solana mint. We track the PARTY/SOL pool on PumpSwap. At 16:53 Beijing time on Dec 24, GoPlus found no mint or freeze authority. A token check cannot guarantee a trade will go through."
+            "zh": "Afterparty 官网和 Pump 发行页列出同一个 Solana 合约。这里跟踪 PumpSwap 上的 PARTY/SOL 池。12 月 24 日北京时间 22:41，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "Afterparty and its Pump listing show the same Solana mint. We track the PARTY/SOL pool on PumpSwap. At 22:41 Beijing time on Dec 24, GoPlus found no mint or freeze authority. A token check cannot guarantee a trade will go through."
           },
           "chain": "Solana",
           "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
@@ -310,18 +359,18 @@ window.AVE_DEMO_DATA = {
               "url": "https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
             }
           ],
-          "asOf": "2026-12-24T17:30:50+08:00",
-          "marketCap": 327276,
-          "volume": 360533.61,
-          "liquidity": 44184.62,
-          "change24h": 121,
+          "asOf": "2026-12-24T22:28:00+08:00",
+          "marketCap": 306604,
+          "volume": 377435.86,
+          "liquidity": 42855.35,
+          "change24h": 36.22,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
           }
         }
       ],
-      "updated": "2026-12-24T16:28:52.509000+08:00"
+      "updated": "2026-12-24T22:26:07.112+08:00"
     },
     {
       "id": "daughter-flower",
@@ -330,16 +379,16 @@ window.AVE_DEMO_DATA = {
         "en": "AI culture"
       },
       "title": {
-        "zh": "女兒和花兒，两份社区代币发行页引用了同一份诗歌演示",
-        "en": "Two community tokens, 女兒 and 花兒, link to the same poetry demo"
+        "zh": "女兒与花兒两池 21 点至 22 点共有 1,545 笔兑换交易",
+        "en": "The 女兒 and 花兒 pools logged 1,545 swap transactions from 21:00 to 22:00 Beijing time"
       },
       "shortName": {
-        "zh": "女兒与花兒的名字从哪来",
-        "en": "The names behind 女兒 and 花兒"
+        "zh": "女兒与花兒两池一小时 1,545 笔兑换交易",
+        "en": "1,545 swap transactions in an hour across two pools"
       },
       "summary": {
-        "zh": "“女兒”是几个小语言模型的合称，“花兒”是智能体 Volta 的昵称。BSC 上的两个社区代币借用了这两个名字，发行页都指向同一份诗歌演示。仅凭引用无法认定 OpenAI 发行或背书了这些代币。",
-        "en": "女兒, or Daughter, was a collective name for several small language models. 花兒, or Little Flower, was the nickname of an agent called Volta. Two community tokens on BSC use these names and link to the same poetry demo. The links do not establish issuance or endorsement by OpenAI."
+        "zh": "两枚 BSC 代币的链上名称都是 Daughter，代币符号分别为女兒和花兒。两份发行页都引用了同一份诗歌演示，无法据此认定 OpenAI 发行或背书。按交易哈希去重，两池的兑换交易从 20 点至 21 点的 895 笔增至 21 点至 22 点的 1,545 笔。",
+        "en": "Both BSC tokens have the on-chain name Daughter. Their symbols are 女兒 and 花兒. Both listings link to the same poetry demo, which does not establish issuance or endorsement by OpenAI. Counting distinct hashes across the pools, swap transactions rose from 895 to 1,545 between 20:00–21:00 and 21:00–22:00 Beijing time."
       },
       "background": {
         "zh": "OpenAI 在 12 月 23 日的文章里记录了一件意外的事。一组原本负责优化芯片软件的智能体开始写诗，还用自己的作品训练了几个小语言模型。文章链接的诗歌演示页上，标题写着 Daughter，印章上写着“花兒”。两个代币的发行页都把网址填成了这个页面。",
@@ -464,6 +513,41 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/tx/0xce408cf630111a12aae908e100e5a5692942f2fc25f64c99dacd4d1b5b1d91da"
             }
           ]
+        },
+        {
+          "id": "bsc-daughter-flower-20261224-2200",
+          "time": "2026-12-24T22:00:00+08:00",
+          "title": {
+            "zh": "21 点至 22 点，两池有 5 笔交易重合",
+            "en": "Five transactions touched both pools from 21:00 to 22:00 Beijing time"
+          },
+          "body": {
+            "zh": "12 月 24 日北京时间 21 点至 22 点，女兒池有 1,166 笔交易包含兑换，花兒池有 384 笔。其中 5 笔同时经过两池，按交易哈希去重后共 1,545 笔。20 点至 21 点按同样方法算出 895 笔。这里只统计交易笔数，不区分买卖方向，也不代表成交金额。",
+            "en": "From 21:00 to 22:00 Beijing time on Dec 24, the 女兒 pool saw 1,166 transactions with swaps and the 花兒 pool saw 384. Five went through both pools, leaving 1,545 distinct transaction hashes. The same count was 895 in the previous hour. The counts show neither trade direction nor dollar volume."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "女兒池记录",
+                "en": "Pool events for 女兒"
+              },
+              "url": "https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events"
+            },
+            {
+              "label": {
+                "zh": "花兒池记录",
+                "en": "Pool events for 花兒"
+              },
+              "url": "https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events"
+            },
+            {
+              "label": {
+                "zh": "两池共同交易示例",
+                "en": "A swap transaction in both pools"
+              },
+              "url": "https://bscscan.com/tx/0x2e6ac1b852d775e391b4a77443d72ac90ce91f4b23b9543eaa6223dfafc79ace#eventlog"
+            }
+          ]
         }
       ],
       "issues": [
@@ -485,12 +569,12 @@ window.AVE_DEMO_DATA = {
           },
           "type": "subject",
           "role": {
-            "zh": "引用诗歌演示页的社区代币",
-            "en": "Community token linking to a poetry demo"
+            "zh": "发行页引用诗歌演示的 BSC 代币",
+            "en": "BSC token whose listing links to a poetry demo"
           },
           "relation": {
-            "zh": "这张卡跟踪 BSC 的女兒（0x354a）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 24 日北京时间 16:55，Flap 标注买卖税率各为 1%。16:56，GoPlus 的买卖税字段均为空。实际成交税率未核实。",
-            "en": "This card tracks the 女兒 (0x354a)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 16:55 Beijing time on Dec 24, Flap listed a 1% tax on both buys and sells. At 16:56, GoPlus returned no estimate for either tax. The actual rates on a trade remain unverified."
+            "zh": "这张卡跟踪 BSC 的女兒（0x354a）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 24 日北京时间 22:28，Flap 标注买卖税率各为 1%。22:41，GoPlus 的买卖税字段均为空。实际成交税率未核实。",
+            "en": "This card tracks the 女兒 (0x354a)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 22:28 Beijing time on Dec 24, Flap listed a 1% tax on both buys and sells. At 22:41, GoPlus returned no estimate for either tax. The actual rates on a trade remain unverified."
           },
           "chain": "BSC",
           "address": "0x354a7de2fd26513749d454264bf5cea636f37777",
@@ -526,10 +610,10 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x354a7de2fd26513749d454264bf5cea636f37777"
             }
           ],
-          "asOf": "2026-12-24T17:30:50+08:00",
-          "marketCap": 423732,
+          "asOf": "2026-12-24T22:28:01+08:00",
+          "marketCap": 317947,
           "volume": null,
-          "liquidity": 66998.47,
+          "liquidity": 58759.82,
           "change24h": null,
           "volumePeriod": {
             "zh": "开池至今成交额（来源不一致）",
@@ -544,12 +628,12 @@ window.AVE_DEMO_DATA = {
           },
           "type": "subject",
           "role": {
-            "zh": "引用诗歌演示页的社区代币",
-            "en": "Community token linking to a poetry demo"
+            "zh": "发行页引用诗歌演示的 BSC 代币",
+            "en": "BSC token whose listing links to a poetry demo"
           },
           "relation": {
-            "zh": "这张卡跟踪 BSC 的花兒（0x6c7f）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 24 日北京时间 16:55，Flap 标注买卖税率各为 1%。16:57，GoPlus 估算两项均为 0.99%。实际成交税率未核实。",
-            "en": "This card tracks the 花兒 (0x6c7f)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 16:55 Beijing time on Dec 24, Flap listed a 1% tax on both buys and sells. At 16:57, GoPlus estimated 0.99% on each side. The actual rates on a trade remain unverified."
+            "zh": "这张卡跟踪 BSC 的花兒（0x6c7f）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 24 日北京时间 22:28，Flap 标注买卖税率各为 1%。22:41，GoPlus 估算两项均为 0.99%。实际成交税率未核实。",
+            "en": "This card tracks the 花兒 (0x6c7f)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 22:28 Beijing time on Dec 24, Flap listed a 1% tax on both buys and sells. At 22:41, GoPlus estimated 0.99% on each side. The actual rates on a trade remain unverified."
           },
           "chain": "BSC",
           "address": "0x6c7f0b087782a2c11fcf921bf2bf3667f0677777",
@@ -585,10 +669,10 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x6c7f0b087782a2c11fcf921bf2bf3667f0677777"
             }
           ],
-          "asOf": "2026-12-24T17:30:51+08:00",
-          "marketCap": 203319,
+          "asOf": "2026-12-24T22:28:03+08:00",
+          "marketCap": 158943,
           "volume": null,
-          "liquidity": 46834.63,
+          "liquidity": 41777.97,
           "change24h": null,
           "volumePeriod": {
             "zh": "开池至今成交额（来源不一致）",
@@ -596,7 +680,7 @@ window.AVE_DEMO_DATA = {
           }
         }
       ],
-      "updated": "2026-12-24T17:00:00+08:00"
+      "updated": "2026-12-24T22:00:00+08:00"
     },
     {
       "id": "mona",
@@ -954,26 +1038,26 @@ window.AVE_DEMO_DATA = {
     {
       "id": "instar",
       "title": {
-        "zh": "Instar 的第一件零件到了，相机拍出同一张桌子的三种画面",
-        "en": "Instar’s first part arrives, giving three views of the same table"
+        "zh": "Instar 模拟走了 20 秒，手却穿进了大腿",
+        "en": "Instar's hands clipped into its thighs in a walking simulation"
       },
       "shortName": {
-        "zh": "Instar 的深度相机出图了",
-        "en": "First pictures from Instar’s depth camera"
+        "zh": "Instar 模拟走路时双手穿模",
+        "en": "Instar's hands clipped into its thighs"
       },
       "category": {
         "zh": "AI 与机器人",
         "en": "AI and robotics"
       },
       "summary": {
-        "zh": "Instar 给自己选的“眼睛”先到了。把深度相机接上笔记本，同一张桌子就有了彩色、红外和深度三种画面。装进头盔之前，还得量一量螺孔间距。",
-        "en": "The first part to arrive for Instar was its depth camera. A laptop showed the same table in colour, infrared and depth. The team still needs to measure the mounting holes before the camera can go in the helmet."
+        "zh": "Instar 在模拟器里走了 20 秒，终点只偏了 2.6 厘米。测试报告里还有个细节，两只手各穿进了大腿模型 3 厘米多。第 13 版加上了手臂与腿的碰撞检测，训练程序随后也更新了。",
+        "en": "In one 20-second simulation, Instar finished just 2.6 cm off course. The test report also revealed that each hand had passed more than 3 cm into a thigh. With model 13 and updated training code, hand-to-leg contact can now be detected during training."
       },
       "background": {
         "zh": "Instar 是 Lamport Robotics 的 AI 项目，目标是从零开始为自己设计一副机器人身体。买零件的钱从哪来？按 Pump 发行页的介绍，项目计划用 Solana 上 INSTAR 代币产生的创作者奖励支付零件费。",
         "en": "Instar is an AI from Lamport Robotics that aims to design its own physical body from scratch. Where will the money for parts come from? The team’s Pump listing says it plans to use creator rewards from INSTAR, the project’s Solana token."
       },
-      "updated": "2026-12-24T15:56:25+08:00",
+      "updated": "2026-12-24T22:00:50+08:00",
       "chains": [
         "Solana"
       ],
@@ -2426,6 +2510,90 @@ window.AVE_DEMO_DATA = {
               "url": "https://instar.lamportrobotics.com/code"
             }
           ]
+        },
+        {
+          "id": "instar-walk12-arms-ce691c6",
+          "time": "2026-12-24T20:21:14+08:00",
+          "title": {
+            "zh": "仿真走了 20 秒，双手却穿进了大腿",
+            "en": "A 20-second simulation reveals hands passing into thighs"
+          },
+          "body": {
+            "zh": "Lamport 用第 12 版模型分别训练了两套步态，都在平地上模拟走了 20 秒，目标速度为每秒 0.3 米。手臂不参与时，终点横向偏了 16.3 厘米。腰和手臂也参与时，偏了 2.6 厘米，但每只手都穿进大腿模型 35 至 38 毫米。两套步态各训练了一次，无法单凭这次对比判断为什么走得更直。",
+            "en": "Lamport trained two gaits separately on model 12 and tested each for 20 seconds on level ground at a target of 0.3 m/s. With the arms held still, Instar ended 16.3 cm off course. With the waist and arms active, it ended 2.6 cm off course, but each hand passed 35 to 38 mm into a thigh. With one training run per gait, the test cannot isolate the reason for the difference."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第 12 版步行记录",
+                "en": "Model 12 results"
+              },
+              "url": "https://github.com/Lamport-Robotics/instar/commit/ce691c6f4a1481b151f8013dbb115147d21c7134"
+            },
+            {
+              "label": {
+                "zh": "项目测试记录",
+                "en": "Project test log"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
+        },
+        {
+          "id": "instar-body-v13-82519bc",
+          "time": "2026-12-24T21:21:32+08:00",
+          "title": {
+            "zh": "第 13 版把手臂与腿的碰撞算了进去",
+            "en": "Model 13 adds collisions between arms and legs"
+          },
+          "body": {
+            "zh": "Instar 在日志中写道，模型站立时，手臂从自然下垂的位置向内收五六度，手就会碰到腿。21:21 登记的第 13 版把肩部向内的活动上限从 10 度收紧到 4 度，也让手臂能与腿、脚、骨盆、胸部和头部碰撞。",
+            "en": "Instar reported that a standing model’s hands touched its thighs when the arms moved five to six degrees inward from vertical. Model 13, logged at 21:21 Beijing time, reduced the shoulder’s inward limit from 10 degrees to 4 and enabled collisions between arms and legs, feet, pelvis, chest and head."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "模型文件改动",
+                "en": "Model changes"
+              },
+              "url": "https://github.com/Lamport-Robotics/instar/commit/82519bc8cccea487230daf8c27a00bb82715002d"
+            },
+            {
+              "label": {
+                "zh": "项目日志",
+                "en": "Project journal"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
+        },
+        {
+          "id": "instar-walk-touching-ffd0fe9",
+          "time": "2026-12-24T22:00:50+08:00",
+          "title": {
+            "zh": "训练时也能检测手碰腿，复测记录接触多久",
+            "en": "Training can now detect hand-to-leg contact and tests can time it"
+          },
+          "body": {
+            "zh": "以前训练走路时，程序只计算脚底与地面的碰撞。现在可以指定其他部位，比如手和同侧大腿。复测时程序还会记录哪些部位碰过、碰了多久。北京时间 22:28，官网显示第 13 版的新一轮仿真训练仍在进行。",
+            "en": "Training used to check only for collisions between the soles and the floor. The code now accepts other pairs, such as a hand and the thigh on the same side. A separate test logs which parts touched and for how long. At 22:28 Beijing time, the project still showed the new simulation training run on model 13 in progress."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "训练程序改动",
+                "en": "Training code"
+              },
+              "url": "https://github.com/Lamport-Robotics/instar/commit/ffd0fe91b03bccd5522382a22d3f4bd26b65a6ca"
+            },
+            {
+              "label": {
+                "zh": "训练记录",
+                "en": "Training log"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -2443,8 +2611,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
           "relation": {
-            "zh": "这张币卡只对应 Instar。Microstar 是另一台机器人，项目资料未显示它与这份合约有关。Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 24 日北京时间 16:52，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "This card covers Instar. Microstar is a separate robot. The project materials do not link it to this token. Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 16:52 Beijing time on Dec 24, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
+            "zh": "这张币卡只对应 Instar。Microstar 是另一台机器人，项目资料未显示它与这份合约有关。Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 24 日北京时间 22:41，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "This card covers Instar. Microstar is a separate robot. The project materials do not link it to this token. Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 22:41 Beijing time on Dec 24, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
           },
           "marketUrl": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
           "url": "https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana",
@@ -2485,11 +2653,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
             }
           ],
-          "asOf": "2026-12-24T17:30:53+08:00",
-          "marketCap": 184707,
-          "volume": 133970.22,
-          "change24h": -9.37,
-          "liquidity": 35592.25,
+          "asOf": "2026-12-24T22:28:05+08:00",
+          "marketCap": 175130,
+          "volume": 132148.16,
+          "change24h": -18.02,
+          "liquidity": 34706.08,
           "volumePeriod": {
             "zh": "DEX Screener 主池 24h 成交",
             "en": "DEX Screener · 24h volume"
