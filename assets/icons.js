@@ -35,5 +35,7 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "bsc:0x2544def4a1b0c22367bb6aea0ad35ae7a02a7777": "assets/tokens/huo-yang.webp",
   "bsc:0x3d0703973ced80269f0ca1d3a785bff8fb2f7777": "assets/tokens/huo-yang-lai.jpeg",
   "solana:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "assets/tokens/kin3tiq.png",
-  "solana:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": "assets/tokens/runeworld.jpeg"
+  "solana:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": "assets/tokens/runeworld.jpeg",
+  "solana:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": "assets/tokens/afterparty.png",
+  "bsc:0x2448fd440204348a86a218ff0c99bc4084437777": "assets/tokens/monkeycoin-bsc.jpeg"
 });
