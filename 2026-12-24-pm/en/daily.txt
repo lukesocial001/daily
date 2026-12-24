@@ -1,0 +1,190 @@
+【Ave Evening Brief · 12-24】
+
+BTC $48,165.03 +1.68%  ETH $1,569.59 +3.00%  BNB $462.90 +2.30%  SOL $60.35 +2.06%
+DEX volume (24h): Solana $707.01M -51.18%  BSC $760.62M -12.21%  Base $924.73M -13.34%  Ethereum $990.53M -24.65%
+Binance USDT spot and pool quotes as of 17:18 UTC+8. Pool data via DEX Screener. Volume estimates for 女兒 and 花兒 via GeckoTerminal. Chain DEX volume covers Dec 23 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Instar's first part is a depth camera that captures three views of a tabletop
+Instar, an AI designing a robot body for itself, got its eyes first. At Lamport this afternoon, an Intel RealSense D435i depth camera connected to a laptop captured a table draped in black cloth.
+In the images posted at 14:25, the tools stand out in the color view and a crease in the cloth shows up in infrared. A black strip cuts across the far edge in the depth map. The camera couldn't measure the distance there.
+The camera is still off the helmet. Instar has drafted a mount and needs the spacing between two screw holes on the back of the camera before it can prepare a file for printing.
+Sources
+Camera on arrival  https://instar.lamportrobotics.com/photos/depth-camera.jpg
+First images  https://instar.lamportrobotics.com/photos/first-pictures.jpg
+Project log  https://instar.lamportrobotics.com/api/state
+Instar  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $169.08K · Pool 24h vol $133.09K · Liquidity $33.98K · 24h change -18.07%
+17:17 GeckoTerminal volume 24h · $147,460.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Two BSC tokens, 女兒 and 花兒, link to the same AI poetry demo
+In an experiment documented by OpenAI, AI agents trained small models on their own poetry and called them their “daughter” (女兒). 花兒, or “Little Flower,” was a nickname for one of the agents, Volta.
+Two community tokens on BSC link to the same poetry demo. The 花兒 pool opened at 10:36:47, followed by 女兒 at 10:46:38, just 9 minutes and 51 seconds later. Those links do not establish any role for OpenAI in issuing the tokens.
+In the hour ending at 17:00, transactions in the 女兒/oOPENAI pool fell to 1,168 from 2,594 in the previous hour. The 花兒/oOPENAI pool went from 2,026 to 815. Each transaction hash counts once per pool.
+GoPlus did not return a sell-all check.
+Sources
+OpenAI report  https://openai.com/index/surprising-agent-behavior-in-eim1/
+Poetry demo  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+Post linked by 女兒  https://x.com/Gap2026_Dev/status/2135930065687126407
+Post linked by 花兒  https://x.com/DanielKuhn77510/status/2135927583766372629
+女兒 listing  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 listing  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+花兒 pool creation  https://bscscan.com/tx/0xdca762668692ac0ca2081a713d4ea176cc65600361acedb10915f11414aa0c0a
+女兒 pool creation  https://bscscan.com/tx/0x50023d2208f3fbe78297616633e1426ab250e8b15d7da33650076d93e68c07b8
+女兒 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $429.82K · Since launch $1.62M · Liquidity $67.46K · 24h change Unavailable
+GoPlus check incomplete
+Estimated volume since launch via GeckoTerminal at 17:17 UTC+8. Sell-all check unavailable.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $213.05K · Since launch $1.71M · Liquidity $47.93K · 24h change Unavailable
+Estimated volume since launch via GeckoTerminal at 17:17 UTC+8.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ③ An Afterparty player's idea becomes a graffiti wall on the east side of the map
+Afterparty picked a suggestion from player KitchenHeron in its round 71 draw this afternoon. The idea was to let players spray paint the walls in the game.
+The draw took place at 14:57. By the 16:28 update, a graffiti wall stood on the east side of the map. Press E to pick up a can, then hold E and move the nozzle to paint. The 16:42 update made the can visible in the character's hand.
+Sources
+Round 71 and release notes  https://www.afterparty.world/api/history
+Afterparty  https://www.afterparty.world/
+Round 71 status  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $323.89K · Pool 24h vol $357.11K · Liquidity $43.95K · 24h change +128.00%
+17:17 GeckoTerminal volume 24h · $390,378.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ Gifted Stock mints 800 free boxes as buyers open all 12 paid ones
+Gifted Stock uses separate contracts on Base for its numbered gift boxes and the BOX token. Between 16:20 and 16:22, the gift box contract minted boxes 8368 through 9167 for free in four batches of 200.
+These were separate from yesterday's batch of 800. At 16:50 the new boxes were all unopened and still at the original address. None had moved into the campaign prize pool.
+Buyers paid for 12 boxes in three orders between 09:45 and 16:50 and opened all 12.
+GoPlus did not return a sell-all check.
+Sources
+Contract registry  https://docs.giftedstock.com/docs/developers/contracts
+First free batch  https://basescan.org/tx/0xa43cb7d5ca6458ad98ebdd82971f15290d5a6f281d9bbf9f68229ab707f034b9
+Last free batch  https://basescan.org/tx/0x832f2b921320b3cd4a5c88bf070db58e78473c0deb368175ad660349a737b4cb
+Ten-box purchase  https://basescan.org/tx/0xae3e4cafdeb7e036f3d18c2e06018acce006601e85e5d1a7b283843f80df5ce7
+Gift box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $77.95K · Pool 24h vol $10.80K · Liquidity $37.68K · 24h change +3.19%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ Hourly transactions fall 49% for 善绵绵 and 60% for 我羊你啊
+善绵绵 takes its name from a Spring Festival Gala mascot. 我羊你啊 comes from a red envelope design that swaps the Chinese word for “support” in “I'll support you” for its homophone, “sheep.” Trading picked up in both pools this morning and slowed this afternoon.
+From 15:00–16:00 to 16:00–17:00, transactions in the 善绵绵/POPMARTB pool fell from 162 to 82. The number of sending addresses fell from 106 to 65. In the 我羊你啊/FXIon pool, transactions dropped from 100 to 40 and sending addresses from 80 to 39.
+Multiple swaps in the same pool and transaction count once. One person can use more than one address.
+Sources
+Gala mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+Red envelope design  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵 pool activity  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 pool activity  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+Flap market cap  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $3.48M · Pool 24h vol $538.89K · Liquidity $206.77K · 24h change -4.50%
+17:15 GeckoTerminal volume 24h · $489,825.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $451.36K · Pool 24h vol $162.09K · Liquidity $68.23K · 24h change -13.10%
+17:10:24 Flap market cap · $475,381
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑥ Ladder wallet burns about 442,241 tokens after four purchases
+Ladder describes its rules in terms of rungs. A step down triggers a purchase and a step up triggers a burn. This morning two purchases each had a matching burn soon after. In the afternoon a single burn matched four purchases.
+Between 13:58 and 15:09, the wallet listed on Ladder's site bought 442,240.916179 tokens in four trades in the same SOL pool. At 16:09:33 it burned exactly that amount in one transaction.
+Sources
+Rules  https://ladderx.lol/
+Wallet activity  https://ladderx.lol/api/site
+13:58 buy  https://solscan.io/tx/347uQnj9RVUDkYSvp86AaZqMJkLjTMuF2bHpSzn6imofBagzhqgsSVeQQj5w9yC5v2V9SuxcmBirXoSannPzvhPT
+14:24 buy  https://solscan.io/tx/2Jxczg4L5jvvwR5TJiDdHVNJp7AY71BfaZ8AjSsxNrX7vZmpUNHGjb7K7tvyNWKjBqcUfK7CgHwx9PYrTJKAAoq
+15:01 buy  https://solscan.io/tx/5gQYYVT28LSYDRz3TQXgaHVuHACEiZoAFgA2FCJHKrmbmFJWdPYi5TRhqxUmSug4LJHMx4B6pi5dWw7ELUdXS92Z
+15:09 buy  https://solscan.io/tx/2dQa1a7yXLhJpfaBUxv798Zh8pT6fApp2N5wKcJFWzHnpTZZdCCUpbbGgszx5CUuF6b7W8Km3J2NYhjhJB3AgN1j
+16:09 burn  https://solscan.io/tx/5WtmrcBz2H7b3F8nTxRJDySZ9QwvwVkQ2xdPfb4AaS8vyBojBN9PhVaL4w2r7B9KU2LhGN6oiyChVhZ5fpU6pF4K
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $206.07K · Since launch $839.70K · Liquidity $31.65K · 24h change Unavailable
+Observation
+17:16 GeckoTerminal volume since launch · $902,612.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑦ Kin3tiq gets its first clips of writing a word and opening a drawer
+Kin3tiq collects videos of hands doing everyday tasks. At 12:06 it logged its first clip of someone writing a word, lasting 22.3 seconds. A 13.1-second clip of someone opening a drawer followed at 12:18, another first.
+Making tea and crumpling up a sheet of paper and tossing it in a bin each got another example. The dataset now covers 25 of 43 tasks, up from 23 this morning. The clip count rose from 1,678 to 1,682.
+Sources
+Tasks  https://kin3tiq.network/api/v1/tasks
+Clips  https://kin3tiq.network/api/clips
+Writing a word  https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/blob/main/clips/write-line/6b2c9a24e59cd639d1a0d1a0.mp4
+Opening a drawer  https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/blob/main/clips/open-a-drawer/6b2c9cfde59cd639d1a0d482.mp4
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $3.97K · Pool 24h vol $1.52K · Liquidity $4.17K · 24h change -20.01%
+Observation
+Low pool liquidity
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑧ Mona adds a fee panel after its creator wallet received 111.27 SOL yesterday
+Mona is a tiny computer for AI agents. A creator fee panel appeared on its website between 08:51 and 16:50. It shows five MONA fee payments totaling 111.2673 SOL, with a 10:12 check time.
+On-chain records for the address shown on the site date all five payments to Dec 23. Mona v1 has no set price yet. Visitors can join the waitlist or vote on designs without a wallet or tokens.
+Sources
+Product and fees  https://nataliechan.me/
+Receipt history  https://solscan.io/account/EHi3UdidYk8wtaBg6Jtpyx3LNi6dG3f7SFJvx7mtuddv
+Latest payment  https://solscan.io/tx/4KfdGRRnRuGJY4Tan2pybskAUgXvydBy8A1THC9tBTCgDhhT4V3eqLaHyNEEz6m1ysEK83FbnEU4od1ESFazf3WJ
+MONA pool  https://dexscreener.com/solana/GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+MONA (SOL)
+MCap $13.57K · Pool 24h vol $76.36K · Liquidity $7.24K · 24h change -71.86%
+Observation
+Low pool liquidity
+Pool: GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+CA: `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
+Ave: https://ave.ai/token/2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump-solana
+
+# ⑨ TOYS marks the wild animal stickers from round 130 as delivered
+Souvenir Toy Drive tracks gifts by round on its website. This morning it listed the wild animal stickers from round 130 as in transit. At 11:50, the project changed their status to delivered. The listing gives the project's update time, with no independent delivery timestamp from a carrier.
+Round 445 appeared at 14:43. The site still showed the order in progress at 16:50.
+Sources
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+Souvenir Toy Drive  https://souvenirtoydrive.com/
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $43.65K · Pool 24h vol $1.43K · Liquidity $18.00K · 24h change +0.78%
+Observation
+Low pool liquidity
+17:16 GeckoTerminal volume 24h · $1,876.
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+For information only. Not investment advice. · ave.ai

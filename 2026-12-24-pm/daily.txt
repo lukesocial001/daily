@@ -1,0 +1,190 @@
+【Ave 晚报 · 12-24】
+
+BTC $48,165.03 +1.68%  ETH $1,569.59 +3.00%  BNB $462.90 +2.30%  SOL $60.35 +2.06%
+链上温度（24h DEX 成交）：Solana $707.01M -51.18%  BSC $760.62M -12.21%  Base $924.73M -13.34%  Ethereum $990.53M -24.65%
+北京时间 17:18 复采币安 USDT 现货及主池。币卡行情取自 DEX Screener，女兒与花兒的成交额按 GeckoTerminal 同池估值。链上温度为 12 月 23 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① Instar 收到第一件零件，深度相机拍出同一张桌子的三种画面
+给自己设计机器人身体的 AI Instar，最先等到了它的“眼睛”。今天下午，一台 Intel RealSense D435i 深度相机在 Lamport 接上了笔记本，镜头对着一张铺了黑布的桌子。
+14:25 公布的画面里，彩色图能看见桌上的工具，红外图里能看清布上的折痕。到了深度图，桌沿却多出一道黑带。那一段，相机没测到距离。
+相机还没装上头盔。Instar 画出了第一版支架，打印前还得量一量相机背面两个螺孔的间距。
+资料
+相机到货照  https://instar.lamportrobotics.com/photos/depth-camera.jpg
+相机试拍  https://instar.lamportrobotics.com/photos/first-pictures.jpg
+项目日志  https://instar.lamportrobotics.com/api/state
+项目主页  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $169.08K · 主池24h成交 $133.09K · 流动性 $33.98K · 24h涨跌 -18.07%
+17:17 GeckoTerminal 同池24h成交 $147,460。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② 女兒和花兒的发行页，都指向同一份 AI 写诗演示
+OpenAI 的一篇实验记录里，几个 AI 智能体拿自己写的诗训练小模型，管这些模型叫“女兒”。“花兒”则是其中一个智能体 Volta 的昵称。
+今天上午，BSC 上两个社区币的发行页都链接到这份写诗演示。花兒在 10:36:47 建池，女兒在 10:46:38 跟上，相隔 9 分 51 秒。发行页引用了实验，不能据此认定 OpenAI 参与发币。
+15:00 到 16:00，女兒和花兒的 oOPENAI 池分别有 2,594 笔和 2,026 笔交易。下一个小时，分别降到 1,168 笔和 815 笔。每个池内按交易哈希去重。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+实验记录  https://openai.com/index/surprising-agent-behavior-in-eim1/
+写诗演示  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+女兒关联帖  https://x.com/Gap2026_Dev/status/2135930065687126407
+花兒关联帖  https://x.com/DanielKuhn77510/status/2135927583766372629
+女兒发行页  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒发行页  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+花兒 建池  https://bscscan.com/tx/0xdca762668692ac0ca2081a713d4ea176cc65600361acedb10915f11414aa0c0a
+女兒 建池  https://bscscan.com/tx/0x50023d2208f3fbe78297616633e1426ab250e8b15d7da33650076d93e68c07b8
+女兒 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 主池  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 主池  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒（BSC）
+市值 $429.82K · 主池成立以来 $1.62M · 流动性 $67.46K · 24h涨跌 暂缺
+GoPlus 检测信息不完整
+开池以来成交按 17:17 GeckoTerminal 同池估值。 能否全部卖出暂无检测结果。
+行情池：0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA：`0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave：https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒（BSC）
+市值 $213.05K · 主池成立以来 $1.71M · 流动性 $47.93K · 24h涨跌 暂缺
+开池以来成交按 17:17 GeckoTerminal 同池估值。
+行情池：0x66078868A012E1F65Ea967055d5479068d5e6253
+CA：`0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave：https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ③ Afterparty 抽中玩家的涂鸦提案，地图东边多了一面墙
+今天下午，Afterparty 第 71 轮抽中了玩家 KitchenHeron 的点子。他提议让玩家在游戏里的墙上画涂鸦。
+14:57 抽签，16:28 的更新就在地图东侧加了一面涂鸦墙。按 E 拿起喷漆罐，按住 E 移动喷头就能画。到 16:42，角色手里也能看到罐子了。
+资料
+第 71 轮和更新记录  https://www.afterparty.world/api/history
+游戏入口  https://www.afterparty.world/
+第 71 轮状态  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $323.89K · 主池24h成交 $357.11K · 流动性 $43.95K · 24h涨跌 +128.00%
+17:17 GeckoTerminal 同池24h成交 $390,378。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ Gifted Stock 免费铸出 800 个礼盒，同期付费的 12 盒已全部打开
+在 Base 上，Gifted Stock 的礼盒和 BOX 代币各有一份合约。每个礼盒都有自己的编号。今天 16:20 到 16:22，礼盒合约分四笔免费铸出 800 盒，每笔 200 盒，编号从 8368 到 9167。
+这是继昨天那批 800 盒之后新铸的一批。截至 16:50，新礼盒都还在最初的接收地址，尚未打开，也没转进活动奖池。
+09:45 至 16:50 另有三笔付费订单，共买了 12 盒，全部已开。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+礼盒合约表  https://docs.giftedstock.com/docs/developers/contracts
+首批免费铸造  https://basescan.org/tx/0xa43cb7d5ca6458ad98ebdd82971f15290d5a6f281d9bbf9f68229ab707f034b9
+末批免费铸造  https://basescan.org/tx/0x832f2b921320b3cd4a5c88bf070db58e78473c0deb368175ad660349a737b4cb
+一次付费购买十盒  https://basescan.org/tx/0xae3e4cafdeb7e036f3d18c2e06018acce006601e85e5d1a7b283843f80df5ce7
+礼盒记录  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $77.95K · 主池24h成交 $10.80K · 流动性 $37.68K · 24h涨跌 +3.19%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ 16 点后一小时，善绵绵池交易笔数少了约 49%，我羊你啊少了 60%
+善绵绵借了春晚吉祥物的名字。我羊你啊的梗来自羊年红包，把“我养你啊”的“养”换成了“羊”。今早，两只羊的交易一度一起升温，下午又一起慢了下来。
+把 15:00 至 16:00 和接下来一小时放在一起看，善绵绵的 POPMARTB 池从 162 笔交易降到 82 笔，发起地址从 106 个减到 65 个。我羊你啊的 FXIon 池从 100 笔降到 40 笔，发起地址从 80 个减到 39 个。
+同一笔交易在同一个池子里换了几次币，都只算一笔。一个人可以用多个地址。
+资料
+吉祥物原型  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+红包设计  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵 池记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 池记录  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+Flap 市值  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $3.48M · 主池24h成交 $538.89K · 流动性 $206.77K · 24h涨跌 -4.50%
+17:15 GeckoTerminal 同池24h成交 $489,825。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $451.36K · 主池24h成交 $162.09K · 流动性 $68.23K · 24h涨跌 -13.10%
+17:10:24 Flap 市值 $475,381。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+# ⑥ Ladder 钱包分四次买入，随后一次销毁约 44.22 万枚
+Ladder 把交易规则画成一架梯子。按项目的说法，价格往下跨一档就买入，往上跨档时就销毁。今早的两次买入，各自对应一笔等量销毁。到了下午，四笔买入才对应一笔销毁。
+13:58 到 15:09，官网列出的钱包在同一个 SOL 池分四次买入，合计 442,240.916179 枚 Ladder。16:09:33，这个钱包一次销毁了同样数量的代币。
+资料
+项目规则  https://ladderx.lol/
+钱包记录  https://ladderx.lol/api/site
+13:58 买入  https://solscan.io/tx/347uQnj9RVUDkYSvp86AaZqMJkLjTMuF2bHpSzn6imofBagzhqgsSVeQQj5w9yC5v2V9SuxcmBirXoSannPzvhPT
+14:24 买入  https://solscan.io/tx/2Jxczg4L5jvvwR5TJiDdHVNJp7AY71BfaZ8AjSsxNrX7vZmpUNHGjb7K7tvyNWKjBqcUfK7CgHwx9PYrTJKAAoq
+15:01 买入  https://solscan.io/tx/5gQYYVT28LSYDRz3TQXgaHVuHACEiZoAFgA2FCJHKrmbmFJWdPYi5TRhqxUmSug4LJHMx4B6pi5dWw7ELUdXS92Z
+15:09 买入  https://solscan.io/tx/2dQa1a7yXLhJpfaBUxv798Zh8pT6fApp2N5wKcJFWzHnpTZZdCCUpbbGgszx5CUuF6b7W8Km3J2NYhjhJB3AgN1j
+16:09 销毁  https://solscan.io/tx/5WtmrcBz2H7b3F8nTxRJDySZ9QwvwVkQ2xdPfb4AaS8vyBojBN9PhVaL4w2r7B9KU2LhGN6oiyChVhZ5fpU6pF4K
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $206.07K · 主池成立以来 $839.70K · 流动性 $31.65K · 24h涨跌 暂缺
+观察
+17:16 GeckoTerminal 同池开池以来成交 $902,612。
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑦ Kin3tiq 第一次收到了写单词和拉抽屉的视频
+Kin3tiq 让人拍下双手做日常动作的过程。中午 12:06，动作库第一次收录了写一个单词的视频，长 22.3 秒。12:18，拉开抽屉也有了第一段视频，长 13.1 秒。
+泡茶和把纸揉成团扔进垃圾桶也各添了一段。43 项任务里，有视频的从今早的 23 项增至 25 项，总收录从 1,678 段增至 1,682 段。
+资料
+任务表  https://kin3tiq.network/api/v1/tasks
+视频清单  https://kin3tiq.network/api/clips
+写字样本  https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/blob/main/clips/write-line/6b2c9a24e59cd639d1a0d1a0.mp4
+拉抽屉样本  https://huggingface.co/datasets/kin3tiq/kin3tiq-hands/blob/main/clips/open-a-drawer/6b2c9cfde59cd639d1a0d482.mp4
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $3.97K · 主池24h成交 $1.52K · 流动性 $4.17K · 24h涨跌 -20.01%
+观察
+池内流动性偏低
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑧ Mona 官网新增费用栏，创作者地址昨天收到约 111.27 SOL
+Mona 是一台给 AI 智能体用的迷你电脑。和今早 08:51 相比，16:50 的官网多了一栏 MONA 代币创作者费用。页面显示共五笔，合计 111.2673 SOL，数据核对时间为 10:12。
+沿着官网列出的收款地址查，五笔费用都在 12 月 23 日到账。Mona v1 还没定价，登记候补和投票选设计都不需要钱包或代币。
+资料
+产品与费用  https://nataliechan.me/
+收款记录  https://solscan.io/account/EHi3UdidYk8wtaBg6Jtpyx3LNi6dG3f7SFJvx7mtuddv
+最近一笔  https://solscan.io/tx/4KfdGRRnRuGJY4Tan2pybskAUgXvydBy8A1THC9tBTCgDhhT4V3eqLaHyNEEz6m1ysEK83FbnEU4od1ESFazf3WJ
+MONA 主池  https://dexscreener.com/solana/GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+MONA（SOL）
+市值 $13.57K · 主池24h成交 $76.36K · 流动性 $7.24K · 24h涨跌 -71.86%
+观察
+池内流动性偏低
+行情池：GtzhUJg7SqHkRf2HXEU5ecPKYmmQeAuoFybfQkWkbcAi
+CA：`2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
+Ave：https://ave.ai/token/2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump-solana
+
+# ⑨ TOYS 把第 130 轮的野生动物贴纸标为已送达
+Souvenir Toy Drive 把每轮送出的礼物列在官网，按轮次更新进度。第 130 轮是一套野生动物贴纸。早上清单上写着“运输中”，11:50 项目方改标为“已送达”。这里记录的是官网状态，实际签收时间还没有物流凭证可查。
+14:43，清单又多了第 445 轮。截至 16:50，这一轮还显示“正在下单”。
+资料
+项目轮次表  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+项目首页  https://souvenirtoydrive.com/
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS 主池  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS（SOL）
+市值 $43.65K · 主池24h成交 $1.43K · 流动性 $18.00K · 24h涨跌 +0.78%
+观察
+池内流动性偏低
+17:16 GeckoTerminal 同池24h成交 $1,876。
+行情池：GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA：`Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave：https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+内容仅供参考，不构成投资建议 · ave.ai
