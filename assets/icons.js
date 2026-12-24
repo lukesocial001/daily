@@ -37,5 +37,8 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "solana:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "assets/tokens/kin3tiq.png",
   "solana:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": "assets/tokens/runeworld.jpeg",
   "solana:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": "assets/tokens/afterparty.png",
-  "bsc:0x2448fd440204348a86a218ff0c99bc4084437777": "assets/tokens/monkeycoin-bsc.jpeg"
+  "bsc:0x2448fd440204348a86a218ff0c99bc4084437777": "assets/tokens/monkeycoin-bsc.jpeg",
+  "solana:2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump": "assets/tokens/mona.jpeg",
+  "bsc:0x354a7de2fd26513749d454264bf5cea636f37777": "assets/tokens/daughter.png",
+  "bsc:0x6c7f0b087782a2c11fcf921bf2bf3667f0677777": "assets/tokens/flower.webp"
 });
