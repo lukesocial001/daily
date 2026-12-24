@@ -1,0 +1,179 @@
+【Ave 早报 · 12-24】
+
+BTC $47,195.66 -0.43%  ETH $1,530.12 +0.39%  BNB $453.80 -0.37%  SOL $59.13 -0.08%
+链上温度（24h DEX 成交）：Solana $591.49M -59.16%  BSC $468.60M -45.92%  Base $889.41M -16.65%  Ethereum $973.10M -25.97%
+北京时间 09:16 复采币安 USDT 现货及主池。币卡行情采用 DEX Screener。链上温度为 12 月 23 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 昨天分到 2,000 个地址的 Monkey，后来去了哪？
+有人发帖说，明年最好的交易可能是囤活猴。社区转发时接了一句「MONKEY COIN」。截至昨天 16:16，BSC 上这枚 Monkey（0x2448…7777）的发起地址分十批，把近 8 亿枚代币转给了 2,000 个地址。
+沿着这批转账往下看，1,800 个地址各自按原数转出，收款方合计只有 5 个地址。余下 200 个各多经过一个中转地址，最后都转进这 5 个中的同一个。这批转账的最后一笔发生在昨天 18:09:29。
+再看 Monkey/USDT 主池。昨天 17:00:01，池中还有 130,178 USDT。到 18:09:49，池中剩 2,163 USDT。转账记录无法说明这 5 个地址由谁控制，也不能据此把近 8 亿枚全算作卖出。
+昨晚 21:45 至今早 08:50，主池的 14 次兑换来自 3 笔交易。其中 12 次集中在今早 05:38 的同一笔交易里。
+资料
+活猴原帖  https://x.com/0xmidcrv/status/2135217235350462680
+社区转引  https://x.com/IceManDrakee/status/2135397521249939689
+首批转账  https://bscscan.com/tx/0x8638b97e0beb54d6bc076159ccb93f9647086c3a4dffee369b5c0094d13619b9
+最后一笔  https://bscscan.com/tx/0x30f623d20cac6ed124bb9c5e28145bfe02c674b3cb3d77002642b08cbfec7972
+17:00 储备  https://bscscan.com/tx/0xd4986412ffcfae1a7609e1e48aa25f5c7a5b2da4db5580294ff4c364882fa972
+18:09 储备  https://bscscan.com/tx/0x510a0edb22cdb988d0dcd01e270e48f6b1c62a8e4de6a539e33708f8edde3ed5
+今早的多次兑换  https://bscscan.com/tx/0x10783aaaa802610ad42021c63414501482c607aeb321dbd51ca03ff994d76d8d
+Monkey 主池  https://dexscreener.com/bsc/0x3627EC59D592E6fd55a0c099b3bce327dA0313Fc
+Monkey（BSC）
+市值 $2.44K · 主池成立以来 $2.00M · 流动性 $4.51K · 24h涨跌 暂缺
+池内流动性偏低
+行情池：0x3627EC59D592E6fd55a0c099b3bce327dA0313Fc
+CA：`0x2448fd440204348a86a218ff0c99bc4084437777`
+Ave：https://ave.ai/token/0x2448fd440204348a86a218ff0c99bc4084437777-bsc
+
+# ② XMAS 的五张平安夜海报里，X 忙着刷帖
+礼物堆到半夜还没拆，X 在干什么？它正看一串 40 条的帖子，讨论雪到底算不算流动性。
+Solana 上的 XMAS 把 X 和 Christmas 拼成一个圣诞梗。项目网站贴了五张海报，最后一张已经到了凌晨三点，大家在屋顶举杯，X 还握着手机刷新。页面还能把小雪切成暴风雪。
+这枚社区币今天 06:47 开池。发行页指向海报墙，站点配置列出了同一个合约地址。06:51，项目账号也贴出了这个地址。
+资料
+平安夜海报墙  https://thexmasmeme.site
+发行页  https://pump.fun/coin/8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump
+站点合约配置  https://thexmasmeme.site/config.js
+项目账号原帖  https://x.com/thexmasmeme/status/2135870883696922739
+XMAS 主池  https://dexscreener.com/solana/8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH
+XMAS（SOL）
+市值 $283.54K · 主池成立以来 $1.01M · 流动性 $36.98K · 24h涨跌 暂缺
+行情池：8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH
+CA：`8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
+Ave：https://ave.ai/token/8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump-solana
+
+# ③ 玩家只写了一个词，Afterparty 造出一辆甲虫跑车
+Afterparty 让玩家给游戏出主意，再抽签选一个来做。今天 04:39，一名玩家只写了一个词「Bugarti」。05:51，第 68 轮抽中了它。
+更新记录里，这个词一步步变成了一辆车。06:44，甲虫跑车停到了赛道坡道右侧。07:05，它起跳时鞘翅会弹开。07:30，车灯也能在夜间亮起。08:59，项目方把第 68 轮标记为已发布。
+资料
+游戏  https://www.afterparty.world/
+抽签与更新记录  https://www.afterparty.world/api/history
+当前进度  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $201.68K · 主池24h成交 $213.71K · 流动性 $33.78K · 24h涨跌 +23.16%
+09:14 GeckoTerminal 同池成交 $235,050。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ 昨晚至今早，奖池转出的 308 个 BOX 礼盒有 303 个已拆开
+Gifted Stock 把 BOX 代币装进链上礼盒，每盒都有编号。昨天 13:07，800 个免费礼盒进入了活动奖池。昨晚 21:45 至今早 08:50，这批礼盒有 55 个转出，其中 52 个已打开。
+比如 7638 号，昨晚 23:44:10 离开奖池，23:46:01 打开。
+把其他批次也算上，这段时间奖池共转出 308 个礼盒，其中 303 个已经拆开。同期另有 11 个礼盒付费铸造。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+活动奖池  https://basescan.org/address/0xc5Fefb7D57c5D58DbC1E6C8D0B637C15F1cAb1Af#events
+项目合约  https://docs.giftedstock.com/docs/developers/contracts
+7638 号转出  https://basescan.org/tx/0x942accf54d3430934373fa460c1b7e4f2901626acda3ecaa0dd1b61c06564f62
+7638 号开盒  https://basescan.org/tx/0x9bd5c6d91bd80f0053476ab39d0609b6f1954eb7c91579793c8d364f4e89d721
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $84.38K · 主池24h成交 $11.75K · 流动性 $39.45K · 24h涨跌 -1.34%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ 买入后隔了 43 秒，Ladder 的钱包销毁了等量代币
+Solana 上的 Ladder 把交易规则画成一架梯子。按项目的说法，价格每回落一档就买入，往上跨档时就销毁。
+官网列出的钱包今早 08:17:25 在主池买入 64,776.65 枚 Ladder，08:19:42 销毁等量代币。08:26:57，它又买入 157,940.39 枚，43 秒后销毁相同数量。
+资料
+梯子规则  https://ladderx.lol/
+项目清单  https://ladderx.lol/api/site
+08:17 买入  https://solscan.io/tx/4S6U1ncCM7t4GU35ywC8VEhLiFvN34QJy9gYeybZCWfMZYBvcDeZYnPd3Qw48DxczCrhuajqy3XVyensWaZ1ceet
+08:19 销毁  https://solscan.io/tx/3W5mSHa9391WdPRUw92PjWfN3FFVaSh4EBX7yNKtXB4WY8fGnW98WW57F7QqbhoY5JTgyaLs7nP5kT9P4Fot8zED
+08:26 买入  https://solscan.io/tx/3iw7uJn3mtwgBZdgG6NeD5EGHn5B87yPXX5DZbFuC61ikGjRjcqehWPP2YjLQmcCZYDHtXfyB68MDT2cd43tBdn7
+08:27 销毁  https://solscan.io/tx/5HL9AqjdbZNcc9VpbxpRLUABfJdG7jwgEVoxc7tfaanFMax8S9wCb929S6UScVFTVuneXazaRFH5EcmAtwaFpfDc
+项目账号原帖  https://x.com/ladderonX/status/2135895645680505270
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $86.53K · 主池成立以来 $580.48K · 流动性 $19.47K · 24h涨跌 暂缺
+池内流动性偏低
+09:14 GeckoTerminal 同池成交 $634,836。
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ Instar 的画册又多了 12 幅，30 号是一条卡通鱼
+按项目介绍，Instar 计划给自己造一副人形身体。访客可以在这个 AI 项目的网站上画画，给它未来的机械手留个范本。1 号作品是只三笔画完的玩具鸟。昨晚 22:26，画册已有 18 幅。
+到今早 08:51，画册已经有了 30 幅。最后三个编号依次是火柴人、刺猬和卡通鱼。打开鱼的记录，可以数出 16 笔。项目方说，将来想让机械手照着这些笔迹学画。
+资料
+画册  https://instar.lamportrobotics.com/draw/book
+画作编号与笔迹  https://instar.lamportrobotics.com/draw/api/book
+项目进度  https://instar.lamportrobotics.com/api/state
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $144.84K · 主池24h成交 $150.36K · 流动性 $31.01K · 24h涨跌 -24.45%
+观察
+09:14 GeckoTerminal 同池成交 $162,572。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ⑦ Souvenir 今早把六轮实物礼物标为送达，五轮是贴纸书
+Souvenir Toy Drive 按轮次记录礼物从下单到送达的进度。今早 05:23 至 07:22，项目页为六轮实物礼物记上了送达时间。
+第 266、383、409、419 和 439 轮都是贴纸书，第 395 轮是发饰。第 444 轮发的是电子礼品卡码，单独计数。以上进度来自项目页，实际签收情况还要看物流记录。
+资料
+活动页  https://souvenirtoydrive.com/
+逐轮记录  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+项目代币  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS 主池  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS（SOL）
+市值 $41.43K · 主池24h成交 $1.35K · 流动性 $17.32K · 24h涨跌 -5.76%
+观察
+池内流动性偏低
+09:15 GeckoTerminal 同池成交 $1,650。
+行情池：GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA：`Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave：https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑧ Kin3tiq 新增四项动作的首批示范，有样本的任务增至 23 项
+Kin3tiq 收集第一视角的动作视频。昨晚 22:26，网站列出的 43 项任务里，有 19 项已经有人上传示范。今早 08:51 再看，增至 23 项。
+合书、插线和叠盘子各有了第一段视频，把杯子放进碗里新增了两段。算上倒水任务新增的一段，公开记录共多了六段。
+资料
+任务清单  https://kin3tiq.network/api/v1/tasks
+样本  https://kin3tiq.network/api/clips
+项目页  https://kin3tiq.network/
+KIN3TIQ 主池  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ（SOL）
+市值 $4.07K · 主池24h成交 $2.13K · 流动性 $4.17K · 24h涨跌 -21.88%
+观察
+池内流动性偏低
+行情池：H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA：`9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave：https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑨ 「我羊你啊」社区把羊年红包配上了圣诞袜
+昨晚 18:52，「我羊你啊」交易页关联的社区账号发帖说「袜子里冒出来个红包」。羊年红包把「我养你啊」的「养」换成了「羊」。另一枚社区币借用了春晚吉祥物「善绵绵」的名字。两枚币在 BSC 上各有自己的交易池。
+从今早 06:00–07:00 到 07:00–08:00，「我羊你啊」的 FXIon 池从 24 笔交易增至 50 笔，发起地址从 19 个增至 37 个。「善绵绵」的 POPMARTB 池从 48 笔增至 69 笔，发起地址从 32 个增至 47 个。同一笔交易在同一池里只算一次。
+资料
+圣诞袜原帖  https://x.com/woyangnia999/status/2135689982430056834
+红包设计原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+吉祥物报道  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+善绵绵主池记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊主池记录  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊发行页  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵（BSC）
+市值 $3.21M · 主池24h成交 $365.32K · 流动性 $199.23K · 24h涨跌 -15.09%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊（BSC）
+市值 $493.83K · 主池24h成交 $233.76K · 流动性 $70.90K · 24h涨跌 +22.33%
+观察
+09:16 GeckoTerminal 同池成交 $206,122。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

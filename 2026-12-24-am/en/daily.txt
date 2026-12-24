@@ -1,0 +1,179 @@
+【Ave Morning Brief · 12-24】
+
+BTC $47,195.66 -0.43%  ETH $1,530.12 +0.39%  BNB $453.80 -0.37%  SOL $59.13 -0.08%
+DEX volume (24h): Solana $591.49M -59.16%  BSC $468.60M -45.92%  Base $889.41M -16.65%  Ethereum $973.10M -25.97%
+Binance USDT spot and pool quotes as of 09:16 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 23 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Where did the Monkey tokens sent to 2,000 addresses go?
+One post touted stockpiling live monkeys as the big trade of 2027. A community member quoted it and added “MONKEY COIN.” By 16:16 yesterday, the address that launched Monkey on BSC (0x2448…7777) had sent nearly 800 million tokens to 2,000 addresses in ten batches.
+Of those addresses, 1,800 forwarded exactly what they received to one of five destinations. The other 200 each used one intermediary and all led to the same one of those five. The last transfer was at 18:09:29.
+Separately, the main Monkey/USDT pool held 130,178 USDT at 17:00:01 and 2,163 USDT at 18:09:49. The transfers alone tell us neither who controls the five addresses nor how many of those tokens were sold.
+Between 21:45 yesterday and 08:50 today, just three transactions accounted for 14 swaps in the pool. One transaction at 05:38 contained 12 of them.
+Sources
+Original post  https://x.com/0xmidcrv/status/2135217235350462680
+Community quote  https://x.com/IceManDrakee/status/2135397521249939689
+First batch  https://bscscan.com/tx/0x8638b97e0beb54d6bc076159ccb93f9647086c3a4dffee369b5c0094d13619b9
+Last transfer  https://bscscan.com/tx/0x30f623d20cac6ed124bb9c5e28145bfe02c674b3cb3d77002642b08cbfec7972
+17:00 reserves  https://bscscan.com/tx/0xd4986412ffcfae1a7609e1e48aa25f5c7a5b2da4db5580294ff4c364882fa972
+18:09 reserves  https://bscscan.com/tx/0x510a0edb22cdb988d0dcd01e270e48f6b1c62a8e4de6a539e33708f8edde3ed5
+Morning swaps  https://bscscan.com/tx/0x10783aaaa802610ad42021c63414501482c607aeb321dbd51ca03ff994d76d8d
+Monkey pool  https://dexscreener.com/bsc/0x3627EC59D592E6fd55a0c099b3bce327dA0313Fc
+Monkey (BSC)
+MCap $2.44K · Since launch $2.00M · Liquidity $4.51K · 24h change Unavailable
+Low pool liquidity
+Pool: 0x3627EC59D592E6fd55a0c099b3bce327dA0313Fc
+CA: `0x2448fd440204348a86a218ff0c99bc4084437777`
+Ave: https://ave.ai/token/0x2448fd440204348a86a218ff0c99bc4084437777-bsc
+
+# ② XMAS puts a Santa hat on a compulsive scroller
+It’s midnight and the presents are still wrapped. X is reading a 40-post thread about whether snow counts as liquidity.
+XMAS, a Solana community token, plays on X and Christmas. In the last of five posters, everyone is raising a mug on a rooftop at 3 a.m. X is still refreshing the feed. Visitors can turn the light snowfall into a blizzard.
+The pool opened at 06:47 today. The launch page links to the poster wall, whose site configuration lists the same token address. The project account posted that address at 06:51.
+Sources
+Christmas Eve posters  https://thexmasmeme.site
+Launch page  https://pump.fun/coin/8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump
+Site configuration  https://thexmasmeme.site/config.js
+Project post  https://x.com/thexmasmeme/status/2135870883696922739
+XMAS pool  https://dexscreener.com/solana/8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH
+XMAS (SOL)
+MCap $283.54K · Since launch $1.01M · Liquidity $36.98K · 24h change Unavailable
+Pool: 8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH
+CA: `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
+Ave: https://ave.ai/token/8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump-solana
+
+# ③ A one-word pitch turns into a beetle on wheels in Afterparty
+Afterparty draws ideas from player submissions and builds them into the game. At 04:39 a player submitted one word, “Bugarti.” It won the round 68 draw at 05:51.
+The release log traces the build. At 06:44 a beetle-shaped sports car appeared beside the track ramp. At 07:05 its wing cases started popping open on jumps. At 07:30 it got headlights for night driving. The team marked round 68 as shipped at 08:59.
+Sources
+Game  https://www.afterparty.world/
+Draws and releases  https://www.afterparty.world/api/history
+Game state  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $201.68K · Pool 24h vol $213.71K · Liquidity $33.78K · 24h change +23.16%
+09:14 GeckoTerminal volume · $235,050.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ 303 of the 308 BOX gifts sent out overnight were opened
+Gifted Stock packs BOX tokens into individually numbered gift boxes on Base. The campaign vault received 800 free boxes at 13:07 yesterday. From 21:45 yesterday to 08:50 today, 55 of those boxes left the vault. Of those, 52 were opened by 08:50.
+Box 7638, for example, left at 23:44:10 and was opened at 23:46:01.
+Across all batches, the vault sent out 308 boxes between 21:45 yesterday and 08:50 today. Of those, 303 had been opened by then. Separately, there were 11 paid mints over the same period.
+GoPlus did not return a sell-all check.
+Sources
+Campaign vault  https://basescan.org/address/0xc5Fefb7D57c5D58DbC1E6C8D0B637C15F1cAb1Af#events
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Box 7638 transfer  https://basescan.org/tx/0x942accf54d3430934373fa460c1b7e4f2901626acda3ecaa0dd1b61c06564f62
+Box 7638 opening  https://basescan.org/tx/0x9bd5c6d91bd80f0053476ab39d0609b6f1954eb7c91579793c8d364f4e89d721
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $84.38K · Pool 24h vol $11.75K · Liquidity $39.45K · 24h change -1.34%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ A Ladder wallet burned the same amount it bought 43 seconds earlier
+Ladder illustrates its rules with a staircase. The Solana project says it buys as the price steps down and burns tokens as it climbs.
+The wallet listed on Ladder’s site bought 64,776.65 tokens in the main pool at 08:17:25 and burned the same amount at 08:19:42. At 08:26:57 it bought 157,940.39 more. A matching burn followed 43 seconds later.
+Sources
+Rules  https://ladderx.lol/
+Activity  https://ladderx.lol/api/site
+08:17 buy  https://solscan.io/tx/4S6U1ncCM7t4GU35ywC8VEhLiFvN34QJy9gYeybZCWfMZYBvcDeZYnPd3Qw48DxczCrhuajqy3XVyensWaZ1ceet
+08:19 burn  https://solscan.io/tx/3W5mSHa9391WdPRUw92PjWfN3FFVaSh4EBX7yNKtXB4WY8fGnW98WW57F7QqbhoY5JTgyaLs7nP5kT9P4Fot8zED
+08:26 buy  https://solscan.io/tx/3iw7uJn3mtwgBZdgG6NeD5EGHn5B87yPXX5DZbFuC61ikGjRjcqehWPP2YjLQmcCZYDHtXfyB68MDT2cd43tBdn7
+08:27 burn  https://solscan.io/tx/5HL9AqjdbZNcc9VpbxpRLUABfJdG7jwgEVoxc7tfaanFMax8S9wCb929S6UScVFTVuneXazaRFH5EcmAtwaFpfDc
+Project post  https://x.com/ladderonX/status/2135895645680505270
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $86.53K · Since launch $580.48K · Liquidity $19.47K · 24h change Unavailable
+Low pool liquidity
+09:14 GeckoTerminal volume · $634,836.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ A cartoon fish takes spot No. 30 in Instar’s sketchbook
+Instar is an AI project that aims to build a humanoid body. Its website invites visitors to leave a drawing for the robot’s future hands. No. 1 was a toy bird in three strokes. By 22:26 yesterday the sketchbook held 18 drawings.
+At 08:51 today it held 30. The last three entries were a stick figure, a hedgehog and a cartoon fish. The file for the fish records 16 strokes. Instar says it plans to use the drawings to teach its hands to draw.
+Sources
+Sketchbook  https://instar.lamportrobotics.com/draw/book
+Drawings and strokes  https://instar.lamportrobotics.com/draw/api/book
+Progress  https://instar.lamportrobotics.com/api/state
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $144.84K · Pool 24h vol $150.36K · Liquidity $31.01K · 24h change -24.45%
+Observation
+09:14 GeckoTerminal volume · $162,572.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ⑦ Sticker books account for five of six gift rounds marked delivered
+Souvenir Toy Drive tracks gifts by round, from order to delivery. Its log shows delivery times between 05:23 and 07:22 this morning for six rounds of physical gifts.
+Rounds 266, 383, 409, 419 and 439 featured sticker books. Round 395 featured a hair accessory. The digital gift card code for round 444 is counted separately. These are project status updates. Recipient confirmations were unavailable.
+Sources
+Project  https://souvenirtoydrive.com/
+Round log  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+Project token  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $41.43K · Pool 24h vol $1.35K · Liquidity $17.32K · 24h change -5.76%
+Observation
+Low pool liquidity
+09:15 GeckoTerminal volume · $1,650.
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑧ Four more tasks get their first clips on Kin3tiq
+Kin3tiq collects first-person videos of everyday tasks. At 22:26 yesterday its public dataset included examples for 19 of the 43 tasks listed. By 08:51 today that count had reached 23.
+Closing a book, plugging in a cable and stacking plates each got a first clip. Placing a cup in a bowl got two. One more clip of pouring water brought the total increase to six.
+Sources
+Task list  https://kin3tiq.network/api/v1/tasks
+Clips  https://kin3tiq.network/api/clips
+Website  https://kin3tiq.network/
+KIN3TIQ pool  https://dexscreener.com/solana/H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+KIN3TIQ (SOL)
+MCap $4.07K · Pool 24h vol $2.13K · Liquidity $4.17K · 24h change -21.88%
+Observation
+Low pool liquidity
+Pool: H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM
+CA: `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+Ave: https://ave.ai/token/9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY-solana
+
+# ⑨ A Christmas stocking for the 我羊你啊 red envelope
+“A red packet popped out of the stocking,” wrote the community account linked on the 我羊你啊 trading page at 18:52 yesterday. The BSC token 我羊你啊 borrows a red-envelope pun that swaps 养 (to support) for 羊 (sheep). The words differ only in tone. Another borrows the name of a Spring Festival Gala mascot, 善绵绵.
+Comparing 06:00–07:00 with 07:00–08:00, transactions in the 我羊你啊/FXIon pool rose from 24 to 50. Sender addresses rose from 19 to 37. In the 善绵绵/POPMARTB pool, transactions rose from 48 to 69 and senders from 32 to 47. Each transaction counted once per pool.
+Sources
+Stocking post  https://x.com/woyangnia999/status/2135689982430056834
+Red envelope post  https://x.com/haoduoyuvujy/status/2131677039119978952
+Mascot coverage  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+善绵绵 pool events  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 pool events  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+Mascot token listing  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+Red envelope token listing  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $3.21M · Pool 24h vol $365.32K · Liquidity $199.23K · 24h change -15.09%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $493.83K · Pool 24h vol $233.76K · Liquidity $70.90K · 24h change +22.33%
+Observation
+09:16 GeckoTerminal volume · $206,122.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+For information only. Not investment advice. · ave.ai
