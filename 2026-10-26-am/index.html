@@ -189,6 +189,7 @@ a{color:inherit;text-decoration:none}
   width:100%; min-height:48px; border-radius:999px; padding:11px 18px; gap:8px; font-size:16px;
 }
 .daily-view .daily-share-bottom + a { display:block; border-top:1px solid var(--reader-line); margin-top:18px; padding-top:16px }
+html:not(.daily-app) .daily-view .daily-share-bottom { max-width:calc(100vw - 40px) }
 @media(max-width:470px) {
   .daily-view .site-actions { gap:4px }
   .daily-view .site-actions > * { padding:6px 4px; font-size:12px; line-height:1.25 }
@@ -420,14 +421,19 @@ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(ca
     shareTimer = setTimeout(manualShare, 1800);
     const bridge = window.WKWebViewJavascriptBridge || iosBridge;
     try {
-      if (bridge && typeof bridge.callHandler === 'function') {
+      // As with K-line cards, let the Android bridge handle custom URLs.
+      const android = [window._tw_, window.main].find(api => api && typeof api.openAppPage === 'function');
+      if (android) {
+        const url = 'ave://open/v1?checkLogin=&miniVersion=&url=' + encodeURIComponent(communityRoute);
+        if (android.openAppPage(url, false) === false) manualShare();
+      } else if (bridge && typeof bridge.callHandler === 'function') {
         sendToIOS(bridge);
       } else if (handlers && handlers.iosJSAPI) {
         handlers.iosJSAPI.postMessage(payload);
       } else if (inject) {
         waitingForBridge = true;
       } else {
-        window.location.href = 'ave://open/v1?checkLogin=&miniVersion=&url=' + encodeURIComponent(communityRoute);
+        manualShare();
       }
     } catch (_) {
       manualShare();
