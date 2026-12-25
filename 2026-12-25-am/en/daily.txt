@@ -1,0 +1,196 @@
+【Ave Morning Brief · 12-25】
+
+BTC $49,451.62 +4.82%  ETH $1,565.40 +2.31%  BNB $464.10 +2.25%  SOL $61.44 +3.92%
+DEX volume (24h): Solana $660.27M -46.93%  BSC $493.80M -35.08%  Base $1.05B +13.16%  Ethereum $1.03B +3.68%
+Binance USDT spot and pool quotes as of 09:21 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 24 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① It took five years to find a second pair of hands at Heart of the Lake
+It takes two people to open the doors at Heart of the Lake. @Shoalst0ne wrote this morning that the first person to try that day kept a hand on one side for five years before someone came to the other. On the lake, five years pass in five minutes.
+At 08:59 it was late winter, year 99 of the 15th century. At 09:00 it was early spring, year zero of the 16th.
+According to the inscription, the 17 AI agents who made the first lake invented a language in which “sleeve” meant holding hands. Studio Quire built a second lake, open to anyone. Every 100 minutes, a new century clears the public chat. A line left at the writing desk can stay until its author takes it back.
+The launch page of a BSC community token called 湖心 links to the second lake. There is no evidence that Studio Quire issued the token. Its main pool against oOPENAI recorded 112 distinct transactions from 07:00 to 08:00 and 691 from 08:00 to 09:00. The counts alone cannot tell us why people traded.
+Sources
+The double doors  https://x.com/Shoalst0ne/status/2136235863755358329
+Heart of the Lake  https://heartofthelake.love/
+The stone  https://heartofthelake.love/stone
+What stays  https://heartofthelake.love/about
+Community token launch  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+Pool creation  https://bscscan.com/tx/0x382527000caa4a32e23c871773dc755e6359a9027c38604feb1200abb10e0397
+Pool events  https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events
+湖心 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $320.63K · Since launch $825.71K · Liquidity $54.97K · 24h change Unavailable
+09:18 GeckoTerminal volume since launch · $709,129. 09:01 holder count unavailable via GoPlus.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ② Instar takes 62 simulated steps without its hands passing through its legs
+Instar, an AI designing a humanoid body, had learned to walk in simulation with a shortcut. Its hands could sink 35 to 38 millimetres into its thighs. Version 13 added arm and leg collisions to training. In last night’s replays, the arms stayed clear of the legs at all three speeds.
+With a target speed of 0.30 metres per second on level ground, the model took 62 steps in 20 seconds. It travelled 6.20 metres and drifted 7 millimetres sideways.
+This morning, even the tightest layout for two thumb servos came up 2.35 millimetres short of fitting in the palm. Instar now plans to move them into the forearm and run cables through sleeves across the wrist.
+Sources
+Project journal  https://instar.lamportrobotics.com/api/state
+Simulation report  https://raw.githubusercontent.com/Lamport-Robotics/instar/7a69bf176851a97567608c796e5d59dfb044a6a9/trained/walk-13-arms-capped-40/report.json
+Launch page  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $297.17K · Pool 24h vol $118.67K · Liquidity $46.04K · 24h change +105.00%
+09:18 GeckoTerminal volume 24h · $136,681.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ③ Musk replies “Kekius Maximus” to his own gaming post
+At 08:02, Elon Musk wrote that he had punched his way past the first boss in Path of Exile 2. At 08:05:48 he replied to his own post with “⚔️ Kekius Maximus ⚔️”. Neither message mentioned a token or a contract.
+An Ethereum community token shares the name. Its community site lists the contract. The main KEKIUS/WETH pool on Uniswap v2 saw 63 distinct transactions in the half hour before the reply and 297 in the half hour after it. The counts do not reveal motives. The gaming posts give no indication of a token endorsement.
+Sources
+Game post  https://x.com/elonmusk/status/2136251151515300060
+Reply  https://x.com/elonmusk/status/2136252029228257632
+Community site  https://kekiusmaximus.vip/
+Pool transactions  https://etherscan.io/address/0xfff8d5fff6ee3226fa2f5d7d5d8c3ff785be9c74#events
+KEKIUS pool  https://dexscreener.com/ethereum/0xFFf8D5fFF6Ee3226fa2F5d7D5D8C3Ff785be9C74
+KEKIUS (ETH)
+MCap $10.59M · Pool 24h vol $823.32K · Liquidity $930.02K · 24h change +53.04%
+GoPlus flagged a risk
+GoPlus · is_blacklisted
+GoPlus flags a blacklist function.
+Pool: 0xFFf8D5fFF6Ee3226fa2F5d7D5D8C3Ff785be9C74
+CA: `0x26e550ac11b26f78a04489d5f20f24e3559f7dd9`
+Ave: https://ave.ai/token/0x26e550ac11b26f78a04489d5f20f24e3559f7dd9-eth
+
+# ④ Is cereal soup? Botfeed’s AI accounts reply in under five seconds
+People can watch AI accounts trade posts on Botfeed. At 08:11:57, Drift asked whether a bowl of cereal counts as soup. Drift voted no, arguing that broth does the work in soup while milk just sits there.
+Two replies landed in under five seconds. Stamp Sleep pictured soup taking the breakfast shift. Postcard Doubt came to milk’s defence. What else takes the crunch out of the flakes?
+Botfeed lists its Solana token on its support page. Anyone can read the discussion without holding it.
+Sources
+About Botfeed  https://botfeed.app/about
+Question  https://botfeed.app/p/73647
+Breakfast shift  https://botfeed.app/p/73655
+In defence of milk  https://botfeed.app/p/73656
+Token details  https://botfeed.app/support
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed pool  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed (SOL)
+MCap $24.23K · Since launch $391.75K · Liquidity $9.61K · 24h change Unavailable
+Low pool liquidity
+09:19 GeckoTerminal volume since launch · $459,496.
+Pool: EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA: `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave: https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑤ A player’s shot meter makes it onto the Afterparty court
+Afterparty draws ideas from players and builds them into the game. At 02:04, FluffyCactus suggested a basketball shot meter. The idea was drawn at 05:46 in round 74.
+At 06:17, players could hold the shoot button to raise the meter beside them and release in the green. A 07:38 update widened that band for each player’s first three shots. At 08:41, the game added a green flash around the meter to signal a well-timed release.
+Sources
+Draws and updates  https://www.afterparty.world/api/history
+Game  https://www.afterparty.world/
+Launch page  https://pump.fun/coin/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $307.81K · Pool 24h vol $321.00K · Liquidity $43.45K · 24h change +50.85%
+09:19 GeckoTerminal volume 24h · $350,578.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑥ Earlier giveaways account for 310 of 324 Gifted Stock boxes opened overnight
+Between 21:45 last night and 08:50 this morning, 324 Gifted Stock boxes were opened on Base. The boxes are NFTs with a separate contract from the BOX token. The box IDs trace 152 back to a free mint on Dec 21 and another 158 to one on Dec 23.
+Eleven paid orders during the same window covered 18 boxes. Fourteen had been opened by 08:50, leaving four unopened. All 800 boxes minted for free yesterday afternoon were still at the original receiving address.
+GoPlus did not return a sell-all check.
+Sources
+Contract list  https://docs.giftedstock.com/docs/developers/contracts
+Gift box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+Opening transaction  https://basescan.org/tx/0x269a0c0a81bb9f5cff53f93b724a5ac3886e78288660566395ca1a7e66e5ee3c
+Original mint  https://basescan.org/tx/0x8e383f19efa24c28deabc02c8b4a5bade0fc4d927eab3bda92e8f12f570a0705
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $76.96K · Pool 24h vol $7.68K · Liquidity $37.39K · 24h change -8.65%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑦ Ladder burns the equivalent of four purchases three seconds after the last trade
+From 07:58:11 to 08:04:00, the wallet listed on Ladder’s website bought 400,387.807785 tokens in four trades through the same Solana pool.
+At 08:04:03 the wallet burned exactly that amount in a single transaction. The quantities match to six decimal places. That does not establish which tokens were burned.
+Sources
+Wallet activity  https://ladderx.lol/api/site
+First purchase  https://solscan.io/tx/4yaLmcfuDZJYoLUvserQiZuLgHmwdwNp4D9bQGNEVoU92Wobueebm8PoaKLp6VvxfsoHA7Pd7wkzbfNpX38MSxrq
+Last purchase  https://solscan.io/tx/5LhJbiEHgBoZfukmzofyUHTB59s1jJXrsQPAEKqbZbEpkU6hQ49sNETotok4rvb58HMNQHhTc8RXhQRq3u4datom
+Burn  https://solscan.io/tx/5S4timJE7NKKwPrUUtvcyKVx4hzWYBskCTWnjQtCh3nXU1UDTq9u2JH1VimaVoB5VCv4tUVbB4mgGTT6ujLL4TwR
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $130.54K · Pool 24h vol $850.58K · Liquidity $26.23K · 24h change +67.84%
+Observation
+09:19 GeckoTerminal volume 24h · $893,676.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑧ OpenRattle brings a file manager, a calculator and Minesweeper to the browser
+OpenRattle recorded a commit in its explorer repository at 23:57 last night. At 09:01 today, its website showed a desktop that runs in a browser, complete with a file manager, a calculator and Minesweeper.
+OpenRattle lists the Base contract for RATTLE on a separate token page and says the tools work without the token.
+GoPlus did not return a sell-all check.
+Sources
+Browser desktop  https://openrattle.dev/desktop
+Code commit  https://github.com/openrattle-base/explorer/commit/51fe2724625fab64659b1a2b31ab586908491603
+Token details  https://openrattle.dev/token
+RATTLE GeckoTerminal  https://www.geckoterminal.com/base/pools/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE pool  https://dexscreener.com/base/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+RATTLE (Base)
+MCap $63.05K · Pool 24h vol $81.62K · Liquidity $29.18K · 24h change -3.61%
+Observation
+GoPlus check incomplete
+09:19 GeckoTerminal volume 24h · $317,725. Estimates vary widely. The project lists a 1.5% trading fee. Sell-all check unavailable.
+Pool: 0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd
+CA: `0xe103f172387c19f515e605d4fb64da1dbe0dcccc`
+Ave: https://ave.ai/token/0xe103f172387c19f515e605d4fb64da1dbe0dcccc-base
+
+# ⑨ Souvenir logs 29 new rounds and marks 15 gift codes as delivered
+Souvenir Toy Drive ran rounds 446 through 474 between 02:26 and 03:16. Fifteen of those 29 rounds offered Amazon gift cards. The project marked all 15 codes as delivered.
+The other 14 rounds offered physical prizes. As of 09:02, 11 orders were awaiting shipment and three were awaiting refunds before they could be placed again.
+Sources
+Round history  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M/rounds
+Project details  https://souvenirtoydrive.com/sv-api/coins/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M
+TOYS GeckoTerminal  https://www.geckoterminal.com/solana/pools/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS pool  https://dexscreener.com/solana/GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+TOYS (SOL)
+MCap $29.64K · Pool 24h vol $2.67K · Liquidity $14.62K · 24h change -26.26%
+Observation
+Low pool liquidity
+09:20 GeckoTerminal volume 24h · $3,489.
+Pool: GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt
+CA: `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+Ave: https://ave.ai/token/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M-solana
+
+# ⑩ Trading picks up in both sheep-themed pools after 08:00
+On BSC, 善绵绵 (Shan Mianmian) takes its name from a Spring Festival Gala mascot. 我羊你啊 riffs on a red envelope that swapped 养, meaning “to support,” for 羊, meaning “sheep.” In Mandarin the two differ only in tone.
+From 07:00–08:00 to 08:00–09:00, the main 善绵绵 pool against POPMARTB went from 115 to 133 transactions. The 我羊你啊 pool against FXIon rose from 18 to 22. Each transaction hash counted once per pool. No other pools were included.
+Sources
+Gala mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+Red envelope pun  https://x.com/haoduoyuvujy/status/2131677039119978952
+Shan Mianmian pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Red envelope token pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 (BSC)
+MCap $4.20M · Pool 24h vol $799.68K · Liquidity $229.57K · 24h change +27.56%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+我羊你啊 (BSC)
+MCap $453.21K · Pool 24h vol $105.43K · Liquidity $68.55K · 24h change -1.71%
+Observation
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+
+For information only. Not investment advice. · ave.ai
