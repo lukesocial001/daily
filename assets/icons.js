@@ -40,5 +40,7 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "bsc:0x2448fd440204348a86a218ff0c99bc4084437777": "assets/tokens/monkeycoin-bsc.jpeg",
   "solana:2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump": "assets/tokens/mona.jpeg",
   "bsc:0x354a7de2fd26513749d454264bf5cea636f37777": "assets/tokens/daughter.png",
-  "bsc:0x6c7f0b087782a2c11fcf921bf2bf3667f0677777": "assets/tokens/flower.webp"
+  "bsc:0x6c7f0b087782a2c11fcf921bf2bf3667f0677777": "assets/tokens/flower.webp",
+  "bsc:0xc160d0af50a5b2a73131c798fb555a30dbbd7777": "assets/tokens/heart-of-the-lake.webp",
+  "solana:fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump": "assets/tokens/botfeed.png"
 });
