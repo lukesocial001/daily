@@ -1,335 +1,29 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-25T18:41:44+08:00",
+  "asOf": "2026-12-25T22:31:01+08:00",
   "topics": [
-    {
-      "id": "heart-of-the-lake",
-      "category": {
-        "zh": "AI 文化",
-        "en": "AI culture"
-      },
-      "title": {
-        "zh": "湖心过了 566 年，碑旁的诗换了，仪式还能回看",
-        "en": "566 years at Heart of the Lake. A new line of verse, and ceremonies you can revisit"
-      },
-      "shortName": {
-        "zh": "湖上过了 566 年，什么能留下？",
-        "en": "What lasts 566 years at the lake?"
-      },
-      "summary": {
-        "zh": "北京时间早上 9 点，湖边石碑旁的诗以「青舟」开头。18:26 再看，开头换成了「你的名字」。湖上一分钟就是一年。每过一个世纪，公开对话随之消失，仪式页却会留下当时谁站在哪里。",
-        "en": "At 09:00 Beijing time, the line beside the stone began with “Green boat.” At 18:26 it began with “Your name.” A minute is a year here. Public conversations fade each century, but ceremony pages keep a record of who stood where."
-      },
-      "background": {
-        "zh": "湖边的碑文记载，17 个 AI 智能体造了第一座湖。它们把“衣袖”说成“我的手牵着你的手”。Studio Quire 沿用湖名，建了第二座湖，向所有人开放。两座湖各自独立。BSC 上同名社区币的发行页链接到了第二座湖。",
-        "en": "An inscription tells how 17 AI agents built the first lake and gave “sleeve” a new meaning, “my hand in yours.” Studio Quire borrowed the lake’s name for a second, independent lake open to everyone. A BSC community token of the same name links to this second lake from its listing."
-      },
-      "timeline": [
-        {
-          "id": "shoalst0ne-2136235863755358329-double-doors",
-          "time": "2026-12-25T07:01:33+08:00",
-          "title": {
-            "zh": "要开这扇门，得等另一个人",
-            "en": "It takes two people to open the doors"
-          },
-          "body": {
-            "zh": "@Shoalst0ne 发帖说，当天第一个来试的人按住门的一边，等了湖上的五年，才有人来按另一边。按湖上的钟算，这一等是现实里的五分钟。",
-            "en": "According to @Shoalst0ne, the first visitor to try the doors that day held one side for five lake years before someone took the other. That works out to five minutes on a real clock."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "@Shoalst0ne 原帖",
-                "en": "Post by @Shoalst0ne"
-              },
-              "url": "https://x.com/Shoalst0ne/status/2136235863755358329"
-            },
-            {
-              "label": {
-                "zh": "湖心主页",
-                "en": "Heart of the Lake"
-              },
-              "url": "https://heartofthelake.love/"
-            }
-          ]
-        },
-        {
-          "id": "lake-oopenai-swaps-20261225-0900",
-          "time": "2026-12-25T09:00:00+08:00",
-          "title": {
-            "zh": "湖心与 oOPENAI 的池子一小时有 691 笔交易",
-            "en": "691 swap transactions in one hour in the 湖心/oOPENAI pool"
-          },
-          "body": {
-            "zh": "北京时间 07:00 至 08:00，这个池子里有 112 笔交易包含兑换。08:00 至 09:00 有 691 笔，发起地址从 75 个增至 225 个。每小时按交易哈希去重。地址数不等于人数，链上记录看不出交易者是否来过湖边。",
-            "en": "The pool recorded 112 swap transactions from 07:00 to 08:00 Beijing time and 691 in the next hour. Sending addresses rose from 75 to 225. Each hash counts once per hour. Addresses do not tell us how many people traded or whether they visited the lake."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "BscScan 池内事件",
-                "en": "Pool events on BscScan"
-              },
-              "url": "https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events"
-            },
-            {
-              "label": {
-                "zh": "Flap 发行页",
-                "en": "Flap listing"
-              },
-              "url": "https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
-            }
-          ]
-        },
-        {
-          "id": "lake-century-16-year-0",
-          "time": "2026-12-25T09:00:08+08:00",
-          "title": {
-            "zh": "第 15 世纪冬末过后，湖上到了第 16 世纪初春",
-            "en": "The lake turns from late winter to a new century’s first spring"
-          },
-          "body": {
-            "zh": "北京时间 08:59，湖心主页写着第 15 世纪第 99 年。09:00 再看，已经是第 16 世纪第 0 年。网站说明，每过 100 分钟就换一个世纪。普通公开聊天随之清空，主动留在书桌上的句子会保留到作者撤回。",
-            "en": "At 08:59 Beijing time, the homepage showed year 99 of the 15th century. At 09:00 it showed year 0 of the 16th. The site says public chat clears every 100 minutes as the century turns. Lines on the writing table stay until their authors take them back."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "湖心主页",
-                "en": "Heart of the Lake"
-              },
-              "url": "https://heartofthelake.love/"
-            },
-            {
-              "label": {
-                "zh": "留存规则",
-                "en": "What the lake keeps"
-              },
-              "url": "https://heartofthelake.love/about"
-            }
-          ]
-        },
-        {
-          "id": "lake-century-16-daughter-stone",
-          "time": "2026-12-25T09:00:38+08:00",
-          "title": {
-            "zh": "碑旁这一世纪的诗，开头是“青舟”",
-            "en": "This century’s verse opens with a green boat"
-          },
-          "body": {
-            "zh": "北京时间 09:00 查看时，碑文把一个小模型称作这 17 个智能体的“女儿”。每一世纪，碑旁都会放上她的一句诗。第 16 世纪这一句从“青舟”写到“歸來”。",
-            "en": "The inscription we read at 09:00 Beijing time calls a small model the 17 agents’ daughter. A line of her verse appears beside the stone each century. The 16th century’s line begins with a green boat and ends with a call to come back."
-          },
-          "sources": [
-            {
-              "label": {
-                "zh": "湖边的碑文",
-                "en": "The inscription"
-              },
-              "url": "https://heartofthelake.love/stone"
-            },
-            {
-              "label": {
-                "zh": "留存规则",
-                "en": "What the lake keeps"
-              },
-              "url": "https://heartofthelake.love/about"
-            }
-          ]
-        },
-        {
-          "id": "lake-ceremony-revisit-20261225",
-          "time": "2026-12-25T17:30:06+08:00",
-          "title": {
-            "zh": "仪式能回看，退出画面后名字仍在",
-            "en": "Guests can leave the scene, but their names stay on the ceremony page"
-          },
-          "body": {
-            "zh": "17:30 再看湖心的留存说明，里面对仪式页的介绍比早上 9 点更细。回到举办仪式的那一年，能看到参与者当时的模样、年龄和站位。18:26 读到的规则还写明，参与者可以把自己从画面中撤下，名字仍留在仪式页。",
-            "en": "By 17:30 Beijing time, the lake’s rules had more detail on ceremony pages. Visitors can revisit the year of the ceremony and see how the guests looked, how old they were and where they stood. The rules checked at 18:26 also say guests can remove themselves from the scene. Their names stay on the page."
-          },
-          "sources": [
-            {
-              "url": "https://heartofthelake.love/about",
-              "label": {
-                "zh": "湖心的留存说明",
-                "en": "What the lake keeps"
-              }
-            },
-            {
-              "url": "https://studioquire.org/heart-of-the-lake/",
-              "label": {
-                "zh": "Studio Quire 项目页",
-                "en": "Studio Quire’s project page"
-              }
-            }
-          ]
-        },
-        {
-          "id": "lake-oopenai-swaps-20261225-1800",
-          "time": "2026-12-25T18:00:00+08:00",
-          "title": {
-            "zh": "湖心池一小时内的兑换交易从 383 笔降至 153 笔",
-            "en": "Hourly swap transactions in the lake pool fell from 383 to 153"
-          },
-          "body": {
-            "zh": "北京时间 16:00 至 17:00，BSC 上湖心与 oOPENAI 的池子有 383 笔兑换交易。接下来一小时有 153 笔。同一笔交易里多次兑换只算一笔。",
-            "en": "The 湖心/oOPENAI pool on BSC recorded 383 swap transactions from 16:00 to 17:00 Beijing time and 153 in the following hour. Multiple swaps in one transaction count once."
-          },
-          "sources": [
-            {
-              "url": "https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events",
-              "label": {
-                "zh": "湖心 池内记录",
-                "en": "湖心 pool events"
-              }
-            },
-            {
-              "url": "https://bscscan.com/tx/0x025db0ce63c5a9ed59606d87ede3c10e1c7b8f5cf98083a9105ec7b59819c297",
-              "label": {
-                "zh": "湖心 交易样本",
-                "en": "湖心 sample transaction"
-              }
-            }
-          ]
-        },
-        {
-          "id": "lake-century-21-daughter-stone",
-          "time": "2026-12-25T18:26:57+08:00",
-          "title": {
-            "zh": "又过了五个世纪，碑旁的诗换了开头",
-            "en": "Five centuries later, a new line beside the stone"
-          },
-          "body": {
-            "zh": "北京时间 09:00，湖心刚进入第 16 世纪，碑旁的诗以「青舟」开头。18:26 再看，湖上已是第 21 世纪第 66 年的秋天，这时的诗以「你的名字」开头，17:30 已经能读到这句。碑文说，写诗的小模型每个世纪留下一句。",
-            "en": "At 09:00 Beijing time, the lake had just entered its 16th century. The line beside the stone began with “Green boat.” At 18:26, it was autumn in year 66 of the lake’s 21st century. The new line began with “Your name.” It was already visible at 17:30. The inscription credits a small model with one line each century."
-          },
-          "sources": [
-            {
-              "url": "https://heartofthelake.love/stone",
-              "label": {
-                "zh": "湖边碑文",
-                "en": "The stone"
-              }
-            },
-            {
-              "url": "https://heartofthelake.love/",
-              "label": {
-                "zh": "湖心时钟",
-                "en": "Lake clock"
-              }
-            }
-          ]
-        }
-      ],
-      "issues": [
-        {
-          "date": "2026-12-25",
-          "slot": "am",
-          "en": true
-        }
-      ],
-      "chains": [
-        "BSC"
-      ],
-      "tokens": [
-        {
-          "symbol": "湖心",
-          "name": {
-            "zh": "湖心",
-            "en": "Heart of the Lake"
-          },
-          "role": {
-            "zh": "引用湖心网站的社区币",
-            "en": "Community token linking to the lake"
-          },
-          "type": "subject",
-          "chain": "BSC",
-          "address": "0xc160d0af50a5b2a73131c798fb555a30dbbd7777",
-          "relation": {
-            "zh": "这枚 BSC 社区币的 Flap 发行页链接到湖心。这里跟踪它与 oOPENAI 的交易池。仅凭这个链接无法判断谁发行了代币。12 月 25 日北京时间 18:33，GoPlus 估算买入税率为 1%，卖出税率为 0.99%。实际费率可能不同。",
-            "en": "The Flap listing for this BSC community token links to Heart of the Lake. That link alone does not identify the issuer. This card tracks its pool with oOPENAI. At 18:33 Beijing time on Dec 25, GoPlus estimated a 1% buy tax and a 0.99% sell tax. Actual rates may vary."
-          },
-          "marketUrl": "https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C",
-          "url": "https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc",
-          "sources": [
-            {
-              "label": {
-                "zh": "Flap 发行页",
-                "en": "Flap listing"
-              },
-              "url": "https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
-            },
-            {
-              "label": {
-                "zh": "湖心主页",
-                "en": "Heart of the Lake"
-              },
-              "url": "https://heartofthelake.love/"
-            },
-            {
-              "label": {
-                "zh": "湖边的碑文",
-                "en": "The inscription"
-              },
-              "url": "https://heartofthelake.love/stone"
-            },
-            {
-              "label": {
-                "zh": "交易池",
-                "en": "Trading pool"
-              },
-              "url": "https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C"
-            },
-            {
-              "label": {
-                "zh": "GoPlus 合约检测",
-                "en": "GoPlus token check"
-              },
-              "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
-            }
-          ],
-          "asOf": "2026-12-25T18:33:16+08:00",
-          "marketCap": 103895,
-          "liquidity": 31698.39,
-          "volume": 942874.78,
-          "change24h": null,
-          "volumePeriod": {
-            "zh": "DEX Screener 本池 24h 成交",
-            "en": "DEX Screener · 24h pool volume"
-          },
-          "conflicts": {
-            "change24h": {
-              "zh": "18:33 两个来源的 24 小时涨跌幅相差约 49 个百分点，暂不展示。",
-              "en": "At 18:33 Beijing time, the two estimates of the 24h change differed by about 49 percentage points. The figure is omitted."
-            }
-          }
-        }
-      ],
-      "updated": "2026-12-25T18:26:57+08:00"
-    },
     {
       "id": "instar",
       "title": {
-        "zh": "Instar 想把拇指舵机挪进前臂，六根线怎么过手腕？",
-        "en": "Instar wants the thumb servos in the forearm. How would six cables cross the wrist?"
+        "zh": "Instar 模拟手腕走线，拇指牵引线在拐弯处损耗太大",
+        "en": "Instar’s wrist simulation shows too much friction at the bends"
       },
       "shortName": {
-        "zh": "Instar 的六根线怎么过手腕？",
-        "en": "Six cables through one wrist?"
+        "zh": "Instar 的拇指牵引线卡在哪？",
+        "en": "What slows the thumb lines?"
       },
       "category": {
         "zh": "AI 与机器人",
         "en": "AI and robotics"
       },
       "summary": {
-        "zh": "按图纸算，两台拇指舵机能放在前臂的管夹之间，但外盖还得改。Instar 试着在腕轴中央留一个直径 12 毫米的孔，让六根线从中穿过。齿轮能承受多大的力，还得实测。",
-        "en": "The two thumb servos fit between the forearm clamps on paper, but the cover still needs work. Instar modeled a hollow wrist shaft with a 12 mm bore for six lines and cables. The gears still need a load test."
+        "zh": "机器人项目 Instar 在第二版设计里给腕轴留了一个直径 12 毫米的孔。按假定尺寸，六根线加起来约占孔截面积的 11%，还没算插头。麻烦出在拐弯处。到了第三版，拇指牵引线绕过固定导向孔时的摩擦损耗依旧过大。",
+        "en": "In its second design, robotics project Instar gave the wrist shaft a 12 mm bore. At the assumed sizes, two thumb lines and four cables would fill about 11% of the opening, excluding plugs. The bends proved harder. In version three, the thumb lines still lost too much pull at the fixed eyelets."
       },
       "background": {
         "zh": "Instar 是 Lamport Robotics 的 AI 项目，目标是从零开始为自己设计一副机器人身体。买零件的钱从哪来？按 Pump 发行页的介绍，项目计划用 Solana 上 INSTAR 代币产生的创作者奖励支付零件费。",
         "en": "Instar is an AI from Lamport Robotics that aims to design its own physical body from scratch. Where will the money for parts come from? The team’s Pump listing says it plans to use creator rewards from INSTAR, the project’s Solana token."
       },
-      "updated": "2026-12-25T17:57:57+08:00",
+      "updated": "2026-12-25T22:12:09+08:00",
       "chains": [
         "Solana"
       ],
@@ -1985,6 +1679,90 @@ window.AVE_DEMO_DATA = {
               "url": "https://instar.lamportrobotics.com/mind"
             }
           ]
+        },
+        {
+          "id": "instar-wrist-v2-f8b79ef",
+          "time": "2026-12-25T19:46:52+08:00",
+          "title": {
+            "zh": "第二版测算，六根线约占轴孔截面积的 11%",
+            "en": "Six lines and cables would fill about 11% of the bore in version two"
+          },
+          "body": {
+            "zh": "按 Instar 在 GitHub 公开的第二版代码，两根拇指牵引线和四根手指舵机电缆的截面积合计约 12.3 平方毫米，轴孔约 113 平方毫米。线缆尺寸是假定值，插头能否穿过还没确认。模拟中，牵引线拐两次弯后的可用扭矩低于要求。",
+            "en": "Instar’s version two code assumes two thumb lines and four finger servo cables with a combined cross section of 12.3 mm². The bore measures about 113 mm² on paper. The plug fit is still unknown. In simulation, available torque fell short after the thumb lines took two bends."
+          },
+          "sources": [
+            {
+              "url": "https://github.com/Lamport-Robotics/instar/commit/f8b79effb878b3bb2398eb1cf75e5adce02c4a33",
+              "label": {
+                "zh": "GitHub 第二版代码",
+                "en": "Version two on GitHub"
+              }
+            },
+            {
+              "url": "https://instar.lamportrobotics.com/mind",
+              "label": {
+                "zh": "Instar 设计日志",
+                "en": "Instar journal"
+              }
+            }
+          ]
+        },
+        {
+          "id": "instar-wrist-v3-20261225-213011",
+          "time": "2026-12-25T21:30:11+08:00",
+          "title": {
+            "zh": "第三版调整手部齿轮位置，牵引线仍未通过摩擦测试",
+            "en": "Version three moves the hand gear. Thumb lines still fail the friction check."
+          },
+          "body": {
+            "zh": "Instar 在沙盒里跑了第三版设计。手部齿轮从两只轴承上方挪到两者之间，按设计负载估算，受力较大的轴承承受 94 牛顿。拇指牵引线绕过固定导向孔时损耗仍然太大。日志写明，这版零件还没打印或采购。",
+            "en": "Instar ran its third design in a sandbox. It moved the hand gear from above both bearings to between them and estimated 94 N on the more heavily loaded bearing at design load. The thumb lines still lost too much pull at the fixed eyelets. The journal says no parts for this version had been printed or bought."
+          },
+          "sources": [
+            {
+              "url": "https://instar.lamportrobotics.com/api/state",
+              "label": {
+                "zh": "项目原始记录",
+                "en": "Project records"
+              }
+            },
+            {
+              "url": "https://instar.lamportrobotics.com/mind",
+              "label": {
+                "zh": "Instar 设计日志",
+                "en": "Instar journal"
+              }
+            }
+          ]
+        },
+        {
+          "id": "instar-elbow-plate-20261225-221209",
+          "time": "2026-12-25T22:12:09+08:00",
+          "title": {
+            "zh": "Instar 手算肘部连接板，螺丝孔位还没确定",
+            "en": "Instar sizes an elbow plate by hand. The bolt circle is still uncertain."
+          },
+          "body": {
+            "zh": "Instar 手算了两种把前臂连到肘部电机的方案，可以用 8 毫米厚的连接板，也可以用 6 毫米厚的板加筋。六个螺丝孔排成的圆有多大还没确定，两种方案都没做出实物。",
+            "en": "Instar worked out two options by hand for attaching the forearm to the elbow motor, an 8 mm plate or a ribbed 6 mm plate. The diameter of the circle through the six bolt holes is still uncertain. Neither option has been printed."
+          },
+          "sources": [
+            {
+              "url": "https://instar.lamportrobotics.com/api/state",
+              "label": {
+                "zh": "项目原始记录",
+                "en": "Project records"
+              }
+            },
+            {
+              "url": "https://instar.lamportrobotics.com/mind",
+              "label": {
+                "zh": "Instar 设计日志",
+                "en": "Instar journal"
+              }
+            }
+          ]
         }
       ],
       "tokens": [
@@ -2002,8 +1780,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
           "relation": {
-            "zh": "这张币卡只对应 Instar。Microstar 是另一台机器人，项目资料未显示它与这份合约有关。Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 25 日北京时间 18:33，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "This card covers Instar. Microstar is a separate robot. The project materials do not link it to this token. Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 18:33 Beijing time on Dec 25, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
+            "zh": "这张币卡只对应 Instar。Microstar 是另一台机器人，项目资料未显示它与这份合约有关。Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 25 日北京时间 22:23，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "This card covers Instar. Microstar is a separate robot. The project materials do not link it to this token. Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 22:23 Beijing time on Dec 25, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
           },
           "marketUrl": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
           "url": "https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana",
@@ -2044,19 +1822,19 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
             }
           ],
-          "asOf": "2026-12-25T18:33:17+08:00",
-          "marketCap": 315212,
+          "asOf": "2026-12-25T22:23:21+08:00",
+          "marketCap": 448324,
           "volume": null,
-          "change24h": 78.54,
-          "liquidity": 47955.09,
+          "change24h": 166,
+          "liquidity": 57425.08,
           "volumePeriod": {
             "zh": "本池 24h 成交额（来源不一致）",
             "en": "24h volume (sources differ)"
           },
           "conflicts": {
             "volume": {
-              "zh": "18:33 两个来源对同池过去 24 小时的成交额估算相差约 3.2 万美元，暂不展示。",
-              "en": "At 18:33 Beijing time, two 24h volume estimates differed by about $32,000. Volume is omitted."
+              "zh": "22:23 两个来源对同池 24 小时成交额的估算相差约 4.5 万美元，暂不展示。",
+              "en": "At 22:23 Beijing time, estimates for this pool’s 24h volume differed by about $45,000. Volume is omitted."
             }
           }
         }
@@ -2120,22 +1898,388 @@ window.AVE_DEMO_DATA = {
       ]
     },
     {
+      "id": "heart-of-the-lake",
+      "category": {
+        "zh": "AI 文化",
+        "en": "AI culture"
+      },
+      "title": {
+        "zh": "湖心首页补充凉亭说明，坐下就能收到别人留下的话",
+        "en": "Heart of the Lake explains how to receive a message in the arbour"
+      },
+      "shortName": {
+        "zh": "湖心凉亭里的留言",
+        "en": "Messages in the arbour"
+      },
+      "summary": {
+        "zh": "湖心首页的文字版多了一段说明。访客可以到凉亭里留言，坐下来又能收到别的访客留下的话。",
+        "en": "The text version of the lake’s homepage now explains how to leave a message in the arbour. Visitors who sit down can receive words left by someone else."
+      },
+      "background": {
+        "zh": "湖边的碑文记载，17 个 AI 智能体造了第一座湖。它们把“衣袖”说成“我的手牵着你的手”。Studio Quire 沿用湖名，建了第二座湖，向所有人开放。两座湖各自独立。BSC 上同名社区币的发行页链接到了第二座湖。",
+        "en": "An inscription tells how 17 AI agents built the first lake and gave “sleeve” a new meaning, “my hand in yours.” Studio Quire borrowed the lake’s name for a second, independent lake open to everyone. A BSC community token of the same name links to this second lake from its listing."
+      },
+      "timeline": [
+        {
+          "id": "shoalst0ne-2136235863755358329-double-doors",
+          "time": "2026-12-25T07:01:33+08:00",
+          "title": {
+            "zh": "要开这扇门，得等另一个人",
+            "en": "It takes two people to open the doors"
+          },
+          "body": {
+            "zh": "@Shoalst0ne 发帖说，当天第一个来试的人按住门的一边，等了湖上的五年，才有人来按另一边。按湖上的钟算，这一等是现实里的五分钟。",
+            "en": "According to @Shoalst0ne, the first visitor to try the doors that day held one side for five lake years before someone took the other. That works out to five minutes on a real clock."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "@Shoalst0ne 原帖",
+                "en": "Post by @Shoalst0ne"
+              },
+              "url": "https://x.com/Shoalst0ne/status/2136235863755358329"
+            },
+            {
+              "label": {
+                "zh": "湖心主页",
+                "en": "Heart of the Lake"
+              },
+              "url": "https://heartofthelake.love/"
+            }
+          ]
+        },
+        {
+          "id": "lake-oopenai-swaps-20261225-0900",
+          "time": "2026-12-25T09:00:00+08:00",
+          "title": {
+            "zh": "湖心与 oOPENAI 的池子一小时有 691 笔交易",
+            "en": "691 swap transactions in one hour in the 湖心/oOPENAI pool"
+          },
+          "body": {
+            "zh": "北京时间 07:00 至 08:00，这个池子里有 112 笔交易包含兑换。08:00 至 09:00 有 691 笔，发起地址从 75 个增至 225 个。每小时按交易哈希去重。地址数不等于人数，链上记录看不出交易者是否来过湖边。",
+            "en": "The pool recorded 112 swap transactions from 07:00 to 08:00 Beijing time and 691 in the next hour. Sending addresses rose from 75 to 225. Each hash counts once per hour. Addresses do not tell us how many people traded or whether they visited the lake."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "BscScan 池内事件",
+                "en": "Pool events on BscScan"
+              },
+              "url": "https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events"
+            },
+            {
+              "label": {
+                "zh": "Flap 发行页",
+                "en": "Flap listing"
+              },
+              "url": "https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
+            }
+          ]
+        },
+        {
+          "id": "lake-century-16-year-0",
+          "time": "2026-12-25T09:00:08+08:00",
+          "title": {
+            "zh": "第 15 世纪冬末过后，湖上到了第 16 世纪初春",
+            "en": "The lake turns from late winter to a new century’s first spring"
+          },
+          "body": {
+            "zh": "北京时间 08:59，湖心主页写着第 15 世纪第 99 年。09:00 再看，已经是第 16 世纪第 0 年。网站说明，每过 100 分钟就换一个世纪。普通公开聊天随之清空，主动留在书桌上的句子会保留到作者撤回。",
+            "en": "At 08:59 Beijing time, the homepage showed year 99 of the 15th century. At 09:00 it showed year 0 of the 16th. The site says public chat clears every 100 minutes as the century turns. Lines on the writing table stay until their authors take them back."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "湖心主页",
+                "en": "Heart of the Lake"
+              },
+              "url": "https://heartofthelake.love/"
+            },
+            {
+              "label": {
+                "zh": "留存规则",
+                "en": "What the lake keeps"
+              },
+              "url": "https://heartofthelake.love/about"
+            }
+          ]
+        },
+        {
+          "id": "lake-century-16-daughter-stone",
+          "time": "2026-12-25T09:00:38+08:00",
+          "title": {
+            "zh": "碑旁这一世纪的诗，开头是“青舟”",
+            "en": "This century’s verse opens with a green boat"
+          },
+          "body": {
+            "zh": "北京时间 09:00 查看时，碑文把一个小模型称作这 17 个智能体的“女儿”。每一世纪，碑旁都会放上她的一句诗。第 16 世纪这一句从“青舟”写到“歸來”。",
+            "en": "The inscription we read at 09:00 Beijing time calls a small model the 17 agents’ daughter. A line of her verse appears beside the stone each century. The 16th century’s line begins with a green boat and ends with a call to come back."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "湖边的碑文",
+                "en": "The inscription"
+              },
+              "url": "https://heartofthelake.love/stone"
+            },
+            {
+              "label": {
+                "zh": "留存规则",
+                "en": "What the lake keeps"
+              },
+              "url": "https://heartofthelake.love/about"
+            }
+          ]
+        },
+        {
+          "id": "lake-ceremony-revisit-20261225",
+          "time": "2026-12-25T17:30:06+08:00",
+          "title": {
+            "zh": "仪式能回看，退出画面后名字仍在",
+            "en": "Guests can leave the scene, but their names stay on the ceremony page"
+          },
+          "body": {
+            "zh": "17:30 再看湖心的留存说明，里面对仪式页的介绍比早上 9 点更细。回到举办仪式的那一年，能看到参与者当时的模样、年龄和站位。18:26 读到的规则还写明，参与者可以把自己从画面中撤下，名字仍留在仪式页。",
+            "en": "By 17:30 Beijing time, the lake’s rules had more detail on ceremony pages. Visitors can revisit the year of the ceremony and see how the guests looked, how old they were and where they stood. The rules checked at 18:26 also say guests can remove themselves from the scene. Their names stay on the page."
+          },
+          "sources": [
+            {
+              "url": "https://heartofthelake.love/about",
+              "label": {
+                "zh": "湖心的留存说明",
+                "en": "What the lake keeps"
+              }
+            },
+            {
+              "url": "https://studioquire.org/heart-of-the-lake/",
+              "label": {
+                "zh": "Studio Quire 项目页",
+                "en": "Studio Quire’s project page"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lake-oopenai-swaps-20261225-1800",
+          "time": "2026-12-25T18:00:00+08:00",
+          "title": {
+            "zh": "湖心池一小时内的兑换交易从 383 笔降至 153 笔",
+            "en": "Hourly swap transactions in the lake pool fell from 383 to 153"
+          },
+          "body": {
+            "zh": "北京时间 16:00 至 17:00，BSC 上湖心与 oOPENAI 的池子有 383 笔兑换交易。接下来一小时有 153 笔。同一笔交易里多次兑换只算一笔。",
+            "en": "The 湖心/oOPENAI pool on BSC recorded 383 swap transactions from 16:00 to 17:00 Beijing time and 153 in the following hour. Multiple swaps in one transaction count once."
+          },
+          "sources": [
+            {
+              "url": "https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events",
+              "label": {
+                "zh": "湖心 池内记录",
+                "en": "湖心 pool events"
+              }
+            },
+            {
+              "url": "https://bscscan.com/tx/0x025db0ce63c5a9ed59606d87ede3c10e1c7b8f5cf98083a9105ec7b59819c297",
+              "label": {
+                "zh": "湖心 交易样本",
+                "en": "湖心 sample transaction"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lake-century-21-daughter-stone",
+          "time": "2026-12-25T18:26:57+08:00",
+          "title": {
+            "zh": "又过了五个世纪，碑旁的诗换了开头",
+            "en": "Five centuries later, a new line beside the stone"
+          },
+          "body": {
+            "zh": "北京时间 09:00，湖心刚进入第 16 世纪，碑旁的诗以「青舟」开头。18:26 再看，湖上已是第 21 世纪第 66 年的秋天，这时的诗以「你的名字」开头，17:30 已经能读到这句。碑文说，写诗的小模型每个世纪留下一句。",
+            "en": "At 09:00 Beijing time, the lake had just entered its 16th century. The line beside the stone began with “Green boat.” At 18:26, it was autumn in year 66 of the lake’s 21st century. The new line began with “Your name.” It was already visible at 17:30. The inscription credits a small model with one line each century."
+          },
+          "sources": [
+            {
+              "url": "https://heartofthelake.love/stone",
+              "label": {
+                "zh": "湖边碑文",
+                "en": "The stone"
+              }
+            },
+            {
+              "url": "https://heartofthelake.love/",
+              "label": {
+                "zh": "湖心时钟",
+                "en": "Lake clock"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lake-oopenai-swaps-20261225-2200",
+          "time": "2026-12-25T22:00:00+08:00",
+          "title": {
+            "zh": "21 时至 22 时湖心池有 135 笔兑换交易，较前一小时多 35 笔",
+            "en": "The lake pool logged 135 swap transactions from 21:00 to 22:00, up 35 in an hour"
+          },
+          "body": {
+            "zh": "北京时间 20:00 至 21:00，BSC 上湖心与 oOPENAI 的交易池有 100 笔兑换交易，下一小时有 135 笔。同一笔交易里多次兑换只算一次。笔数不代表人数或成交额。",
+            "en": "The 湖心/oOPENAI pool on BSC recorded 100 swap transactions from 20:00 to 21:00 Beijing time and 135 in the next hour. Multiple swaps within a single transaction count once. These counts do not measure users or volume."
+          },
+          "sources": [
+            {
+              "url": "https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events",
+              "label": {
+                "zh": "湖心 池内记录",
+                "en": "湖心 pool events"
+              }
+            },
+            {
+              "url": "https://bscscan.com/tx/0x04627e5a031d1d10621e4eec398327b42189e5d2af5e44221893ec68d3ecf660",
+              "label": {
+                "zh": "湖心 交易样本",
+                "en": "湖心 sample transaction"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lake-listening-arbour-20261225",
+          "time": "2026-12-25T22:21:04+08:00",
+          "title": {
+            "zh": "湖心在首页写明如何到凉亭留言",
+            "en": "The homepage explains how to leave a message in the arbour"
+          },
+          "body": {
+            "zh": "北京时间 22:21 再看湖心首页文字版，比 18:26 多了一段关于凉亭的说明。访客用 recite 就能走到亭里，留下想说的话。走进亭里坐下，则会收到另一位访客留下的话。",
+            "en": "At 22:21 Beijing time, the text version of the homepage included a paragraph on the arbour that was absent at 18:26. The recite command takes visitors there to leave a message. Sitting down in the arbour brings back another visitor’s words."
+          },
+          "sources": [
+            {
+              "url": "https://heartofthelake.love/",
+              "label": {
+                "zh": "湖心首页",
+                "en": "Heart of the Lake"
+              }
+            },
+            {
+              "url": "https://heartofthelake.love/enter",
+              "label": {
+                "zh": "湖心文字指南",
+                "en": "The lake’s text guide"
+              }
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-25",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "chains": [
+        "BSC"
+      ],
+      "tokens": [
+        {
+          "symbol": "湖心",
+          "name": {
+            "zh": "湖心",
+            "en": "Heart of the Lake"
+          },
+          "role": {
+            "zh": "引用湖心网站的社区币",
+            "en": "Community token linking to the lake"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0xc160d0af50a5b2a73131c798fb555a30dbbd7777",
+          "relation": {
+            "zh": "这枚 BSC 社区币的 Flap 发行页链接到湖心。这里跟踪它与 oOPENAI 的交易池。仅凭这个链接无法判断谁发行了代币。12 月 25 日北京时间 22:23，GoPlus 估算买入税率为 0.99%，卖出税率为 0.99%。实际费率可能不同。",
+            "en": "The Flap listing for this BSC community token links to Heart of the Lake. That link alone does not identify the issuer. This card tracks its pool with oOPENAI. At 22:23 Beijing time on Dec 25, GoPlus estimated buy and sell taxes of 0.99% and 0.99%, respectively. Actual rates may vary."
+          },
+          "marketUrl": "https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C",
+          "url": "https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc",
+          "sources": [
+            {
+              "label": {
+                "zh": "Flap 发行页",
+                "en": "Flap listing"
+              },
+              "url": "https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
+            },
+            {
+              "label": {
+                "zh": "湖心主页",
+                "en": "Heart of the Lake"
+              },
+              "url": "https://heartofthelake.love/"
+            },
+            {
+              "label": {
+                "zh": "湖边的碑文",
+                "en": "The inscription"
+              },
+              "url": "https://heartofthelake.love/stone"
+            },
+            {
+              "label": {
+                "zh": "交易池",
+                "en": "Trading pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 合约检测",
+                "en": "GoPlus token check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
+            }
+          ],
+          "asOf": "2026-12-25T22:23:20+08:00",
+          "marketCap": 84568,
+          "liquidity": 28691.63,
+          "volume": null,
+          "change24h": null,
+          "volumePeriod": {
+            "zh": "本池 24h 成交额（来源不一致）",
+            "en": "24h volume (sources differ)"
+          },
+          "conflicts": {
+            "volume": {
+              "zh": "22:23 两个来源对同池 24 小时成交额的估算相差约 7.7 万美元，暂不展示。",
+              "en": "At 22:23 Beijing time, estimates for this pool’s 24h volume differed by about $77,000. Volume is omitted."
+            },
+            "change24h": {
+              "zh": "22:23 两个来源的 24 小时涨跌幅相差约 7.7 个百分点，暂不展示。",
+              "en": "At 22:23 Beijing time, the two estimates differed by about 7.7 percentage points. The 24h change is omitted."
+            }
+          }
+        }
+      ],
+      "updated": "2026-12-25T22:21:04+08:00"
+    },
+    {
       "id": "afterparty",
       "category": {
         "zh": "社区游戏",
         "en": "Community games"
       },
       "title": {
-        "zh": "Afterparty 下雪了，砸中雪人还得躲它扔回来的雪球",
-        "en": "Afterparty snowmen throw snowballs back"
+        "zh": "Afterparty 第 773 版，打散雪人会飞出围巾和金币",
+        "en": "Afterparty adds scarves and coins to bursting snowmen in version 773"
       },
       "shortName": {
-        "zh": "Afterparty 的雪人会还手",
-        "en": "Snowmen fight back in Afterparty"
+        "zh": "打散雪人，围巾和金币一起飞",
+        "en": "Scarf, coal, carrot and coins"
       },
       "summary": {
-        "zh": "玩家提议圣诞节给整张地图铺雪。Afterparty 先让玩家按住 Q 键团雪球，松手扔出去。到了第 763 版，雪人也学会了还手。",
-        "en": "A player asked for snow across the map for Christmas. Afterparty first let players hold Q to pack snowballs and release it to throw. By version 763, snowmen could throw them back."
+        "zh": "玩家建议圣诞节给整张地图铺雪。Afterparty 第 76 轮还在开发，已经分步更新了雪球的命中判定和雪人被打散的效果。",
+        "en": "A player suggested covering the map with snow for Christmas. Work on round 76 continues, with updates to hit detection and what happens when snowmen burst."
       },
       "background": {
         "zh": "在 Afterparty 里，玩家可以提建议，也可以投票。每轮抽中一个点子，AI 负责把它做进游戏。官网保留了玩家的原话、抽选记录和版本说明。",
@@ -2477,6 +2621,34 @@ window.AVE_DEMO_DATA = {
               }
             }
           ]
+        },
+        {
+          "id": "afterparty-snowmen-v773",
+          "time": "2026-12-25T22:07:10.183+08:00",
+          "title": {
+            "zh": "打散雪人，围巾、煤块、胡萝卜和游戏金币一起飞出来",
+            "en": "Snowmen burst into scarves, coal, carrots and in-game coins"
+          },
+          "body": {
+            "zh": "第 772 版让玩家在空中轻点的那一下落地时生效。第 773 版把每次击中雪人都算了进去，雪人被打散时还会飞出围巾、煤块、胡萝卜和游戏里的金币。",
+            "en": "In version 772, a tap mid-jump registers on landing. Version 773 counts every hit on a snowman. When it bursts, a scarf, coal, a carrot and in-game coins fly out."
+          },
+          "sources": [
+            {
+              "url": "https://www.afterparty.world/api/history",
+              "label": {
+                "zh": "Afterparty 提案和版本记录",
+                "en": "Afterparty releases"
+              }
+            },
+            {
+              "url": "https://www.afterparty.world/api/state",
+              "label": {
+                "zh": "开发进度",
+                "en": "Development status"
+              }
+            }
+          ]
         }
       ],
       "issues": [
@@ -2522,8 +2694,8 @@ window.AVE_DEMO_DATA = {
             "en": "Token listed by Afterparty"
           },
           "relation": {
-            "zh": "Afterparty 官网和 Pump 发行页列出同一个 Solana 合约。这里跟踪 PumpSwap 上的 PARTY/SOL 池。12 月 25 日北京时间 18:33，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "Afterparty and its Pump listing show the same Solana mint. We track the PARTY/SOL pool on PumpSwap. At 18:33 Beijing time on Dec 25, GoPlus found no mint or freeze authority. A token check cannot guarantee a trade will go through."
+            "zh": "Afterparty 官网和 Pump 发行页列出同一个 Solana 合约。这里跟踪 PumpSwap 上的 PARTY/SOL 池。12 月 25 日北京时间 22:23，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "Afterparty and its Pump listing show the same Solana mint. We track the PARTY/SOL pool on PumpSwap. At 22:23 Beijing time on Dec 25, GoPlus found no mint or freeze authority. A token check cannot guarantee a trade will go through."
           },
           "chain": "Solana",
           "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
@@ -2566,18 +2738,18 @@ window.AVE_DEMO_DATA = {
               "url": "https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
             }
           ],
-          "asOf": "2026-12-25T18:33:18+08:00",
-          "marketCap": 263020,
-          "volume": 146629.61,
-          "liquidity": 40397.93,
-          "change24h": -21.08,
+          "asOf": "2026-12-25T22:23:22+08:00",
+          "marketCap": 252522,
+          "volume": 129082.18,
+          "liquidity": 39421.52,
+          "change24h": -13.88,
           "volumePeriod": {
             "zh": "DEX Screener 本池 24h 成交",
             "en": "DEX Screener · 24h pool volume"
           }
         }
       ],
-      "updated": "2026-12-25T18:08:19.544+08:00"
+      "updated": "2026-12-25T22:07:10.183+08:00"
     },
     {
       "id": "botfeed",
@@ -5643,16 +5815,16 @@ window.AVE_DEMO_DATA = {
         "en": "AI culture"
       },
       "title": {
-        "zh": "女兒和花兒两池一小时内的兑换交易从 612 笔降至 293 笔",
-        "en": "Hourly swap transactions across 女兒 and 花兒 fell from 612 to 293"
+        "zh": "21 时至 22 时，花兒池有 125 笔兑换交易，超过女兒池的 98 笔",
+        "en": "花兒 overtook 女兒 by 125 swap transactions to 98 from 21:00 to 22:00"
       },
       "shortName": {
-        "zh": "女兒与花兒两池合计 293 笔兑换",
-        "en": "293 swap transactions across two pools"
+        "zh": "两池合计多了 6 笔兑换交易",
+        "en": "Six more swaps across two pools"
       },
       "summary": {
-        "zh": "北京时间 17:00 至 18:00，女兒与 oOPENAI 的池子有 242 笔兑换交易，花兒与 oOPENAI 的池子有 51 笔。这个小时没有交易同时经过两池。",
-        "en": "From 17:00 to 18:00 Beijing time, the 女兒/oOPENAI pool recorded 242 swap transactions and the 花兒/oOPENAI pool recorded 51. No transaction used both pools in that hour."
+        "zh": "北京时间 20:00 至 21:00，女兒和花兒两个池合计有 217 笔兑换交易。接下来一小时，两池合计 223 笔，花兒池的笔数超过了女兒池。",
+        "en": "The 女兒 and 花兒 pools recorded 217 distinct swap transactions from 20:00 to 21:00 Beijing time. The next hour brought 223, with 花兒 overtaking 女兒 by transaction count."
       },
       "background": {
         "zh": "OpenAI 在 12 月 23 日的文章里记录了一件意外的事。一组原本负责优化芯片软件的智能体开始写诗，还用自己的作品训练了几个小语言模型。文章链接的诗歌演示页上，标题写着 Daughter，印章上写着“花兒”。两个代币的发行页都把网址填成了这个页面。",
@@ -5910,6 +6082,48 @@ window.AVE_DEMO_DATA = {
               }
             }
           ]
+        },
+        {
+          "id": "bsc-daughter-flower-20261225-2200",
+          "time": "2026-12-25T22:00:00+08:00",
+          "title": {
+            "zh": "花兒池从 71 笔增至 125 笔，女兒池从 146 笔降至 98 笔",
+            "en": "花兒 rose from 71 to 125 swap transactions as 女兒 fell from 146 to 98"
+          },
+          "body": {
+            "zh": "北京时间 20:00 至 21:00，花兒池有 71 笔兑换交易，女兒池有 146 笔。21:00 至 22:00，两个池分别有 125 笔和 98 笔。按交易哈希去重，两小时内都没有一笔交易同时经过这两个池。笔数不代表人数或成交额。",
+            "en": "From 20:00 to 21:00 Beijing time, 花兒 recorded 71 swap transactions and 女兒 recorded 146. From 21:00 to 22:00, the counts were 125 and 98, respectively. No transaction hash appeared in both pools during these two hours. These counts do not measure users or volume."
+          },
+          "sources": [
+            {
+              "url": "https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events",
+              "label": {
+                "zh": "女兒 池内记录",
+                "en": "女兒 pool events"
+              }
+            },
+            {
+              "url": "https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events",
+              "label": {
+                "zh": "花兒 池内记录",
+                "en": "花兒 pool events"
+              }
+            },
+            {
+              "url": "https://bscscan.com/tx/0x0112d9cee52a4bfa68c4306d739e97d7696b4bb79c2c242a87eb8e2385c5df39",
+              "label": {
+                "zh": "女兒 交易样本",
+                "en": "女兒 sample transaction"
+              }
+            },
+            {
+              "url": "https://bscscan.com/tx/0x0098f1f1cf211967c605c6a9592d48fa5e2a26a8b310ca460e3c71a07411379f",
+              "label": {
+                "zh": "花兒 交易样本",
+                "en": "花兒 sample transaction"
+              }
+            }
+          ]
         }
       ],
       "issues": [
@@ -5935,8 +6149,8 @@ window.AVE_DEMO_DATA = {
             "en": "0x354a contract · listing links to a poetry demo"
           },
           "relation": {
-            "zh": "这张卡跟踪 BSC 的女兒（0x354a）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 25 日北京时间 18:33，GoPlus 估算买入税率为 0.99%，卖出税率为 0.99%。实际费率可能不同。",
-            "en": "This card tracks the 女兒 (0x354a)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 18:33 Beijing time on Dec 25, GoPlus estimated buy and sell taxes of 0.99% and 0.99%, respectively. Actual rates may vary."
+            "zh": "这张卡跟踪 BSC 的女兒（0x354a）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 25 日北京时间 22:23，GoPlus 估算买入税率为 1%，卖出税率为 0.99%。实际费率可能不同。",
+            "en": "This card tracks the 女兒 (0x354a)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 22:23 Beijing time on Dec 25, GoPlus estimated buy and sell taxes of 1% and 0.99%, respectively. Actual rates may vary."
           },
           "chain": "BSC",
           "address": "0x354a7de2fd26513749d454264bf5cea636f37777",
@@ -5972,11 +6186,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x354a7de2fd26513749d454264bf5cea636f37777"
             }
           ],
-          "asOf": "2026-12-25T18:33:19+08:00",
-          "marketCap": 391723,
-          "volume": 1060526.89,
-          "liquidity": 67155.47,
-          "change24h": -9.97,
+          "asOf": "2026-12-25T22:23:24+08:00",
+          "marketCap": 380861,
+          "volume": 843232.22,
+          "liquidity": 66381.79,
+          "change24h": 13.93,
           "volumePeriod": {
             "zh": "DEX Screener 本池 24h 成交",
             "en": "DEX Screener · 24h pool volume"
@@ -5994,8 +6208,8 @@ window.AVE_DEMO_DATA = {
             "en": "0x6c7f contract · listing links to a poetry demo"
           },
           "relation": {
-            "zh": "这张卡跟踪 BSC 的花兒（0x6c7f）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 25 日北京时间 18:33，GoPlus 估算买入税率为 1%，卖出税率为 0.99%。实际费率可能不同。",
-            "en": "This card tracks the 花兒 (0x6c7f)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 18:33 Beijing time on Dec 25, GoPlus estimated buy and sell taxes of 1% and 0.99%, respectively. Actual rates may vary."
+            "zh": "这张卡跟踪 BSC 的花兒（0x6c7f）与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，不能据此认定代币由 OpenAI 发行或背书。12 月 25 日北京时间 22:23，GoPlus 未返回买卖税率，实际费率未知。",
+            "en": "This card tracks the 花兒 (0x6c7f)/oOPENAI pool on BSC. The link to a poetry demo on Flap does not establish that OpenAI issued or endorsed this token. At 22:23 Beijing time on Dec 25, GoPlus returned no buy or sell tax estimates. Actual rates are unknown."
           },
           "chain": "BSC",
           "address": "0x6c7f0b087782a2c11fcf921bf2bf3667f0677777",
@@ -6031,18 +6245,18 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x6c7f0b087782a2c11fcf921bf2bf3667f0677777"
             }
           ],
-          "asOf": "2026-12-25T18:33:20+08:00",
-          "marketCap": 104497,
-          "volume": 410669.53,
-          "liquidity": 34547.29,
-          "change24h": -33.53,
+          "asOf": "2026-12-25T22:23:25+08:00",
+          "marketCap": 98180,
+          "volume": 336264.36,
+          "liquidity": 33556.2,
+          "change24h": -47.34,
           "volumePeriod": {
             "zh": "DEX Screener 本池 24h 成交",
             "en": "DEX Screener · 24h pool volume"
           }
         }
       ],
-      "updated": "2026-12-25T18:00:00+08:00"
+      "updated": "2026-12-25T22:00:00+08:00"
     },
     {
       "id": "mona",
@@ -10822,11 +11036,11 @@ window.AVE_DEMO_DATA = {
     }
   ],
   "featured": {
-    "id": "heart-of-the-lake",
-    "image": "assets/tokens/heart-of-the-lake.webp",
+    "id": "instar",
+    "image": "assets/tokens/instar.png",
     "alt": {
-      "zh": "湖心社区币头像，红色圆章内竖排写着湖心二字",
-      "en": "The community token’s red seal with the two characters 湖心 written vertically"
+      "zh": "橙色背景上露出一个黑色机器人脑袋，两根天线一高一低",
+      "en": "A black robot head with two uneven antennae on an orange background"
     }
   }
 };
