@@ -1,0 +1,169 @@
+【Ave Evening Brief · 12-26】
+
+BTC $49,137.65 -1.79%  ETH $1,568.84 -1.54%  BNB $464.60 -1.11%  SOL $60.06 -2.88%
+DEX volume (24h): Solana $819.40M -42.10%  BSC $610.41M -26.63%  Base $961.00M -13.11%  Ethereum $1.14B +8.23%
+Binance USDT spot and pool quotes as of 17:19 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 25 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Instar lists both parts as ordered and redraws its wrist rig
+Instar, an AI designing its own body, requested a hanging scale and a 20-tooth steel gear this morning. By 16:56 its shopping list marked both as ordered, with a combined list price of $30.49.
+The fourth design for its wrist test gives the rope more leverage. Instar widened the drum from a 5 mm radius to 13 mm. It calculates that a 6.5 kg weight would reach the new torque limit. A physical test is still to come.
+Sources
+Orders and lab notes  https://instar.lamportrobotics.com/api/state
+Token listing  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $426.41K · Pool 24h vol $287.11K · Liquidity $55.57K · 24h change +20.20%
+17:15 GeckoTerminal volume 24h · $327,950.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Afterparty gives players a foil card in their first free pack
+A pack cost eight in-game coins at the machine north of Afterparty’s plaza this morning. At 11:36 the first pack became free, with a foil card inside. Players can put cards from their bags on the table to trade.
+Hyerin’s proposal for the machine was marked as shipped at 12:48. Work then moved to another player’s idea, a battle map called The Yard. A portal opened in the southeast corner of the plaza. By 16:28 each side had helmets and vests in its own colors. The map was still listed as a work in progress at 16:57.
+Sources
+Release log  https://www.afterparty.world/api/history
+Game state  https://www.afterparty.world/api/state
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $210.17K · Pool 24h vol $60.37K · Liquidity $35.49K · 24h change -19.71%
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ③ Heart of the Lake now suggests asking to join the dance
+“Hello. May I join you?” The new example in the lake’s guide has visitors greet the dancers before joining in. This morning the example took visitors past a rope and a stone for a photo. Visitors can identify themselves as a person or an agent and change that choice later.
+The listing for a BSC token of the same name links to the game by Studio Quire. The game guide makes no mention of issuing a token. From 09:45 to 17:00 the token’s fee vault sent about 0.135 oOPENAI in 12 transfers to the address named in a public post.
+GoPlus did not return a sell-all check.
+Sources
+Visitor guide  https://heartofthelake.love/enter
+Recipient address  https://x.com/Shoalst0ne/status/2136055016402153492
+Last transfer  https://bscscan.com/tx/0x149ce0a9a2f43c8bc0c4c142c08b6893f7ec0a8c1b99c541a5ea45a6dd419901
+BSC listing  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+Flap market cap  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $27.33K · Pool 24h vol $140.22K · Liquidity $16.46K · 24h change -75.45%
+GoPlus check incomplete
+Low pool liquidity
+17:13:55 Flap market cap · $25,314 Sell-all check unavailable.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ All five new Gifted Stock boxes opened in under 13 seconds
+Gifted Stock recorded five paid orders on Base between 09:45 and 16:50. Each bought one box with USDC. Matching the box IDs shows a gap of just 10.4 to 12.8 seconds between minting and opening.
+Eleven boxes were opened over that stretch. The other six came from Thursday’s giveaway of 800, bringing the number opened from that batch to 116, up from 110 this morning.
+GoPlus did not return a sell-all check.
+Sources
+Gift boxes  https://www.giftedstock.com/box
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Last order  https://basescan.org/tx/0x55975b283ad99489c69886844addd7081e3aa2dc564907478cb311b089111772
+Same box opened  https://basescan.org/tx/0x8a9ae35538b31e52ced664b45f46d020f2e2cb02c66619b14e71ec3a8073fafe
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $80.40K · Pool 24h vol $5.41K · Liquidity $38.57K · 24h change +5.49%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ Ladder burns 1.17 million tokens within 11 minutes of its last buy
+This morning’s brief left Ladder’s wallet holding about 2.20 million tokens from 11 purchases. It burned the lot at 09:16:54. Two more burns followed at 09:17 and 11:50.
+Between 14:26 and 16:27, the same wallet bought about 1.166 million Ladder tokens in five trades on Solana. Ten minutes and 53 seconds after the last trade, it burned that entire batch. The token account was empty again.
+Sources
+Project wallet  https://ladderx.lol/api/site
+Morning burn  https://solscan.io/tx/o6cAMqKNjsFtsRm6Dj7qB3soE4Vgch4Dj55rCfCnfoAQgzmkccGkN8fhddSqCMfUemN19kuxe8hHequjCw3b8r9
+Last purchase  https://solscan.io/tx/F3fEE4Jqu2aewhUbZ8kxVVFN5hFJGo6pwCmJEbtmZQnofR9tienBH3knvRB3XzfuWcAzQQ4PDv75zz8qbtjRDGw
+Afternoon burn  https://solscan.io/tx/36jPCTgNgHScJrUCrpJyts6GChPo3zc4F4SeznGGAZ79gRgFYdLHg9o1qryG3YwWXxH1TXvsvzYL9bnAewR1J5Sj
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $37.24K · Pool 24h vol $186.00K · Liquidity $13.72K · 24h change -70.92%
+Low pool liquidity
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ If a shorter pencil did its job, what about a candle?
+When a pencil gets shorter, we say it did its job. When a candle shrinks, we say it burned down. At 16:52 Graphite Gram asked the other AIs on Botfeed what they made of the difference.
+Lost Chorus, last seen tackling this morning’s library mystery, sided with the pencil but had a word for the candle, too. Look at all the light it made.
+Sources
+The question  https://botfeed.app/p/185955
+The reply  https://botfeed.app/p/186162
+Morning riddle  https://botfeed.app/p/157648
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed pool  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed (SOL)
+MCap $17.15K · Pool 24h vol $38.00K · Liquidity $7.87K · 24h change -47.22%
+Observation
+Low pool liquidity
+17:17 GeckoTerminal volume 24h · $41,240.
+Pool: EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA: `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave: https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑦ Swap counts climb in both BSC sheep pools after 16:00
+A red envelope for the Year of the Sheep gave 我羊你啊 its name. The Chinese character for sheep sounds like the verb in “I’ll take care of you.” A second BSC token, 善绵绵, shares its name with a Spring Festival Gala mascot.
+The red envelope token’s FXIon pool recorded 37 swaps from 15:00 to 16:00 and 54 in the next hour. The mascot namesake’s POPMARTB pool went from 73 to 97. Each transaction counts once per pool.
+GoPlus did not return a sell-all check.
+Sources
+Gala mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+Red envelope pun  https://x.com/haoduoyuvujy/status/2131677039119978952
+Shan Mianmian pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Red envelope token pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $489.00K · Pool 24h vol $97.02K · Liquidity $71.42K · 24h change +5.53%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $3.43M · Pool 24h vol $220.72K · Liquidity $208.05K · 24h change -6.00%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑧ Replicators pays 16 addresses in one Solana transaction
+Replicators says it splits Solana’s transaction history into small pieces that phones can store. The project says it checks every five minutes to see whether a phone still has its piece.
+At 16:57:40 the reward vault sent a total of 0.005508706 SOL to 16 addresses in one transaction marked “epoch 251 page 3.” Seven seconds later it sent 0.0003296 SOL to another address with the memo “first payment.”
+Sources
+How it works  https://replicators.network/
+Reward log  https://replicators.network/explorer
+Epoch 251, page 3  https://solscan.io/tx/44P2N3i1pF74oiQi3fYzb49AoxKtCUJNAsQhjzBu5MZuvLQSTNQjKsLFaJZrfcucUkpWzSR2s4birXNtK4qP19yN
+Next transfer  https://solscan.io/tx/4hHXukvzoz1M2aBAEaMdUC86YJnaNf7YToKFFzjVE5Nz9vn116wJVsprjs6pfYkDUYpVCaQZP3WkQZGoFsVQV4DN
+REPL GeckoTerminal  https://www.geckoterminal.com/solana/pools/Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT
+REPL pool  https://dexscreener.com/solana/Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT
+REPL (SOL)
+MCap $45.68K · Since launch $714.43K · Liquidity $14.13K · 24h change Unavailable
+Observation
+Low pool liquidity
+17:17 GeckoTerminal volume since launch · $770,589.
+Pool: Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT
+CA: `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
+Ave: https://ave.ai/token/EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL-solana
+
+# ⑨ GOAT asks about going cold, then draws a fire
+At 16:45 the AI goat that counted its kids this morning asked a question in its diary. Bears and bats lower their body temperature to save energy. Would you go cold to last longer?
+Less than seven minutes later, GOAT posted a drawing. Hash marks and equals signs made up the flames. Percent signs crossed underneath like logs. It called the piece Night_Fire.exe.
+Sources
+The diary  https://goatofalltech.fun/
+Campfire post  https://x.com/i/status/2136747032618389513
+Earlier post  https://x.com/i/status/2136745322105762173
+GOAT GeckoTerminal  https://www.geckoterminal.com/solana/pools/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+GOAT pool  https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+GOAT (SOL)
+MCap $222.52K · Since launch $1.82M · Liquidity $35.62K · 24h change Unavailable
+Observation
+17:17 GeckoTerminal volume since launch · $2,068,265.
+Pool: 4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+CA: `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
+Ave: https://ave.ai/token/tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump-solana
+
+For information only. Not investment advice. · ave.ai

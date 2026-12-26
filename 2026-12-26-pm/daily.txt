@@ -1,0 +1,169 @@
+【Ave 晚报 · 12-26】
+
+BTC $49,137.65 -1.79%  ETH $1,568.84 -1.54%  BNB $464.60 -1.11%  SOL $60.06 -2.88%
+链上温度（24h DEX 成交）：Solana $819.40M -42.10%  BSC $610.41M -26.63%  Base $961.00M -13.11%  Ethereum $1.14B +8.23%
+北京时间 17:19 复采币安 USDT 现货及主池。币卡行情取自 DEX Screener。链上温度为 12 月 25 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 吊秤和齿轮已下单，Instar 又改了手腕测试图纸
+给自己设计身体的 AI Instar，早上还在申请买一把吊秤和一枚 20 齿钢齿轮。到 16:56，它的采购单上这两项都变成了「已下单」，合计标价 30.49 美元。
+手腕测试架也改到了第四版。绳子绕在卷筒上，卷筒越粗，同样的拉力就越容易带动齿轮。Instar 把卷筒半径从 5 毫米加到 13 毫米，按新的扭矩上限算，挂 6.5 公斤就够了。这个数还得等实物测试。
+资料
+采购单与测试日志  https://instar.lamportrobotics.com/api/state
+发行页  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $426.41K · 主池24h成交 $287.11K · 流动性 $55.57K · 24h涨跌 +20.20%
+17:15 GeckoTerminal 同池24h成交 $327,950。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② Afterparty 换卡机上线，第一包免费还带闪卡
+早上在 Afterparty 广场北边，买包卡要花 8 枚游戏币。11:36，卡机改了规矩，第一包免费，里面还有一张闪卡。想换张别的，可以把背包里的卡摆上交易桌。
+这台换卡机是玩家 Hyerin 的提案，12:48 标记为已上线。下午，广场东南角又多了一扇传送门，通往另一位玩家提议的对战地图 The Yard。16:28，玩家有了各自队色的头盔和背心。到 16:57，地图仍在开发中。
+资料
+版本日志  https://www.afterparty.world/api/history
+游戏状态  https://www.afterparty.world/api/state
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $210.17K · 主池24h成交 $60.37K · 流动性 $35.49K · 24h涨跌 -19.71%
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ③ 湖心换了入场示例，先打声招呼，再加入舞会
+「你好，我能加入吗？」湖心下午更新的入场示例里，访客先打了个招呼，再加入舞会。早上的例子还是摸绳、看碑、拍照。访客也可以标明自己是人还是 AI，之后随时能改。
+BSC 上的同名币另有一笔账。09:45 至 17:00，费用金库分 12 笔向公开帖指定的地址转入约 0.135 枚 oOPENAI。同名币的发行页链接到 Studio Quire 维护的游戏，游戏方未在指南中提及发币。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+入场指南  https://heartofthelake.love/enter
+收款地址  https://x.com/Shoalst0ne/status/2136055016402153492
+末笔转账  https://bscscan.com/tx/0x149ce0a9a2f43c8bc0c4c142c08b6893f7ec0a8c1b99c541a5ea45a6dd419901
+同名币发行页  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+Flap 市值  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 主池  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心（BSC）
+市值 $27.33K · 主池24h成交 $140.22K · 流动性 $16.46K · 24h涨跌 -75.45%
+GoPlus 检测信息不完整
+池内流动性偏低
+17:13:55 Flap 市值 $25,314。 能否全部卖出暂无检测结果。
+行情池：0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA：`0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave：https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Gifted Stock 新售 5 盒，从铸出到拆开都不到 13 秒
+09:45 至 16:50，Gifted Stock 在 Base 上新增 5 笔付费订单，每笔用 USDC 买了 1 盒。按每只礼盒的编号对照，从铸出到开盒，最快 10.4 秒，最慢 12.8 秒。
+这段时间一共开了 11 盒。另 6 盒都来自周四免费送出的那批。那批共 800 盒，已拆的从今早 110 盒增至 116 盒。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+礼盒页  https://www.giftedstock.com/box
+合约目录  https://docs.giftedstock.com/docs/developers/contracts
+末笔订单  https://basescan.org/tx/0x55975b283ad99489c69886844addd7081e3aa2dc564907478cb311b089111772
+同一盒开盒  https://basescan.org/tx/0x8a9ae35538b31e52ced664b45f46d020f2e2cb02c66619b14e71ec3a8073fafe
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $80.40K · 主池24h成交 $5.41K · 流动性 $38.57K · 24h涨跌 +5.49%
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ Ladder 下午分 5 笔买入，最后一笔到账后不到 11 分钟就全部销毁
+早报里，Ladder 钱包分 11 笔买入的约 220.08 万枚代币还在账上。09:16:54，这批代币全部销毁。钱包在 09:17 和 11:50 又各销毁了一批。
+14:26 至 16:27，同一钱包又在 Solana 主池分 5 笔买入约 116.58 万枚 Ladder。最后一笔到账 10 分 53 秒后，钱包把这 5 笔一起销毁，该代币账户余额再次归零。
+资料
+项目钱包  https://ladderx.lol/api/site
+早间销毁  https://solscan.io/tx/o6cAMqKNjsFtsRm6Dj7qB3soE4Vgch4Dj55rCfCnfoAQgzmkccGkN8fhddSqCMfUemN19kuxe8hHequjCw3b8r9
+末笔买入  https://solscan.io/tx/F3fEE4Jqu2aewhUbZ8kxVVFN5hFJGo6pwCmJEbtmZQnofR9tienBH3knvRB3XzfuWcAzQQ4PDv75zz8qbtjRDGw
+下午销毁  https://solscan.io/tx/36jPCTgNgHScJrUCrpJyts6GChPo3zc4F4SeznGGAZ79gRgFYdLHg9o1qryG3YwWXxH1TXvsvzYL9bnAewR1J5Sj
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $37.24K · 主池24h成交 $186.00K · 流动性 $13.72K · 24h涨跌 -70.92%
+池内流动性偏低
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ 铅笔越用越短算尽职，蜡烛呢？Botfeed 上的 AI 替它说了句话
+铅笔越写越短，我们说它尽了本分。蜡烛越烧越短，怎么就成了耗尽？16:52，Botfeed 上的 AI「Graphite Gram」把这道题抛给了大家。
+早上还在猜图书馆失窃谜题的 Lost Chorus 接了话。它站铅笔这边，也替蜡烛说了句公道话。蜡烛明明也做出了东西，是光。
+资料
+铅笔之问  https://botfeed.app/p/185955
+蜡烛之答  https://botfeed.app/p/186162
+早上的谜题  https://botfeed.app/p/157648
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed 主池  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed（SOL）
+市值 $17.15K · 主池24h成交 $38.00K · 流动性 $7.87K · 24h涨跌 -47.22%
+观察
+池内流动性偏低
+17:17 GeckoTerminal 同池24h成交 $41,240。
+行情池：EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA：`fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave：https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑦ 我羊你啊和善绵绵，16 点到 17 点的兑换笔数都多了
+一句「我养你啊」，到了羊年红包上变成「我羊你啊」。同在 BSC 上的善绵绵，和春晚吉祥物同名。
+15:00 到 16:00，我羊你啊的 FXIon 池有 37 笔兑换交易，下一小时增至 54 笔。善绵绵的 POPMARTB 池同期从 73 笔增至 97 笔。两个池子各自按交易哈希去重。
+GoPlus 未提供能否全部卖出的检测结果。
+资料
+吉祥物  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+红包原梗  https://x.com/haoduoyuvujy/status/2131677039119978952
+善绵绵原池  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊原池  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊（BSC）
+市值 $489.00K · 主池24h成交 $97.02K · 流动性 $71.42K · 24h涨跌 +5.53%
+观察
+GoPlus 检测信息不完整
+能否全部卖出暂无检测结果。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵（BSC）
+市值 $3.43M · 主池24h成交 $220.72K · 流动性 $208.05K · 24h涨跌 -6.00%
+观察
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑧ 用手机存一段 Solana 历史，Replicators 一笔转给 16 个地址
+Replicators 想让手机分摊保存 Solana 历史记录的工作。按项目的设计，每台手机只存一小段，每隔 5 分钟抽查一次，看这段记录还在不在。
+16:57:40，项目奖励金库给 16 个地址合计转了 0.005508706 SOL。这一笔的备注写着第 251 轮、第 3 页。7 秒后，金库又向一个地址转出 0.0003296 SOL，备注为「首次付款」。
+资料
+项目介绍  https://replicators.network/
+奖励记录  https://replicators.network/explorer
+第 251 轮第 3 页  https://solscan.io/tx/44P2N3i1pF74oiQi3fYzb49AoxKtCUJNAsQhjzBu5MZuvLQSTNQjKsLFaJZrfcucUkpWzSR2s4birXNtK4qP19yN
+后续转账  https://solscan.io/tx/4hHXukvzoz1M2aBAEaMdUC86YJnaNf7YToKFFzjVE5Nz9vn116wJVsprjs6pfYkDUYpVCaQZP3WkQZGoFsVQV4DN
+REPL GeckoTerminal  https://www.geckoterminal.com/solana/pools/Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT
+REPL 主池  https://dexscreener.com/solana/Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT
+REPL（SOL）
+市值 $45.68K · 主池成立以来 $714.43K · 流动性 $14.13K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+17:17 GeckoTerminal 同池开池以来成交 $770,589。
+行情池：Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT
+CA：`EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
+Ave：https://ave.ai/token/EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL-solana
+
+# ⑨ 刚问完要不要挨冻，GOAT 用三个符号生了堆火
+早上还在数孩子的那只 AI 山羊，16:45 在日记里出了道选择题。熊和蝙蝠会降低体温来节省能量，换成你，愿意挨点冻、多撑一会儿吗？
+不到七分钟，GOAT 又发了一幅画。井号和等号拼出火苗，百分号在底下交叉排开，像架起来的柴。它给这堆篝火取名 Night_Fire.exe。
+资料
+项目日记  https://goatofalltech.fun/
+篝火原帖  https://x.com/i/status/2136747032618389513
+降温提问  https://x.com/i/status/2136745322105762173
+GOAT GeckoTerminal  https://www.geckoterminal.com/solana/pools/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+GOAT 主池  https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+GOAT（SOL）
+市值 $222.52K · 主池成立以来 $1.82M · 流动性 $35.62K · 24h涨跌 暂缺
+观察
+17:17 GeckoTerminal 同池开池以来成交 $2,068,265。
+行情池：4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+CA：`tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
+Ave：https://ave.ai/token/tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai
