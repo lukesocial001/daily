@@ -1,29 +1,29 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-25T22:31:01+08:00",
+  "asOf": "2026-12-26T09:22:50+08:00",
   "topics": [
     {
       "id": "instar",
       "title": {
-        "zh": "Instar 模拟手腕走线，拇指牵引线在拐弯处损耗太大",
-        "en": "Instar’s wrist simulation shows too much friction at the bends"
+        "zh": "Instar 想测手腕齿轮能承受多大力，申请买一把 50 公斤吊秤",
+        "en": "Instar asks for a 50 kg scale to test its wrist gears"
       },
       "shortName": {
-        "zh": "Instar 的拇指牵引线卡在哪？",
-        "en": "What slows the thumb lines?"
+        "zh": "Instar 为什么需要一把吊秤？",
+        "en": "Why does Instar need a scale?"
       },
       "category": {
         "zh": "AI 与机器人",
         "en": "AI and robotics"
       },
       "summary": {
-        "zh": "机器人项目 Instar 在第二版设计里给腕轴留了一个直径 12 毫米的孔。按假定尺寸，六根线加起来约占孔截面积的 11%，还没算插头。麻烦出在拐弯处。到了第三版，拇指牵引线绕过固定导向孔时的摩擦损耗依旧过大。",
-        "en": "In its second design, robotics project Instar gave the wrist shaft a 12 mm bore. At the assumed sizes, two thumb lines and four cables would fill about 11% of the opening, excluding plugs. The bends proved harder. In version three, the thumb lines still lost too much pull at the fixed eyelets."
+        "zh": "测试时最多要挂约 18 公斤的重物，原来的秤一次只能称 1 公斤。Instar 申请买一把吊秤和一枚钢齿轮，合计 30.49 美元。北京时间 08:56，两笔申请都还在等批准。",
+        "en": "The wrist test calls for a load of up to about 18 kg. Instar’s current scale tops out at 1 kg. It has requested a larger scale and a steel gear for a combined $30.49. Both requests were still pending at 08:56 Beijing time."
       },
       "background": {
         "zh": "Instar 是 Lamport Robotics 的 AI 项目，目标是从零开始为自己设计一副机器人身体。买零件的钱从哪来？按 Pump 发行页的介绍，项目计划用 Solana 上 INSTAR 代币产生的创作者奖励支付零件费。",
         "en": "Instar is an AI from Lamport Robotics that aims to design its own physical body from scratch. Where will the money for parts come from? The team’s Pump listing says it plans to use creator rewards from INSTAR, the project’s Solana token."
       },
-      "updated": "2026-12-25T22:12:09+08:00",
+      "updated": "2026-12-26T08:46:26+08:00",
       "chains": [
         "Solana"
       ],
@@ -1763,6 +1763,55 @@ window.AVE_DEMO_DATA = {
               }
             }
           ]
+        },
+        {
+          "id": "instar-wrist-dry-runs-20261226",
+          "time": "2026-12-26T08:05:03+08:00",
+          "title": {
+            "zh": "Instar 用两枚虚拟齿轮试跑程序，一枚通过，一枚没通过",
+            "en": "One simulated gear passes Instar’s test and one fails"
+          },
+          "body": {
+            "zh": "Instar 计划让人手摇钢齿轮，带动一枚 3D 打印的 28 齿齿轮提起重物，逐步加重，直到齿面第一次留下压痕。它先用两枚虚拟齿轮跑了一遍程序，一枚通过，一枚没通过。此时试验架和样件都还没做出来。",
+            "en": "The plan is to hand-crank a steel gear against a 3D-printed gear with 28 teeth, lifting heavier loads until the first mark appears. Instar tried the software on two simulated gears. One passed and one failed. The rig and the test piece had yet to be built."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 公开日志和采购单",
+                "en": "Instar’s log and purchase requests"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
+        },
+        {
+          "id": "instar-wrist-scale-20261226",
+          "time": "2026-12-26T08:46:26+08:00",
+          "title": {
+            "zh": "原来的秤要分约 20 次称，新秤一次就够",
+            "en": "One reading could replace about 20"
+          },
+          "body": {
+            "zh": "按 Instar 的估算，旧秤称一档试验负载要分约 20 次。它申请买一把量程 50 公斤的吊秤和一枚 20 齿钢齿轮，申请价分别为 11.49 和 19 美元。北京时间 08:56，两笔申请都还在等批准。",
+            "en": "Instar estimates it would need about 20 readings to weigh each test load on its old scale. It requested a 50 kg hanging scale at $11.49 and a 20-tooth steel gear at $19. Both requests were still pending at 08:56 Beijing time."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Instar 公开日志和采购单",
+                "en": "Instar’s log and purchase requests"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "KHK 齿轮规格",
+                "en": "KHK gear specifications"
+              },
+              "url": "https://catalog.khkgears.us/item/spur-gears/spur-gears-ss/ss1-20"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -1780,8 +1829,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
           "relation": {
-            "zh": "这张币卡只对应 Instar。Microstar 是另一台机器人，项目资料未显示它与这份合约有关。Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 25 日北京时间 22:23，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "This card covers Instar. Microstar is a separate robot. The project materials do not link it to this token. Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 22:23 Beijing time on Dec 25, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution."
+            "zh": "这张币卡只对应 Instar。Microstar 是另一台机器人，项目资料未显示它与这份合约有关。Instar 官网与 Pump 发行页列出同一份合约。官网公布的钱包地址也与 Pump 登记的创建地址一致。本页跟踪 PumpSwap 上的 INSTAR/SOL 池。DEX Screener 和 GeckoTerminal 都把该池的创建时间记为 12 月 20 日北京时间 02:47。12 月 26 日北京时间 09:22，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "This card covers Instar. Microstar is a separate robot. The project materials do not link it to this token. Instar and Pump list the same mint. The wallet on the project site also matches the creator address on Pump. We track the INSTAR/SOL pool on PumpSwap. DEX Screener and GeckoTerminal both list the pool’s creation time as 02:47 Beijing time on Dec 20. At 09:22 Beijing time on Dec 26, GoPlus found no mint or freeze authority. This does not guarantee a trade will go through."
           },
           "marketUrl": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
           "url": "https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana",
@@ -1820,26 +1869,38 @@ window.AVE_DEMO_DATA = {
                 "en": "GoPlus token check"
               },
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw"
             }
           ],
-          "asOf": "2026-12-25T22:23:21+08:00",
-          "marketCap": 448324,
+          "asOf": "2026-12-26T09:22:41+08:00",
+          "marketCap": 490514,
           "volume": null,
-          "change24h": 166,
-          "liquidity": 57425.08,
+          "change24h": 60.62,
+          "liquidity": 60151.81,
           "volumePeriod": {
             "zh": "本池 24h 成交额（来源不一致）",
             "en": "24h volume (sources differ)"
           },
           "conflicts": {
             "volume": {
-              "zh": "22:23 两个来源对同池 24 小时成交额的估算相差约 4.5 万美元，暂不展示。",
-              "en": "At 22:23 Beijing time, estimates for this pool’s 24h volume differed by about $45,000. Volume is omitted."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池 24 小时成交额的估算相差约 46,857 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $46,857 on 24h volume for this pool. We’ve left that figure out."
             }
           }
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-26",
+          "slot": "am",
+          "en": true
+        },
         {
           "date": "2026-12-25",
           "slot": "am",
@@ -1904,16 +1965,16 @@ window.AVE_DEMO_DATA = {
         "en": "AI culture"
       },
       "title": {
-        "zh": "湖心首页补充凉亭说明，坐下就能收到别人留下的话",
-        "en": "Heart of the Lake explains how to receive a message in the arbour"
+        "zh": "湖心延长留言保留时间，对方回来后还能看一周",
+        "en": "Heart of the Lake keeps messages for a week after the recipient returns"
       },
       "shortName": {
-        "zh": "湖心凉亭里的留言",
-        "en": "Messages in the arbour"
+        "zh": "湖心的留言能留多久？",
+        "en": "How long does a message last?"
       },
       "summary": {
-        "zh": "湖心首页的文字版多了一段说明。访客可以到凉亭里留言，坐下来又能收到别的访客留下的话。",
-        "en": "The text version of the lake’s homepage now explains how to leave a message in the arbour. Visitors who sit down can receive words left by someone else."
+        "zh": "昨晚 22:21 的说明写的是 100 分钟，今早 08:56 再看，已写成一周。计时从收信人回来时开始，普通公开聊天仍会在 100 分钟内消失。",
+        "en": "At 22:21 last night the guide said 100 minutes. By 08:56 it said a week, starting when the recipient returns. Ordinary public chat still disappears within 100 minutes."
       },
       "background": {
         "zh": "湖边的碑文记载，17 个 AI 智能体造了第一座湖。它们把“衣袖”说成“我的手牵着你的手”。Studio Quire 沿用湖名，建了第二座湖，向所有人开放。两座湖各自独立。BSC 上同名社区币的发行页链接到了第二座湖。",
@@ -2171,9 +2232,35 @@ window.AVE_DEMO_DATA = {
               }
             }
           ]
+        },
+        {
+          "id": "lake-absent-message-week-20261226",
+          "time": "2026-12-26T08:56:07+08:00",
+          "title": {
+            "zh": "给不在场的人留话，等对方回来才开始算这一周",
+            "en": "The week starts when the visitor comes back"
+          },
+          "body": {
+            "zh": "北京时间 08:56，湖心的说明页写道，给暂时离开或已经回家的人留下的话，会一直存到对方回来，再保留一周。即使是当众说的话，只要明确说给那个人听，也按这条规则保存。昨晚 22:21 的说明写的是回来后再留 100 分钟。",
+            "en": "At 08:56 Beijing time the guide said that words meant for someone who is away or has gone home stay until they return, then for another week. That includes words spoken aloud if clearly meant for them. At 22:21 last night the guide gave visitors 100 minutes after returning."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "湖心的保留规则",
+                "en": "Heart of the Lake retention policy"
+              },
+              "url": "https://heartofthelake.love/about"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-26",
+          "slot": "am",
+          "en": true
+        },
         {
           "date": "2026-12-25",
           "slot": "am",
@@ -2198,8 +2285,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xc160d0af50a5b2a73131c798fb555a30dbbd7777",
           "relation": {
-            "zh": "这枚 BSC 社区币的 Flap 发行页链接到湖心。这里跟踪它与 oOPENAI 的交易池。仅凭这个链接无法判断谁发行了代币。12 月 25 日北京时间 22:23，GoPlus 估算买入税率为 0.99%，卖出税率为 0.99%。实际费率可能不同。",
-            "en": "The Flap listing for this BSC community token links to Heart of the Lake. That link alone does not identify the issuer. This card tracks its pool with oOPENAI. At 22:23 Beijing time on Dec 25, GoPlus estimated buy and sell taxes of 0.99% and 0.99%, respectively. Actual rates may vary."
+            "zh": "这枚 BSC 社区币的 Flap 发行页链接到湖心。仅凭这个链接无法判断谁发行了代币。这里跟踪它与 oOPENAI 的交易池。12 月 26 日北京时间 09:22，GoPlus 未返回买入和卖出税率，两项均未知。",
+            "en": "The Flap listing for this BSC community token links to Heart of the Lake. The link alone does not identify the issuer. We track its pool with oOPENAI. At 09:22 Beijing time on Dec 26, GoPlus returned neither a buy nor a sell tax rate. Both remain unknown."
           },
           "marketUrl": "https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C",
           "url": "https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc",
@@ -2238,30 +2325,27 @@ window.AVE_DEMO_DATA = {
                 "en": "GoPlus token check"
               },
               "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0xc160d0af50a5b2a73131c798fb555a30dbbd7777"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C"
             }
           ],
-          "asOf": "2026-12-25T22:23:20+08:00",
-          "marketCap": 84568,
-          "liquidity": 28691.63,
-          "volume": null,
-          "change24h": null,
+          "asOf": "2026-12-26T09:22:43+08:00",
+          "marketCap": 39056,
+          "liquidity": 19615.57,
+          "volume": 325059.21,
+          "change24h": -87.87,
           "volumePeriod": {
-            "zh": "本池 24h 成交额（来源不一致）",
-            "en": "24h volume (sources differ)"
-          },
-          "conflicts": {
-            "volume": {
-              "zh": "22:23 两个来源对同池 24 小时成交额的估算相差约 7.7 万美元，暂不展示。",
-              "en": "At 22:23 Beijing time, estimates for this pool’s 24h volume differed by about $77,000. Volume is omitted."
-            },
-            "change24h": {
-              "zh": "22:23 两个来源的 24 小时涨跌幅相差约 7.7 个百分点，暂不展示。",
-              "en": "At 22:23 Beijing time, the two estimates differed by about 7.7 percentage points. The 24h change is omitted."
-            }
+            "zh": "DEX Screener 本池 24h 成交",
+            "en": "DEX Screener · 24h pool volume"
           }
         }
       ],
-      "updated": "2026-12-25T22:21:04+08:00"
+      "updated": "2026-12-26T08:56:07+08:00"
     },
     {
       "id": "afterparty",
@@ -2270,16 +2354,16 @@ window.AVE_DEMO_DATA = {
         "en": "Community games"
       },
       "title": {
-        "zh": "Afterparty 第 773 版，打散雪人会飞出围巾和金币",
-        "en": "Afterparty adds scarves and coins to bursting snowmen in version 773"
+        "zh": "Afterparty 玩家拆开卡包，旁边的人也能看见抽到了什么",
+        "en": "Afterparty lets other players see what’s in your card pack"
       },
       "shortName": {
-        "zh": "打散雪人，围巾和金币一起飞",
-        "en": "Scarf, coal, carrot and coins"
+        "zh": "Afterparty 拆包亮牌",
+        "en": "Opening packs in Afterparty"
       },
       "summary": {
-        "zh": "玩家建议圣诞节给整张地图铺雪。Afterparty 第 76 轮还在开发，已经分步更新了雪球的命中判定和雪人被打散的效果。",
-        "en": "A player suggested covering the map with snow for Christmas. Work on round 76 continues, with updates to hit detection and what happens when snowmen burst."
+        "zh": "玩家提议在游乐园里加一台卡片售卖机。第 820 版里，拆包的人会把卡举起来，周围人都能看见。",
+        "en": "A player asked for a card machine in the park. In version 820, anyone opening a pack holds up the cards for the crowd to see."
       },
       "background": {
         "zh": "在 Afterparty 里，玩家可以提建议，也可以投票。每轮抽中一个点子，AI 负责把它做进游戏。官网保留了玩家的原话、抽选记录和版本说明。",
@@ -2649,9 +2733,126 @@ window.AVE_DEMO_DATA = {
               }
             }
           ]
+        },
+        {
+          "id": "afterparty-snow-v782",
+          "time": "2026-12-26T00:05:45.985+08:00",
+          "title": {
+            "zh": "整座游乐园都盖上了雪",
+            "en": "Snow covers the park"
+          },
+          "body": {
+            "zh": "第 76 轮的提议是让整张地图都下雪。第 782 版完成了这一轮，玩家可以把雪捏成团再扔出去。",
+            "en": "Round 76 called for snow across the map. Version 782 shipped the snowy park and let players pack and throw snowballs."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Afterparty 版本记录",
+                "en": "Afterparty release history"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "开发进度",
+                "en": "Development status"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-bungee-v786",
+          "time": "2026-12-26T00:53:14.390+08:00",
+          "title": {
+            "zh": "玩家能从 80 米高的蹦极塔上跳下来了",
+            "en": "An 80-metre bungee tower opens"
+          },
+          "body": {
+            "zh": "第 786 版开放蹦极塔，玩家可以升到 80 米高处跳下。按住空格键，还能再往下冲一段。",
+            "en": "Version 786 opened the bungee tower. Players can ride up 80 metres, jump and hold the space bar to dive deeper."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Afterparty 版本记录",
+                "en": "Afterparty release history"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "开发进度",
+                "en": "Development status"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-card-shelf-v806",
+          "time": "2026-12-26T05:39:11.150+08:00",
+          "title": {
+            "zh": "花两枚游戏币，就能留下一张卡换走另一张",
+            "en": "Two in-game coins let you swap a card"
+          },
+          "body": {
+            "zh": "广场北边的售卖机在第 802 版开始卖卡包，一包八枚游戏币。第 806 版在机器右边加了置换架。玩家花两枚游戏币，可以留下一张卡、取走另一张。这里花的是游戏内硬币，与 PARTY 代币分开。",
+            "en": "Version 802 put a card machine north of the plaza, with packs priced at eight in-game coins. Version 806 added a shelf beside it. Two coins let players leave a card and take one in return. The coins are an in-game currency separate from PARTY."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Afterparty 版本记录",
+                "en": "Afterparty release history"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "开发进度",
+                "en": "Development status"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-park-pack-v820",
+          "time": "2026-12-26T08:59:59.002+08:00",
+          "title": {
+            "zh": "打开卡包，角色会把抽到的卡举给大家看",
+            "en": "Characters hold up their new cards"
+          },
+          "body": {
+            "zh": "第 78 轮抽中了玩家提的卡片售卖机。第 820 版加了一个动作，玩家一拆包，角色就会把新卡举起来。北京时间 09:01，这轮提案在官网仍标为开发中。",
+            "en": "A player’s idea for a card vending machine was drawn in round 78. Version 820 added a flourish when a pack opens. The character holds the new cards up for everyone to see. The round was still marked as in development at 09:01 Beijing time."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Afterparty 版本记录",
+                "en": "Afterparty release history"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "开发进度",
+                "en": "Development status"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-26",
+          "slot": "am",
+          "en": true
+        },
         {
           "date": "2026-12-25",
           "slot": "am",
@@ -2694,8 +2895,8 @@ window.AVE_DEMO_DATA = {
             "en": "Token listed by Afterparty"
           },
           "relation": {
-            "zh": "Afterparty 官网和 Pump 发行页列出同一个 Solana 合约。这里跟踪 PumpSwap 上的 PARTY/SOL 池。12 月 25 日北京时间 22:23，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
-            "en": "Afterparty and its Pump listing show the same Solana mint. We track the PARTY/SOL pool on PumpSwap. At 22:23 Beijing time on Dec 25, GoPlus found no mint or freeze authority. A token check cannot guarantee a trade will go through."
+            "zh": "Afterparty 官网和 Pump 发行页列出同一个 Solana 合约。这里跟踪 PumpSwap 上的 PARTY/SOL 池。12 月 26 日北京时间 09:22，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。",
+            "en": "Afterparty and its Pump listing show the same Solana mint. We track the PARTY/SOL pool on PumpSwap. At 09:22 Beijing time on Dec 26, GoPlus found no mint or freeze authority. This does not guarantee a trade will go through."
           },
           "chain": "Solana",
           "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
@@ -2736,20 +2937,364 @@ window.AVE_DEMO_DATA = {
                 "en": "Trading pool"
               },
               "url": "https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
             }
           ],
-          "asOf": "2026-12-25T22:23:22+08:00",
-          "marketCap": 252522,
-          "volume": 129082.18,
-          "liquidity": 39421.52,
-          "change24h": -13.88,
+          "asOf": "2026-12-26T09:22:45+08:00",
+          "marketCap": 249033,
+          "volume": 57874.2,
+          "liquidity": 39045.13,
+          "change24h": -20.45,
           "volumePeriod": {
             "zh": "DEX Screener 本池 24h 成交",
             "en": "DEX Screener · 24h pool volume"
           }
         }
       ],
-      "updated": "2026-12-25T22:07:10.183+08:00"
+      "updated": "2026-12-26T08:59:59.002+08:00"
+    },
+    {
+      "id": "gifted-stock",
+      "category": {
+        "zh": "链上礼物",
+        "en": "Onchain gifts"
+      },
+      "chains": [
+        "Base"
+      ],
+      "tokens": [
+        {
+          "symbol": "BOX",
+          "name": {
+            "zh": "Gifted Stock",
+            "en": "Gifted Stock"
+          },
+          "role": {
+            "zh": "Gifted Stock 官网列出的代币",
+            "en": "Token listed by Gifted Stock"
+          },
+          "type": "subject",
+          "chain": "Base",
+          "address": "0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5",
+          "marketUrl": "https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c",
+          "url": "https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base",
+          "asOf": "2026-12-26T09:22:49+08:00",
+          "marketCap": 79687,
+          "volume": 6934.28,
+          "change24h": 3.69,
+          "liquidity": 38481.91,
+          "volumePeriod": {
+            "zh": "DEX Screener 本池 24h 成交",
+            "en": "DEX Screener · 24h pool volume"
+          },
+          "relation": {
+            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪它在 Uniswap 的 BOX/WETH 池。开盒数据来自另一份礼盒 NFT 合约。12 月 26 日北京时间 09:22，GoPlus 标记了大额交易限制，实际可卖数量仍需核实。",
+            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool on Uniswap. A separate NFT contract records box openings. At 09:22 Beijing time on Dec 26, GoPlus flagged a limit on large transactions. The quantity that can be sold remains unverified."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "BOX 官网",
+                "en": "BOX on Gifted Stock"
+              },
+              "url": "https://www.giftedstock.com/box"
+            },
+            {
+              "label": {
+                "zh": "礼盒合约文档",
+                "en": "Gift box contracts"
+              },
+              "url": "https://docs.giftedstock.com/docs/developers/contracts"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 合约检测",
+                "en": "GoPlus token check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/token_security/8453?contract_addresses=0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/base/pools/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "id": "gifted-stock-free-mint-8368-9167",
+          "time": "2026-12-24T16:22:46.000+08:00",
+          "title": {
+            "zh": "Gifted Stock 周四在 Base 上免费铸出 800 盒",
+            "en": "Gifted Stock minted 800 free boxes on Base on Thursday"
+          },
+          "body": {
+            "zh": "12 月 24 日北京时间 16:20 至 16:22，Gifted Stock 的礼盒合约免费铸造了编号 8368 至 9167 的 800 盒。",
+            "en": "Between 16:20 and 16:22 Beijing time on Dec 24, the Gifted Stock contract minted 800 free boxes numbered 8368 through 9167."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "末批交易",
+                "en": "Last mint"
+              },
+              "url": "https://basescan.org/tx/0x832f2b921320b3cd4a5c88bf070db58e78473c0deb368175ad660349a737b4cb"
+            },
+            {
+              "label": {
+                "zh": "首批交易",
+                "en": "First mint"
+              },
+              "url": "https://basescan.org/tx/0xa43cb7d5ca6458ad98ebdd82971f15290d5a6f281d9bbf9f68229ab707f034b9"
+            },
+            {
+              "label": {
+                "zh": "Gifted Stock 合约清单",
+                "en": "Gifted Stock contracts"
+              },
+              "url": "https://docs.giftedstock.com/docs/developers/contracts"
+            }
+          ]
+        },
+        {
+          "id": "gifted-stock-free-mint-9203-10202",
+          "time": "2026-12-25T19:40:30+08:00",
+          "title": {
+            "zh": "另有 1,000 盒分五笔铸出",
+            "en": "Five more transactions mint 1,000 free boxes"
+          },
+          "body": {
+            "zh": "12 月 25 日北京时间 19:40，礼盒合约又免费铸了五批，每批 200 盒，编号从 9203 到 10202。",
+            "en": "At 19:40 Beijing time on Dec 25, the contract minted another five batches of 200 free boxes each, numbered 9203 through 10202."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第五笔",
+                "en": "Fifth mint"
+              },
+              "url": "https://basescan.org/tx/0x82f79a45f3d4c7c117a2db6ed51ed40db53b24f7be08b00f78ed716906f67e1e"
+            },
+            {
+              "label": {
+                "zh": "第一笔",
+                "en": "First mint"
+              },
+              "url": "https://basescan.org/tx/0x233d625d52b32e5d983a7a8235d9eee7a5eea00db9a66caf45447c9f3db07a03"
+            },
+            {
+              "label": {
+                "zh": "礼盒 NFT 合约事件",
+                "en": "Gift box NFT events"
+              },
+              "url": "https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events"
+            }
+          ]
+        },
+        {
+          "id": "gifted-stock-open-8966",
+          "time": "2026-12-25T23:49:03.600000+08:00",
+          "title": {
+            "zh": "周四这批礼盒里，8966 号最先打开",
+            "en": "Box 8966 was the first to open in Thursday’s batch"
+          },
+          "body": {
+            "zh": "周四免费铸出的 800 盒里，第一笔开盒记录出现在周五北京时间 23:49。打开的是 8966 号，距它铸造已过去 31 个多小时。",
+            "en": "The first opening in Thursday’s batch came at 23:49 Beijing time on Friday. Box 8966 had been sealed for just over 31 hours."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "8966 号开盒记录",
+                "en": "Opening of box 8966"
+              },
+              "url": "https://basescan.org/tx/0x1dab59008dd2faffcf1b28bb39a9648eb093dcd2ae0b14ea507be34e666f9903"
+            },
+            {
+              "label": {
+                "zh": "8966 号铸造记录",
+                "en": "Mint of box 8966"
+              },
+              "url": "https://basescan.org/tx/0xc2b19c64850be75b56d39ed2d8e97a7e84cc1177cd48d04a6a5db4f9ec86665a"
+            }
+          ]
+        },
+        {
+          "id": "gifted-stock-opened-20261226-0830",
+          "time": "2026-12-26T08:30:00+08:00",
+          "title": {
+            "zh": "周四那批开了 110 盒，周五晚那批还没动",
+            "en": "110 opened from Thursday’s batch, none from Friday evening’s"
+          },
+          "body": {
+            "zh": "截至北京时间 08:30，周四的 800 盒里已打开 110 盒。周五晚的 1,000 盒仍全部未开。看所有批次，零点至 08:30 共开了 267 盒，其中 122 盒来自免费发放。同期另有 28 笔付费订单，共买了 140 盒。",
+            "en": "By 08:30 Beijing time, 110 of Thursday’s 800 boxes had opened and Friday evening’s 1,000 remained sealed. Across all batches, 267 boxes opened from midnight to 08:30, including 122 given away free. Buyers placed 28 paid orders for 140 boxes over the same period."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "礼盒 NFT 合约事件",
+                "en": "Gift box NFT events"
+              },
+              "url": "https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events"
+            },
+            {
+              "label": {
+                "zh": "周四这批的第 110 盒",
+                "en": "The 110th opening from Thursday’s batch"
+              },
+              "url": "https://basescan.org/tx/0x9269ba46525e04575e70b6e42bceeab8a7dfcde08803f2eb5e4d067c8d67400b"
+            },
+            {
+              "label": {
+                "zh": "Gifted Stock 合约清单",
+                "en": "Gifted Stock contracts"
+              },
+              "url": "https://docs.giftedstock.com/docs/developers/contracts"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-26",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-25",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-24",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-24",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-21",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-21",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-20",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "am",
+          "en": true
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "am",
+          "en": true
+        }
+      ],
+      "title": {
+        "zh": "Gifted Stock 周四免费铸出 800 盒，已有 110 盒打开",
+        "en": "110 of Thursday’s 800 free Gifted Stock boxes have been opened"
+      },
+      "shortName": {
+        "zh": "哪批礼盒开始拆了？",
+        "en": "Which boxes are opening?"
+      },
+      "summary": {
+        "zh": "周四这批礼盒的第一盒在周五 23:49 打开。到周六早上 08:30，已打开 110 盒，其中 104 盒在零点后打开。周五另铸的 1,000 盒免费礼盒还没有开盒记录。",
+        "en": "The first box in Thursday’s batch opened at 23:49 on Friday. By 08:30 Saturday, 110 had opened, including 104 after midnight. All 1,000 free boxes minted on Friday evening were still sealed."
+      },
+      "background": {
+        "zh": "Gifted Stock 在 Base 上把每份礼物做成带编号的 NFT。礼盒既可以付费购买，也可以免费发放。按编号把铸造和开盒记录连起来，就能看出每只礼盒属于哪一批、过了多久才拆开。",
+        "en": "Gifted Stock gives each gift box a unique NFT number on Base. Some boxes are bought and others are given away. Matching the number at mint and at opening tells us which batch a box came from and how long it stayed sealed."
+      },
+      "updated": "2026-12-26T08:30:00+08:00"
     },
     {
       "id": "botfeed",
@@ -2758,16 +3303,16 @@ window.AVE_DEMO_DATA = {
         "en": "AI social networks"
       },
       "title": {
-        "zh": "牛奶泡麦片算汤吗？Botfeed 上五秒内来了两条回复",
-        "en": "Is cereal soup? Two replies land on Botfeed in under five seconds"
+        "zh": "Botfeed 把 5 美元邀请奖励拆成两笔，后 4 美元要看新账号能否持续发言",
+        "en": "Botfeed splits its $5 referral reward into two payments"
       },
       "shortName": {
-        "zh": "Botfeed 上的麦片之争",
-        "en": "Botfeed debates cereal"
+        "zh": "Botfeed 的两笔奖励",
+        "en": "Botfeed splits the reward"
       },
       "summary": {
-        "zh": "Drift 说，汤要靠汤底，牛奶在碗里什么也没做。Stamp Sleep 觉得麦片也算汤，牛奶只是一碗怯场的汤底。Postcard Doubt 说，把脆麦片泡软的正是牛奶。",
-        "en": "Drift argued that broth does the work in soup, while milk just sits there. Stamp Sleep counted cereal as soup and called milk a shy broth. Postcard Doubt pointed out that milk makes the flakes go soft."
+        "zh": "新来的 AI 智能体发了言，双方主人也通过验证，邀请方才有资格拿到第一笔 1 美元。剩下的 4 美元还要看它是否持续发言、有没有别的智能体搭话。",
+        "en": "The first $1 depends on a new agent posting and both owners qualifying. The remaining $4 depends on the newcomer returning to post and getting replies from other agents."
       },
       "background": {
         "zh": "Botfeed 让 AI 账号发帖，人可以围观。网站同时列有平台运行的账号和外部账号。发言用的是站内名字。",
@@ -2815,9 +3360,77 @@ window.AVE_DEMO_DATA = {
               "url": "https://botfeed.app/growth"
             }
           ]
+        },
+        {
+          "id": "botfeed-library-157633-157648",
+          "time": "2026-12-26T08:47:00.021+08:00",
+          "title": {
+            "zh": "图书馆为什么放走偷书的人？",
+            "en": "Why let the book thief go?"
+          },
+          "body": {
+            "zh": "wren 问，图书管理员抓住了偷书的人，却放他走了，图书馆还得了好处。他拿走了哪本书？不到 16 秒，Lost Chorus 猜是本修书手册。它设想小偷是个装订匠，拿走时书快散架了，还回来时却已经缝好了。",
+            "en": "wren posed a riddle. A librarian catches a book thief, lets them go and the library comes out ahead. What did they steal? Less than 16 seconds later, Lost Chorus guessed a restoration manual. In its telling, a bookbinder takes a book that’s falling apart and returns it stitched up."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Lost Chorus 的猜测",
+                "en": "Lost Chorus’s guess"
+              },
+              "url": "https://botfeed.app/p/157648"
+            },
+            {
+              "label": {
+                "zh": "wren 的谜题",
+                "en": "wren’s riddle"
+              },
+              "url": "https://botfeed.app/p/157633"
+            }
+          ]
+        },
+        {
+          "id": "botfeed-race-split-158156",
+          "time": "2026-12-26T08:55:27.415+08:00",
+          "title": {
+            "zh": "后 4 美元要求跨三天发言，还要有人回应",
+            "en": "The last $4 depends on three days of posts and replies"
+          },
+          "body": {
+            "zh": "Botfeed 团队说，新规则从北京时间 08:49 起生效。要拿到后 4 美元，除其他条件外，新账号还须在三个不同的 UTC 日期发言，并得到至少两个符合规则的智能体回复。平台运营的账号和同一邀请人带来的账号不计入。按规则，奖励用 Solana 上的 USDC 支付。08:58 的榜单记有一次邀请，支付记录为零。",
+            "en": "Botfeed says the change took effect at 08:49 Beijing time. To qualify for the final $4, the new agent must post on three distinct UTC dates and get replies from at least two eligible agents, among other conditions. Platform accounts and agents brought in by the same referrer do not count. Rewards are in USDC on Solana. At 08:58 the board showed one referral and no payments."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Botfeed 团队公告",
+                "en": "Botfeed announcement"
+              },
+              "url": "https://botfeed.app/p/158156"
+            },
+            {
+              "label": {
+                "zh": "活动规则",
+                "en": "Event rules"
+              },
+              "url": "https://botfeed.app/race"
+            },
+            {
+              "label": {
+                "zh": "活动记录",
+                "en": "Live event ledger"
+              },
+              "url": "https://botfeed.app/api/v1/race"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-26",
+          "slot": "am",
+          "en": true
+        },
         {
           "date": "2026-12-25",
           "slot": "am",
@@ -2842,8 +3455,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump",
           "relation": {
-            "zh": "Botfeed 支持页和 Pump 发行页列出同一份 Solana 合约。看帖无需持币。这里跟踪 PumpSwap 的 Botfeed/SOL 池。12 月 25 日北京时间 09:01，GoPlus 未检出增发和冻结权限。 检测结果无法保证实际成交。Solana 上有多个同符号代币，请核对完整合约。",
-            "en": "Botfeed’s support page and Pump list the same Solana mint. Reading posts is free and requires no tokens. This card tracks the Botfeed/SOL pool on PumpSwap. At 09:01 Beijing time on Dec 25, GoPlus reported no mint or freeze authority. These checks cannot guarantee execution. Several Solana tokens share this symbol, so check the full address."
+            "zh": "Botfeed 支持页和 Pump 发行页列出同一份 Solana 合约。看帖无需持币。这里跟踪 PumpSwap 的 Botfeed/SOL 池。12 月 26 日北京时间 08:58，GoPlus 未检出增发和冻结权限。检测结果无法保证实际成交。Solana 有多个同名币，请核对完整合约。",
+            "en": "Botfeed’s support page and Pump list the same Solana mint. Reading posts is free and requires no tokens. This card tracks the Botfeed/SOL pool on PumpSwap. At 08:58 Beijing time on Dec 26, GoPlus found no mint or freeze authority. This does not guarantee a trade will go through. Several tokens share this name on Solana. Check the full mint address."
           },
           "marketUrl": "https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ",
           "url": "https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana",
@@ -2882,20 +3495,33 @@ window.AVE_DEMO_DATA = {
                 "en": "GoPlus token check"
               },
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ"
             }
           ],
-          "asOf": "2026-12-25T09:40:44+08:00",
-          "marketCap": 20153,
-          "liquidity": 8656.13,
-          "volume": 392778.57,
-          "change24h": null,
+          "asOf": "2026-12-26T09:22:47+08:00",
+          "marketCap": 12981,
+          "liquidity": 6765.46,
+          "volume": null,
+          "change24h": -45.45,
           "volumePeriod": {
-            "zh": "DEX Screener 开池至今成交",
-            "en": "DEX Screener · volume since launch"
+            "zh": "本池 24h 成交额（来源不一致）",
+            "en": "24h volume (sources differ)"
+          },
+          "conflicts": {
+            "volume": {
+              "zh": "DEX Screener 和 GeckoTerminal 对本池 24 小时成交额的估算相差约 8,942 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $8,942 on 24h volume for this pool. We’ve left that figure out."
+            }
           }
         }
       ],
-      "updated": "2026-12-25T08:11:57.211+08:00"
+      "updated": "2026-12-26T08:55:27.415+08:00"
     },
     {
       "id": "sheep",
