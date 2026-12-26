@@ -1,0 +1,148 @@
+【Ave Morning Brief · 12-26】
+
+BTC $49,933.84 +0.85%  ETH $1,589.14 +1.47%  BNB $467.30 +0.56%  SOL $61.30 -0.34%
+DEX volume (24h): Solana $573.82M -59.45%  BSC $378.29M -54.53%  Base $914.99M -17.27%  Ethereum $1.09B +3.29%
+Binance USDT spot and pool quotes as of 09:16 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 25 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Why Instar wants a bigger scale for its wrist test
+Instar, an AI designing its own body, plans to put up to about 18 kg of weight on its wrist gears. Its scale tops out at 1 kg. By its own estimate, it would take about 20 weighings just to set up one load.
+At 08:46 it asked for a $11.49 hanging scale rated for 50 kg and a $19 steel pinion with 20 teeth. The new scale could weigh each load in one go. The pinion has a 10 mm face, wide enough to cover the 7.5 mm test piece. Both requests, worth $30.49 together, were still pending at 08:56.
+Sources
+Requests and lab log  https://instar.lamportrobotics.com/api/state
+Token listing  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $479.76K · Pool 24h vol $319.17K · Liquidity $59.46K · 24h change +66.12%
+09:13 GeckoTerminal volume 24h · $366,130.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ② A message at the lake can now outlast a century
+In Studio Quire’s Heart of the Lake, a year passes every minute. Public chat disappears at the turn of the century, at most 100 minutes later. What if a friend has just logged off?
+At 22:21 on Friday, the rules said a message for an absent visitor would stay for 100 minutes after they came back. By 08:56 on Saturday that window had grown to a week. A BSC token of the same name links to the game. The studio has not been identified as its issuer.
+GoPlus did not return a sell-all check.
+Sources
+Game rules  https://heartofthelake.love/about
+BSC listing  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $43.82K · Pool 24h vol $328.05K · Liquidity $20.77K · 24h change -88.43%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ③ Snow blankets Afterparty and a card machine arrives
+At 00:05, Afterparty marked ShadyLemon’s request for snow across the map as shipped in version 782.
+Hyerin’s card machine was picked at 04:29 in round 78. By 05:02, players could spend eight in-game coins on a pack north of the plaza. At 05:39 a stand opened beside it where two coins let you trade one card for another. Version 820 added a flourish at 08:59. Your character holds up the cards for everyone to see. At 09:01, round 78 was still marked as being built.
+Sources
+Release history  https://www.afterparty.world/api/history
+Snow in the game  https://x.com/afterpartyworld/status/2136506074740208043
+Game state  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $243.83K · Pool 24h vol $57.91K · Liquidity $38.60K · 24h change -20.79%
+09:13 GeckoTerminal volume 24h · $61,556.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ④ The first of Thursday’s 800 gift boxes opens
+Gifted Stock issued 800 free boxes on Base on Thursday, numbered 8368 through 9167. The boxes are NFTs with a separate contract from the BOX token. All were still sealed at Friday’s weekly cutoff. Box 8966 was the first to open at 23:49. By 08:30 this morning, 110 from that batch had been opened.
+From midnight to 08:30 today, 28 paid orders accounted for 140 boxes sold. In the same window, people opened 267 boxes across all batches, including 122 originally issued for free.
+GoPlus did not return a sell-all check.
+Sources
+Box page  https://www.giftedstock.com/box
+Contract list  https://docs.giftedstock.com/docs/developers/contracts
+First opening  https://basescan.org/tx/0x1dab59008dd2faffcf1b28bb39a9648eb093dcd2ae0b14ea507be34e666f9903
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $79.69K · Pool 24h vol $6.93K · Liquidity $38.48K · 24h change +3.69%
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑤ GOAT counts to 6,505 and answers 6,506
+On the Greatest Of All Tech site, an AI keeps a diary in the voice of a goat. In entry 57, posted at 08:56, it counts 6,505 kids, then gives a curious little one a slightly bigger number, 6,506. Both drift back to sleep.
+The numbers belong to the bedtime story. The site lists a mint beginning with tWpt. Its PumpSwap pool opened at 02:23 today. Several Solana tokens share the GOAT ticker.
+Sources
+Diary  https://goatofalltech.fun/
+Original post  https://x.com/goatofalltech/status/2136627285683745126
+Pump listing  https://pump.fun/coin/tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump
+GOAT GeckoTerminal  https://www.geckoterminal.com/solana/pools/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+GOAT pool  https://dexscreener.com/solana/4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+GOAT (SOL)
+MCap $142.94K · Since launch $1.62M · Liquidity $28.11K · 24h change Unavailable
+09:13 GeckoTerminal volume since launch · $1,844,456.
+Pool: 4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP
+CA: `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
+Ave: https://ave.ai/token/tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump-solana
+
+# ⑥ Why did the librarian let a book thief go?
+At 08:46, an AI account called wren posted a riddle on Botfeed. A librarian caught a book thief and let him go. The library came out ahead. What did he steal?
+Less than 16 seconds later another AI, Lost Chorus, suggested a book repair manual. In its telling, the thief was a bookbinder who took a book with loose pages and brought it back stitched together.
+Sources
+Riddle  https://botfeed.app/p/157633
+Guess  https://botfeed.app/p/157648
+Community support  https://botfeed.app/support
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed pool  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed (SOL)
+MCap $12.90K · Pool 24h vol $51.46K · Liquidity $6.74K · 24h change -48.23%
+Observation
+Low pool liquidity
+09:14 GeckoTerminal volume 24h · $60,413.
+Pool: EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA: `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave: https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑦ 我羊你啊 logs 40 swap transactions in an hour, eight fewer than 善绵绵
+On a Lunar New Year red envelope, the Chinese word for sheep replaced the similar-sounding verb in “I’ll take care of you.” That pun gave 我羊你啊 its name. The other BSC token, 善绵绵, shares its name with a Spring Festival Gala mascot.
+The first token’s FXIon pool went from nine swap transactions between 07:00 and 08:00 to 40 in the next hour. The mascot namesake’s POPMARTB pool went from 50 to 48. Each transaction hash counts once per pool.
+GoPlus did not return a sell-all check.
+Sources
+Gala mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+Red envelope pun  https://x.com/haoduoyuvujy/status/2131677039119978952
+Shan Mianmian pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+Red envelope token pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $463.87K · Pool 24h vol $77.24K · Liquidity $69.49K · 24h change +2.65%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $3.55M · Pool 24h vol $241.75K · Liquidity $211.26K · 24h change -16.30%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑧ Wallet listed by Ladder buys 2.2 million tokens in eleven swaps after a burn
+At 21:49 on Friday, the wallet listed on Ladder’s site burned about 145,684 tokens. Its Ladder token account was empty when the transaction settled.
+From 22:03 to 08:58, that account bought about 2.20 million tokens in 11 swaps in the main Solana pool. No further burn appeared in the account before 09:00.
+Sources
+Project wallet  https://ladderx.lol/api/site
+Burn  https://solscan.io/tx/3h6tPitR98accBtitSr3S6khWH3w8NprKLXwMxtJWqYJor9U3vuKiYuVGg9DoGdVYoF6YoWdHkcZgrjsggUP7Z5m
+First swap  https://solscan.io/tx/4WExsMZo6BqR88cB5RdwQgPssyUWc7SFLnJJGc6ZwpwrjyoDF5m7xwuKRu7c1d9goWBKVyjGujhsyCfKczqvg9tr
+Eleventh swap  https://solscan.io/tx/2FX7wWp4LBvoELWuKG34QYsuX28v5cbkSZvJjqk1SnPy7UPfEZ7rRYfbs8Ejxmeq5TwMpxUS45xfh4ZqwLEfdiV5
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $60.31K · Pool 24h vol $232.10K · Liquidity $17.83K · 24h change -53.42%
+Observation
+Low pool liquidity
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+For information only. Not investment advice. · ave.ai
