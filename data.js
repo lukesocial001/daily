@@ -1,5 +1,5 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-27T17:23:19+08:00",
+  "asOf": "2026-12-27T22:28:20+08:00",
   "topics": [
     {
       "id": "gmc-bsc",
@@ -70,14 +70,14 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0x4474958a1452950448cc8d959a6aadd3d4e02ce9"
             }
           ],
-          "asOf": "2026-12-27T17:22:53+08:00",
-          "marketCap": 5435188,
-          "liquidity": 210265.43,
-          "volume": 1053121.77,
+          "asOf": "2026-12-27T22:22:14+08:00",
+          "marketCap": 2126,
+          "liquidity": 4173.83,
+          "volume": 1338354.14,
           "change24h": null,
           "relation": {
-            "zh": "这枚 GMC 与 USDT 配对。发行页引用了币安与不丹合作的旧帖。原帖未提及这份合约。12 月 27 日北京时间 17:14，GoPlus 估算买入税率为 0%，卖出税率为 1%。实际费率可能不同。本卡市值取自 DEX Screener。Flap 在 17:15:20 的估算约为 715.0 万美元，两次估值的时间不同。",
-            "en": "This GMC trades against USDT. Its listing links to a Binance post about plans in Bhutan. The post does not mention this contract. At 17:14 Beijing time on Dec 27, GoPlus estimated a 0% buy tax and a 1% sell tax. Actual rates may differ. The card uses the DEX Screener market cap. Flap estimated $7.15 million at 17:15:20, an earlier reading."
+            "zh": "这枚 GMC 与 USDT 配对。发行页引用了币安与不丹合作的旧帖。原帖未提及这份合约。12 月 27 日北京时间 22:22，GoPlus 估算买入税率为 0%，卖出税率为 1%。实际费率可能不同。本卡市值取自 DEX Screener。",
+            "en": "This GMC trades against USDT. Its listing links to a Binance post about plans in Bhutan. The post does not mention this contract. At 22:22 Beijing time on Dec 27, GoPlus estimated a 0% buy tax and a 1% sell tax. Actual rates may differ. The card uses the DEX Screener market cap."
           },
           "volumePeriod": {
             "zh": "DEX Screener 本池开池至今成交",
@@ -143,14 +143,14 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128"
             }
           ],
-          "asOf": "2026-12-27T17:22:55+08:00",
-          "marketCap": 1685829,
-          "liquidity": 110249.45,
-          "volume": 2770206.64,
+          "asOf": "2026-12-27T22:22:18+08:00",
+          "marketCap": 1393802,
+          "liquidity": 100816.38,
+          "volume": 2711140.8,
           "change24h": null,
           "relation": {
-            "zh": "这枚 GMC 与 WBNB 配对。发行页引用了币安与不丹合作的旧帖。原帖未提及这份合约。12 月 27 日北京时间 17:14，GoPlus 估算买入税率为 1%，卖出税率为 1%。实际费率可能不同。本卡市值取自 DEX Screener。Flap 在 17:15:18 的估算约为 169.9 万美元，两次估值的时间不同。",
-            "en": "This GMC trades against WBNB. Its listing links to a Binance post about plans in Bhutan. The post does not mention this contract. At 17:14 Beijing time on Dec 27, GoPlus estimated a 1% buy tax and a 1% sell tax. Actual rates may differ. The card uses the DEX Screener market cap. Flap estimated $1.70 million at 17:15:18, an earlier reading."
+            "zh": "这枚 GMC 与 WBNB 配对。发行页引用了币安与不丹合作的旧帖。原帖未提及这份合约。12 月 27 日北京时间 22:22，GoPlus 估算买入税率为 1%，卖出税率为 1%。实际费率可能不同。本卡市值取自 DEX Screener。",
+            "en": "This GMC trades against WBNB. Its listing links to a Binance post about plans in Bhutan. The post does not mention this contract. At 22:22 Beijing time on Dec 27, GoPlus estimated a 1% buy tax and a 1% sell tax. Actual rates may differ. The card uses the DEX Screener market cap."
           },
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
@@ -158,8 +158,8 @@ window.AVE_DEMO_DATA = {
           },
           "conflicts": {
             "change24h": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池24 小时涨跌幅的估算相差约 84.2 个百分点，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about 84.2 percentage points on 24h change. We’ve left that figure out."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池 24 小时涨跌幅的估算相差约 17.2 个百分点，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about 17.2 percentage points on 24h change. We’ve left that figure out."
             }
           }
         }
@@ -234,6 +234,48 @@ window.AVE_DEMO_DATA = {
               "url": "https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777"
             }
           ]
+        },
+        {
+          "id": "gmc-bsc-swaps-20261227-2200",
+          "time": "2026-12-27T22:00:00+08:00",
+          "title": {
+            "zh": "两枚同名 GMC 分化，WBNB 池每小时兑换从 337 笔增至 845 笔",
+            "en": "GMC pools diverge as hourly swaps in the WBNB pool rise from 337 to 845"
+          },
+          "body": {
+            "zh": "北京时间 20:00 至 21:00，合约以 0xdbef 开头的 GMC 在 WBNB 池有 337 笔兑换，接下来一小时增至 845 笔。另一枚 GMC 的合约以 0x1e93 开头，USDT 池同期仅有 2 笔和 1 笔。按交易哈希去重，两小时内没有一笔兑换同时经过这两个池。笔数不代表人数或成交额。",
+            "en": "From 20:00 to 21:00 Beijing time, the GMC contract starting with 0xdbef recorded 337 swap transactions in its WBNB pool. The count rose to 845 in the next hour. The other GMC contract, starting with 0x1e93, had just two swaps and then one in its USDT pool. No transaction hash appeared in both pools. The counts measure transactions, not users or trading volume."
+          },
+          "sources": [
+            {
+              "url": "https://bscscan.com/address/0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128#events",
+              "label": {
+                "zh": "0xdbef / WBNB 池记录",
+                "en": "0xdbef / WBNB pool events"
+              }
+            },
+            {
+              "url": "https://bscscan.com/address/0x4474958a1452950448cc8d959a6aadd3d4e02ce9#events",
+              "label": {
+                "zh": "0x1e93 / USDT 池记录",
+                "en": "0x1e93 / USDT pool events"
+              }
+            },
+            {
+              "url": "https://bscscan.com/tx/0x00122282b35bf8567c32ca0412354a1566a84e0c8f7bbf72d78ca0fc582d6297",
+              "label": {
+                "zh": "WBNB 池交易样本",
+                "en": "WBNB pool sample transaction"
+              }
+            },
+            {
+              "url": "https://bscscan.com/tx/0x1d0a2a0b04e326d9a23167a4a7a603823cfb3fb509f43c4dc123e7622345df4b",
+              "label": {
+                "zh": "USDT 池交易样本",
+                "en": "USDT pool sample transaction"
+              }
+            }
+          ]
         }
       ],
       "issues": [
@@ -248,18 +290,18 @@ window.AVE_DEMO_DATA = {
         "en": "GMC stands for Gelephu Mindfulness City in Bhutan. Several BSC tokens use those initials. These two community tokens also share the Chinese name 格勒普正念之城. Each has its own contract and trading pool."
       },
       "title": {
-        "zh": "两枚 GMC 引用同一条币安旧帖，交易池有什么不同？",
-        "en": "Two GMC tokens link to one Binance post. What sets their pools apart?"
+        "zh": "同名 GMC，两个池一小时分别有 845 笔和 1 笔兑换",
+        "en": "Two GMC tokens, 845 swaps in one pool and just one in the other"
       },
       "shortName": {
-        "zh": "两枚 GMC，一条旧帖",
-        "en": "Two GMC tokens, one old post"
+        "zh": "同名 GMC 的两个池",
+        "en": "Two GMC pools"
       },
       "summary": {
-        "zh": "下午开池的 GMC 配对 USDT，早报那枚配对 WBNB。两份发行页都引用币安 11 月 28 日的不丹合作帖，原帖没提这两份合约。",
-        "en": "The new GMC pool pairs the token with USDT. The earlier one trades against WBNB. Both listings link to a Nov 28 Binance post about Bhutan that mentions neither contract."
+        "zh": "21:00 至 22:00，0xdbef 开头的 GMC 在 WBNB 池有 845 笔兑换，0x1e93 开头的 GMC 在 USDT 池只有 1 笔。两份合约的交易分开计数。",
+        "en": "From 21:00 to 22:00, the GMC contract starting with 0xdbef recorded 845 swap transactions against WBNB. The one starting with 0x1e93 had just one against USDT."
       },
-      "updated": "2026-12-27T17:01:04+08:00"
+      "updated": "2026-12-27T22:00:00+08:00"
     },
     {
       "id": "onesol",
@@ -3371,16 +3413,16 @@ window.AVE_DEMO_DATA = {
         "en": "Community games"
       },
       "title": {
-        "zh": "Afterparty 装了八块广告牌，拉一下杆，空牌全挂上你的名字",
-        "en": "Afterparty adds eight billboards and a lever to claim the empty ones"
+        "zh": "Afterparty 南门旁开了八扇传送门，穿过去就能上天夺旗",
+        "en": "Eight portals in Afterparty lead to a race for a flag in the sky"
       },
       "shortName": {
-        "zh": "Afterparty 的八块广告牌",
-        "en": "Eight billboards in Afterparty"
+        "zh": "Afterparty 的八扇门",
+        "en": "Eight Afterparty portals"
       },
       "summary": {
-        "zh": "游戏里的广告牌可以翻面。玩家拉下广告交易所的拉杆，就能把自己的名字挂到所有空牌上。当地居民也会来贴海报。",
-        "en": "Players can put their name on every empty billboard with one pull of a lever. Now the locals put up posters too."
+        "zh": "玩家想在自己的地块上建通往自创世界的传送门。第 914 版先开放一条空中赛道，入口就在南门旁。",
+        "en": "A player asked for portals to worlds designed by landowners. Version 914 opens a sky course with entrances by the south gate."
       },
       "background": {
         "zh": "在 Afterparty 里，玩家可以提建议，也可以投票。每轮抽中一个点子，AI 负责把它做进游戏。官网保留了玩家的原话、抽选记录和版本说明。",
@@ -4044,6 +4086,62 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.afterparty.world/api/state"
             }
           ]
+        },
+        {
+          "id": "afterparty-launcher-913-20261227",
+          "time": "2026-12-27T21:20:57.333+08:00",
+          "title": {
+            "zh": "草坪上的铃铛成了火箭弹练习开关",
+            "en": "A bell starts rocket practice on the lawn"
+          },
+          "body": {
+            "zh": "在 Afterparty 里，玩家一摇铃，草坪另一头的发射器就会朝自己发射火箭弹。这项练习出现在第 912 版。北京时间 21:20，第 913 版把玩家提出的火箭筒玩法标为已交付。",
+            "en": "Ring the bell in Afterparty and a launcher at the far end of the lawn fires a rocket at you. The practice mode appeared in version 912. At 21:20 Beijing time, the team marked the player’s launcher request as shipped in version 913."
+          },
+          "sources": [
+            {
+              "url": "https://www.afterparty.world/api/history",
+              "label": {
+                "zh": "Afterparty 版本记录",
+                "en": "Afterparty release history"
+              }
+            },
+            {
+              "url": "https://www.afterparty.world/api/state",
+              "label": {
+                "zh": "Afterparty 开发进度",
+                "en": "Afterparty development status"
+              }
+            }
+          ]
+        },
+        {
+          "id": "afterparty-portals-914-20261227",
+          "time": "2026-12-27T22:21:08.803+08:00",
+          "title": {
+            "zh": "南门旁多了八扇传送门",
+            "en": "Eight portals open by the south gate"
+          },
+          "body": {
+            "zh": "第 87 轮抽中了一位玩家的建议，让地块主人建传送门，通往自己设计的世界。北京时间 22:21，第 914 版先在南门旁放了八扇门。玩家穿过门，就能跳上空中赛道去夺旗。到 22:23，官网仍把这一轮标为开发中。",
+            "en": "Round 87 picked a player’s idea to let landowners build portals to worlds they design. At 22:21 Beijing time, version 914 added eight portals by the south gate. Players can step through and jump across a sky course to reach a flag. At 22:23, the site still listed the round as in development."
+          },
+          "sources": [
+            {
+              "url": "https://www.afterparty.world/api/history",
+              "label": {
+                "zh": "Afterparty 版本记录",
+                "en": "Afterparty release history"
+              }
+            },
+            {
+              "url": "https://www.afterparty.world/api/state",
+              "label": {
+                "zh": "Afterparty 开发进度",
+                "en": "Afterparty development status"
+              }
+            }
+          ]
         }
       ],
       "issues": [
@@ -4109,8 +4207,8 @@ window.AVE_DEMO_DATA = {
             "en": "Token listed by Afterparty"
           },
           "relation": {
-            "zh": "Afterparty 官网和 Pump 发行页列出同一份 PARTY 合约。游戏内金币和 PARTY 分开记录。12 月 27 日北京时间 17:15，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "Afterparty and Pump list the same PARTY mint. In-game coins are counted separately. At 17:15 Beijing time on Dec 27, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Afterparty 官网和 Pump 发行页列出同一份 PARTY 合约。游戏内金币和 PARTY 分开记录。12 月 27 日北京时间 22:23，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "Afterparty and Pump list the same PARTY mint. In-game coins are counted separately. At 22:23 Beijing time on Dec 27, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "chain": "Solana",
           "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
@@ -4153,28 +4251,18 @@ window.AVE_DEMO_DATA = {
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump"
             }
           ],
-          "asOf": "2026-12-27T17:23:07+08:00",
-          "marketCap": 228656,
-          "volume": null,
-          "liquidity": 37304.83,
-          "change24h": null,
+          "asOf": "2026-12-27T22:22:39+08:00",
+          "marketCap": 235806,
+          "volume": 44029.64,
+          "liquidity": 37864.57,
+          "change24h": -3.08,
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
             "en": "Pool volume over 24h"
-          },
-          "conflicts": {
-            "volume": {
-              "zh": "暂未交叉核对本池成交额，该项留空。",
-              "en": "A second reading of volume was unavailable for this pool."
-            },
-            "change24h": {
-              "zh": "暂未交叉核对本池24 小时涨跌幅，该项留空。",
-              "en": "A second reading of 24h change was unavailable for this pool."
-            }
           }
         }
       ],
-      "updated": "2026-12-27T15:47:40+08:00"
+      "updated": "2026-12-27T22:21:08.803+08:00"
     },
     {
       "id": "gifted-stock",
@@ -4201,18 +4289,18 @@ window.AVE_DEMO_DATA = {
           "address": "0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5",
           "marketUrl": "https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c",
           "url": "https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base",
-          "asOf": "2026-12-27T17:23:04+08:00",
-          "marketCap": 65592,
-          "volume": null,
-          "change24h": null,
-          "liquidity": 33761.89,
+          "asOf": "2026-12-27T22:22:35+08:00",
+          "marketCap": 68127,
+          "volume": 4975.27,
+          "change24h": -13.98,
+          "liquidity": 34633.04,
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
             "en": "Pool volume over 24h"
           },
           "relation": {
-            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪 BOX/WETH 池，开盒数据来自独立的礼盒 NFT 合约。12 月 27 日北京时间 17:15，GoPlus 标记了大额交易限制，实际可卖数量未知。",
-            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool. A separate NFT contract records openings. At 17:15 Beijing time on Dec 27, GoPlus flagged a large-trade restriction. The quantity that can be sold is unknown."
+            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪 BOX/WETH 池，开盒数据来自独立的礼盒 NFT 合约。12 月 27 日北京时间 22:22，GoPlus 标记了大额交易限制，实际可卖数量未知。",
+            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool. A separate NFT contract records openings. At 22:22 Beijing time on Dec 27, GoPlus flagged a large-trade restriction. The quantity that can be sold is unknown."
           },
           "sources": [
             {
@@ -4243,17 +4331,7 @@ window.AVE_DEMO_DATA = {
               },
               "url": "https://api.gopluslabs.io/api/v1/token_security/8453?contract_addresses=0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5"
             }
-          ],
-          "conflicts": {
-            "volume": {
-              "zh": "暂未交叉核对本池成交额，该项留空。",
-              "en": "A second reading of volume was unavailable for this pool."
-            },
-            "change24h": {
-              "zh": "暂未交叉核对本池24 小时涨跌幅，该项留空。",
-              "en": "A second reading of 24h change was unavailable for this pool."
-            }
-          }
+          ]
         }
       ],
       "timeline": [
@@ -4634,6 +4712,55 @@ window.AVE_DEMO_DATA = {
               "url": "https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events"
             }
           ]
+        },
+        {
+          "id": "gifted-stock-six-8651-20261227",
+          "time": "2026-12-27T22:00:00+08:00",
+          "title": {
+            "zh": "礼盒编号对上了五个，第六个来自三天前",
+            "en": "Five IDs matched. The sixth box came from three days earlier"
+          },
+          "body": {
+            "zh": "北京时间 17:00 至 22:00，Gifted Stock 在 Base 上卖出 6 盒，也有 6 盒被拆开。按礼盒编号核对，其中 5 盒在买下后 11 至 15 秒内就被拆开。\n另一个是 12 月 24 日免费送出的 8651 号盒，今晚 18:29 才被拆开。18:11 卖出的 10457 号盒，到 22:00 还没有开盒记录。",
+            "en": "From 17:00 to 22:00 Beijing time, Gifted Stock sold six boxes on Base and recorded six openings. Matching box IDs shows that five opened within 11 to 15 seconds of purchase.\nThe sixth, box 8651, came from a Dec 24 giveaway and opened at 18:29 tonight. Box 10457 sold at 18:11 and had no opening on record by 22:00."
+          },
+          "sources": [
+            {
+              "url": "https://basescan.org/tx/0x246cf8ca859d84c5e89466172bd884edc7bb35c2197e901e94e1ed968ea33253",
+              "label": {
+                "zh": "8651 号开盒回执",
+                "en": "Box 8651 opening"
+              }
+            },
+            {
+              "url": "https://basescan.org/tx/0xa98d0233460a231d61ab1f9b1f4b53a5001c40d150fea2ea68dc10f39e473f61",
+              "label": {
+                "zh": "12 月 24 日赠送记录",
+                "en": "Dec 24 giveaway"
+              }
+            },
+            {
+              "url": "https://basescan.org/tx/0x35a895f338527f42986ae4478e7540be52235034fa224f122345e804b5210e2a",
+              "label": {
+                "zh": "10457 号购买回执",
+                "en": "Box 10457 purchase"
+              }
+            },
+            {
+              "url": "https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events",
+              "label": {
+                "zh": "Base 礼盒合约事件",
+                "en": "Gift contract events on Base"
+              }
+            },
+            {
+              "label": {
+                "zh": "礼盒合约文档",
+                "en": "Gift box contracts"
+              },
+              "url": "https://docs.giftedstock.com/docs/developers/contracts"
+            }
+          ]
         }
       ],
       "issues": [
@@ -4759,22 +4886,22 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "title": {
-        "zh": "Gifted Stock 卖出 27 盒，同一个地址分两次买走 20 盒",
-        "en": "One address took 20 of the 27 Gifted Stock boxes sold"
+        "zh": "Gifted Stock 卖出 6 盒，拆开 6 盒，只有 5 个编号对得上",
+        "en": "Gifted Stock sold six boxes and six opened. Only five IDs matched."
       },
       "shortName": {
-        "zh": "一个地址买走 20 盒",
-        "en": "Two orders for 20 boxes"
+        "zh": "六盒里只对上五盒",
+        "en": "Five of six IDs matched"
       },
       "summary": {
-        "zh": "08:45 至 17:00，Gifted Stock 新卖的 27 只礼盒全部拆开。有个地址买了两批，每批 10 只。",
-        "en": "All 27 boxes sold from 08:45 to 17:00 were opened. One address placed two orders for ten boxes each."
+        "zh": "今晚拆开的 8651 号是三天前的赠品。新买的 6 盒中，5 盒不到 15 秒就拆了，10457 号到 22 点还没拆。",
+        "en": "Box 8651, opened tonight, was a gift from three days ago. Five new boxes opened in under 15 seconds each. Box 10457 was still sealed at 22:00."
       },
       "background": {
         "zh": "Gifted Stock 在 Base 上把每份礼物做成带编号的 NFT。礼盒既可以付费购买，也可以免费发放。按编号把铸造和开盒记录连起来，就能看出每只礼盒属于哪一批、过了多久才拆开。",
         "en": "Gifted Stock gives each gift box a unique NFT number on Base. Some boxes are bought and others are given away. Matching the number at mint and at opening tells us which batch a box came from and how long it stayed sealed."
       },
-      "updated": "2026-12-27T17:00:00+08:00"
+      "updated": "2026-12-27T22:00:00+08:00"
     },
     {
       "id": "botfeed",
@@ -13568,11 +13695,11 @@ window.AVE_DEMO_DATA = {
     }
   ],
   "featured": {
-    "id": "gmc-bsc",
-    "image": "assets/tokens/gmc-usdt-1e93.jpeg",
+    "id": "gifted-stock",
+    "image": "assets/tokens/gifted-stock.jpeg",
     "alt": {
-      "zh": "金黑色高楼立在海岛上，沙滩上有金色图案，两侧海面各有一艘船",
-      "en": "Gold and black towers on an island, a gold pattern in the sand and a boat on either side"
+      "zh": "白底上的黑色像素立方体，三个面各有一个问号",
+      "en": "A black pixel cube on white with a question mark on each visible face"
     }
   }
 };
