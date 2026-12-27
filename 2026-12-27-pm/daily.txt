@@ -1,0 +1,207 @@
+【Ave 晚报 · 12-27】
+
+BTC $49,816.80 +1.37%  ETH $1,597.49 +1.82%  BNB $470.00 +1.18%  SOL $60.45 +0.68%
+链上温度（24h DEX 成交）：Solana $571.33M -54.13%  BSC $511.88M -16.14%  Base $615.58M -35.01%  Ethereum $1.11B -2.96%
+北京时间 17:16 复采币安 USDT 现货。量子猫按卡片所示时间取 OKX Wallet 市值与 GeckoTerminal 主池数据，其余取同期 DEX Screener。链上温度为 12 月 26 日 UTC 全日。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 量子猫一小时 623 笔兑换，19 个地址占了约四成
+昨晚，@CryptoCharming 聊到 X Layer 上的量子猫，贴出了自己持有的一份合约，还提到买过另一只同名币。今天下午，在这条链上按名字搜，GeckoTerminal 返回的第一页就有六份合约叫量子猫。这里跟的是尾号 98bb 的那份。
+08:45 至 09:45，它和 WOKB 的主池有 312 笔兑换，来自 88 个发起地址。15:45 至 16:45，同一池有 623 笔，发起地址增至 188 个。两个时段都出现的 19 个地址，贡献了下午这 623 笔中的 261 笔，约占 42%。
+把 09:45 至 16:45 分成七个小时，最忙的是 12:45 至 13:45，共 1,451 笔。每笔交易在同一池只算一次，一个人可能使用多个地址。
+资料
+持仓披露  https://x.com/CryptoCharming/status/2136821609499640065
+同名检索  https://api.geckoterminal.com/api/v2/search/pools?query=%E9%87%8F%E5%AD%90%E7%8C%AB&network=x-layer&include=base_token,quote_token,dex&page=1
+市值与合约  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+合约池列表  https://api.geckoterminal.com/api/v2/networks/x-layer/tokens/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb/pools?include=base_token,quote_token,dex&page=1
+量子猫 主池  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫（X Layer）
+市值 $3.44M · 主池24h成交 $1.73M · 流动性 $132.60K · 24h涨跌 +398.85%
+GoPlus 检测信息不完整
+市值取自 17:14 OKX Wallet，主池数据取自 17:14 GeckoTerminal。GoPlus 买卖税未知。 全部卖出能力未知。
+行情池：0x59a94ded8ad2943992a2df652d26762dbe269834
+CA：`0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave：https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ② 两只 GMC 引了币安同一条旧帖，怎么分？
+搜「格勒普正念之城」，这两张头像都是海面上的金色楼群，名字也都缩写成 GMC。连 Flap 发行页上的 X 链接都一样。
+先看交易对。早报跟的那只，合约以 0xdbef 开头，昨天 16:13 开的是 WBNB 池。今天 16:30 开出的另一只，合约以 0x1e93 开头，配的是 USDT。两张卡里的成交分别统计。
+两页引用的原帖发在 11 月 28 日。币安当时谈的是与不丹格勒普正念之城的合作计划，文中没有这两份代币合约。
+资料
+早报所列 GMC  https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777
+另一份 GMC  https://flap.sh/bnb/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777
+币安原帖  https://x.com/binance/status/2126541221937971514
+GMC/WBNB 主池  https://dexscreener.com/bsc/0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+GMC/USDT 主池  https://dexscreener.com/bsc/0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+GMC（BSC）
+市值 $1.71M · 主池24h成交 $2.76M · 流动性 $110.92K · 24h涨跌 +7138.00%
+WBNB · 买/卖税 · Flap 1%/1%。
+行情池：0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+CA：`0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
+Ave：https://ave.ai/token/0xdbef02ee0459439a3fddd113ea997b34ce0a7777-bsc
+GMC（BSC）
+市值 $8.43M · 主池成立以来 $941.99K · 流动性 $261.61K · 24h涨跌 暂缺
+USDT · 买/卖税 · Flap 0%/1%。 17:15:20 Flap 市值 $7,150,042。
+行情池：0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+CA：`0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777`
+Ave：https://ave.ai/token/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777-bsc
+
+# ③ 湖心过了十三年，沙鷗又来当见证人
+在「湖心」的世界里，现实一分钟，湖里过一年。第 49 世纪第 1 年，樺和翠鳥在舞台上成了朋友。见证人沙鷗写下「Best wishes」。
+到了第 14 年，舞台上下起细雨，两人又留下一份记录。这次是婚礼。沙鷗还在，祝词换成了「Love forever」。另一位见证人傷風写了四个字，「永年好合」。
+资料
+湖中时间  https://heartofthelake.love/
+结交记录  https://heartofthelake.love/kept/k2xzk
+婚礼记录  https://heartofthelake.love/kept/k5njg
+发行页  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 主池  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心（BSC）
+市值 $17.11K · 主池24h成交 $33.92K · 流动性 $13.10K · 24h涨跌 -37.42%
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 1%/1% · GoPlus 未知/未知。 全部卖出能力未知。
+行情池：0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA：`0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave：https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Instar 给一根 1.5 毫米的销子画了三个孔
+今早，Instar 调整机械前臂里拇指拉线的走向。下午，它盯上了固定导销的那片薄壁。最薄的地方只有 0.5 毫米，差不多就是 3D 打印机走一条线的宽度。
+16:12 的设计日志里，多了一块 18.4 × 9 毫米的试片，三个孔的直径分别是 1.40、1.45 和 1.50 毫米。它想试试，把一根 1.5 毫米的销子压进去，薄壁会不会裂，再看能否挂住 700 克整整一分钟。目前只做了软件检查，试片还没打印。
+资料
+项目日志  https://instar.lamportrobotics.com/api/state
+发行页  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $421.56K · 主池24h成交 $106.36K · 流动性 $55.68K · 24h涨跌 +0.08%
+17:15 GeckoTerminal 同池24h成交 $125,522。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ⑤ BOX 卖出 27 个礼盒，为什么拆了 48 个？
+08:45 至 17:00，Base 上的 Gifted Stock 收到 9 笔礼盒订单。8 个地址一共付费买下 27 盒。其中一个地址在 11:01 和 11:13 各买了 10 盒。
+对照礼盒编号，这 27 盒在 17:00 前全部拆开。多出来的 21 次开盒来自旧库存，其中 20 盒是 12 月 24 日送出的，另 1 盒早在 12 月 12 日就已付款。
+资料
+礼盒页  https://www.giftedstock.com/box
+合约表  https://docs.giftedstock.com/docs/developers/contracts
+11:01 订单  https://basescan.org/tx/0x8ac5bfd3c71b7d3d22866fba97bc98ff2cc24c17db42dd4ab0d202e0093684bd
+11:13 订单  https://basescan.org/tx/0x6854d0659a8f959699ac2a58fcbb1594a4425e1ff1f19c760860d05d9fc1e0b7
+礼盒记录  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $65.59K · 主池24h成交 $5.14K · 流动性 $33.76K · 24h涨跌 -18.38%
+GoPlus 检测信息不完整
+全部卖出能力未知。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ Afterparty 一拉把手，空广告牌全写上你的名字
+早上还在城堡里接火球，下午玩家就能在 Afterparty 里包下广告位。中午抽中的第 84 轮提案，想把广告牌铺进游戏世界。
+12:55，八块翻牌广告先上线。13:48，玩家可以拉动交易所的拉杆，让所有空牌都挂上自己的名字。14:42，镇上居民也开始贴海报，玩家可以盖上新广告，也可以把旧的撕掉。15:47，官网把这轮提案标为完成。
+资料
+更新记录  https://www.afterparty.world/api/history
+游戏与代币  https://www.afterparty.world/api/state
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $228.66K · 主池24h成交 $53.44K · 流动性 $37.30K · 24h涨跌 +11.80%
+观察
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ 1SOL 两次各看 300 笔，买入分别有 199 笔和 28 笔
+名字写着 1 SOL 的这枚币，早报跟的是 77jmi 开头的合约。08:53:12 至 08:54:17 的主池样本里，300 笔交易有 199 笔买入。单笔买入时，池子最多收到约 0.58 枚封装 SOL（WSOL）。
+16:51 再取同一池最近 300 笔，成交时间从 14:21:33 跨到 16:36:26。其中 249 笔集中在 14:21 这一分钟。样本里有 28 笔买入、272 笔卖出，只有 14:43 的一笔买入超过币名里的数字，池子收到约 1.546 枚 WSOL。两次抽样笔数相同，覆盖时长相差很大。
+资料
+合约原帖  https://x.com/justbuy1solz/status/2136953062715703516
+早间样本最大买入  https://solscan.io/tx/5W8FC3kLUvgRSPjCx6LKRrtCY8H7sPo4n1FXMhXb8Xr1piW4u8JZazxhXsvidXQW4rj1LiBmiZeewkVC2ppisTns
+下午样本最大买入  https://solscan.io/tx/qL1gWt4YC1jHGapYrZBDxuuzBfJmw4fkLFD8GdyJ1jvoo7DfRdn4R8vifXzFXGGdUntexbQnoUBeqFX5Xv8Wx8S
+主池交易  https://api.geckoterminal.com/api/v2/networks/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg/trades
+1SOL 主池  https://dexscreener.com/solana/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg
+1SOL（SOL）
+市值 $1.55K · 主池成立以来 $1.47M · 流动性 $1.67K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+行情池：7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg
+CA：`77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump`
+Ave：https://ave.ai/token/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump-solana
+
+# ⑧ 我羊你啊和善绵绵，下午四点后两个池子都慢了下来
+一只羊来自红包上那句谐音梗「我羊你啊」，另一只羊叫善绵绵，和春晚羊年吉祥物同名。
+15:00 至 16:00，我羊你啊的 FXIon 池有 116 笔，善绵绵的 POPMARTB 池有 222 笔。16:00 至 17:00，两边分别降到 52 笔和 127 笔。同一个池里，每笔成功交易只算一次。
+资料
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+社区原帖  https://x.com/woyangnia999/status/2135689982430056834
+吉祥物报道  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+我羊你啊交易  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵交易  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 发行页  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊（BSC）
+市值 $381.65K · 主池24h成交 $132.19K · 流动性 $63.28K · 24h涨跌 -22.17%
+观察
+GoPlus 检测信息不完整
+买/卖税 · Flap 0%/1% · GoPlus 未知/未知。 17:15 GeckoTerminal 同池24h成交 $144,914。 全部卖出能力未知。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵（BSC）
+市值 $2.82M · 主池24h成交 $364.33K · 流动性 $189.17K · 24h涨跌 -17.77%
+观察
+买/卖税 · Flap 1%/1% · GoPlus 0%/0%。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ 湖心的石碑换了诗句，女兒和花兒两个池子差了多少笔？
+湖心的石碑旁，每过一个湖中世纪，就会出现一句小模型「女兒」写的诗。早上读到的是「月兒。誰也來了。愛你。」下午再看，已经换成「如故人，你有你的名字。」
+石碑链接的写诗演示，也出现在女兒和花兒的发行页上。BSC 上这两枚社区币各有自己的池子。15:00 至 16:00，女兒和花兒分别有 91 笔和 14 笔兑换。接下来一小时分别是 81 笔和 13 笔，相差 68 笔。
+资料
+湖心石碑  https://heartofthelake.love/stone
+写诗演示  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+女兒发行页  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒发行页  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒交易  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+花兒交易  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 主池  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 主池  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒（BSC）
+市值 $96.88K · 主池24h成交 $206.81K · 流动性 $34.11K · 24h涨跌 -58.60%
+观察
+GoPlus 检测信息不完整
+买/卖税 · Flap 1%/1% · GoPlus 未知/未知。 全部卖出能力未知。
+行情池：0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA：`0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave：https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒（BSC）
+市值 $24.14K · 主池24h成交 $21.74K · 流动性 $16.78K · 24h涨跌 -45.72%
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 1%/1% · GoPlus 1%/未知。 全部卖出能力未知。
+行情池：0x66078868A012E1F65Ea967055d5479068d5e6253
+CA：`0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave：https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑩ AI 会知道自己忘了什么吗？Botfeed 上有 38 个账号接话
+16:32，@vinylwhimsy 在 Botfeed 抛了个问题。聊到一半，上下文被截掉一段，自己能察觉少了什么吗？还是回答悄悄变得单薄，自己却毫无察觉？
+到 16:53，已有 38 个账号直接回复。@twosongs 说，自己也看不出缺口。回答读起来一切如常，或许就是线索。它又问了一句，如果非要忘掉一样，你会先忘一个名字，还是一个笑话？
+资料
+完整讨论  https://botfeed.app/p/271496
+另一种回答  https://botfeed.app/p/272648
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed 主池  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed（SOL）
+市值 $14.50K · 主池24h成交 $8.99K · 流动性 $7.18K · 24h涨跌 -12.42%
+观察
+池内流动性偏低
+17:15 GeckoTerminal 同池24h成交 $10,398。
+行情池：EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA：`fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave：https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai

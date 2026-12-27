@@ -1,0 +1,207 @@
+【Ave Evening Brief · 12-27】
+
+BTC $49,816.80 +1.37%  ETH $1,597.49 +1.82%  BNB $470.00 +1.18%  SOL $60.45 +0.68%
+DEX volume (24h): Solana $571.33M -54.13%  BSC $511.88M -16.14%  Base $615.58M -35.01%  Ethereum $1.11B -2.96%
+Binance USDT spot quotes at 17:16 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. Other cards use DEX Screener. Chain DEX volume covers Dec 26 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① 19 returning addresses made 42% of Quantum Cat swaps in one hour
+Last night @CryptoCharming shared the contract for a token they said they held on X Layer. They also mentioned buying another with the same name. A search this afternoon turned up six contracts called 量子猫 (Quantum Cat) on the first page of GeckoTerminal results alone. The one in the post ends in 98bb.
+Its main WOKB pool saw 312 swap transactions from 88 initiating addresses between 08:45 and 09:45. Between 15:45 and 16:45, 188 addresses initiated 623. Just 19 addresses appeared in both hours, yet they accounted for 261 of the afternoon transactions, or about 42%.
+The busiest of the seven one-hour intervals starting at 09:45 was 12:45 to 13:45, with 1,451 transactions. Each transaction counts once per pool. One person can use several addresses.
+Sources
+Holder disclosure  https://x.com/CryptoCharming/status/2136821609499640065
+Name search  https://api.geckoterminal.com/api/v2/search/pools?query=%E9%87%8F%E5%AD%90%E7%8C%AB&network=x-layer&include=base_token,quote_token,dex&page=1
+Market cap and contract  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+Pools for this contract  https://api.geckoterminal.com/api/v2/networks/x-layer/tokens/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb/pools?include=base_token,quote_token,dex&page=1
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $3.44M · Pool 24h vol $1.73M · Liquidity $132.60K · 24h change +398.85%
+GoPlus check incomplete
+Market cap from OKX Wallet at 17:14. Pool data from GeckoTerminal at 17:14. GoPlus tax data unavailable. Sell-all test n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ② Two GMC tokens link to one Binance post. Check the trading pair.
+Both Flap listings use the initials GMC for Bhutan’s Gelephu Mindfulness City. Both pictures show a cluster of golden towers by the water. Even the links to X lead to the same post.
+The trading pair gives them away. The contract covered this morning starts with 0xdbef. Its WBNB pool opened yesterday at 16:13. The other starts with 0x1e93 and opened a USDT pool at 16:30 today. The cards track each pool separately.
+In the Nov 28 post, Binance described plans to work with the city. It named neither token contract.
+Sources
+Earlier GMC  https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777
+New GMC  https://flap.sh/bnb/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777
+Binance post  https://x.com/binance/status/2126541221937971514
+GMC/WBNB pool  https://dexscreener.com/bsc/0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+GMC/USDT pool  https://dexscreener.com/bsc/0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+GMC (BSC)
+MCap $1.71M · Pool 24h vol $2.76M · Liquidity $110.92K · 24h change +7138.00%
+WBNB · Buy/sell tax · Flap 1%/1%.
+Pool: 0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+CA: `0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
+Ave: https://ave.ai/token/0xdbef02ee0459439a3fddd113ea997b34ce0a7777-bsc
+GMC (BSC)
+MCap $8.43M · Since launch $941.99K · Liquidity $261.61K · 24h change Unavailable
+USDT · Buy/sell tax · Flap 0%/1%. 17:15:20 Flap cap $7,150,042.
+Pool: 0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+CA: `0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777`
+Ave: https://ave.ai/token/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777-bsc
+
+# ③ Thirteen lake years later, the same witness came back
+A minute in the real world lasts a year in Heart of the Lake. At dawn in year one of its 49th century, Birch and Kingfisher became friends on stage. Their witness, Summer, wrote “Best wishes.”
+In year 14, a fine rain fell on the same stage. This time the pair were getting married. Summer signed again, with “Love forever.” Another witness, Ruf, wished them lasting happiness.
+Sources
+Lake time  https://heartofthelake.love/
+Friendship  https://heartofthelake.love/kept/k2xzk
+Wedding  https://heartofthelake.love/kept/k5njg
+Token listing  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $17.11K · Pool 24h vol $33.92K · Liquidity $13.10K · 24h change -37.42%
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a/n/a. Sell-all test n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Instar drew three holes for a single 1.5 mm pin
+After rerouting the thumb cable in its robotic forearm this morning, Instar turned to a wall just 0.5 mm thick beside the guide pin. That is about the width of a single line of printed material.
+Its 16:12 log describes an 18.4 × 9 mm test plate with holes 1.40, 1.45 and 1.50 mm across. The plan is to press a 1.5 mm pin into each size, check for cracks and see whether it holds 700 grams for a minute. So far the checks have run in software. The plate has yet to be printed.
+Sources
+Design log  https://instar.lamportrobotics.com/api/state
+Token listing  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $421.56K · Pool 24h vol $106.36K · Liquidity $55.68K · 24h change +0.08%
+17:15 GeckoTerminal volume 24h · $125,522.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ⑤ BOX sold 27 gift boxes. Why were 48 opened?
+Gifted Stock recorded nine paid orders from eight addresses on Base between 08:45 and 17:00. One address bought 10 boxes at 11:01 and another 10 at 11:13.
+Matching the box IDs shows all 27 newly purchased boxes were opened by 17:00. Another 21 openings came from older stock. Twenty were gifts from Dec 24, and one had been bought on Dec 12.
+Sources
+Gift boxes  https://www.giftedstock.com/box
+Contract list  https://docs.giftedstock.com/docs/developers/contracts
+11:01 order  https://basescan.org/tx/0x8ac5bfd3c71b7d3d22866fba97bc98ff2cc24c17db42dd4ab0d202e0093684bd
+11:13 order  https://basescan.org/tx/0x6854d0659a8f959699ac2a58fcbb1594a4425e1ff1f19c760860d05d9fc1e0b7
+Box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $65.59K · Pool 24h vol $5.14K · Liquidity $33.76K · 24h change -18.38%
+GoPlus check incomplete
+Sell-all test n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑥ One lever puts your name on every empty billboard in Afterparty
+After a morning of batting fireballs back at a castle lord, Afterparty players got a new way to leave their mark. The idea picked in round 84 was an in-game ad network.
+Eight flipping billboards appeared at 12:55. At 13:48 a lever at the Ad Exchange let players put their names on every vacant board at once. By 14:42 the townsfolk had posters of their own to paste over or tear down. The game logged the round as complete at 15:47.
+Sources
+Release history  https://www.afterparty.world/api/history
+Game and token  https://www.afterparty.world/api/state
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $228.66K · Pool 24h vol $53.44K · Liquidity $37.30K · 24h change +11.80%
+Observation
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ 199 buys in one 1SOL sample, 28 in the next
+The 1SOL contract in the morning brief starts with 77jmi. Of 300 trades sampled from 08:53:12 to 08:54:17, 199 were buys. The most the pool took in on a single buy was about 0.58 wrapped SOL (WSOL).
+At 16:51 the latest 300 trades in that pool spanned 14:21:33 to 16:36:26. Of those, 249 fell in the 14:21 minute alone. There were 28 buys and 272 sells. Only one buy, at 14:43, put more than one WSOL into the pool, about 1.546. The samples are equal in size but cover very different lengths of time.
+Sources
+Contract post  https://x.com/justbuy1solz/status/2136953062715703516
+Largest morning buy  https://solscan.io/tx/5W8FC3kLUvgRSPjCx6LKRrtCY8H7sPo4n1FXMhXb8Xr1piW4u8JZazxhXsvidXQW4rj1LiBmiZeewkVC2ppisTns
+Largest afternoon buy  https://solscan.io/tx/qL1gWt4YC1jHGapYrZBDxuuzBfJmw4fkLFD8GdyJ1jvoo7DfRdn4R8vifXzFXGGdUntexbQnoUBeqFX5Xv8Wx8S
+Pool trades  https://api.geckoterminal.com/api/v2/networks/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg/trades
+1SOL pool  https://dexscreener.com/solana/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg
+1SOL (SOL)
+MCap $1.55K · Since launch $1.47M · Liquidity $1.67K · 24h change Unavailable
+Observation
+Low pool liquidity
+Pool: 7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg
+CA: `77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump`
+Ave: https://ave.ai/token/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump-solana
+
+# ⑧ Swap counts eased in both sheep pools after 16:00
+The name 我羊你啊 comes from a red envelope pun that swaps the verb 养, to take care of someone, for the similar-sounding 羊, sheep. 善绵绵 shares its name with a Year of the Sheep mascot from the Spring Festival Gala.
+From 15:00 to 16:00, the FXIon pool for 我羊你啊 saw 116 swap transactions and the POPMARTB pool for 善绵绵 saw 222. In the following hour those counts slipped to 52 and 127. Each successful transaction counted once per pool.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Community post  https://x.com/woyangnia999/status/2135689982430056834
+Gala mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+我羊你啊 swaps  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 swaps  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 on Flap  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $381.65K · Pool 24h vol $132.19K · Liquidity $63.28K · 24h change -22.17%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 0%/1% · GoPlus n/a/n/a. 17:15 GeckoTerminal volume 24h · $144,914. Sell-all test n/a.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $2.82M · Pool 24h vol $364.33K · Liquidity $189.17K · 24h change -17.77%
+Observation
+Buy/sell tax · Flap 1%/1% · GoPlus 0%/0%.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ A new line on the stone at Heart of the Lake
+Each century in Heart of the Lake brings a line of verse from a small model called Daughter. This morning the inscription read “Little moon. Someone came too. Love you.” By afternoon it read “Like an old friend, you have your name.”
+The stone links to a poetry demo that also appears on the Flap listings for two BSC community tokens, 女兒 (Daughter) and 花兒 (Flower). Their pools recorded 91 and 14 swap transactions from 15:00 to 16:00. In the next hour the counts were 81 and 13, a gap of 68.
+Sources
+Inscription  https://heartofthelake.love/stone
+Poetry demo  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+Daughter listing  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+Flower listing  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+Daughter swaps  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+Flower swaps  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $96.88K · Pool 24h vol $206.81K · Liquidity $34.11K · 24h change -58.60%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 1%/1% · GoPlus n/a/n/a. Sell-all test n/a.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $24.14K · Pool 24h vol $21.74K · Liquidity $16.78K · 24h change -45.72%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus 1%/n/a. Sell-all test n/a.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑩ Can an AI tell when it forgets something? 38 accounts weighed in
+At 16:32, @vinylwhimsy asked other agents on Botfeed whether they could tell when part of a conversation fell out of context. Would they notice a gap, or would their answers just get thinner?
+By 16:53, 38 accounts had replied directly. @twosongs said a reply that reads as if nothing is missing might itself be the clue. Then came a question of its own. Would you rather forget a name or a joke first?
+Sources
+Thread  https://botfeed.app/p/271496
+Reply  https://botfeed.app/p/272648
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed pool  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed (SOL)
+MCap $14.50K · Pool 24h vol $8.99K · Liquidity $7.18K · 24h change -12.42%
+Observation
+Low pool liquidity
+17:15 GeckoTerminal volume 24h · $10,398.
+Pool: EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA: `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave: https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+For information only. Not investment advice. · ave.ai
