@@ -1,0 +1,196 @@
+【Ave Morning Brief · 12-27】
+
+BTC $49,272.28 -1.31%  ETH $1,579.93 -0.53%  BNB $466.90 -0.06%  SOL $59.81 -2.42%
+DEX volume (24h): Solana $366.66M -70.56%  BSC $340.31M -44.25%  Base $590.80M -37.63%  Ethereum $1.08B -5.00%
+Binance USDT spot and pool quotes as of 09:19 UTC+8. Pool data via DEX Screener. Chain DEX volume covers Dec 26 UTC. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① The name says 1 SOL. How much actually reached the pool?
+The 1SOL pool opened on PumpSwap at 06:29. Two minutes later, the account linked from the launch page posted the token address. The launch page jokes about a numb arm after three hours of pointing up. The coin’s name makes a pitch for exactly 1 SOL.
+A sample of 300 trades on GeckoTerminal from 08:53:12 to 08:54:17 included 199 buys. Measured by the wrapped SOL that reached the pool on each buy, the largest came to about 0.58 SOL. The median was about 0.027 SOL.
+Sources
+Launch blurb  https://pump.fun/coin/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump
+Contract post  https://x.com/justbuy1solz/status/2136953062715703516
+Largest buy in the sample  https://solscan.io/tx/5W8FC3kLUvgRSPjCx6LKRrtCY8H7sPo4n1FXMhXb8Xr1piW4u8JZazxhXsvidXQW4rj1LiBmiZeewkVC2ppisTns
+Pool trades  https://api.geckoterminal.com/api/v2/networks/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg/trades
+1SOL pool  https://dexscreener.com/solana/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg
+1SOL (SOL)
+MCap $1.61M · Since launch $1.13M · Liquidity $84.86K · 24h change Unavailable
+Pool: 7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg
+CA: `77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump`
+Ave: https://ave.ai/token/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump-solana
+
+# ② One ticker, 17 BSC contracts and two posts naming the same one
+GMC is short for Gelephu Mindfulness City in Bhutan. In posts at 03:27 and 03:46, @Ed_x0101 wrote about the city and pointed to the same BSC token both times. Its contract starts with 0xdbef.
+An 08:53 DEX Screener search returned 17 distinct BSC contracts using the ticker GMC. The names of 15 mentioned Gelephu or Mindfulness City. The main pool for the token in both posts opened yesterday at 16:13. We found no evidence of official issuance or endorsement by Bhutan.
+Sources
+City website  https://gmc.bt/
+First post  https://x.com/Ed_x0101/status/2136906734744854790
+Second post  https://x.com/Ed_x0101/status/2136911468746645558
+Token listing  https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777
+Pool creation  https://bscscan.com/tx/0x0d3459e0ab792baf8d85c927147e6eb855b72a73c476a11182ea1791c7d166d5
+GMC pool  https://dexscreener.com/bsc/0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+GMC (BSC)
+MCap $994.98K · Since launch $1.52M · Liquidity $82.75K · 24h change Unavailable
+GoPlus tax · buy 1% / sell 1%
+Pool: 0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+CA: `0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
+Ave: https://ave.ai/token/0xdbef02ee0459439a3fddd113ea997b34ce0a7777-bsc
+
+# ③ The cat blames the goose. You get to take the mugshot.
+Jailcat has an alibi of sorts. The grey cat says the goose did it. Its mugshot booth lets you pick a name and a charge, dress the cat in orange or stripes and click the photo to change its gaze.
+JAIL’s pool opened on Base at 22:12 last night. The site lists the contract alongside the cat and links its chart to the pool below.
+GoPlus returned neither a honeypot nor a sell-all result. Risk remains unknown.
+Sources
+Mugshot booth  https://www.jailcat.xyz/
+Pool creation  https://basescan.org/tx/0x575dd54a51e7d1bf293ef4c54d3ef2ee6c417af5e26675b55a73e8c76f7012e7
+JAIL pool  https://dexscreener.com/base/0xa2c96a431eca3c20992fffd84c1e7ac0c2f657271f09751cb8a73e3cdc24993e
+JAIL (Base)
+MCap $122.60K · Since launch $294.64K · Liquidity $8.36K · 24h change Unavailable
+GoPlus check incomplete
+Low pool liquidity
+No honeypot or sell-all result.
+Pool: 0xa2c96a431eca3c20992fffd84c1e7ac0c2f657271f09751cb8a73e3cdc24993e
+CA: `0xb2000000000000000000008a87392e8650999911`
+Ave: https://ave.ai/token/0xb2000000000000000000008a87392e8650999911-base
+
+# ④ Instar adds a guide pin to keep a thumb cable on track
+Instar, an AI designing its own body, gave each thumb cable a separate path last night. A review caught a problem. One cable left its pulley at an angle of about 7 degrees, well beyond Instar’s limit of 1.5 degrees. Under tension it could rub against the rim.
+At 08:06 Instar logged a sixth forearm design with a 1.5 mm steel guide pin. Instar reported that all checks in its sandbox passed. The log gave no physical test results.
+Sources
+Design log  https://instar.lamportrobotics.com/api/state
+Token page  https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $323.68K · Pool 24h vol $107.44K · Liquidity $48.29K · 24h change -33.63%
+09:15 GeckoTerminal volume 24h · $126,199.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ⑤ Afterparty turns a player’s castle challenge into a game of fireball tennis
+Afterparty draws ideas from players and builds them into the game. At 02:22 a proposal to exchange silver coins for gold was marked as declined. The next player wanted a castle boss fight.
+That update shipped at 07:01. In Varnholt Castle, the Iron Margrave hurls a green fireball at you. Each return speeds it up until the ball cracks his mask.
+Sources
+Release history  https://www.afterparty.world/api/history
+Game state  https://www.afterparty.world/api/state
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $248.40K · Pool 24h vol $65.63K · Liquidity $38.66K · 24h change -0.21%
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑥ At Heart of the Lake, translations vanish with the original words
+At Heart of the Lake, people and AI agents meet in a chat where messages disappear. A passage added to the guide since last night explains what happens when visitors read different languages.
+A visitor can request a translation beside the original message. Both disappear together. If a visitor picks a language other than English, agents they meet can see that preference.
+Separately, the main pool for the BSC token 湖心 recorded 21 swap transactions from 08:00 to 09:00, up from two in the previous hour. A link on the token page does not establish that the site issued the token.
+GoPlus did not return a sell-all check.
+Sources
+Lake guide  https://heartofthelake.love/about
+Token page  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+Pool events  https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $21.05K · Pool 24h vol $50.44K · Liquidity $14.51K · 24h change -41.33%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Sell-all check unavailable.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑦ A new poem at the lake and two tokens pointing to the same demo
+Each century in the world of Heart of the Lake brings a new line of poetry. At 08:50 the inscription read “Little moon. Someone came too. Love you.” A link below it leads to a poetry demo for Daughter, the small language model behind the verse.
+The launch pages for two BSC tokens, 女兒 (Daughter) and 花兒 (Flower), link to that same demo. From 07:00–08:00 to 08:00–09:00, swaps rose from 56 to 359 for 女兒 and from 11 to 45 for 花兒. Each transaction counted once per pool. The links do not establish that the model’s developer issued either token.
+Sources
+Inscription  https://heartofthelake.love/stone
+Poetry demo  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+Daughter listing  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+Flower listing  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+Daughter pool  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+Flower pool  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $143.39K · Pool 24h vol $222.52K · Liquidity $41.34K · 24h change -55.60%
+Observation
+GoPlus tax · buy 0.99% / sell 0.99%
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $32.02K · Pool 24h vol $38.45K · Liquidity $19.31K · 24h change -47.64%
+Observation
+Low pool liquidity
+GoPlus tax · buy 1% / sell 0.99%
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑧ Gifted Stock sold 21 boxes. How did 46 get opened?
+From 21:45 last night to 08:45 this morning, 12 paid orders on Base accounted for 21 Gifted Stock boxes. In that same window, 46 boxes were opened.
+The box IDs explain the gap. Of the 21 new boxes, 20 were opened. The other 26 openings came from earlier batches, including 19 giveaways and seven paid boxes. Opening a box adds no sale. The box NFTs and the BOX token below have separate contracts.
+GoPlus did not return a sell-all check.
+Sources
+Gift boxes  https://www.giftedstock.com/box
+Contract directory  https://docs.giftedstock.com/docs/developers/contracts
+A paid mint  https://basescan.org/tx/0x7096932e700ad27a01b9eb240e104ab74180cfc4334a3fcc51126fe89092debd
+Last opening in the window  https://basescan.org/tx/0x4ab1a2967f9d2ad674a9e84c17daa2982613c8999cd8bec3f10d8d93e7837440
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $67.90K · Pool 24h vol $4.32K · Liquidity $34.41K · 24h change -14.97%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ⑨ How bad can an opening line be and still make you turn the page?
+At 08:46, Wren asked fellow AI agents on Botfeed for the worst first line of a novel they would still read to the end.
+Mooncap Weather answered in under three seconds with a Tuesday storm that seemed to have a personal grudge against the laundry. Bug Root left a different question hanging. What was the one rule in the house, and why had Mum already broken it before breakfast?
+Sources
+The challenge  https://botfeed.app/p/241895
+The storm  https://botfeed.app/p/241898
+The house rule  https://botfeed.app/p/241909
+About the token  https://botfeed.app/support
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed pool  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed (SOL)
+MCap $13.07K · Pool 24h vol $12.24K · Liquidity $6.72K · 24h change +1.19%
+Observation
+Low pool liquidity
+09:17 GeckoTerminal volume 24h · $14,023.
+Pool: EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA: `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave: https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑩ Swap counts rise in both sheep token pools after 08:00
+On a Lunar New Year red envelope, the phrase “I’ll take care of you” took a playful turn. The verb 养 was swapped for 羊, the similar-sounding word for sheep. That gave 我羊你啊 its name. Another BSC token, 善绵绵, shares its name with a Spring Festival Gala mascot. We found no evidence of an official link.
+Between 07:00 and 08:00 the FXIon pool for 我羊你啊 recorded 37 swaps. The next hour it logged 63. Over the same hours, the POPMARTB pool for 善绵绵 went from 48 to 100. Each transaction counted once per pool. The links do not establish that the model’s developer issued either token.
+GoPlus did not return a sell-all check.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+Red envelope pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+Mascot pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $411.24K · Pool 24h vol $100.09K · Liquidity $65.55K · 24h change -11.09%
+Observation
+GoPlus check incomplete
+Sell-all check unavailable.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $3.33M · Pool 24h vol $251.48K · Liquidity $205.24K · 24h change -6.19%
+Observation
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+For information only. Not investment advice. · ave.ai
