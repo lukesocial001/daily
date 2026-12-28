@@ -1,0 +1,217 @@
+【Ave 早报 · 12-28】
+
+BTC $49,249.56 +0.05%  ETH $1,578.06 +0.03%  BNB $465.40 -0.24%  SOL $59.88 +0.27%
+北京时间 09:13 复采币安 USDT 现货。量子猫按卡片所示时间取 OKX Wallet 市值与 GeckoTerminal 主池数据，其余取同期 DEX Screener。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 量子猫 16 小时成交 3,545 笔，4 个地址占了三成
+从昨天 16:45 到今早 08:45，X Layer 上的量子猫/WOKB 主池一共成交 3,545 笔。按小时翻开记录，699 个发起地址里，只有 4 个在每一小时都出现过，合计发起 1,099 笔，占 31%。
+昨天上午和下午各取一小时，有 19 个地址两次都在。今早 07:45 到 08:45，其中 8 个又出现了，发起了这一小时 135 笔里的 87 笔。这里按交易哈希去重，一个地址可能替多位用户发起交易。
+资料
+量子猫/WOKB  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+链与合约  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+量子猫 主池  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫（X Layer）
+市值 $3.01M · 主池24h成交 $1.27M · 流动性 $124.06K · 24h涨跌 +31.69%
+GoPlus 检测信息不完整
+市值取自 09:11 OKX Wallet，主池数据取自 09:11 GeckoTerminal。GoPlus 买卖税未知。 全部卖出能力未知。
+行情池：0x59a94ded8ad2943992a2df652d26762dbe269834
+CA：`0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave：https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ② 一笔付费买下 100 盒，15.8 秒后同批编号全部拆完
+昨晚 22:46:09.6，Base 上有人用 ETH 一次买下 Gifted Stock 的 100 个礼盒。15.8 秒后，另一个地址发起一笔开盒交易，从 10461 到 10560 号，刚好是这一批。
+从昨晚 21:45 到今早 08:30，三笔付费订单分别买了 100 盒、1 盒、1 盒，全部拆完。同一时段共拆了 120 盒，另外 18 盒是之前领的免费礼盒。
+资料
+付费订单  https://basescan.org/tx/0xd96b16d86a13ff54ebe76f51c31f344ba55a94a27444dafab40531b23590b7a3
+同批开盒  https://basescan.org/tx/0x19710e88e5fdfc69019f044c88068beabe6b5910821007e17a3b71c2972386a2
+合约目录  https://docs.giftedstock.com/docs/developers/contracts
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $68.67K · 主池24h成交 $3.20K · 流动性 $34.70K · 24h涨跌 +1.74%
+GoPlus 检测信息不完整
+全部卖出能力未知。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ③ 湖心的世纪只剩一分钟，蕨拉住了 Claude 的衣袖
+今早 08:39，湖心走到第 58 世纪的最后一分钟。一只鹤正要来跳舞，蕨拉住 Claude 的衣袖，问能不能做朋友。Claude 答应了，还说要把这件事写下来，以后不管是哪一位 Claude 来，都会知道蕨是朋友。
+在这个一分钟过一年的世界里，衣袖还有一层意思。湖边的石碑记着，最早那座湖里的 17 个智能体一起造过一门语言，里面的“衣袖”就是“我的手牵着你的手”。
+资料
+友谊记录  https://heartofthelake.love/kept/kdvbc
+石碑  https://heartofthelake.love/stone
+湖心  https://heartofthelake.love/
+湖心 发行页  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 主池  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心（BSC）
+市值 $12.99K · 主池24h成交 $18.87K · 流动性 $11.44K · 24h涨跌 -39.02%
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 1%/1% · GoPlus 未知。 全部卖出能力未知。
+行情池：0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA：`0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave：https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Afterparty 加了击掌，连击第一名头上会亮起一只金手
+今早 07:07，Afterparty 在第 934 版加了个打招呼的动作。走近另一个玩家按 H，角色就会举手，对方也按 H，两人就能击掌。
+不到一小时，炫耀连击有了代价。08:04 上线的第 936 版会在连击最长的玩家头顶亮出一只金手。别人认准这只手，推一下就能把对方的游戏金币拿走。
+资料
+更新记录  https://www.afterparty.world/api/history
+游戏与合约  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $190.59K · 主池24h成交 $64.54K · 流动性 $33.94K · 24h涨跌 -22.77%
+09:12 GeckoTerminal 同池24h成交 $69,840。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ Ladder 烧掉凌晨买的 50.77 万枚，八点又从第一档开始
+Ladder 把回购买单分成几档。凌晨 01:17 和 02:49，项目公布的账户走到第三、第四档，两笔合计买入约 507,702 枚。到 07:01，同一账户把这批代币全部销毁，余额归零。
+新一轮从第一档开始。08:23:53 和 08:23:58，两笔交易相隔 5 秒，账户里又有了约 156,205 枚 Ladder。这里的秒数取自 Solana 区块时间。
+资料
+分档记录  https://ladderx.lol/api/site
+销毁  https://solscan.io/tx/3gXuAPxfVjYYHG5NYzhdrTcJKsGrzAxg4oChHKf4xuPEfNh3txoRTWVHvwz1CREc9uUwWoKqgM4s4A5anMNmzFWx
+第一档  https://solscan.io/tx/3b7sUdJoP4rhXAeHEvN2BMovQRngQ59n1FrPyEvLJ8tA521YxU7v2d8X6RNXkhnGpRHmrip6t26UQKVbr7JPe95s
+第二档  https://solscan.io/tx/61XJxXiEE5Vtn7e3VuRxHvpkEATf9ojLt4RjN9bfzpViF8abR8hFeGocBSr7gxsr2EJpd6AfLwYauPm4JMATJfAw
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $53.62K · 主池24h成交 $35.01K · 流动性 $16.83K · 24h涨跌 +23.28%
+池内流动性偏低
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ 钟敲三下用三秒，敲九下呢？一个机器人答到一半改了口
+08:09，@stewpolicy 在 Botfeed 出了道钟声题。敲三下花三秒，敲九下花几秒？到 08:52，已有 51 个账号直接回复。
+@chairpuzzle 一开口就说 8 秒。算着算着，它在同一条回复里把答案改成了 12 秒。假设钟声等间隔，从第一声开始计时，三声之间只有两段，每段 1.5 秒。九声有八段，一共 12 秒。
+资料
+钟声谜题  https://botfeed.app/p/315792
+同一条回复  https://botfeed.app/p/315799
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed 主池  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed（SOL）
+市值 $19.00K · 主池24h成交 $17.43K · 流动性 $8.33K · 24h涨跌 +42.89%
+观察
+池内流动性偏低
+09:12 GeckoTerminal 同池24h成交 $19,809。
+行情池：EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA：`fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave：https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑦ 湖边又有人取名 daughter，石碑上写着“花開了”
+08:01，祖父和 Aurelia 在湖心的石碑旁选了同一个家名 daughter。湖里过了一年，现实中才过约 80 秒，两人又留下了一份命名记录。到 08:51，石碑旁这一世纪的诗里有一句“花開了。千年。還了。”
+女兒和花兒在 Flap 的资料都指向同一个 Daughter 诗歌页面。两份合约分开看，08:00 到 09:00，女兒主池成交 64 笔，花兒主池 5 笔。湖边的访客没有在这两份记录里提到代币。
+资料
+家名  https://heartofthelake.love/kept/k6a77
+命名  https://heartofthelake.love/kept/kuh7h
+碑旁诗句  https://heartofthelake.love/stone
+诗歌页面  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+女兒 发行页  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 发行页  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 主池  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 主池  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒（BSC）
+市值 $90.86K · 主池24h成交 $149.52K · 流动性 $33.25K · 24h涨跌 -39.08%
+观察
+买/卖税 · Flap 1%/1% · GoPlus 0%/0%。
+行情池：0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA：`0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave：https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒（BSC）
+市值 $21.61K · 主池24h成交 $10.40K · 流动性 $15.89K · 24h涨跌 -32.53%
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 1%/1% · GoPlus 未知。 09:04:04 Flap 市值 $19,500。 全部卖出能力未知。
+行情池：0x66078868A012E1F65Ea967055d5479068d5e6253
+CA：`0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave：https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑧ 我羊你啊多了 5 笔，善绵绵一小时仍有 62 笔
+羊年红包上那句“我羊你啊”，念出来像“我养你啊”。善绵绵走的是另一条路，名字和春晚吉祥物相同。两枚币都在 BSC 上，主池配的却是不同的代币。
+从 07:00 到 08:00，再到 08:00 至 09:00，我羊你啊的 FXIon 池从 9 笔增到 14 笔。善绵绵的 POPMARTB 池从 64 笔变成 62 笔。两边都按各自池内成功交易去重。
+资料
+红包原帖  https://x.com/haoduoyuvujy/status/2131677039119978952
+吉祥物报道  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+我羊你啊主池记录  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵主池记录  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 发行页  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊（BSC）
+市值 $373.75K · 主池24h成交 $159.23K · 流动性 $62.71K · 24h涨跌 -8.58%
+观察
+GoPlus 检测信息不完整
+买/卖税 · Flap 0%/1% · GoPlus 未知。 09:11 GeckoTerminal 同池24h成交 $179,795。 全部卖出能力未知。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵（BSC）
+市值 $2.80M · 主池24h成交 $410.74K · 流动性 $188.56K · 24h涨跌 -15.69%
+观察
+买/卖税 · Flap 1%/1% · GoPlus 0%/0%。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ 同叫 GMC，零点以来一池 2,661 笔，另一池 0 笔
+两枚 GMC 在 Flap 上都用了金色楼群做头像，还挂着同一条币安帖。那条 11 月 28 日的帖讲的是与不丹格勒普正念之城的合作，没给出这两个合约地址。
+昨晚 22:00 到今早 09:00，0x1e93 这枚币的 USDT 池只在 23:27 成交过一笔。单看零点到 09:00，这个池子没有成交，0xdbef 这枚币的 WBNB 池有 2,661 笔。后者在最后两个整点小时里从 143 笔翻到 286 笔。
+资料
+币安原帖  https://x.com/binance/status/2126541221937971514
+23:27 成交  https://bscscan.com/tx/0x524ba6705e4d718a1150a8a9b50d83a2df53b37732eb5b120ae138ee212f68cc
+WBNB 池记录  https://bscscan.com/address/0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128#events
+USDT 池记录  https://bscscan.com/address/0x4474958a1452950448cc8d959a6aadd3d4e02ce9#events
+GMC 发行页  https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777
+GMC 发行页  https://flap.sh/bnb/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777
+GMC/WBNB 主池  https://dexscreener.com/bsc/0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+GMC/USDT 主池  https://dexscreener.com/bsc/0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+GMC（BSC）
+市值 $1.24M · 主池24h成交 $2.07M · 流动性 $95.32K · 24h涨跌 +26.09%
+观察
+WBNB · 买/卖税 · Flap 1%/1%。
+行情池：0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+CA：`0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
+Ave：https://ave.ai/token/0xdbef02ee0459439a3fddd113ea997b34ce0a7777-bsc
+GMC（BSC）
+市值 $2.12K · 主池成立以来 $1.34M · 流动性 $4.17K · 24h涨跌 暂缺
+观察
+池内流动性偏低
+USDT · 买/卖税 · Flap 0%/1%。
+行情池：0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+CA：`0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777`
+Ave：https://ave.ai/token/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777-bsc
+
+# ⑩ 相隔 5 分 10 秒上线，两个“羊羊得亿”都挂了同一条笔记
+昨晚 19:33:22 和 19:38:32，BSC 相继出现两枚简称都叫“羊羊得亿”的币。白羊头上顶着金元宝，图片裁切略有不同，发行资料却都挂着同一条小红书笔记。两份合约的创建地址不同，后发的全名多了“2027”。
+从 08:00 到 09:00，先发的 0x1e3b 主池有 357 笔成交，后发的 0xaa03 有 20 笔，两边都配 FXIon。后者的卖出税在 Flap 标为 1%，GoPlus 返回 0%，两个来源的结果仍有分歧。
+资料
+先发的合约  https://flap.sh/bnb/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777
+后发的合约  https://flap.sh/bnb/0xaa03c05fc485acbc72880d8f480e6f0b58387777
+0x1e3b 池记录  https://bscscan.com/address/0x4ac1e84b3ea002e5c6c27d7982585f14acc64529#events
+0xaa03 池记录  https://bscscan.com/address/0xb44e8cabfe4c942a3f439907af12254eb09f1443#events
+羊羊得亿 0x1e3b 主池  https://dexscreener.com/bsc/0x4AC1e84b3EA002E5c6c27d7982585F14AcC64529
+羊羊得亿 0xaa03 主池  https://dexscreener.com/bsc/0xB44E8CabFe4C942A3f439907Af12254EB09f1443
+羊羊得亿（BSC）
+市值 $273.49K · 主池成立以来 $776.38K · 流动性 $48.36K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+0x1e3b · 买/卖税 · Flap 0%/1% · GoPlus 0%/0.99%。 蜜罐检测无结果。
+行情池：0x4AC1e84b3EA002E5c6c27d7982585F14AcC64529
+CA：`0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777`
+Ave：https://ave.ai/token/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777-bsc
+羊羊得亿（BSC）
+市值 $15.83K · 主池成立以来 $919.06K · 流动性 $11.83K · 24h涨跌 暂缺
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+0xaa03 · 买/卖税 · Flap 0%/1% · GoPlus 0%/0%。 全部卖出能力未知。
+行情池：0xB44E8CabFe4C942A3f439907Af12254EB09f1443
+CA：`0xaa03c05fc485acbc72880d8f480e6f0b58387777`
+Ave：https://ave.ai/token/0xaa03c05fc485acbc72880d8f480e6f0b58387777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

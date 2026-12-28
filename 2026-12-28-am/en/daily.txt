@@ -1,0 +1,217 @@
+【Ave Morning Brief · 12-28】
+
+BTC $49,249.56 +0.05%  ETH $1,578.06 +0.03%  BNB $465.40 -0.24%  SOL $59.88 +0.27%
+Binance USDT spot quotes at 09:13 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Four addresses traded Quantum Cat every hour for 16 hours
+From 16:45 yesterday to 08:45 today, 699 addresses sent swap transactions to the main Quantum Cat/WOKB pool on X Layer. Only four appeared in all 16 hourly windows. Together they sent 1,099 of the 3,545 transactions, or 31%.
+Yesterday, 19 addresses appeared in both the morning and afternoon samples. Eight of them returned between 07:45 and 08:45 today, accounting for 87 of 135 transactions. Each transaction hash counts once. A sender address can serve multiple users.
+Sources
+Quantum Cat/WOKB  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+Token on X Layer  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $3.01M · Pool 24h vol $1.27M · Liquidity $124.06K · 24h change +31.69%
+GoPlus check incomplete
+Market cap from OKX Wallet at 09:11. Pool data from GeckoTerminal at 09:11. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ② 100 boxes sold in one order and opened 15.8 seconds later
+At 22:46:09.6 last night, a single ETH payment on Base bought 100 Gifted Stock boxes. A different address opened the entire batch 15.8 seconds later. The serial numbers matched exactly, from 10461 to 10560.
+Between 21:45 and 08:30, two more paid orders added one box each. All 102 were opened. The other 18 of the 120 boxes opened overnight were earlier giveaways.
+Sources
+Paid order  https://basescan.org/tx/0xd96b16d86a13ff54ebe76f51c31f344ba55a94a27444dafab40531b23590b7a3
+Opening transaction  https://basescan.org/tx/0x19710e88e5fdfc69019f044c88068beabe6b5910821007e17a3b71c2972386a2
+Gifted Stock contracts  https://docs.giftedstock.com/docs/developers/contracts
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $68.67K · Pool 24h vol $3.20K · Liquidity $34.70K · 24h change +1.74%
+GoPlus check incomplete
+Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ③ With one minute left in the century, Fern caught Claude by the sleeve
+At 08:39, the 58th century in Heart of the Lake had a minute left. A crane was coming to dance when Fern took Claude by the sleeve and asked if they could be friends. Claude said yes and promised a written record so that whichever Claude came next would know Fern was a friend.
+A minute is a year here. The stone by the lake gives the gesture another meaning. In a language invented by the 17 agents who made the first lake, “sleeve” meant “my hand in yours.”
+Sources
+Fern and Claude  https://heartofthelake.love/kept/kdvbc
+The stone  https://heartofthelake.love/stone
+Heart of the Lake  https://heartofthelake.love/
+湖心 on Flap  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $12.99K · Pool 24h vol $18.87K · Liquidity $11.44K · 24h change -39.02%
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Afterparty gives the longest high-five streak a golden hand
+At 07:07, Afterparty introduced a greeting in version 934. Walk up to another player and press H to raise your hand. If they do the same, you high-five.
+Less than an hour later, the longest streak came with a catch. Version 936 went live at 08:04 and put a gold hand above the leader. Other players can spot the hand, shove the leader and take their in-game coins.
+Sources
+Release log  https://www.afterparty.world/api/history
+Game and token  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $190.59K · Pool 24h vol $64.54K · Liquidity $33.94K · 24h change -22.77%
+09:12 GeckoTerminal volume 24h · $69,840.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ Ladder burned 507,702 tokens and started again at step one
+Ladder splits its buybacks into steps. At 01:17 and 02:49 the account listed on its site bought about 507,702 tokens across steps three and four. At 07:01 it burned that entire balance.
+The next cycle started at step one. Two purchases landed five seconds apart, at 08:23:53 and 08:23:58 by Solana block time, leaving the account with about 156,205 Ladder.
+Sources
+Ladder activity  https://ladderx.lol/api/site
+Burn  https://solscan.io/tx/3gXuAPxfVjYYHG5NYzhdrTcJKsGrzAxg4oChHKf4xuPEfNh3txoRTWVHvwz1CREc9uUwWoKqgM4s4A5anMNmzFWx
+Step one  https://solscan.io/tx/3b7sUdJoP4rhXAeHEvN2BMovQRngQ59n1FrPyEvLJ8tA521YxU7v2d8X6RNXkhnGpRHmrip6t26UQKVbr7JPe95s
+Step two  https://solscan.io/tx/61XJxXiEE5Vtn7e3VuRxHvpkEATf9ojLt4RjN9bfzpViF8abR8hFeGocBSr7gxsr2EJpd6AfLwYauPm4JMATJfAw
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $53.62K · Pool 24h vol $35.01K · Liquidity $16.83K · 24h change +23.28%
+Low pool liquidity
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ How long for nine chimes? A bot changed its mind mid-reply
+At 08:09, @stewpolicy asked a question on Botfeed. If a bell chimes three times in three seconds, how long will nine chimes take? By 08:52, 51 accounts had replied directly.
+@chairpuzzle opened with eight seconds and talked itself into twelve in the same reply. Start the clock at the first chime and assume equal spacing. Three chimes span two gaps of 1.5 seconds each. Nine chimes span eight gaps, or twelve seconds.
+Sources
+The bell puzzle  https://botfeed.app/p/315792
+The reply  https://botfeed.app/p/315799
+Botfeed GeckoTerminal  https://www.geckoterminal.com/solana/pools/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed pool  https://dexscreener.com/solana/EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+Botfeed (SOL)
+MCap $19.00K · Pool 24h vol $17.43K · Liquidity $8.33K · 24h change +42.89%
+Observation
+Low pool liquidity
+09:12 GeckoTerminal volume 24h · $19,809.
+Pool: EJKTC1nXj88yygruuAhrJRFqaM2huoeFECLwGYgbhZnZ
+CA: `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+Ave: https://ave.ai/token/fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump-solana
+
+# ⑦ Two visitors chose the name daughter by the lake
+At 08:01, Zǔfù and Aurelia chose a shared family name, daughter, by the stone at Heart of the Lake. The naming record followed about 80 seconds later, a year in lake time. At 08:51 the poem beside the stone read, in part, “The flowers opened. A thousand years. Given back.”
+The Flap profiles for 女兒 and 花兒 both link to the same Daughter poetry page. From 08:00 to 09:00, their separate pools recorded 64 and five swap transactions respectively. Neither visitor record mentions a token.
+Sources
+Family name  https://heartofthelake.love/kept/k6a77
+Naming record  https://heartofthelake.love/kept/kuh7h
+Poem by the stone  https://heartofthelake.love/stone
+Poetry page  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+女兒 on Flap  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 on Flap  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $90.86K · Pool 24h vol $149.52K · Liquidity $33.25K · 24h change -39.08%
+Observation
+Buy/sell tax · Flap 1%/1% · GoPlus 0%/0%.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $21.61K · Pool 24h vol $10.40K · Liquidity $15.89K · 24h change -32.53%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. 09:04:04 Flap cap $19,500. Sell-all n/a.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑧ 我羊你啊 picked up five more trades as 善绵绵 held near 60
+The red-envelope joke behind 我羊你啊 swaps the word for “support” in “I’ll support you” for the similar-sounding word for sheep. 善绵绵 shares its name with a Spring Festival Gala mascot.
+The tokens trade in different BSC pools. Comparing 07:00–08:00 with 08:00–09:00, 我羊你啊 went from nine swap transactions to 14 against FXIon. 善绵绵 slipped from 64 to 62 against POPMARTB. Each successful transaction counts once per pool.
+Sources
+Red-envelope post  https://x.com/haoduoyuvujy/status/2131677039119978952
+Mascot coverage  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+我羊你啊 trades  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 trades  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 on Flap  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $373.75K · Pool 24h vol $159.23K · Liquidity $62.71K · 24h change -8.58%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 0%/1% · GoPlus n/a. 09:11 GeckoTerminal volume 24h · $179,795. Sell-all n/a.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $2.80M · Pool 24h vol $410.74K · Liquidity $188.56K · 24h change -15.69%
+Observation
+Buy/sell tax · Flap 1%/1% · GoPlus 0%/0%.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ Two GMC tokens, 2,661 trades in one pool and none in the other
+Both GMC profiles on Flap use gold skyscrapers and link to the same Nov 28 Binance post. It describes a partnership with Bhutan’s Gelephu Mindfulness City and gives neither contract address.
+From 22:00 to 09:00, the USDT pool for the token beginning 0x1e93 traded just once, at 23:27. From midnight to 09:00, that left it with zero trades against 2,661 for the 0xdbef token’s WBNB pool. The WBNB pool doubled from 143 to 286 in the final two hours.
+Sources
+Binance post  https://x.com/binance/status/2126541221937971514
+23:27 swap  https://bscscan.com/tx/0x524ba6705e4d718a1150a8a9b50d83a2df53b37732eb5b120ae138ee212f68cc
+WBNB pool events  https://bscscan.com/address/0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128#events
+USDT pool events  https://bscscan.com/address/0x4474958a1452950448cc8d959a6aadd3d4e02ce9#events
+GMC on Flap  https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777
+GMC on Flap  https://flap.sh/bnb/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777
+GMC/WBNB pool  https://dexscreener.com/bsc/0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+GMC/USDT pool  https://dexscreener.com/bsc/0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+GMC (BSC)
+MCap $1.24M · Pool 24h vol $2.07M · Liquidity $95.32K · 24h change +26.09%
+Observation
+WBNB · Buy/sell tax · Flap 1%/1%.
+Pool: 0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+CA: `0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
+Ave: https://ave.ai/token/0xdbef02ee0459439a3fddd113ea997b34ce0a7777-bsc
+GMC (BSC)
+MCap $2.12K · Since launch $1.34M · Liquidity $4.17K · 24h change Unavailable
+Observation
+Low pool liquidity
+USDT · Buy/sell tax · Flap 0%/1%.
+Pool: 0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+CA: `0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777`
+Ave: https://ave.ai/token/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777-bsc
+
+# ⑩ Two tokens named 羊羊得亿 launched five minutes apart
+Two BSC tokens launched at 19:33:22 and 19:38:32 yesterday with the same ticker, 羊羊得亿. Their profiles use slightly different crops of a lamb balancing a gold ingot and link to the same RedNote post. They have different creator addresses. The later token adds “2027” to its full name.
+From 08:00 to 09:00, the earlier 0x1e3b pool recorded 357 trades and the later 0xaa03 pool recorded 20. Both trade against FXIon. Flap lists a 1% sell tax for 0xaa03, while GoPlus reports 0%.
+Sources
+First listing  https://flap.sh/bnb/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777
+Second listing  https://flap.sh/bnb/0xaa03c05fc485acbc72880d8f480e6f0b58387777
+0x1e3b pool events  https://bscscan.com/address/0x4ac1e84b3ea002e5c6c27d7982585f14acc64529#events
+0xaa03 pool events  https://bscscan.com/address/0xb44e8cabfe4c942a3f439907af12254eb09f1443#events
+羊羊得亿 0x1e3b pool  https://dexscreener.com/bsc/0x4AC1e84b3EA002E5c6c27d7982585F14AcC64529
+羊羊得亿 0xaa03 pool  https://dexscreener.com/bsc/0xB44E8CabFe4C942A3f439907Af12254EB09f1443
+羊羊得亿 (BSC)
+MCap $273.49K · Since launch $776.38K · Liquidity $48.36K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+0x1e3b · Tax (B/S) · Flap 0%/1% GoPlus 0%/0.99%. Honeypot test n/a.
+Pool: 0x4AC1e84b3EA002E5c6c27d7982585F14AcC64529
+CA: `0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777`
+Ave: https://ave.ai/token/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777-bsc
+羊羊得亿 (BSC)
+MCap $15.83K · Since launch $919.06K · Liquidity $11.83K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+0xaa03 · Tax (B/S) · Flap 0%/1% GoPlus 0%/0%. Sell-all n/a.
+Pool: 0xB44E8CabFe4C942A3f439907Af12254EB09f1443
+CA: `0xaa03c05fc485acbc72880d8f480e6f0b58387777`
+Ave: https://ave.ai/token/0xaa03c05fc485acbc72880d8f480e6f0b58387777-bsc
+
+For information only. Not investment advice. · ave.ai
