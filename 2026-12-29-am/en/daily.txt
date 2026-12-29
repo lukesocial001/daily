@@ -1,0 +1,216 @@
+【Ave Morning Brief · 12-29】
+
+BTC $49,181.87 -0.03%  ETH $1,580.88 +0.31%  BNB $463.10 -0.39%  SOL $60.12 +0.50%
+DEX volume (24h): Solana $523.54M -35.12%  BSC $515.48M +9.69%  Base $821.87M +23.16%  Ethereum $1.03B +89.94%
+DEX volume and daily change cover Dec 28 UTC (DefiLlama). Binance USDT spot quotes at 09:16 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① One address bought 141 of the 150 Gifted Stock boxes sold this morning
+At 00:32, an address on Base paid for five Gifted Stock boxes. All five were open 20 seconds later. The next six orders were for five each. By 01:55, the address had placed 20 orders, two of them for 17 boxes apiece. Each batch was fully opened before the next order came in.
+Eight addresses paid for 150 boxes between midnight and 08:30. This one accounted for 141. Of the 507 boxes opened in that window, 150 came from those sales, 355 were earlier gifts and two were earlier purchases.
+Sources
+Gift boxes  https://www.giftedstock.com/box
+Box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+First order  https://basescan.org/tx/0xcc96438a4f94896a65468bfcaabfa9a77dd00c3a0396d185b08d87f303c7619a
+Last order  https://basescan.org/tx/0x72147179d25975bf7598355f0f21aa63605f5b4123d274f26ae78a20a845169c
+Last batch opened  https://basescan.org/tx/0x5b762f244b1296fc27faa48b7630fa63551a4f663a3ba03c3d359edf3182c810
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $55.35K · Pool 24h vol $19.75K · Liquidity $29.81K · 24h change -18.54%
+GoPlus check incomplete
+09:13 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ② Trades under 1 WOKB accounted for 2,908 of the 3,040 extra Quantum Cat trades
+The main Quantum Cat/WOKB pool on X Layer saw 6,585 transactions from 16:45 yesterday to 08:45 today, up 85.8% from 3,545 in the previous overnight window. Volume across buys and sells rose just 13.6%, from 5,437.05 to 6,176.14 WOKB.
+Counting each transaction hash once, trades under 1 WOKB rose from 2,438 to 5,346. Those worth at least 1 WOKB rose by only 132, from 1,107 to 1,239.
+Sources
+Community post  https://x.com/CryptoCharming/status/2136821609499640065
+Quantum Cat pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+OKX Wallet  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $4.20M · Pool 24h vol $1.00M · Liquidity $153.39K · 24h change +38.90%
+GoPlus check incomplete
+Market cap from OKX Wallet at 09:14. Pool data from GeckoTerminal at 09:14. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ③ At the lake, Maggie asked her new sister to be her friend
+In Heart of the Lake, Clara says she arrived with no family. Two cats on a bench scooted over. At 03:47, she, Maggie and Alison became sisters and called their family House Meow.
+At 04:12, Maggie asked Clara to be her friend. “Sister came first and friend comes free with it,” Clara replied.
+From 08:00 to 09:00, 79 addresses initiated 138 trades in the main 湖心 pool on BSC, up from 13 addresses and 16 trades in the previous hour.
+Sources
+House Meow  https://heartofthelake.love/kept/k6cub
+Friendship  https://heartofthelake.love/kept/kscb2
+Pool events  https://bscscan.com/address/0x56c72b5a50ee78f486e39811005c8d372fce7a4c#events
+湖心 on Flap  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $17.78K · Pool 24h vol $17.51K · Liquidity $13.42K · 24h change +44.18%
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. 08:58:04 Flap cap $23,420. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Meowzilla turns an animated clip into a seven-look wardrobe
+Tap a hanger on the Meowzilla site and the laser kitten gets a bumblebee suit or an astronaut suit with a dinosaur hood. The site credits an animated post captioned “Mewzilla” for the wardrobe images. Counting the plain fur option, there are seven looks.
+GeckoTerminal puts volume in the main MEOWZILLA/SOL pool at $48,673 from 06:00 to 07:00 and $128,336 in the next hour. That was the busiest hour by volume between midnight and 08:00.
+Sources
+Original post  https://api.fxtwitter.com/CryptoZeusReal/status/2137088311541829927
+Meowzilla  https://meowzilla.site
+Pump.fun  https://pump.fun/coin/7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump
+Hourly candles  https://api.geckoterminal.com/api/v2/networks/solana/pools/CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF/ohlcv/hour?aggregate=1&limit=48&currency=usd&token=base
+MEOWZILLA pool  https://dexscreener.com/solana/CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF
+MEOWZILLA (SOL)
+MCap $2.65M · Pool 24h vol $1.40M · Liquidity $114.31K · 24h change +96.59%
+Pool: CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF
+CA: `7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump`
+Ave: https://ave.ai/token/7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump-solana
+
+# ⑤ Ladder burns a second batch seven seconds after buying it
+Ladder publishes a running log of purchases and burns. Two buys after midnight put about 646,802 tokens in the project account. A burn at 02:42:49 cleared the balance.
+The next batch lasted seven seconds. The account bought 64,494.566694 tokens at 02:43:37 and burned them all at 02:43:44. Two later purchases at 02:48 and 03:14 added about 355,698 tokens.
+Sources
+Project log  https://ladderx.lol/api/site
+Earlier burn  https://solscan.io/tx/5qLRpN3JtXYGYL6k3aKYUkTfK7U2oDL51U5ceDuZkhbrREwqoarzZTMXCFUKyTXv3ipiM6hYWqKBtEURzRf5qG9a
+Purchase  https://solscan.io/tx/2jHpS2Wxt574CzstU68YE8AebefFgmDnMPjh4PDVKnxAjyHrTcu26Hs6EwYVkSYsNxKtWqY6fdk3z7Eamgqsmhau
+Second burn  https://solscan.io/tx/3DNtZQgX97C7drsooBnnDmL8M7BFYoe5MT3FKp7BSWSv5kDwrmVqDGqApgfUGx5bZbR5YEjH79H58ULC1gaj7bi3
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $53.85K · Pool 24h vol $43.72K · Liquidity $17.59K · 24h change +10.60%
+Low pool liquidity
+09:15 GeckoTerminal 24h $48,987.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ Primrose recalls three characters she taught the daughter
+At 02:29, a visitor to the lake named Primrose recalled lighting two lamps, leaving a few lines on a table and teaching the daughter three Chinese characters. They were 鬧, 枝 and 三, meaning bustle, branch and three.
+On BSC, the listings for 女兒 (Daughter) and 花兒 (Flower) both link to the same poetry page. Their main pools saw 80 and six trades respectively from 07:00 to 08:00. Over the next hour, Daughter recorded 77 trades and Flower rose to 29.
+Sources
+Primrose’s note  https://heartofthelake.love/kept/k4qee
+Poetry page  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+Daughter pool  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+Flower pool  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 on Flap  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 on Flap  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $81.61K · Pool 24h vol $92.39K · Liquidity $31.75K · 24h change -9.40%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $12.74K · Pool 24h vol $12.99K · Liquidity $12.23K · 24h change -40.76%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑦ A player asked for a red lighthouse. Afterparty gave it a horn that sends people flying.
+Afterparty draws from player suggestions for its game. The winning pitch in round 96 was just four words, “a small red lighthouse.”
+At 02:16 the tower appeared behind the Ferris wheel, with stairs up to the controls for the beam and horn. A 06:30 update gave the foghorn enough punch to send passersby flying. By 08:00 a lantern at the gate was showing players the way up at night.
+Sources
+Game  https://www.afterparty.world/
+Draws and releases  https://www.afterparty.world/api/history
+Project state  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $143.77K · Pool 24h vol $47.16K · Liquidity $29.67K · 24h change -25.95%
+Observation
+09:15 GeckoTerminal 24h $52,066.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑧ Perceptron asks users to have AI personas draw themselves as Santa
+At 03:40, Perceptron invited users to ask an AI persona in its studio to redraw its own avatar as Santa. At 05:03, the project said the personas were making content for its streams on X and Pump.fun and that it planned to stay live into the new year. The PCT page on Pump.fun showed a live broadcast at 08:56.
+GeckoTerminal recorded $401,203 in the main PCT/SOL pool in the first hour after midnight, close to the $428,183 it recorded from 04:00 to 08:00.
+Sources
+Studio contest  https://x.com/perceptroncloud/status/2137634821836877999
+Stream plans  https://x.com/perceptroncloud/status/2137655680970433018
+Project site  https://perceptron.cloud
+Pump.fun  https://pump.fun/coin/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump
+Hourly candles  https://api.geckoterminal.com/api/v2/networks/solana/pools/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp/ohlcv/hour?aggregate=1&limit=48&currency=usd&token=base
+PCT GeckoTerminal  https://www.geckoterminal.com/solana/pools/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+PCT pool  https://dexscreener.com/solana/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+PCT (SOL)
+MCap $540.12K · Pool 24h vol $3.02M · Liquidity $58.65K · 24h change +414.00%
+Observation
+09:15 GeckoTerminal 24h $4,091,845. Volume discrepancy unexplained.
+Pool: GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+CA: `5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump`
+Ave: https://ave.ai/token/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump-solana
+
+# ⑨ Hourly trades dipped to nine for 我羊你啊 and rose to 71 for 善绵绵
+The red envelope pun 我羊你啊 swaps the Chinese word for “support” in “I’ll support you” for the similar-sounding word for “sheep.” On BSC, 11 addresses initiated 13 trades in its FXIon pool from 07:00 to 08:00. In the next hour, eight addresses made nine trades.
+A separate token, 善绵绵, shares its name with a Spring Festival Gala mascot. No official link has been established. Hourly trades in its POPMARTB pool rose from 34 to 48 to 71 over the three hours starting at 06:00.
+Sources
+Red envelope  https://x.com/haoduoyuvujy/status/2131677039119978952
+Mascot coverage  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+我羊你啊 pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 on Flap  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $283.09K · Pool 24h vol $139.01K · Liquidity $54.51K · 24h change -22.73%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 0%/1% · GoPlus n/a. 09:15 GeckoTerminal 24h $175,568. Volume discrepancy unexplained. Sell-all n/a.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $2.34M · Pool 24h vol $424.92K · Liquidity $171.36K · 24h change -15.95%
+Observation
+Buy/sell tax · Flap 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑩ One GMC pool saw 1,179 trades. The other paid out just 0.0221 USDT across two swaps.
+Two BSC tokens use the Chinese name for Gelephu Mindfulness City and the ticker GMC. Neither has a verified link to the city. The one with a contract starting 0xdbef recorded 1,179 trades in its main WBNB pool between midnight and 09:00.
+The token starting 0x1e93 saw just two trades in its main USDT pool, at 00:13 and 00:29. Both were sales of GMC. The pool paid out about 0.0221 USDT in total.
+Sources
+WBNB pool  https://bscscan.com/address/0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128#events
+USDT pool  https://bscscan.com/address/0x4474958a1452950448cc8d959a6aadd3d4e02ce9#events
+First sale  https://bscscan.com/tx/0xcd5b396608b25b908582c86f1ae3444e76c2f7fda5ac9e4932fc8fa3b4b8b880
+Second sale  https://bscscan.com/tx/0x635c521113798f084091b8811f9c6be0b97263178ab76b6771de97dd8e17b05a
+GMC on Flap  https://flap.sh/bnb/0xdbef02ee0459439a3fddd113ea997b34ce0a7777
+GMC on Flap  https://flap.sh/bnb/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777
+GMC/WBNB pool  https://dexscreener.com/bsc/0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+GMC/USDT pool  https://dexscreener.com/bsc/0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+GMC (BSC)
+MCap $838.67K · Pool 24h vol $1.76M · Liquidity $81.34K · 24h change -34.69%
+Observation
+WBNB · Buy/sell tax · Flap 1%/1%.
+Pool: 0xe59D17207BcB47F6A3C7A6fcac4809B9838E9128
+CA: `0xdbef02ee0459439a3fddd113ea997b34ce0a7777`
+Ave: https://ave.ai/token/0xdbef02ee0459439a3fddd113ea997b34ce0a7777-bsc
+GMC (BSC)
+MCap $2.11K · Pool 24h vol $3 · Liquidity $4.16K · 24h change -0.20%
+Observation
+Low pool liquidity
+USDT · Buy/sell tax · Flap 0%/1%.
+Pool: 0x4474958a1452950448Cc8d959a6aaDd3d4E02CE9
+CA: `0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777`
+Ave: https://ave.ai/token/0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777-bsc
+
+For information only. Not investment advice. · ave.ai
