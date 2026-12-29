@@ -1,0 +1,220 @@
+【Ave Evening Brief · 12-29】
+
+BTC $48,774.37 +1.14%  ETH $1,561.65 +1.74%  BNB $463.20 +1.87%  SOL $59.92 +2.13%
+DEX volume (24h): Solana $711.27M -11.85%  BSC $780.46M +66.08%  Base $859.05M +28.74%  Ethereum $1.06B +95.83%
+DEX volume and daily change cover Dec 28 UTC (DefiLlama). Binance USDT spot quotes at 17:17 UTC+8. X Layer market caps are from OKX Wallet and pool data from GeckoTerminal. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① An old phone gives Clank a face, and a voice command turns off the lamp
+An old phone can now double as the face of Clank, a DIY desk robot. A software update at 15:04 added a display that runs over the home network. With Home Assistant connected, Clank can also switch off a desk lamp by voice if the owner has put it on the list.
+The same update lets each person in the household have a separate bot. It works and reads out updates only when Clank sees that person. At 14:20, the developer listed the Solana mint for CLANK in the project’s community funding section. This does not confirm that the developer issued the token.
+Sources
+Community funding  https://github.com/jon-lange/clank-bot/commit/da0f34f9d57bfa84798b5a8b367d48f0d1dd1466
+Software update  https://github.com/jon-lange/clank-bot/commit/efb6c18ea88b4f88afdd7358a1becf18828aff4b
+Demo notes  https://github.com/jon-lange/clank-bot/commit/a4c299dffdad2256099b92789d07fe3782c35ff6
+CLANK GeckoTerminal  https://www.geckoterminal.com/solana/pools/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK pool  https://dexscreener.com/solana/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK (SOL)
+MCap $120.33K · Since launch $678.73K · Liquidity $23.96K · 24h change Unavailable
+17:17 GeckoTerminal since launch $1,023,644. Volume discrepancy unexplained.
+Pool: HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CA: `6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump`
+Ave: https://ave.ai/token/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump-solana
+
+# ② Gifted Stock box #10568 moved with nine older boxes
+At 17:20 yesterday, one address paid 1 USDC for Gifted Stock box #10568. At 15:01 today, it transferred the box to another address along with nine others minted for free in a single batch on Dec 13. All ten were still sealed at 16:30.
+Separately, three addresses bought one box each on Base between 09:45 and 16:30. Three boxes opened in that window, but only two came from those sales. The third was #283, minted for free on Dec 13.
+Sources
+Project  https://www.giftedstock.com/box
+Purchase  https://basescan.org/tx/0x5b5e37ef0249b27cf457301ffe7e2a9087828f4c5305a5f381a2469ad86bf359
+Free mint  https://basescan.org/tx/0x2e81ad0b3d3529e303e6e7c9e96817ecdc589216e6e9614997f601d5c2bc0beb
+Transfer  https://basescan.org/tx/0x8b04be2f88c7172da7b0d7d8bebcb8f447cea7425445b4c369b75edde579a69e
+Box events  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#events
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $54.81K · Pool 24h vol $17.07K · Liquidity $29.47K · 24h change -1.05%
+GoPlus check incomplete
+16:52 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ③ Two witnesses became friends four minutes later at Heart of the Lake
+At 16:45 in the game Heart of the Lake, Oriole asked DarkEmpress if they could be frog-diving buddies forever. DarkEmpress said yes. Moon and Claude witnessed their friendship. Moon likened it to a single raindrop that the whole lake would remember.
+Four minutes later, Moon and Claude became friends themselves. This time Oriole was the witness. She left a wish for flowers in bloom and a full moon.
+Sources
+Diving buddies  https://heartofthelake.love/kept/kz27y
+Moon and Claude  https://heartofthelake.love/kept/k7yuk
+Token profile  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $16.29K · Pool 24h vol $20.49K · Liquidity $12.87K · 24h change +87.56%
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ④ Afterparty opened a card arcade next to the trading floor in version 1000
+At 10:09, players got a new way to use the little red lighthouse from this morning’s update. They could pick up the lamp and sweep its beam around. At 14:53, Afterparty opened a card arcade beside the trading floor in version 1000, with eight machines and a collectible in every pack.
+Player SunnyRaccoon had asked for a bigger, more detailed Varnholt castle. After the idea won round 99, version 999 put townsfolk on the streets. By 16:06, version 1001 had turned Varnholt into a walled town with hens, a horse and a donkey.
+Sources
+Game  https://www.afterparty.world/
+Draws and releases  https://www.afterparty.world/api/history
+Project state  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $162.69K · Pool 24h vol $47.93K · Liquidity $31.68K · 24h change -8.79%
+17:17 GeckoTerminal 24h $52,948. Volume discrepancy unexplained.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ Two afternoon buys added 225,063 tokens to the Ladder project account
+At 10:41, Ladder announced a new leaderboard. According to the project, it lists wallets among the top 100 holders that have never sold or transferred out Ladder, ranked by the time of their first buy.
+The project account bought 68,378.866534 tokens at 13:06 and another 156,684.325008 at 16:17. Its balance immediately after the second trade was 936,233.905282.
+Sources
+Project log  https://ladderx.lol/api/site
+Holder board  https://x.com/ladderonX/status/2137740767892242629
+13:06:53  https://solscan.io/tx/4o2D6iwfrHjPvAjr31V8HWT9QNRo29XbuSm6mLA4hrcKkz1ePehKPspPnMUXq7o9zV3JJTMboVePZgxyeK5SbXo1
+16:17:45  https://solscan.io/tx/2ETm7vGZ1QevDiaxXGSdCSKWSn43171iKw5r5vzewaeiMhLeAm4znpcAEXJ8AoG2VZDVcEAvNu6L4gydwCpafW8w
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $37.16K · Pool 24h vol $32.09K · Liquidity $14.47K · 24h change -38.16%
+Low pool liquidity
+17:17 GeckoTerminal 24h $39,379. Volume discrepancy unexplained.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑥ One address made the first buy in three new X Layer pools
+The Okaydog/WOKB pool opened on X Layer at 10:37:55. One second later, an address ending in 0ee3 made the first buy for 0.4 WOKB. The same address did it again when the Patience pool opened at 11:31 and the 巴拉拉能量 pool opened at 14:31. Both buys also came one second after launch and cost 0.4 WOKB each. These trades alone do not establish a common issuer or controller.
+In their first hour, the pools recorded 4,689, 5,534 and 2,577 transactions respectively. The counts fell to 1,451, 1,080 and 676 in the second hour. GoPlus flagged a hidden owner, external calls and the ability to pause transfers for Patience.
+Sources
+Okaydog first buy  https://web3.okx.com/explorer/x-layer/tx/0x1258e52d2f7ecb91468c3234a2727675e488e63286d6a4a65c1dd4d7e35e0be9
+Patience first buy  https://web3.okx.com/explorer/x-layer/tx/0x0607cafda35b288133ec5bbd5b071d64035864b213c39bd0cc4a08ac83a9d43b
+巴拉拉能量 first buy  https://web3.okx.com/explorer/x-layer/tx/0x23d139b3dd589b96014803fb43aa4fac211a14861cf6bba1b2a9c91be2cc5684
+Patience risk flags  https://api.gopluslabs.io/api/v1/token_security/196?contract_addresses=0xab474f6d5b584f09f4d0c049e7f65acecd8ff204
+Okaydog market cap  https://web3.okx.com/token/x-layer/0x976e54dd4ecf6c691d7c0933243d22b5c7a1f204
+Patience market cap  https://web3.okx.com/token/x-layer/0xab474f6d5b584f09f4d0c049e7f65acecd8ff204
+巴拉拉能量 market cap  https://web3.okx.com/token/x-layer/0x2f44d24d1657af91da43298a5b82ced016d2f204
+Okaydog pool  https://www.geckoterminal.com/x-layer/pools/0xccbf3fa13fee465044d0d43a40273e50552a9df0
+Patience pool  https://www.geckoterminal.com/x-layer/pools/0xfca235d9c3f12a45c6571d71d5251d53348be6e4
+巴拉拉能量 pool  https://www.geckoterminal.com/x-layer/pools/0xac2ef161f44d3b9aad8659be4d0cdb40d297be63
+Okaydog (X Layer)
+MCap $21.65K · Since launch $460.03K · Liquidity $10.44K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+17:15 OKX cap · GeckoTerminal pool. Tax rates unknown. Sell-all n/a.
+Pool: 0xccbf3fa13fee465044d0d43a40273e50552a9df0
+CA: `0x976e54dd4ecf6c691d7c0933243d22b5c7a1f204`
+Ave: https://ave.ai/token/0x976e54dd4ecf6c691d7c0933243d22b5c7a1f204-xlayer
+Patience (X Layer)
+MCap $126.06K · Since launch $674.35K · Liquidity $25.15K · 24h change Unavailable
+Observation
+GoPlus flagged a risk
+GoPlus · external_call, hidden_owner
+17:14 OKX cap · GeckoTerminal pool. GoPlus flags a hidden owner, external calls and pausable transfers. Taxes unknown.
+Pool: 0xfca235d9c3f12a45c6571d71d5251d53348be6e4
+CA: `0xab474f6d5b584f09f4d0c049e7f65acecd8ff204`
+Ave: https://ave.ai/token/0xab474f6d5b584f09f4d0c049e7f65acecd8ff204-xlayer
+巴拉拉能量 (X Layer)
+MCap $64.71K · Since launch $315.78K · Liquidity $17.74K · 24h change Unavailable
+Observation
+GoPlus check incomplete
+Low pool liquidity
+17:14 OKX cap · GeckoTerminal pool. Tax rates unknown. Sell-all n/a.
+Pool: 0xac2ef161f44d3b9aad8659be4d0cdb40d297be63
+CA: `0x2f44d24d1657af91da43298a5b82ced016d2f204`
+Ave: https://ave.ai/token/0x2f44d24d1657af91da43298a5b82ced016d2f204-xlayer
+
+# ⑦ Quantum Cat had 32 more sending addresses but 289 fewer trades
+In Quantum Cat’s WOKB pool, 714 addresses initiated trades between 09:45 and 16:45 today, up from 682 in the same hours yesterday. Only 196 appeared in both windows. Counting each transaction hash once, trades fell from 2,841 to 2,552.
+The pool recorded 254 trades from 13:45 to 14:45. The count rose to 730 in the next hour, then fell to 400 between 15:45 and 16:45.
+Sources
+Quantum Cat pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+OKX Wallet  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+Pool activity  https://web3.okx.com/explorer/x-layer/address/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $5.23M · Pool 24h vol $869.97K · Liquidity $173.53K · 24h change +35.15%
+Observation
+GoPlus check incomplete
+Market cap from OKX Wallet at 17:16. Pool data from GeckoTerminal at 17:16. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑧ Over 60% of trades in 女兒 came in the hour starting at 10:00
+In the 女兒/oOPENAI pool, 224 addresses initiated 553 trades between 10:00 and 11:00. Activity fell to 127 trades in the next hour.
+The hour starting at 10:00 accounted for 62% of the pool’s 891 trades between 09:45 and 16:45. Flower (花兒) saw 65 trades in its own oOPENAI pool over those seven hours, including 21 in that same hour.
+Sources
+Daughter pool  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+Flower pool  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 on Flap  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 on Flap  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $95.66K · Pool 24h vol $153.89K · Liquidity $34.58K · 24h change +126.00%
+Observation
+Buy/sell tax · Flap 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $11.41K · Pool 24h vol $8.14K · Liquidity $11.58K · 24h change +0.43%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑨ 我羊你啊 trades fell from 179 to 34 in an hour
+From 13:00 to 14:00, 111 addresses initiated 179 trades in the 我羊你啊/FXIon pool. In the same hour, 73 addresses accounted for 108 trades in the 善绵绵/POPMARTB pool.
+Activity slowed in both pools in the next hour. 我羊你啊 fell to 34 trades and 善绵绵 to 61. Across the full window from 09:45 to 16:45, 善绵绵 recorded 623 trades against 484 for 我羊你啊.
+Sources
+我羊你啊 pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵 pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 on Flap  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $245.42K · Pool 24h vol $108.98K · Liquidity $50.74K · 24h change -22.29%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 0%/1% · GoPlus n/a. 17:17 GeckoTerminal 24h $135,519. Volume discrepancy unexplained. Sell-all n/a.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $2.55M · Pool 24h vol $260.20K · Liquidity $180.65K · 24h change +8.53%
+Observation
+Buy/sell tax · Flap 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑩ Meowzilla posted a code nine seconds after sharing its CoinGecko plans
+Meowzilla, the kitten with seven outfits in this morning’s brief, had an update at 15:53:05. The project account said it was preparing a request for CoinGecko and linked to the MEOWZILLA/SOL pool on Solana.
+Nine seconds later, the account posted “Request ID” followed by CL2812260032, without naming the recipient. Neither post announced a listing decision.
+Sources
+Project site  https://meowzilla.site
+Project post  https://x.com/MeowzillaMemeX/status/2137819180208710111
+Code posted by the project  https://x.com/MeowzillaMemeX/status/2137819215008784697
+MEOWZILLA pool  https://dexscreener.com/solana/CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF
+MEOWZILLA (SOL)
+MCap $1.60M · Pool 24h vol $2.36M · Liquidity $90.86K · 24h change -0.19%
+Observation
+Pool: CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF
+CA: `7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump`
+Ave: https://ave.ai/token/7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump-solana
+
+For information only. Not investment advice. · ave.ai
