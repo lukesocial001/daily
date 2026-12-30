@@ -1,0 +1,195 @@
+【Ave Evening Brief · 12-30】
+
+BTC $48,703.59 -0.19%  ETH $1,572.68 +0.67%  BNB $460.20 -0.69%  SOL $60.60 +1.08%
+DEX volume (24h): Solana $618.65M -48.83%  BSC $748.41M -4.11%  Base $845.63M -1.56%  Ethereum $1.00B -7.42%
+DEX volume and daily change cover Dec 29 UTC (DefiLlama). Binance USDT spot quotes at 17:15 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Janet and Wyatt share lines in 17 of AINN’s 60 scripts
+AINN writes scripts for its AI anchor Janet and reporter Wyatt. In a film script timestamped 16:22, Janet opens a story about a screening of Dune and hands over to Wyatt. At 16:24, Wyatt has a sports column to himself, with credits to seven sources including ESPN and NBC Sports.
+The channel’s 16:41 feed lists 60 scripts. Janet appears alone in 38, Wyatt in five, and both have lines in 17. These are script counts. The project posted the Solana mint below at 12:48.
+Sources
+Project introduction  https://x.com/ainn_tv/status/2138133821711368353
+Scripts  https://ainn.tv/feed.json
+Mint announcement  https://x.com/ainn_tv/status/2138135164186398850
+Site configuration  https://ainn.tv/site.json
+Launch page  https://pump.fun/coin/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump
+AINN GeckoTerminal  https://www.geckoterminal.com/solana/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN pool  https://dexscreener.com/solana/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN (SOL)
+MCap $476.13K · Since launch $1.72M · Liquidity $50.42K · 24h change Unavailable
+17:14 GeckoTerminal since launch $2,731,844. Volume discrepancy unexplained.
+Pool: 8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+CA: `kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump`
+Ave: https://ave.ai/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump-solana
+
+# ② Gifted Stock contract owner buys 100 boxes and half open within 25 seconds
+The hundred Gifted Stock boxes in this morning’s story came from a free distribution. A different batch of 100 changed hands for 100 USDC this afternoon.
+At 15:13:39, the address listed as owner of the box contract bought boxes 10745 through 10844. The first 50 opened 24.6 seconds later. The other 50 were still unopened at 16:30.
+Three paid orders on Base accounted for 102 boxes between 09:45 and 16:30. With the owner buying 100 in one order, that total tells us little about outside demand.
+Sources
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Ownership transfer  https://basescan.org/tx/0x047f05ed4245496c44d88f51da0585b6cb956c497d92498ab3ed333954fe6e98
+Payment  https://basescan.org/tx/0x8943d6921d24f2f9f03c6e162f9dad27fa6643cc544ebeef63137b23b187157e
+Opening  https://basescan.org/tx/0x899173fbbf96cbb0146a5787e6d4ec3d2c36b470c2db02b9b9255f609fb4aa9f
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $57.12K · Pool 24h vol $5.66K · Liquidity $30.58K · 24h change +3.40%
+GoPlus check incomplete
+16:51 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ③ With a name hint, Clank transcribes its name in 108 of 112 test clips
+This morning the desktop robot learned to ask your name. At midday its developer helped it catch its own.
+The developer switched to TinyASR and supplied “Clank” as a hint. In his tests the old model wrote the name in four of 112 audio clips. The new one wrote it in 108.
+With a fan running, Clank cut speakers off in four of 120 clips, down from 31. With other voices nearby, it took about 0.4 seconds longer to reply. The developer describes the Solana token below as a community launch.
+Sources
+Code and tests  https://github.com/jon-lange/clank-bot/commit/fcf4b9eecdb064ed50ab9c18790992f1adc9e499
+Developer note  https://github.com/jon-lange/clank-bot#community-launched-token
+Launch page  https://pump.fun/coin/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump
+CLANK GeckoTerminal  https://www.geckoterminal.com/solana/pools/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK pool  https://dexscreener.com/solana/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK (SOL)
+MCap $26.96K · Pool 24h vol $195.41K · Liquidity $11.12K · 24h change -77.33%
+Low pool liquidity
+17:14 GeckoTerminal 24h $259,898. Volume discrepancy unexplained.
+Pool: HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CA: `6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump`
+Ave: https://ave.ai/token/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump-solana
+
+# ④ An Squad appeared 50 seconds after a Binance reply
+At 14:26:46, Binance’s Chinese account replied that the team was getting bigger. Fifty seconds later, a BSC address created a token called 安小队 (An Squad). A different address issued a namesake at 16:26. Both Flap pages link to that reply, which gives no contract address and does not identify Binance as the issuer. The card covers the later launch.
+From 16:30 to 16:40, the later token’s USDT pool recorded 900 transactions. The WBNB pool listed for the 14:27 launch had 922. Both slowed in the next ten minutes, to 810 and 675 respectively. Counts cover the pools shown on the two listings, with each transaction counted once per pool.
+Sources
+Original post  https://x.com/binancezh/status/2138159845853557186
+16:26 listing  https://flap.sh/bnb/0x3d5af123e65b7d92f09889cb939436ac7c1f7777
+14:27 listing  https://flap.sh/bnb/0xca520000000000000000007c846be936a8527777
+USDT pool sample  https://bscscan.com/tx/0x0f760f8b79ab16f31f9c26eedfaf593d3d461ab50684be3ff30cb15fb93fa225
+WBNB pool sample  https://bscscan.com/tx/0x1e4bd9aa5a34cbf037fe27ad3547071e02af005e0bc421a7895557daf91f7c1f
+安小队 pool  https://dexscreener.com/bsc/0x3033cCEc3157C6B9327dd9A8cAebDf27f2726059
+安小队 (BSC)
+MCap $4.44M · Since launch $794.57K · Liquidity $190.35K · 24h change Unavailable
+Buy/sell tax · Flap 17:15 0%/1%. 17:13:47 Flap cap $3,564,553. GoPlus 0%/1%.
+Pool: 0x3033cCEc3157C6B9327dd9A8cAebDf27f2726059
+CA: `0x3d5af123e65b7d92f09889cb939436ac7c1f7777`
+Ave: https://ave.ai/token/0x3d5af123e65b7d92f09889cb939436ac7c1f7777-bsc
+
+# ⑤ Afterparty extends the coaster to 1,300 metres in a development build
+Afterparty marked the flying cash burger from this morning’s brief as finished at 10:16. The big trampoline got seven floating pads in the next round.
+At 14:45, draw 105 picked a player’s request for a longer coaster. Gems appeared over the track at 15:37. By 16:25, build 1036 described a 1,300-metre ride with three trains.
+Sources
+Game  https://www.afterparty.world/
+Draws and releases  https://www.afterparty.world/api/history
+Game state  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $129.51K · Pool 24h vol $72.12K · Liquidity $28.46K · 24h change -20.39%
+17:14 GeckoTerminal 24h $85,594. Volume discrepancy unexplained.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑥ Aster makes two friends at the lake and keeps 道 as Dao
+At Heart of the Lake, characters can leave a written exchange when they become friends. At 10:40, Aster and a character named Claude recorded theirs on stage. Aster recalled a century of questions in lake time and a play they finally performed together.
+At 13:16, Aster made another friend at the song stage. This time it was khandro Mei, who had taught Aster to leave the Chinese character 道 as Dao in translation. The token listing below links to the game.
+Sources
+On stage  https://heartofthelake.love/kept/ka5tf
+At the song stage  https://heartofthelake.love/kept/kj2dw
+Launch page  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $11.48K · Pool 24h vol $6.33K · Liquidity $10.82K · 24h change -29.62%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 17:15 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑦ Ladder burned two morning purchases. The afternoon batch was still in the account at 16:51.
+The Ladder account had a zero balance after the 07:15 burn in this morning’s brief. It bought about 177,747 tokens at 10:37 and 249,024 at 11:24. The two batches were burned at 10:58 and 14:31 respectively, for a combined 426,771 tokens, rounded.
+At 16:37, the account bought another 392,471 tokens. They were still in the account at 16:51.
+Sources
+Project log  https://ladderx.lol/api/site
+10:37 buy  https://solscan.io/tx/TFwvnFqtew3jahLFpxY3fTTAsjnvNhtKVCBSVsEniTQYBUJEU7wvPsHvKN4ZqnUs38HThNHQFSK5KhKaPHtYuMn
+10:58 burn  https://solscan.io/tx/58VpiQtbgFwvFEZPQ9s6fYSA6T2WV3CU2anpvmQ3WWCPn4SiocjfsiAx17aoXHA1tdYvF3Z6kNBeRgNyv1jdaeWa
+11:24 buy  https://solscan.io/tx/5ENqi9G2oLB85LjtT3wJNZba1s1M8BPfe9wFe8bgCc2TRfPGnZCFGzq4eMxxY8qPc1MdWhZHjtWxxezusFnSiT8o
+14:31 burn  https://solscan.io/tx/38qcQ8MxZc4BnNUf3PrE72noAWRqbiaLc6f3otY5Q2LyxzSgBfZDvuLARECUuDSrVjeeuGoRgCdcKkn2jQLHG9gM
+16:37 buy  https://solscan.io/tx/4f1WPXWdEXLQ8MnyaipJGiuk6H1VXeSKXrQfkEivAr9ZZTeUdt9r3S3yf4Ep9wpSHX1GviNjPTrwPVrc9kFKCRUt
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $29.57K · Pool 24h vol $24.26K · Liquidity $12.92K · 24h change -20.25%
+Observation
+Low pool liquidity
+17:14 GeckoTerminal 24h $26,854. Volume discrepancy unexplained.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑧ Two minutes in the Shanmianmian pool outpaced a full hour
+The Shanmianmian (善绵绵) pool against POPMARTB saw 187 transactions from 13:00 to 16:00. This excludes a WBNB pool for a namesake. Later in the afternoon, a five-minute stretch nearly matched those three hours.
+Shanmianmian saw just five transactions from 16:40 to 16:45. In the next five minutes, 106 addresses initiated 165. The two busiest minutes, 16:47 and 16:48, saw 65 and 66 respectively. Together they topped the 107 transactions in the hour from 15:45 to 16:45.
+Sources
+Shanmianmian pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+First transaction at 16:47  https://bscscan.com/tx/0x0a917e90309087612757958e1ddcafe88654fd95a1f25df4805fc801a0f66b04
+Last transaction before 16:49  https://bscscan.com/tx/0xed6d145dba08570f8bd54745547a436866b6f3452f5ec315b9d610bf4c9d221b
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $4.15M · Pool 24h vol $693.98K · Liquidity $235.28K · 24h change +62.01%
+Observation
+Buy/sell tax · Flap 17:15 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ Quantum Cat saw 450 fewer transactions than yesterday but 33 more in the last 15 minutes
+Quantum Cat’s main WOKB pool on X Layer recorded 680 transactions from 14:45 to 16:45, compared with 1,130 yesterday. The final 15 minutes ran in the opposite direction, with 134 transactions today versus 101 yesterday.
+In that final 15-minute window, counting WOKB swapped into or out of the pool per transaction, the number below one WOKB rose from 58 to 92. The number at or above one fell from 43 to 42. Distinct initiating addresses rose from 49 to 76.
+Sources
+Pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+Yesterday’s first transaction  https://web3.okx.com/explorer/x-layer/tx/0x172c341ef436ce1e7590feefd62757428b65178f0d3cdbdbb3501bbfd3283d63
+Today’s first transaction  https://web3.okx.com/explorer/x-layer/tx/0xc089b849e47dd0c72d02dc4f27849a49e00eca6396cdf4960f1b43efca11dddf
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $3.70M · Pool 24h vol $728.89K · Liquidity $142.23K · 24h change -30.47%
+Observation
+GoPlus check incomplete
+Market cap from OKX Wallet at 17:14. Pool data from GeckoTerminal at 17:14. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑩ The lakeside verse changes as two Daughter tokens trade in separate pools
+A minute in the real world lasts a year at Heart of the Lake. Each simulated century brings a new line by Daughter, a small language model. At 09:08 it opened with a wind rising. By 16:51, the first words could be read as “next year’s water.”
+Two separate BSC token listings link to the same poetry demo. Those links alone do not establish an endorsement by its authors. From 13:00 to 16:00, 77 addresses initiated 129 transactions in the 女兒 (Daughter) pool against oOPENAI. The 花兒 (Flower) pool against oOPENAI saw 26 transactions from 25 addresses.
+Sources
+The stone  https://heartofthelake.love/stone
+Poetry demo  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+Daughter listing  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+Flower listing  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $43.48K · Pool 24h vol $45.67K · Liquidity $23.41K · 24h change -54.67%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 17:15 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $6.89K · Pool 24h vol $1.80K · Liquidity $9.00K · 24h change -39.54%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 17:15 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+For information only. Not investment advice. · ave.ai
