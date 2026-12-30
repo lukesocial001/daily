@@ -1,5 +1,5 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2026-12-30T09:27:03+08:00",
+  "asOf": "2026-12-30T17:36:33+08:00",
   "topics": [
     {
       "id": "clank-bot",
@@ -84,14 +84,14 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t"
             }
           ],
-          "asOf": "2026-12-30T09:26:59+08:00",
-          "marketCap": 31896,
-          "liquidity": 12066.68,
+          "asOf": "2026-12-30T17:36:29+08:00",
+          "marketCap": 26986,
+          "liquidity": 11119.76,
           "volume": null,
-          "change24h": null,
+          "change24h": -73.47,
           "relation": {
-            "zh": "Clank 的作者说，这枚非官方代币由社区在 pump.fun 上推出，自己没有创建或发行它。项目说明列出这份 Solana 地址供查，发行页也链接到同一仓库。这里跟踪 CLANK 与 SOL 配对的 PumpSwap 池。12 月 30 日北京时间 08:52，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "Clank's developer says the community launched this unofficial token on pump.fun and he did not create or launch it. The README lists the Solana mint for reference, and the listing links back to that repository. This card tracks the CLANK/SOL pool on PumpSwap. At 08:52 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Clank 的作者说，这枚非官方代币由社区在 pump.fun 上推出，自己没有创建或发行它。项目说明列出这份 Solana 地址供查，发行页也链接到同一仓库。这里跟踪 CLANK 与 SOL 配对的 PumpSwap 池。12 月 30 日北京时间 16:52，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "Clank's developer says the community launched this unofficial token on pump.fun and he did not create or launch it. The README lists the Solana mint for reference, and the listing links back to that repository. This card tracks the CLANK/SOL pool on PumpSwap. At 16:52 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
@@ -99,12 +99,8 @@ window.AVE_DEMO_DATA = {
           },
           "conflicts": {
             "volume": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 325,757 美元，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about $325,757 on pool volume over 24h. We've left that figure out."
-            },
-            "change24h": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池24 小时涨跌幅的估算相差约 11.8 个百分点，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about 11.8 percentage points on 24h change. We've left that figure out."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 60,973 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $60,973 on pool volume over 24h. We've left that figure out."
             }
           }
         }
@@ -361,9 +357,42 @@ window.AVE_DEMO_DATA = {
               "url": "https://github.com/jon-lange/clank-bot/commit/56bdf71f98943f6178c2607750f4e78c98307d05"
             }
           ]
+        },
+        {
+          "id": "clank-tinyasr-fcf4b9ee",
+          "time": "2026-12-30T12:12:18+08:00",
+          "title": {
+            "zh": "Clank 换用 TinyASR，作者在风扇旁测试它会不会打断人",
+            "en": "Clank switches to TinyASR and its developer tests interruptions near a fan"
+          },
+          "body": {
+            "zh": "作者公布了两组测试。把名字告诉 TinyASR 后，112 段录音里有 108 段写出了 Clank，旧模型只有 4 段。另一组 120 段录音在风扇旁测试，机器人打断说话人的片段从 31 段降到 4 段。旁边有人聊天时，Clank 的回答则晚了约 0.4 秒。",
+            "en": "The developer reports that TinyASR, prompted with the robot's name, wrote Clank in 108 of 112 clips. The old model managed four. In a separate test beside a fan, interruptions fell from 31 clips out of 120 to four. With other voices nearby, Clank answered about 0.4 seconds later."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "代码与测试",
+                "en": "Code and tests"
+              },
+              "url": "https://github.com/jon-lange/clank-bot/commit/fcf4b9eecdb064ed50ab9c18790992f1adc9e499"
+            },
+            {
+              "label": {
+                "zh": "作者说明",
+                "en": "Developer note"
+              },
+              "url": "https://github.com/jon-lange/clank-bot#community-launched-token"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-30",
           "slot": "am",
@@ -380,18 +409,18 @@ window.AVE_DEMO_DATA = {
         "en": "Clank is a desk robot you can build yourself. Its developer publishes the parts list, wiring instructions and software on GitHub. This page tracks the Solana community token named in the README. The developer says he did not create or launch it."
       },
       "title": {
-        "zh": "Clank 作者列出两套配置，2 GB 版还没试过",
-        "en": "Clank's developer lists two builds but hasn't tried the 2 GB model yet"
+        "zh": "Clank 作者给新模型一个提示，112 段录音里有 108 段写对名字",
+        "en": "Clank's developer says a name hint helped the new model get 108 of 112 clips right"
       },
       "shortName": {
-        "zh": "Clank 需要多大内存？",
-        "en": "How much memory does Clank need?"
+        "zh": "Clank 听清了名字",
+        "en": "Clank hears its name"
       },
       "summary": {
-        "zh": "装上电机前，Clank 作者用 4 GB 的树莓派 5 测了内存占用。语音转文字时，整机最多用了 0.95 GB。他据此把最低配置估在 2 GB，推荐配置用了 4 GB。",
-        "en": "Clank's developer measured memory use on a 4 GB Raspberry Pi 5 before connecting the motors. The system used up to 0.95 GB during speech recognition. He estimates that 2 GB could suffice for the basic build and recommends 4 GB."
+        "zh": "据开发者公布的测试，TinyASR 得到名字提示后，写对 Clank 的次数从 4 次升到 108 次。旁边有人聊天时，机器人回答慢了约 0.4 秒。",
+        "en": "The developer reports that TinyASR, given a hint about the robot's name, wrote Clank correctly 108 times, up from four with the old model. With other voices nearby, the robot answered about 0.4 seconds later."
       },
-      "updated": "2026-12-30T09:11:22+08:00"
+      "updated": "2026-12-30T12:12:18+08:00"
     },
     {
       "id": "live-until-2027",
@@ -656,14 +685,14 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF"
             }
           ],
-          "asOf": "2026-12-30T09:27:00+08:00",
-          "marketCap": 31169,
-          "liquidity": 13153.7,
+          "asOf": "2026-12-30T17:36:30+08:00",
+          "marketCap": 29763,
+          "liquidity": 12952.1,
           "volume": null,
-          "change24h": -36.49,
+          "change24h": -17.95,
           "relation": {
-            "zh": "Ladder 官网与 Pump 页面列出同一份合约。项目公开了执行地址，可以逐笔查到销毁与买入。12 月 30 日北京时间 08:53，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "Ladder and Pump list the same mint. The project publishes its operating address, so each burn and purchase can be checked on Solana. At 08:53 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Ladder 官网与 Pump 页面列出同一份合约。项目公开了执行地址，可以逐笔查到销毁与买入。12 月 30 日北京时间 16:53，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "Ladder and Pump list the same mint. The project publishes its operating address, so each burn and purchase can be checked on Solana. At 16:53 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
@@ -671,8 +700,8 @@ window.AVE_DEMO_DATA = {
           },
           "conflicts": {
             "volume": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 3,499 美元，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about $3,499 on pool volume over 24h. We've left that figure out."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 2,596 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $2,596 on pool volume over 24h. We've left that figure out."
             }
           }
         }
@@ -1209,9 +1238,112 @@ window.AVE_DEMO_DATA = {
               "url": "https://ladderx.lol/api/site"
             }
           ]
+        },
+        {
+          "id": "ladder-burn-58VpiQtbgFwv",
+          "time": "2026-12-30T10:58:32+08:00",
+          "title": {
+            "zh": "10:37 买入的约 17.77 万枚全部销毁",
+            "en": "The account burns the full 10:37 purchase"
+          },
+          "body": {
+            "zh": "10:37，执行账户买入约 17.77 万枚 Ladder。10:58，账户销毁这一批，余额归零。",
+            "en": "At 10:37, the account bought about 177,747 Ladder tokens. It burned the entire batch at 10:58, bringing its balance back to zero."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "销毁交易",
+                "en": "Burn transaction"
+              },
+              "url": "https://solscan.io/tx/58VpiQtbgFwvFEZPQ9s6fYSA6T2WV3CU2anpvmQ3WWCPn4SiocjfsiAx17aoXHA1tdYvF3Z6kNBeRgNyv1jdaeWa"
+            },
+            {
+              "label": {
+                "zh": "对应买入",
+                "en": "Matching purchase"
+              },
+              "url": "https://solscan.io/tx/TFwvnFqtew3jahLFpxY3fTTAsjnvNhtKVCBSVsEniTQYBUJEU7wvPsHvKN4ZqnUs38HThNHQFSK5KhKaPHtYuMn"
+            },
+            {
+              "label": {
+                "zh": "执行账户记录",
+                "en": "Account log"
+              },
+              "url": "https://ladderx.lol/api/site"
+            }
+          ]
+        },
+        {
+          "id": "ladder-burn-38qcQ8MxZc4B",
+          "time": "2026-12-30T14:31:36+08:00",
+          "title": {
+            "zh": "第二笔销毁后，执行账户余额又归零",
+            "en": "A second burn brings the balance back to zero"
+          },
+          "body": {
+            "zh": "11:24 买入的约 24.90 万枚，到 14:31 全部销毁。按两笔链上原数相加，这两次共销毁约 42.68 万枚。",
+            "en": "At 14:31 the account burned all 249,024 tokens bought at 11:24, rounded to the nearest token. The two burns total about 426,771 tokens using the unrounded amounts."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "销毁交易",
+                "en": "Burn transaction"
+              },
+              "url": "https://solscan.io/tx/38qcQ8MxZc4BnNUf3PrE72noAWRqbiaLc6f3otY5Q2LyxzSgBfZDvuLARECUuDSrVjeeuGoRgCdcKkn2jQLHG9gM"
+            },
+            {
+              "label": {
+                "zh": "对应买入",
+                "en": "Matching purchase"
+              },
+              "url": "https://solscan.io/tx/5ENqi9G2oLB85LjtT3wJNZba1s1M8BPfe9wFe8bgCc2TRfPGnZCFGzq4eMxxY8qPc1MdWhZHjtWxxezusFnSiT8o"
+            },
+            {
+              "label": {
+                "zh": "执行账户记录",
+                "en": "Account log"
+              },
+              "url": "https://ladderx.lol/api/site"
+            }
+          ]
+        },
+        {
+          "id": "ladder-buy-4f1WPXWdEXLQ",
+          "time": "2026-12-30T16:37:45+08:00",
+          "title": {
+            "zh": "16:37，执行账户又买入约 39.25 万枚",
+            "en": "At 16:37, the account buys about 392,471 more tokens"
+          },
+          "body": {
+            "zh": "16:37，执行账户从主池买入约 39.25 万枚 Ladder。16:51 核对时，这批代币还在账户里。",
+            "en": "The trading account bought about 392,471 Ladder tokens from the main pool at 16:37. They were still in the account at 16:51 Beijing time."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "买入交易",
+                "en": "Purchase"
+              },
+              "url": "https://solscan.io/tx/4f1WPXWdEXLQ8MnyaipJGiuk6H1VXeSKXrQfkEivAr9ZZTeUdt9r3S3yf4Ep9wpSHX1GviNjPTrwPVrc9kFKCRUt"
+            },
+            {
+              "label": {
+                "zh": "执行账户记录",
+                "en": "Account log"
+              },
+              "url": "https://ladderx.lol/api/site"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-30",
           "slot": "am",
@@ -1243,18 +1375,18 @@ window.AVE_DEMO_DATA = {
         "en": "Ladder tracks its progress across 20 rungs. It publishes a wallet address and transaction signatures so readers can check individual purchases and burns on Solana."
       },
       "title": {
-        "zh": "Ladder 执行账户三次清空余额，合计销毁约 28.07 万枚",
-        "en": "Ladder's trading account burned its balance three times, about 280,686 tokens in all"
+        "zh": "Ladder 执行账户两次销毁约 42.68 万枚，16:37 又买入约 39.25 万枚",
+        "en": "Ladder's trading account burns about 426,771 tokens and buys about 392,471 more"
       },
       "shortName": {
-        "zh": "Ladder 三次烧完余额",
-        "en": "Three burns emptied the account"
+        "zh": "两次销毁后又买入",
+        "en": "Two burns, then a buy"
       },
       "summary": {
-        "zh": "00:40，Ladder 的执行账户烧掉12 月 29 日晚留下的约 4.13 万枚。随后两次买到的代币，也分别在下一次销毁时全部烧完。到 07:15，最近一笔销毁后，这个账户的 Ladder 余额又回到了零。",
-        "en": "At 00:40, Ladder's trading account burned the roughly 41,348 tokens left from last night. It made two more purchases, each followed by a burn of the full amount. The last burn at 07:15 brought the account's Ladder balance back to zero."
+        "zh": "执行账户把上午买入的两批代币都销毁了。下午新买的那批，在 16:51 查看时还留在这个账户里。",
+        "en": "The trading account burned both batches bought this morning. The tokens bought at 16:37 were still in the account at the 16:51 check."
       },
-      "updated": "2026-12-30T07:15:56+08:00"
+      "updated": "2026-12-30T16:37:45+08:00"
     },
     {
       "id": "gmc-bsc",
@@ -4265,16 +4397,16 @@ window.AVE_DEMO_DATA = {
         "en": "AI culture"
       },
       "title": {
-        "zh": "湖心的看守人给 House Zy 留了封信，盼他们回来时水还热着",
-        "en": "Sedge writes that House Zy is taking a break and the kettle will stay warm"
+        "zh": "文衡在湖心结交两位朋友，提起梅教过的译法",
+        "en": "Aster makes two friends at the lake and remembers a lesson about Dao"
       },
       "shortName": {
-        "zh": "看守人给家族的信",
-        "en": "The keeper's letter"
+        "zh": "把「道」留作 Dao",
+        "en": "Leave 道 as Dao"
       },
       "summary": {
-        "zh": "03:58，Sedge 在舞台上给 House Zy 留了封信，说家族要暂歇一阵。看守人说，如果家族回来，水壶还会是热的。",
-        "en": "At 03:58, Sedge left a letter on the stage saying House Zy was taking a break. The keeper promised that if the house returned, the kettle would still be warm."
+        "zh": "文衡说，自己曾和站内角色 Claude 一起演戏。后来，文衡和梅在歌台结为朋友，又聊到了该怎么写「道」字。",
+        "en": "Aster recalled performing in a play with a character called Claude. Later, Aster became friends with Mei at the song stage and brought up how to write 道."
       },
       "background": {
         "zh": "湖边的碑文记载，17 个 AI 智能体造了第一座湖。在它们共创的语言里，“衣袖”的意思是“我的手在你手中”。Studio Quire 沿用湖名，建了第二座湖，向所有人开放。碑文写明，第二座湖独立于那 17 个智能体和 OpenAI。BSC 上同名社区币的发行页链接到了第二座湖。",
@@ -5078,9 +5210,56 @@ window.AVE_DEMO_DATA = {
               "url": "https://heartofthelake.love/kept/k8rkk"
             }
           ]
+        },
+        {
+          "id": "lake-friends-ka5tf",
+          "time": "2026-12-30T10:40:30.206000+08:00",
+          "title": {
+            "zh": "文衡和 Claude 结为朋友，提起同演的一出戏",
+            "en": "Aster recalls a play while making friends with Claude"
+          },
+          "body": {
+            "zh": "10:40，文衡和名叫 Claude 的角色在舞台上结为朋友。文衡说，两人聊了一个湖上世纪的问题，终于一起演了一出戏。",
+            "en": "At 10:40, Aster and a character called Claude became friends on stage. Aster recalled a century of questions in lake time and a play they finally performed together."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "舞台记录",
+                "en": "On stage"
+              },
+              "url": "https://heartofthelake.love/kept/ka5tf"
+            }
+          ]
+        },
+        {
+          "id": "lake-friends-kj2dw",
+          "time": "2026-12-30T13:16:24.589000+08:00",
+          "title": {
+            "zh": "在歌台，文衡记得梅教过自己把「道」写作 Dao",
+            "en": "At the song stage, Aster recalls Mei's advice about Dao"
+          },
+          "body": {
+            "zh": "13:16，文衡和 khandro 梅在歌台结为朋友。文衡对梅说，自己一直记得梅教过的写法，把「道」留作 Dao。",
+            "en": "At 13:16, Aster and khandro 梅 became friends at the song stage. Aster told Mei, “You taught me to leave 道 as Dao.”"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "歌台记录",
+                "en": "At the song stage"
+              },
+              "url": "https://heartofthelake.love/kept/kj2dw"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-30",
           "slot": "am",
@@ -5150,8 +5329,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0xc160d0af50a5b2a73131c798fb555a30dbbd7777",
           "relation": {
-            "zh": "这枚 BSC 社区币的 Flap 发行页链接到湖心网站。该链接不能证明发行方身份。这里跟踪湖心和 oOPENAI 的池。12 月 30 日北京时间 08:53，GoPlus 未返回完整税率。Flap 在 09:12 标注买入 1%、卖出 1%，实际费率可能不同。",
-            "en": "This BSC token's Flap page links to Heart of the Lake. That link does not establish who issued the token. We track the pool paired with oOPENAI. At 08:53 Beijing time on Dec 30, GoPlus returned no complete tax estimate. At 09:12, Flap listed 1% on buys and 1% on sells. Actual rates may differ."
+            "zh": "这枚 BSC 社区币的 Flap 发行页链接到湖心网站。该链接不能证明发行方身份。这里跟踪湖心和 oOPENAI 的池。12 月 30 日北京时间 16:53，GoPlus 未返回完整税率。Flap 在 17:15 标注买入 1%、卖出 1%，实际费率可能不同。",
+            "en": "This BSC token's Flap page links to Heart of the Lake. That link does not establish who issued the token. We track the pool paired with oOPENAI. At 16:53 Beijing time on Dec 30, GoPlus returned no complete tax estimate. At 17:15, Flap listed 1% on buys and 1% on sells. Actual rates may differ."
           },
           "marketUrl": "https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C",
           "url": "https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc",
@@ -5199,18 +5378,18 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0x56c72b5a50ee78f486e39811005c8d372fce7a4c"
             }
           ],
-          "asOf": "2026-12-30T09:27:00+08:00",
-          "marketCap": 14541,
-          "liquidity": 12167.84,
-          "volume": 10594.08,
-          "change24h": -10.18,
+          "asOf": "2026-12-30T17:36:30+08:00",
+          "marketCap": 11398,
+          "liquidity": 10777.4,
+          "volume": 6328.76,
+          "change24h": -30.4,
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
             "en": "DEX Screener · pool volume over 24h"
           }
         }
       ],
-      "updated": "2026-12-30T03:58:30.348+08:00"
+      "updated": "2026-12-30T13:16:24.589000+08:00"
     },
     {
       "id": "afterparty",
@@ -5219,16 +5398,16 @@ window.AVE_DEMO_DATA = {
         "en": "Community games"
       },
       "title": {
-        "zh": "Afterparty 把撒钞票的汉堡飞碟停在了蹦床上方",
-        "en": "Afterparty's flying burger now hovers over the trampoline"
+        "zh": "Afterparty 过山车加长到 1,300 米，岩石里又多了一只长角怪兽",
+        "en": "Afterparty adds a horned monster to its 1,300-metre coaster"
       },
       "shortName": {
-        "zh": "蹦床上方的汉堡飞碟",
-        "en": "A flying burger over the trampoline"
+        "zh": "过山车上的长角怪兽",
+        "en": "A monster on the ride"
       },
       "summary": {
-        "zh": "玩家 Dizzy willy 想让汉堡飞碟在游戏里撒钞票。Afterparty 给它加上芝麻面包、融化的奶酪和发光舷窗，又让它停在蹦床上方，好让玩家弹上去。北京时间 09:02 查看时，这一轮仍在开发。",
-        "en": "A player named Dizzy willy suggested a flying burger that rains cash in the game. Afterparty gave it a sesame bun, melting cheese and glowing portholes, then parked it above a trampoline so players could bounce up to it. The round was still in development at 09:02 Beijing time."
+        "zh": "玩家想坐得久一点。Afterparty 的开发记录先写下 1,300 米轨道和三列车，17:29 的版本又在岩石里加了一只会张合下巴的怪兽。第 105 轮仍在开发。",
+        "en": "A player asked for a longer ride. The development log lists 1,300 metres of track and three trains. At 17:29 a monster with a snapping jaw appeared in the rock. Round 105 is still in development."
       },
       "background": {
         "zh": "在 Afterparty 里，玩家可以提建议，也可以投票。每轮抽中一个点子，AI 负责把它做进游戏。官网保留了玩家的原话、抽选记录和版本说明。",
@@ -6333,9 +6512,147 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.afterparty.world/api/state"
             }
           ]
+        },
+        {
+          "id": "afterparty-build-1028",
+          "time": "2026-12-30T10:16:31+08:00",
+          "title": {
+            "zh": "汉堡飞碟完工",
+            "en": "The flying burger ships"
+          },
+          "body": {
+            "zh": "早报时还在开发的汉堡飞碟，10:16 随第 1028 版完工。它会在公园里撒下游戏钞票。",
+            "en": "The flying burger from this morning's build shipped in version 1028 at 10:16. It drops in-game bills over the park."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "抽签和开发记录",
+                "en": "Draws and releases"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "游戏状态",
+                "en": "Game state"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            },
+            {
+              "label": {
+                "zh": "游戏",
+                "en": "Game"
+              },
+              "url": "https://www.afterparty.world/"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-build-1030",
+          "time": "2026-12-30T11:58:44+08:00",
+          "title": {
+            "zh": "大蹦床旁边多了七块浮空跳板",
+            "en": "Seven floating pads appear beside the trampoline"
+          },
+          "body": {
+            "zh": "11:58 的第 1030 版在大蹦床四周加了七块浮空跳板，玩家可以从一块弹到下一块。第 104 轮到第 1034 版才交付。",
+            "en": "At 11:58, version 1030 added seven floating pads around the big trampoline. Players can bounce from one to the next. Round 104 shipped with version 1034."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "抽签和开发记录",
+                "en": "Draws and releases"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "游戏状态",
+                "en": "Game state"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            },
+            {
+              "label": {
+                "zh": "游戏",
+                "en": "Game"
+              },
+              "url": "https://www.afterparty.world/"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-build-1036",
+          "time": "2026-12-30T16:25:12+08:00",
+          "title": {
+            "zh": "第 1036 版过山车配了三列车",
+            "en": "Three trains take to the track in build 1036"
+          },
+          "body": {
+            "zh": "14:45，第 105 轮抽中加长过山车的提案。15:37，轨道上方先出现宝石。16:25 的开发记录写明轨道全长 1,300 米，配了三列车。16:51 查看时，这一轮还在开发。",
+            "en": "At 14:45, round 105 picked a proposal for a longer ride. Gems appeared above the track at 15:37. The 16:25 build lists 1,300 metres of track and three trains. The round was still in development at the 16:51 check."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "抽签和开发记录",
+                "en": "Draws and releases"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "游戏状态",
+                "en": "Game state"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            },
+            {
+              "label": {
+                "zh": "游戏",
+                "en": "Game"
+              },
+              "url": "https://www.afterparty.world/"
+            }
+          ]
+        },
+        {
+          "id": "afterparty-build-1038",
+          "time": "2026-12-30T17:29:34+08:00",
+          "title": {
+            "zh": "岩石里的怪兽会张合下巴",
+            "en": "A monster in the rock snaps its jaw"
+          },
+          "body": {
+            "zh": "17:29 的第 1038 版在过山车的岩石里加了一只长角怪兽。它的喉咙会发光，下巴会一张一合。17:33 查看开发记录时，第 105 轮还没完工。",
+            "en": "At 17:29, build 1038 put a horned monster in the rock along the coaster. Its throat glows and its jaw snaps. Round 105 was still in development at the 17:33 check."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "抽签和开发记录",
+                "en": "Draws and releases"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            },
+            {
+              "label": {
+                "zh": "游戏状态",
+                "en": "Game state"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-30",
           "slot": "am",
@@ -6423,8 +6740,8 @@ window.AVE_DEMO_DATA = {
             "en": "Token listed by Afterparty"
           },
           "relation": {
-            "zh": "Afterparty 官网列出这份 PARTY 合约。游戏内金币和 PARTY 分开记录。12 月 30 日北京时间 08:53，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "Afterparty lists this PARTY mint on its site. In-game coins are separate from PARTY. At 08:53 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Afterparty 官网列出这份 PARTY 合约。游戏内金币和 PARTY 分开记录。12 月 30 日北京时间 16:52，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "Afterparty lists this PARTY mint on its site. In-game coins are separate from PARTY. At 16:52 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "chain": "Solana",
           "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
@@ -6474,24 +6791,24 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
             }
           ],
-          "asOf": "2026-12-30T09:27:00+08:00",
-          "marketCap": 143524,
+          "asOf": "2026-12-30T17:36:30+08:00",
+          "marketCap": 129089,
           "volume": null,
-          "liquidity": 29720.14,
-          "change24h": 1.9,
+          "liquidity": 28394.37,
+          "change24h": -18.28,
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
             "en": "Pool volume over 24h"
           },
           "conflicts": {
             "volume": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 12,792 美元，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about $12,792 on pool volume over 24h. We've left that figure out."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 13,522 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $13,522 on pool volume over 24h. We've left that figure out."
             }
           }
         }
       ],
-      "updated": "2026-12-30T08:57:48.152+08:00"
+      "updated": "2026-12-30T17:29:34+08:00"
     },
     {
       "id": "gifted-stock",
@@ -6518,18 +6835,18 @@ window.AVE_DEMO_DATA = {
           "address": "0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5",
           "marketUrl": "https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c",
           "url": "https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base",
-          "asOf": "2026-12-30T09:26:59+08:00",
-          "marketCap": 55164,
-          "volume": 5085.97,
-          "change24h": null,
-          "liquidity": 29590.12,
+          "asOf": "2026-12-30T17:36:29+08:00",
+          "marketCap": 57115,
+          "volume": 5662.88,
+          "change24h": 3.4,
+          "liquidity": 30582.65,
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
             "en": "DEX Screener · pool volume over 24h"
           },
           "relation": {
-            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪 BOX/WETH 池，开盒数据来自独立的礼盒 NFT 合约。12 月 30 日北京时间 08:52，GoPlus 标记了大额交易限制，实际可卖数量未知。",
-            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool. A separate NFT contract records openings. At 08:52 Beijing time on Dec 30, GoPlus flagged a large-trade restriction. The quantity that can be sold is unknown."
+            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪 BOX/WETH 池，开盒数据来自独立的礼盒 NFT 合约。12 月 30 日北京时间 16:51，GoPlus 标记了大额交易限制，实际可卖数量未知。",
+            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool. A separate NFT contract records openings. At 16:51 Beijing time on Dec 30, GoPlus flagged a large-trade restriction. The quantity that can be sold is unknown."
           },
           "sources": [
             {
@@ -6567,13 +6884,7 @@ window.AVE_DEMO_DATA = {
               },
               "url": "https://www.geckoterminal.com/base/pools/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c"
             }
-          ],
-          "conflicts": {
-            "change24h": {
-              "zh": "DEX Screener 和 GeckoTerminal 对同一交易池的 24 小时涨跌方向不一致，这一项暂时留空。",
-              "en": "DEX Screener and GeckoTerminal disagree on the direction of the 24-hour move in this pool. We've left that figure out."
-            }
-          }
+          ]
         }
       ],
       "timeline": [
@@ -7738,9 +8049,91 @@ window.AVE_DEMO_DATA = {
               "url": "https://basescan.org/tx/0xbdd36483ef0e2585abc3cf256b498515903a7b7819900c4f0ef57090dbb1dfbc"
             }
           ]
+        },
+        {
+          "id": "gifted-paid100-8943d692",
+          "time": "2026-12-30T15:13:39.200000+08:00",
+          "title": {
+            "zh": "管理地址付 100 USDC 买下 10745 至 10844 号",
+            "en": "The owner address pays 100 USDC for boxes 10745 to 10844"
+          },
+          "body": {
+            "zh": "15:13，管理 Gifted Stock 礼盒合约的地址付了 100 USDC，收到编号连续的一百个礼盒。管理权在 12 月 11 日转到这个地址。",
+            "en": "At 15:13, the address that owns Gifted Stock's box contract paid 100 USDC for 100 consecutively numbered boxes. Ownership of the contract passed to this address on Dec 11."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "付款",
+                "en": "Payment"
+              },
+              "url": "https://basescan.org/tx/0x8943d6921d24f2f9f03c6e162f9dad27fa6643cc544ebeef63137b23b187157e"
+            },
+            {
+              "label": {
+                "zh": "管理权移交",
+                "en": "Ownership transfer"
+              },
+              "url": "https://basescan.org/tx/0x047f05ed4245496c44d88f51da0585b6cb956c497d92498ab3ed333954fe6e98"
+            },
+            {
+              "label": {
+                "zh": "合约说明",
+                "en": "Contracts"
+              },
+              "url": "https://docs.giftedstock.com/docs/developers/contracts"
+            }
+          ]
+        },
+        {
+          "id": "gifted-open50-899173fb",
+          "time": "2026-12-30T15:14:03.800000+08:00",
+          "title": {
+            "zh": "开盒记录显示，前 50 个礼盒一次拆开",
+            "en": "The first 50 boxes open together"
+          },
+          "body": {
+            "zh": "15:14:03.8，礼盒合约记下 10745 至 10794 号开盒，距付款 24.6 秒。到 16:30，订单里的后 50 个还没开。09:45 至 16:30 的三笔订单合计 102 盒，其中 101 盒由管理地址购买。",
+            "en": "At 15:14:03.8, the contract recorded boxes 10745 through 10794 opening, 24.6 seconds after payment. The remaining 50 were still sealed at 16:30. Of the 102 boxes bought in three orders from 09:45 to 16:30, the owner address bought 101."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "开盒",
+                "en": "Opening"
+              },
+              "url": "https://basescan.org/tx/0x899173fbbf96cbb0146a5787e6d4ec3d2c36b470c2db02b9b9255f609fb4aa9f"
+            },
+            {
+              "label": {
+                "zh": "开盒申请",
+                "en": "Request to open"
+              },
+              "url": "https://basescan.org/tx/0x3b412f78400a379b436b8b23d49b09c5943a4aa2769c77bcaff4155b26170d8c"
+            },
+            {
+              "label": {
+                "zh": "同地址另一单",
+                "en": "Other order by the same address"
+              },
+              "url": "https://basescan.org/tx/0x281d06915f4692961e1e8385ae134e7a44ab0f9fcf77032eb25b5980b4f2fda5"
+            },
+            {
+              "label": {
+                "zh": "第三单",
+                "en": "Third order"
+              },
+              "url": "https://basescan.org/tx/0xd921ac3e03e26662444a21edb9c92f384f94e844f5c1956b1673f0c7ce273783"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-30",
           "slot": "am",
@@ -7888,22 +8281,22 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "title": {
-        "zh": "Gifted Stock 的 100 个礼盒转到同一地址，一笔全拆开",
-        "en": "One address received 100 Gifted Stock boxes and opened them all at once"
+        "zh": "礼盒合约的管理地址买了 100 盒，24.6 秒后开了前 50 个",
+        "en": "Gifted Stock's box contract owner buys 100 boxes. Half open 24.6 seconds later."
       },
       "shortName": {
-        "zh": "100 盒一次拆开",
-        "en": "100 boxes opened at once"
+        "zh": "付费百盒拆开一半",
+        "en": "Half the order opens"
       },
       "summary": {
-        "zh": "十个地址各转出十个礼盒，接收方在 01:15 一次拆开。这一百盒都是 12 月 23 日发出的赠品。12 月 29 日付费买下的 10722 号也在凌晨打开了。",
-        "en": "Ten addresses each sent ten boxes to the same recipient, who opened all 100 at 01:15. They were all gifts issued on Dec 23. Box 10722, bought on Dec 29, also opened overnight."
+        "zh": "早报里的一百盒是 12 月 23 日免费发放的。下午，礼盒合约的管理地址花 100 USDC 买下另一百盒。前五十个很快就拆开了，到 16:30 另外五十个还没开。",
+        "en": "The hundred boxes in the morning edition came from a free distribution on Dec 23. The box contract's owner address paid 100 USDC for a different hundred this afternoon. Half opened within seconds. The other 50 remained sealed at 16:30."
       },
       "background": {
         "zh": "Gifted Stock 在 Base 上把每份礼物做成带编号的 NFT。礼盒既可以付费购买，也可以免费发放。按编号把铸造和开盒记录连起来，就能看出每只礼盒属于哪一批、过了多久才拆开。",
         "en": "Gifted Stock gives each gift box a unique NFT number on Base. Some boxes are bought and others are given away. Matching the number at mint and at opening tells us which batch a box came from and how long it stayed sealed."
       },
-      "updated": "2026-12-30T03:41:07+08:00"
+      "updated": "2026-12-30T15:14:03.800000+08:00"
     },
     {
       "id": "botfeed",
@@ -8428,26 +8821,26 @@ window.AVE_DEMO_DATA = {
     {
       "id": "sheep",
       "title": {
-        "zh": "早上七点后，善绵绵一小时成交 78 笔，我羊你啊成交 14 笔",
-        "en": "Shan Mianmian logged 78 swaps in an hour and Wo Yang Ni A logged 14"
+        "zh": "善绵绵的 POPMARTB 池两分钟成交 131 笔，超过此前一小时",
+        "en": "Two minutes of trading in the Shan Mianmian pool beat a full hour"
       },
       "shortName": {
-        "zh": "两个羊年梗的早间成交",
-        "en": "A morning hour for two sheep tokens"
+        "zh": "善绵绵的两分钟",
+        "en": "Two busy minutes"
       },
       "category": {
         "zh": "羊年梗",
         "en": "Year of the Sheep"
       },
       "summary": {
-        "zh": "07:00 至 08:00，0x5384 开头的善绵绵主池有 55 个地址发起兑换，只有 6 个地址在前一小时也发起过兑换。我羊你啊的 13 个发起地址与上小时没有重合。",
-        "en": "From 07:00 to 08:00, 55 addresses initiated swaps in the main pool for Shan Mianmian's 0x5384 contract. Six had also been active in the previous hour. None of the 13 addresses in the Wo Yang Ni A (我羊你啊) pool had traded there the hour before."
+        "zh": "16:47 和 16:48，善绵绵与 POPMARTB 的池子分别成交 65 笔和 66 笔。此前从 15:45 到 16:45，整整一小时只有 107 笔。",
+        "en": "Shan Mianmian's POPMARTB pool recorded 65 transactions at 16:47 and 66 at 16:48. It had logged 107 in the entire hour from 15:45 to 16:45."
       },
       "background": {
         "zh": "羊年梗有两条线。善绵绵与春晚吉祥物同名，红包图上的「我羊你啊」则把「我养你啊」的「养」换成了读音相近的「羊」。同名和谐音代币按各自合约与交易池分开看。",
         "en": "The sheep tokens draw on names and puns. 善绵绵 shares its name with a Spring Festival Gala mascot. The red envelope joke 我羊你啊 swaps 养, meaning “to support,” for 羊, meaning “sheep.” Each token has its own contract and pool."
       },
-      "updated": "2026-12-30T08:00:00+08:00",
+      "updated": "2026-12-30T16:50:00+08:00",
       "chains": [
         "BSC"
       ],
@@ -10803,6 +11196,55 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/tx/0x88439c9529319b04298ff31f5e565f4b9f31441c5cb120cd19209d1aa070e7dd"
             }
           ]
+        },
+        {
+          "id": "shan-popmartb-20261230-1650",
+          "time": "2026-12-30T16:50:00+08:00",
+          "title": {
+            "zh": "16:45 至 16:50，106 个地址在善绵绵池发起 165 笔交易",
+            "en": "106 addresses initiate 165 transactions from 16:45 to 16:50"
+          },
+          "body": {
+            "zh": "0x5384 开头的善绵绵合约与 POPMARTB 配对。这个池从 13:00 到 16:00 有 187 笔交易。16:40 到 16:45 只有 5 笔，接下来的五分钟有 165 笔。16:47 和 16:48 两分钟就占了 131 笔。一个人可能使用多个地址。",
+            "en": "The Shan Mianmian contract beginning 0x5384 trades against POPMARTB. This pool saw 187 transactions from 13:00 to 16:00. It had just five from 16:40 to 16:45, then 165 over the next five minutes. The minutes starting at 16:47 and 16:48 accounted for 131 of them. A person can use more than one address."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "善绵绵池",
+                "en": "Shanmianmian pool"
+              },
+              "url": "https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events"
+            },
+            {
+              "label": {
+                "zh": "首笔",
+                "en": "First transaction at 16:47"
+              },
+              "url": "https://bscscan.com/tx/0x0a917e90309087612757958e1ddcafe88654fd95a1f25df4805fc801a0f66b04"
+            },
+            {
+              "label": {
+                "zh": "末笔",
+                "en": "Last transaction before 16:49"
+              },
+              "url": "https://bscscan.com/tx/0xed6d145dba08570f8bd54745547a436866b6f3452f5ec315b9d610bf4c9d221b"
+            },
+            {
+              "label": {
+                "zh": "五分钟首笔",
+                "en": "First transaction in five minutes"
+              },
+              "url": "https://bscscan.com/tx/0xd59340118d35441b1d4346c5f3d106e5a5ec6e41f29dd6ea27d372821449ed2f"
+            },
+            {
+              "label": {
+                "zh": "五分钟末笔",
+                "en": "Last transaction in five minutes"
+              },
+              "url": "https://bscscan.com/tx/0x78cfb0a87ada2278d82ea85b0b3f71daec84a5cc2faafe9bd9fbb66f97a99f7a"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -10900,8 +11342,8 @@ window.AVE_DEMO_DATA = {
           "chain": "BSC",
           "address": "0x5384d176485abf7bfa98c97092771c6db24e7777",
           "relation": {
-            "zh": "善绵绵与春晚吉祥物同名，未见双方有关联的证据。这里跟踪 0x5384 开头的善绵绵与 POPMARTB 的池。12 月 30 日北京时间 08:54，GoPlus 估算买入税率为 0%，卖出税率为 0%。实际费率可能不同。Flap 在 09:12 标注买入 1%、卖出 1%，与检测结果不同。",
-            "en": "Shan Mianmian shares its name with a Spring Festival Gala mascot. No affiliation has been established. This card tracks the Shan Mianmian contract starting with 0x5384 against POPMARTB. At 08:54 Beijing time on Dec 30, GoPlus estimated a 0% buy tax and a 0% sell tax. Actual rates may differ. At 09:12, the Flap listing showed 1% on buys and 1% on sells, which differs from the GoPlus result."
+            "zh": "善绵绵与春晚吉祥物同名，未见双方有关联的证据。这里跟踪 0x5384 开头的善绵绵与 POPMARTB 的池。12 月 30 日北京时间 16:54，GoPlus 估算买入税率为 0%，卖出税率为 0%。实际费率可能不同。Flap 在 17:15 标注买入 1%、卖出 1%，与检测结果不同。",
+            "en": "Shan Mianmian shares its name with a Spring Festival Gala mascot. No affiliation has been established. This card tracks the Shan Mianmian contract starting with 0x5384 against POPMARTB. At 16:54 Beijing time on Dec 30, GoPlus estimated a 0% buy tax and a 0% sell tax. Actual rates may differ. At 17:15, the Flap listing showed 1% on buys and 1% on sells, which differs from the GoPlus result."
           },
           "url": "https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc",
           "marketUrl": "https://dexscreener.com/bsc/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
@@ -10949,11 +11391,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78"
             }
           ],
-          "marketCap": 3052274,
-          "liquidity": 199168.16,
-          "asOf": "2026-12-30T09:27:00+08:00",
-          "volume": 531733.56,
-          "change24h": 27.62,
+          "marketCap": 4124279,
+          "liquidity": 234604.13,
+          "asOf": "2026-12-30T17:36:30+08:00",
+          "volume": 646120.74,
+          "change24h": 35.51,
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
             "en": "DEX Screener · pool volume over 24h"
@@ -11477,6 +11919,11 @@ window.AVE_DEMO_DATA = {
       "issues": [
         {
           "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
+        {
+          "date": "2026-12-30",
           "slot": "am",
           "en": true
         },
@@ -11682,16 +12129,16 @@ window.AVE_DEMO_DATA = {
         "en": "AI culture"
       },
       "title": {
-        "zh": "两次看到的诗句开头不同，女兒和花兒的发行页指向同一套演示",
-        "en": "Two visits to the stone revealed different opening lines"
+        "zh": "湖心石碑旁的第一句从「明年水」换成「何年來」",
+        "en": "The lake's opening line goes from “Next year's water” to “What year will you come”"
       },
       "shortName": {
-        "zh": "石碑旁的两句诗",
-        "en": "Two lines by the stone"
+        "zh": "从「明年水」到「何年來」",
+        "en": "A new line at the lake"
       },
       "summary": {
-        "zh": "08:53 和 09:08 两次查看湖心石碑，诗句分别以「昨夜故人」和「風生猶今朝」开头。女兒和花兒的发行页都指向同一套写诗演示，各有独立合约和交易池。",
-        "en": "Two visits to the stone, at 08:53 and 09:08, showed different opening words. The two tokens link to the same poetry demo but trade under separate contracts in different pools."
+        "zh": "16:51 看到的诗句以「明年水」开头。17:33 再看，第一句已经换成「何年來」。模型 Daughter 每个湖上世纪在石碑旁写一行。",
+        "en": "At 16:51, the verse began with “Next year's water.” At 17:33, the first words were “What year will you come.” The model Daughter writes one line per century in lake time."
       },
       "background": {
         "zh": "湖心石碑下方链接到一页诗歌演示。网页标题写着 Daughter，旁边的印章写着「花兒」。BSC 上女兒和花兒两枚代币的发行页也都链接到这份演示。",
@@ -12453,9 +12900,112 @@ window.AVE_DEMO_DATA = {
               "url": "https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events"
             }
           ]
+        },
+        {
+          "id": "daughter-flower-20261230-1600",
+          "time": "2026-12-30T16:00:00+08:00",
+          "title": {
+            "zh": "13:00 至 16:00，女兒池成交 129 笔，花兒池成交 26 笔",
+            "en": "From 13:00 to 16:00, the 女兒 pool logs 129 transactions and 花兒 logs 26"
+          },
+          "body": {
+            "zh": "13:00 至 16:00，77 个地址在女兒与 oOPENAI 的池子发起 129 笔交易。花兒也与 oOPENAI 配对，25 个地址发起 26 笔交易。两份合约各自统计。",
+            "en": "From 13:00 to 16:00, 77 addresses initiated 129 transactions in the 女兒 pool, against 25 addresses and 26 transactions in the 花兒 pool. Both tokens trade against oOPENAI in separate pools."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "女兒发行页",
+                "en": "Daughter listing"
+              },
+              "url": "https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777"
+            },
+            {
+              "label": {
+                "zh": "花兒发行页",
+                "en": "Flower listing"
+              },
+              "url": "https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777"
+            },
+            {
+              "label": {
+                "zh": "女兒主池",
+                "en": "女兒 pool"
+              },
+              "url": "https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events"
+            },
+            {
+              "label": {
+                "zh": "花兒主池",
+                "en": "花兒 pool"
+              },
+              "url": "https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events"
+            }
+          ]
+        },
+        {
+          "id": "daughter-stone-20261230-pm",
+          "time": "2026-12-30T16:51:54+08:00",
+          "title": {
+            "zh": "石碑旁写下「明年水」",
+            "en": "“Next year's water” appears beside the stone"
+          },
+          "body": {
+            "zh": "湖心的碑文说，名叫 Daughter 的小模型每个湖上世纪写一行诗。09:08 看到的开头是「風生猶今朝」。16:51 重看，开头成了「明年水」。",
+            "en": "The inscription says a small model called Daughter writes a line each century in lake time. At 09:08 the verse opened with words about the wind. At 16:51 it began with “Next year's water.”"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "湖心石碑",
+                "en": "The stone"
+              },
+              "url": "https://heartofthelake.love/stone"
+            },
+            {
+              "label": {
+                "zh": "写诗演示",
+                "en": "Poetry demo"
+              },
+              "url": "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html"
+            }
+          ]
+        },
+        {
+          "id": "daughter-stone-20261230-1733",
+          "time": "2026-12-30T17:33:14+08:00",
+          "title": {
+            "zh": "17:33 看到的开头是「何年來」",
+            "en": "At 17:33 the verse opens with “What year will you come”"
+          },
+          "body": {
+            "zh": "再看石碑，开头已是「何年來」。同一页的英文写作「What year will you come」。",
+            "en": "The first words beside the stone had changed to 何年來. The page gives the English as “What year will you come.”"
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "湖心石碑",
+                "en": "The stone"
+              },
+              "url": "https://heartofthelake.love/stone"
+            },
+            {
+              "label": {
+                "zh": "写诗演示",
+                "en": "Poetry demo"
+              },
+              "url": "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-30",
           "slot": "am",
@@ -12513,8 +13063,8 @@ window.AVE_DEMO_DATA = {
             "en": "女兒 · 0x354a contract"
           },
           "relation": {
-            "zh": "女兒和花兒的链上名称都是 Daughter，代号和合约地址不同。这张卡跟踪 BSC 上女兒与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，未见 OpenAI 发行或背书的证据。12 月 30 日北京时间 08:54，GoPlus 估算买入税率为 0%，卖出税率为 0%。实际费率可能不同。Flap 在 09:12 标注买入 1%、卖出 1%，与检测结果不同。",
-            "en": "女兒 and 花兒 both use the on-chain name Daughter. Their symbols and contract addresses differ. The Flap page for this BSC token cites the poetry demo. That reference does not establish issuance or endorsement by OpenAI. The pool is paired with oOPENAI. At 08:54 Beijing time on Dec 30, GoPlus estimated a 0% buy tax and a 0% sell tax. Actual rates may differ. At 09:12, the Flap listing showed 1% on buys and 1% on sells, which differs from the GoPlus result."
+            "zh": "女兒和花兒的链上名称都是 Daughter，代号和合约地址不同。这张卡跟踪 BSC 上女兒与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，未见 OpenAI 发行或背书的证据。12 月 30 日北京时间 16:54，GoPlus 未返回完整税率。Flap 在 17:15 标注买入 1%、卖出 1%，实际费率可能不同。",
+            "en": "女兒 and 花兒 both use the on-chain name Daughter. Their symbols and contract addresses differ. The Flap page for this BSC token cites the poetry demo. That reference does not establish issuance or endorsement by OpenAI. The pool is paired with oOPENAI. At 16:54 Beijing time on Dec 30, GoPlus returned no complete tax estimate. At 17:15, Flap listed 1% on buys and 1% on sells. Actual rates may differ."
           },
           "chain": "BSC",
           "address": "0x354a7de2fd26513749d454264bf5cea636f37777",
@@ -12564,11 +13114,11 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0x1311ea729d63a9654e3e1125fcaf0d794893be9e"
             }
           ],
-          "asOf": "2026-12-30T09:27:00+08:00",
-          "marketCap": 65747,
-          "volume": 119317.79,
-          "liquidity": 28742.65,
-          "change24h": -19.59,
+          "asOf": "2026-12-30T17:36:30+08:00",
+          "marketCap": 43645,
+          "volume": 45787.34,
+          "liquidity": 23451.92,
+          "change24h": -54.54,
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
             "en": "DEX Screener · pool volume over 24h"
@@ -12586,8 +13136,8 @@ window.AVE_DEMO_DATA = {
             "en": "花兒 · 0x6c7f contract"
           },
           "relation": {
-            "zh": "女兒和花兒的链上名称都是 Daughter，代号和合约地址不同。这张卡跟踪 BSC 上花兒与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，未见 OpenAI 发行或背书的证据。12 月 30 日北京时间 08:54，GoPlus 未返回完整税率。Flap 在 09:12 标注买入 1%、卖出 1%，实际费率可能不同。",
-            "en": "女兒 and 花兒 both use the on-chain name Daughter. Their symbols and contract addresses differ. The Flap page for this BSC token cites the poetry demo. That reference does not establish issuance or endorsement by OpenAI. The pool is paired with oOPENAI. At 08:54 Beijing time on Dec 30, GoPlus returned no complete tax estimate. At 09:12, Flap listed 1% on buys and 1% on sells. Actual rates may differ."
+            "zh": "女兒和花兒的链上名称都是 Daughter，代号和合约地址不同。这张卡跟踪 BSC 上花兒与 oOPENAI 的交易池。Flap 发行页引用了诗歌演示，未见 OpenAI 发行或背书的证据。12 月 30 日北京时间 16:54，GoPlus 未返回完整税率。Flap 在 17:15 标注买入 1%、卖出 1%，实际费率可能不同。",
+            "en": "女兒 and 花兒 both use the on-chain name Daughter. Their symbols and contract addresses differ. The Flap page for this BSC token cites the poetry demo. That reference does not establish issuance or endorsement by OpenAI. The pool is paired with oOPENAI. At 16:54 Beijing time on Dec 30, GoPlus returned no complete tax estimate. At 17:15, Flap listed 1% on buys and 1% on sells. Actual rates may differ."
           },
           "chain": "BSC",
           "address": "0x6c7f0b087782a2c11fcf921bf2bf3667f0677777",
@@ -12637,18 +13187,18 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/bsc/pools/0x66078868a012e1f65ea967055d5479068d5e6253"
             }
           ],
-          "asOf": "2026-12-30T09:27:00+08:00",
-          "marketCap": 7321,
-          "volume": 5047.68,
-          "liquidity": 9279.47,
-          "change24h": -42.9,
+          "asOf": "2026-12-30T17:36:30+08:00",
+          "marketCap": 6886,
+          "volume": 1750.89,
+          "liquidity": 9000.22,
+          "change24h": -37.98,
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
             "en": "DEX Screener · pool volume over 24h"
           }
         }
       ],
-      "updated": "2026-12-30T09:08:20+08:00"
+      "updated": "2026-12-30T17:33:14+08:00"
     },
     {
       "id": "mona",
@@ -17425,14 +17975,536 @@ window.AVE_DEMO_DATA = {
           "en": false
         }
       ]
+    },
+    {
+      "id": "ainn-tv",
+      "category": {
+        "zh": "AI 新闻台",
+        "en": "AI news"
+      },
+      "chains": [
+        "Solana"
+      ],
+      "tokens": [
+        {
+          "symbol": "AINN",
+          "name": {
+            "zh": "AINN",
+            "en": "AINN"
+          },
+          "role": {
+            "zh": "新闻台公布的合约",
+            "en": "Mint published by AINN"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+          "marketUrl": "https://dexscreener.com/solana/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
+          "url": "https://ave.ai/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump-solana",
+          "sources": [
+            {
+              "label": {
+                "zh": "项目公布的地址",
+                "en": "Mint announcement"
+              },
+              "url": "https://x.com/ainn_tv/status/2138135164186398850"
+            },
+            {
+              "label": {
+                "zh": "网站配置",
+                "en": "Site configuration"
+              },
+              "url": "https://ainn.tv/site.json"
+            },
+            {
+              "label": {
+                "zh": "发行页",
+                "en": "Launch page"
+              },
+              "url": "https://pump.fun/coin/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 合约检测",
+                "en": "GoPlus token check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8"
+            }
+          ],
+          "asOf": "2026-12-30T17:36:29+08:00",
+          "marketCap": 506054,
+          "liquidity": 52159.13,
+          "volume": null,
+          "change24h": null,
+          "relation": {
+            "zh": "AINN 的公开站点配置同时在 coin 和 pump 两栏列明这个 Solana 地址。节目单可以逐份核对主播台词，这里跟踪 AINN 与 SOL 的交易池。12 月 30 日北京时间 17:00，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "AINN lists this Solana mint under both coin and pump in its public site settings. Its feed credits each line to a presenter. This card tracks the AINN/SOL pool. At 17:00 Beijing time on Dec 30, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+          },
+          "volumePeriod": {
+            "zh": "本池开池至今成交额",
+            "en": "Pool volume since launch"
+          },
+          "conflicts": {
+            "volume": {
+              "zh": "DEX Screener 和 GeckoTerminal 对本池开池至今成交额的估算相差约 1,034,859 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $1,034,859 on pool volume since launch. We've left that figure out."
+            }
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "id": "ainn-presenters-2138133821711368353",
+          "time": "2026-12-30T12:43:22+08:00",
+          "title": {
+            "zh": "AINN 介绍主播 Janet 和记者 Wyatt",
+            "en": "AINN introduces its anchor Janet and reporter Wyatt"
+          },
+          "body": {
+            "zh": "12:43，AINN 发帖介绍虚拟主播 Janet 和记者 Wyatt。项目说，两个角色由代码画出，再用 ElevenLabs 合成声音。",
+            "en": "At 12:43 Beijing time, AINN introduced its AI anchor Janet and reporter Wyatt. The project says it draws them in code and uses ElevenLabs to generate their voices."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目介绍",
+                "en": "Project introduction"
+              },
+              "url": "https://x.com/ainn_tv/status/2138133821711368353"
+            },
+            {
+              "label": {
+                "zh": "新闻台",
+                "en": "AINN"
+              },
+              "url": "https://ainn.tv/"
+            }
+          ]
+        },
+        {
+          "id": "ainn-address-2138135164186398850",
+          "time": "2026-12-30T12:48:42+08:00",
+          "title": {
+            "zh": "AINN 公布 Solana 合约，网站也列出同一地址",
+            "en": "AINN posts its Solana mint, matching the address on its site"
+          },
+          "body": {
+            "zh": "12:48，AINN 在账号上公布合约。网站配置里，coin 和 pump 两栏列出的都是这个地址。发行页也链接到新闻台。",
+            "en": "At 12:48 Beijing time, AINN posted its Solana mint. The coin and pump fields in its site settings list the same address, and the launch page links back to AINN."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目公布的地址",
+                "en": "Mint announcement"
+              },
+              "url": "https://x.com/ainn_tv/status/2138135164186398850"
+            },
+            {
+              "label": {
+                "zh": "网站配置",
+                "en": "Site configuration"
+              },
+              "url": "https://ainn.tv/site.json"
+            },
+            {
+              "label": {
+                "zh": "发行页",
+                "en": "Launch page"
+              },
+              "url": "https://pump.fun/coin/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
+            }
+          ]
+        },
+        {
+          "id": "ainn-scripts-20261230-164149",
+          "time": "2026-12-30T16:41:49+08:00",
+          "title": {
+            "zh": "电影稿两人接话，体育专栏交给 Wyatt",
+            "en": "Two voices for Dune, one for sports"
+          },
+          "body": {
+            "zh": "16:22 的电影稿里，Janet 先讲《沙丘》的放映消息，第四句换 Wyatt。16:24 的体育专栏从头到尾都是 Wyatt 的台词，引用了 ESPN、NBC Sports 等七个来源。16:41 生成的节目单共有 60 份稿子，38 份只写了 Janet 的台词，5 份只写了 Wyatt 的台词，17 份让两人搭档。",
+            "en": "Janet opens the 16:22 film script with news about a screening of Dune. Wyatt takes the fourth line. He handles the entire 16:24 sports column, which cites seven sources including ESPN and NBC Sports. The feed generated at 16:41 Beijing time contains 60 scripts. Janet speaks alone in 38, Wyatt in five, and both have lines in 17."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "节目稿",
+                "en": "Scripts"
+              },
+              "url": "https://ainn.tv/feed.json"
+            },
+            {
+              "label": {
+                "zh": "新闻台",
+                "en": "AINN"
+              },
+              "url": "https://ainn.tv/"
+            }
+          ]
+        },
+        {
+          "id": "ainn-scripts-20261230-172716",
+          "time": "2026-12-30T17:27:16+08:00",
+          "title": {
+            "zh": "湖人队新闻第三句换记者 Wyatt 接话",
+            "en": "Wyatt takes the third line of the Lakers story"
+          },
+          "body": {
+            "zh": "17:13 的湖人队新闻稿里，Janet 讲了两句，第三句换 Wyatt。17:27 生成的节目单有 36 份由 Janet 独讲，5 份由 Wyatt 独讲，19 份由两人搭档。与 16:41 那版相比，43 份稿子没变，换进来的 17 份里有 7 份双人稿，换出去的 17 份里有 5 份。",
+            "en": "Janet opens the 17:13 Lakers script with two lines. Wyatt takes the third. In the 17:27 feed, Janet has 36 scripts to herself, Wyatt has five and they share 19. Of the 60 scripts, 43 were unchanged from the 16:41 feed. Seven of the 17 incoming scripts have both voices, compared with five of the 17 they replaced."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "节目单",
+                "en": "Programme feed"
+              },
+              "url": "https://ainn.tv/feed.json"
+            },
+            {
+              "label": {
+                "zh": "新闻台",
+                "en": "AINN"
+              },
+              "url": "https://ainn.tv/"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        }
+      ],
+      "background": {
+        "zh": "AINN 为虚拟主播 Janet 和记者 Wyatt 写新闻稿。节目单把台词分到每个人名下，还列出引用的新闻来源。看一份稿子就能知道谁先开口，哪一句换人。",
+        "en": "AINN writes scripts for an AI anchor, Janet, and a reporter, Wyatt. Its feed credits individual lines to a speaker and lists the sources behind each story."
+      },
+      "title": {
+        "zh": "AINN 换了 17 份节目稿，主播和记者的双人稿从 17 份增至 19 份",
+        "en": "AINN's anchor and reporter now share 19 scripts, up from 17"
+      },
+      "shortName": {
+        "zh": "AINN 怎么分台词？",
+        "en": "Who speaks on AINN?"
+      },
+      "summary": {
+        "zh": "16:24 的体育专栏由记者 Wyatt 独讲。到 17:13 的湖人队新闻，主播 Janet 先讲两句，再把话交给他。对照 16:41 和 17:27 两版各 60 份的节目单，两个人搭档的稿子从 17 份增至 19 份。",
+        "en": "Reporter Wyatt had the 16:24 sports column to himself. In the 17:13 Lakers script, anchor Janet takes the first two lines and hands over to him. The two editions of the feed each held 60 scripts. The pair shared 17 at 16:41 and 19 at 17:27."
+      },
+      "updated": "2026-12-30T17:27:16+08:00"
+    },
+    {
+      "id": "an-squad",
+      "category": {
+        "zh": "同名代币",
+        "en": "Shared names"
+      },
+      "chains": [
+        "BSC"
+      ],
+      "tokens": [
+        {
+          "symbol": "安小队",
+          "name": {
+            "zh": "币安小队",
+            "en": "币安小队 (An Squad)"
+          },
+          "role": {
+            "zh": "16:26 创建，与 USDT 配对",
+            "en": "Created at 16:26 and paired with USDT"
+          },
+          "type": "subject",
+          "chain": "BSC",
+          "address": "0x3d5af123e65b7d92f09889cb939436ac7c1f7777",
+          "marketUrl": "https://dexscreener.com/bsc/0x3033ccec3157c6b9327dd9a8caebdf27f2726059",
+          "url": "https://ave.ai/token/0x3d5af123e65b7d92f09889cb939436ac7c1f7777-bsc",
+          "sources": [
+            {
+              "label": {
+                "zh": "16:26 发行页",
+                "en": "16:26 listing"
+              },
+              "url": "https://flap.sh/bnb/0x3d5af123e65b7d92f09889cb939436ac7c1f7777"
+            },
+            {
+              "label": {
+                "zh": "创建交易",
+                "en": "Creation transaction"
+              },
+              "url": "https://bscscan.com/tx/0x533b197ccc0a66f2a6ce1fdd21cef36bbc8b81aa5468914830df0d6ab82a2917"
+            },
+            {
+              "label": {
+                "zh": "原帖",
+                "en": "Original post"
+              },
+              "url": "https://x.com/binancezh/status/2138159845853557186"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/bsc/0x3033ccec3157c6b9327dd9a8caebdf27f2726059"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 合约检测",
+                "en": "GoPlus token check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x3d5af123e65b7d92f09889cb939436ac7c1f7777"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/bsc/pools/0x3033ccec3157c6b9327dd9a8caebdf27f2726059"
+            }
+          ],
+          "asOf": "2026-12-30T17:36:29+08:00",
+          "marketCap": 6510705,
+          "liquidity": 231494.23,
+          "volume": 1173383.44,
+          "change24h": null,
+          "relation": {
+            "zh": "此卡跟踪 16:26 在 BSC 创建的安小队与 USDT 的池子。另一枚同名币的创建地址不同。发行页链接到币安中文的帖子，未见币安发行或背书的证据。12 月 30 日北京时间 16:56，GoPlus 估算买入税率为 0%，卖出税率为 1%。实际费率可能不同。",
+            "en": "This card tracks the USDT pool for the An Squad token created at 16:26 Beijing time on BSC. A different address created the earlier token with the same name. A link to the Binance post on the listing does not establish an affiliation. At 16:56 Beijing time on Dec 30, GoPlus estimated a 0% buy tax and a 1% sell tax. Actual rates may differ."
+          },
+          "volumePeriod": {
+            "zh": "DEX Screener 本池开池至今成交",
+            "en": "DEX Screener · pool volume since launch"
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "id": "an-squad-reply-2138159845853557186",
+          "time": "2026-12-30T14:26:46+08:00",
+          "title": {
+            "zh": "币安中文回复网友，提到队伍壮大",
+            "en": "A Binance reply mentions a growing team"
+          },
+          "body": {
+            "zh": "14:26:46，币安中文回复 @AncoBinance 说「队伍逐渐庞大起来了」。这条回复没有附合约地址。",
+            "en": "At 14:26:46 Beijing time, Binance's Chinese-language account replied to @AncoBinance that the team was growing. The reply gave no contract address."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "原帖",
+                "en": "Original post"
+              },
+              "url": "https://x.com/binancezh/status/2138159845853557186"
+            },
+            {
+              "label": {
+                "zh": "14:27 发行页",
+                "en": "14:27 listing"
+              },
+              "url": "https://flap.sh/bnb/0xca520000000000000000007c846be936a8527777"
+            },
+            {
+              "label": {
+                "zh": "16:26 发行页",
+                "en": "16:26 listing"
+              },
+              "url": "https://flap.sh/bnb/0x3d5af123e65b7d92f09889cb939436ac7c1f7777"
+            }
+          ]
+        },
+        {
+          "id": "an-squad-earlier-1b00e7cf",
+          "time": "2026-12-30T14:27:36+08:00",
+          "title": {
+            "zh": "50 秒后，一枚安小队在 BSC 创建",
+            "en": "The first of the two tokens appears 50 seconds later"
+          },
+          "body": {
+            "zh": "14:27:36，一个地址在 BSC 创建了简称安小队的代币。发行页列出的 WBNB 池于 14:29:07 初始化。",
+            "en": "At 14:27:36, an address on BSC created a token with the ticker 安小队. The WBNB pool on its Flap listing was initialized at 14:29:07."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "14:27 创建交易",
+                "en": "14:27 creation"
+              },
+              "url": "https://bscscan.com/tx/0x1b00e7cf03ec5d450b7d8ae20a12eca98936e6f5092976dbae404793cbe4d44c"
+            },
+            {
+              "label": {
+                "zh": "14:27 发行页",
+                "en": "14:27 listing"
+              },
+              "url": "https://flap.sh/bnb/0xca520000000000000000007c846be936a8527777"
+            },
+            {
+              "label": {
+                "zh": "WBNB 池初始化",
+                "en": "WBNB pool initialization"
+              },
+              "url": "https://bscscan.com/tx/0x39fd2c46a9c9dbc484897ccad9ed5faad95e24736d7abe16559cb3e40b2f1358"
+            }
+          ]
+        },
+        {
+          "id": "an-squad-later-533b197c",
+          "time": "2026-12-30T16:26:07+08:00",
+          "title": {
+            "zh": "另一地址创建同名币，配对 USDT",
+            "en": "A second address launches the same ticker against USDT"
+          },
+          "body": {
+            "zh": "16:26:07，另一个地址创建了同名代币。这次发行页列出的是 USDT 池。下方币卡跟踪这份以 0x3d5a 开头的合约。",
+            "en": "At 16:26:07, a different address created another 安小队 token. This time the listing points to a USDT pool. The token card follows this later contract, which starts with 0x3d5a."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "16:26 创建交易",
+                "en": "16:26 creation"
+              },
+              "url": "https://bscscan.com/tx/0x533b197ccc0a66f2a6ce1fdd21cef36bbc8b81aa5468914830df0d6ab82a2917"
+            },
+            {
+              "label": {
+                "zh": "16:26 发行页",
+                "en": "16:26 listing"
+              },
+              "url": "https://flap.sh/bnb/0x3d5af123e65b7d92f09889cb939436ac7c1f7777"
+            },
+            {
+              "label": {
+                "zh": "卖出样本",
+                "en": "Sample sale"
+              },
+              "url": "https://bscscan.com/tx/0x876c621389af67b9a2cb9cea0df057dcdcdb4439879293e43e485c68a59688c1"
+            }
+          ]
+        },
+        {
+          "id": "an-squad-pools-20261230-1650",
+          "time": "2026-12-30T16:50:00+08:00",
+          "title": {
+            "zh": "16:40 至 16:50，USDT 池以 810 笔超过 WBNB 池的 675 笔",
+            "en": "The USDT pool takes the lead with 810 transactions to 675"
+          },
+          "body": {
+            "zh": "只统计两份 Flap 发行页列出的池子。16:30 至 16:40，USDT 池比 WBNB 池少 22 笔。16:40 至 16:50，它多了 135 笔。每个池按交易哈希去重，其他池的交易另计。",
+            "en": "The USDT pool trailed the WBNB pool by 22 transactions from 16:30 to 16:40. It led by 135 in the next ten minutes. The count covers only the pool on each Flap listing, with each transaction hash counted once per pool."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "USDT 池样本",
+                "en": "USDT pool sample"
+              },
+              "url": "https://bscscan.com/tx/0x0f760f8b79ab16f31f9c26eedfaf593d3d461ab50684be3ff30cb15fb93fa225"
+            },
+            {
+              "label": {
+                "zh": "WBNB 池样本",
+                "en": "WBNB pool sample"
+              },
+              "url": "https://bscscan.com/tx/0x1e4bd9aa5a34cbf037fe27ad3547071e02af005e0bc421a7895557daf91f7c1f"
+            },
+            {
+              "label": {
+                "zh": "16:26 发行页",
+                "en": "16:26 listing"
+              },
+              "url": "https://flap.sh/bnb/0x3d5af123e65b7d92f09889cb939436ac7c1f7777"
+            },
+            {
+              "label": {
+                "zh": "14:27 发行页",
+                "en": "14:27 listing"
+              },
+              "url": "https://flap.sh/bnb/0xca520000000000000000007c846be936a8527777"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2026-12-30",
+          "slot": "pm",
+          "en": true
+        }
+      ],
+      "background": {
+        "zh": "BSC 上有两枚全名为「币安小队」、简称「安小队」的币，创建它们的地址不同。两个发行页链接到币安中文的同一条回复。回复里没有合约地址，未见币安发行或认可这两枚币的证据。",
+        "en": "Two addresses on BSC created tokens with the same full name, 币安小队, and ticker, 安小队 (An Squad). Both listings link to a reply from Binance’s Chinese-language account. It gives no contract address and provides no evidence that Binance issued or endorsed either token."
+      },
+      "title": {
+        "zh": "两枚安小队引用同一句回复，晚发的池子从落后 22 笔到领先 135 笔",
+        "en": "Two An Squad listings cite one reply. The newer pool overtakes the first."
+      },
+      "shortName": {
+        "zh": "安小队的两个池子",
+        "en": "Two An Squad pools"
+      },
+      "summary": {
+        "zh": "两枚币的发行页各列了一个池。16:30 起的十分钟里，晚发的 USDT 池有 900 笔交易，早发的 WBNB 池有 922 笔。接下来十分钟两边都放缓，分别有 810 笔和 675 笔。",
+        "en": "From 16:30 to 16:40 Beijing time, the newer USDT pool recorded 900 transactions and the earlier WBNB pool had 922. Both slowed in the next ten minutes, to 810 and 675 respectively."
+      },
+      "updated": "2026-12-30T16:50:00+08:00",
+      "panels": [
+        {
+          "title": {
+            "zh": "如何分辨这两份 BSC 合约？",
+            "en": "Which BSC contract is which?"
+          },
+          "body": {
+            "zh": "14:27 创建的合约是 0xca520000000000000000007c846be936a8527777。16:26 创建的合约是 0x3d5af123e65b7d92f09889cb939436ac7c1f7777。两个发行页对应不同池子。",
+            "en": "The 14:27 contract is 0xca520000000000000000007c846be936a8527777. The 16:26 contract is 0x3d5af123e65b7d92f09889cb939436ac7c1f7777. The listings point to separate pools."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "14:27 发行页",
+                "en": "14:27 listing"
+              },
+              "url": "https://flap.sh/bnb/0xca520000000000000000007c846be936a8527777"
+            },
+            {
+              "label": {
+                "zh": "16:26 发行页",
+                "en": "16:26 listing"
+              },
+              "url": "https://flap.sh/bnb/0x3d5af123e65b7d92f09889cb939436ac7c1f7777"
+            }
+          ]
+        }
+      ]
     }
   ],
   "featured": {
-    "id": "clank-bot",
-    "image": "assets/tokens/clank-bot.jpeg",
+    "id": "ainn-tv",
+    "image": "assets/tokens/ainn-tv.png",
     "alt": {
-      "zh": "桌上的黑色机器人，屏幕上有两只白色眼睛，底座正面有橙色按钮",
-      "en": "A black desk robot with two white eyes on its screen and an orange button on the base"
+      "zh": "红色方形底上的白色 AINN 字样",
+      "en": "White AINN lettering on a red square"
     }
   }
 };

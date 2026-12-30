@@ -50,5 +50,7 @@ window.AVE_ASSET_ICONS = Object.freeze({
   "bsc:0x1e93d97ed261dd9fda77c0c4bf9ac47997e47777": "assets/tokens/gmc-usdt-1e93.jpeg",
   "solana:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": "assets/tokens/ladder-solana.png",
   "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": "assets/tokens/live-until-2027-solana.jpeg",
-  "solana:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": "assets/tokens/clank-bot.jpeg"
+  "solana:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": "assets/tokens/clank-bot.jpeg",
+  "solana:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": "assets/tokens/ainn-tv.png",
+  "bsc:0x3d5af123e65b7d92f09889cb939436ac7c1f7777": "assets/tokens/an-squad.jpeg"
 });
