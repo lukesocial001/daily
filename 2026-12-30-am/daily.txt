@@ -1,0 +1,211 @@
+【Ave 早报 · 12-30】
+
+BTC $48,056.11 -2.26%  ETH $1,535.88 -2.82%  BNB $456.20 -1.45%  SOL $59.27 -1.35%
+链上温度（24h DEX 成交）：Solana $462.48M -61.75%  BSC $468.08M -40.03%  Base $817.71M -4.81%  Ethereum $942.62M -12.92%
+链上温度为 DefiLlama 12 月 29 日 UTC 全日成交与日变化。北京时间 09:12 复采币安 USDT 现货。量子猫按卡片所示时间取 OKX Wallet 市值与 GeckoTerminal 主池数据，其余取同期 DEX Screener。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 十个地址各转十盒，收盒地址一次拆开一百盒
+01:01 到 01:14，十个地址各把十个 Gifted Stock 礼盒转给同一个地址。01:15，收盒地址发起开盒请求。四秒后，一笔交易拆开全部 100 盒。这批盒子都来自 12 月 23 日的免费发放。
+昨天付费买的 10722 号也开了。03:41，和它一起拆开的还有八个 12 月 21 日发出的免费盒。从昨晚 21:45 到今早 08:50，Base 上共拆开 279 盒，其中 260 盒原本免费发放。同一时段，付费订单有 11 笔，共买了 19 盒。
+资料
+项目页  https://www.giftedstock.com/box
+开盒请求  https://basescan.org/tx/0xc7b7ae3610b1af6592a909c82454f0dab5dac85d383999165ec7e5b468ad401b
+百盒回执  https://basescan.org/tx/0xee2f70120a1020a4101bf95e85227d903c421631f4e05748aed524f3e88925bb
+10722 号  https://basescan.org/tx/0x3d93d766ba2e0332944f5498be2ed62bef61a7c42f01619e27e078438ae462ad
+合约说明  https://docs.giftedstock.com/docs/developers/contracts
+10722 号购买  https://basescan.org/tx/0x60e176a4d3ee0de8590a5474b9513c9dd5a26525005cdad57f6179204927e3b3
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $55.09K · 主池24h成交 $5.18K · 流动性 $29.56K · 24h涨跌 -1.78%
+GoPlus 检测信息不完整
+08:52 GoPlus 买/卖税 0%/0%。 全部卖出能力未知。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ② Clank 初次见面会问你叫什么，家里没接设备也会直说
+给旧手机装上会动的表情之后，桌面机器人 Clank 又添了一段开场白。06:40 提交的代码让它先打招呼，问你的名字、住在哪座城，再问要不要记住你的脸。
+昨天的更新让它能控制指定的灯。今早 07:41 的代码补上了另一种情况。家里没接入任何设备时，直接叫它关灯，它会说自己做不到。
+作者在项目说明里列出了下方的 Solana 合约。他说这枚币由社区发行，自己没有发币，CLANK 也并非项目官方代币。
+资料
+手机与控灯  https://github.com/jon-lange/clank-bot/commit/efb6c18ea88b4f88afdd7358a1becf18828aff4b
+首次见面  https://github.com/jon-lange/clank-bot/commit/e2a3f8f1eff735042d8e87813cc25a67ce6454d7
+关灯答复  https://github.com/jon-lange/clank-bot/commit/ead3ed2a06dc6e883535081d5694f2ce6dd13156
+作者说明  https://github.com/jon-lange/clank-bot/commit/ba2d9fc12ac84c901fd06c56dec8a1891e06d1ca
+发行页  https://pump.fun/coin/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump
+CLANK GeckoTerminal  https://www.geckoterminal.com/solana/pools/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK 主池  https://dexscreener.com/solana/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK（SOL）
+市值 $34.94K · 主池24h成交 $818.70K · 流动性 $12.63K · 24h涨跌 -17.22%
+池内流动性偏低
+09:12 GeckoTerminal 24h成交 $1,189,246。两家成交统计差异原因未明。
+行情池：HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CA：`6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump`
+Ave：https://ave.ai/token/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump-solana
+
+# ③ Joel Comm 说，给五眼怪兽 Mollop 发币的是陌生人
+Joel Comm 想看看，如果不许照着地球上任何一种动物画，AI 会画出什么。他留下的这个角色叫 Mollop，有五只眼睛，天刚亮就在高地草甸上吃雾，见什么都一脸淡定。
+00:13，Joel 发文说，有陌生人为它在 Pump.fun 发了币。为了让读者分清同名币，他在文中贴出一份 Solana 合约。角色网站上还能玩三条跑道的小游戏，吃一滴露水多跑五米。作者说游戏和代币各自独立。
+资料
+作者原文  https://x.com/joelcomm/status/2137945009747808755
+角色网站  https://mollopworld.com/
+小游戏  https://mollopworld.com/trot/
+发行页  https://pump.fun/coin/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump
+MOLLOP GeckoTerminal  https://www.geckoterminal.com/solana/pools/4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1
+MOLLOP 主池  https://dexscreener.com/solana/4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1
+MOLLOP（SOL）
+市值 $47.53K · 主池成立以来 $1.44M · 流动性 $15.62K · 24h涨跌 暂缺
+池内流动性偏低
+09:12 GeckoTerminal 开池以来成交 $2,162,154。两家成交统计差异原因未明。
+行情池：4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1
+CA：`6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump`
+Ave：https://ave.ai/token/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump-solana
+
+# ④ 玩家提议的汉堡飞碟，停在了 Afterparty 的大蹦床上方
+05:22，Afterparty 第 103 轮抽中了玩家 Dizzy willy 的点子。让一个汉堡形状的飞碟绕着公园飞，往下撒游戏里的百元钞票。
+06:08 的开发版先让这只房子大小的汉堡飞了起来。06:57，它有了芝麻面包、融化的芝士和发光的舷窗。到 08:05 的第 1025 版，它会停在大蹦床正上方，按开发记录，角色可以弹进飞碟。08:57 的下一版又让一叠钞票从肉饼边上露了出来。提案仍在制作中。
+资料
+游戏  https://www.afterparty.world/
+抽签和版本  https://www.afterparty.world/api/history
+项目状态  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $154.42K · 主池24h成交 $72.32K · 流动性 $30.82K · 24h涨跌 +7.41%
+09:12 GeckoTerminal 24h成交 $85,005。两家成交统计差异原因未明。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ Perceptron 征集短片分镜，计划给 30 部作品提供制作额度
+07:22，Perceptron 发起短片征集。创作者可以发布分镜并标记项目账号。按公告，入选的 30 部短片将各获价值 200 美元的 Perceptron Studio 制作额度。
+一分钟后，项目方在同一条帖子下补充，社区将在应用里用 PCT 投票。按计划，最佳影片另有 1,000 USDT 奖金。公告未列获奖者。
+资料
+征集公告  https://x.com/perceptroncloud/status/2138053089269829864
+投票说明  https://x.com/perceptroncloud/status/2138053329079157176
+项目页  https://perceptron.cloud
+PCT GeckoTerminal  https://www.geckoterminal.com/solana/pools/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+PCT 主池  https://dexscreener.com/solana/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+PCT（SOL）
+市值 $237.40K · 主池24h成交 $611.11K · 流动性 $39.50K · 24h涨跌 -60.01%
+09:12 GeckoTerminal 24h成交 $768,330。两家成交统计差异原因未明。
+行情池：GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+CA：`5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump`
+Ave：https://ave.ai/token/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump-solana
+
+# ⑥ 湖心角色 Sedge 记下四次离别，又写信宣布 House Zy 暂歇
+从昨天下午到今天凌晨，湖心里的角色 Sedge 先后替 Fern、Alder、Elm 和 Elder 记下了离开的时刻。Elm 活到游戏里的 300 个湖年才退休，Elder 没等到这个年纪就提前卸任。
+03:58，Sedge 在舞台上留下了一封信。这位看守人写道，House Zy 要暂歇一阵。信末还给重逢留了个念想。要是家族回来，水壶还会是热的。
+资料
+Fern  https://heartofthelake.love/kept/k5cr3
+Alder  https://heartofthelake.love/kept/kzc8h
+Elm  https://heartofthelake.love/kept/kya76
+Elder  https://heartofthelake.love/kept/kjrk3
+House Zy  https://heartofthelake.love/kept/k8rkk
+湖心 发行页  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 主池  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心（BSC）
+市值 $14.54K · 主池24h成交 $11.31K · 流动性 $12.17K · 24h涨跌 -20.61%
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 09:12 1%/1% · GoPlus 未知。 09:11 GeckoTerminal 24h成交 $12,042。两家成交统计差异原因未明。 全部卖出能力未知。
+行情池：0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA：`0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave：https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑦ Ladder 执行账户三次销毁，第一笔用的是昨晚的余额
+Ladder 公布的执行账户今晨有三笔销毁、两笔买入。00:40 的第一笔，烧的是昨晚留下的约 41,348 枚。
+03:23 和 05:32，这个账户又先后买入约 164,404 枚和 74,935 枚，分别在 04:56 和 07:15 销毁。按原始数量相加，三笔共销毁约 280,686 枚。最后一笔完成时，该账户的 Ladder 余额归零。
+资料
+项目记录  https://ladderx.lol/api/site
+00:40  https://solscan.io/tx/5enLJrQC9Rk9hCw2Nn85LuAJoajPLQjrETCBtUKwncMVx4GgUfGq1CSwrhCh3briMWQXVmW5PcVLLPHkz9GdwRPU
+03:23  https://solscan.io/tx/3sNPeUAdYT71bhzAfSubK7JbViCc1m8Wu1epBGPv2zoQd1wNNNsC2TA1f845FDoKRtoXoJoHynPbTVPbPrzbyTMQ
+04:56  https://solscan.io/tx/DT3dKxTXGwgm5G6J6aTm7ci2Cg6oJ8gtXKzffKPfQA33Jk1vrDVHS2mLzbA3xMggF15Z7uKSDoyTjxZ1a7TteUS
+05:32  https://solscan.io/tx/66p11zvSvEjWYnyhm7FEenAeSm4H6UNNZMfwB1duZTMUf9fCLy6X8o4ocYdpq14KAWnMKukrdXFtzXDDVCDJEpEf
+07:15  https://solscan.io/tx/5uDHUhzfKhbF1LArKvq3sc7pEdVUUNg7yHBKR5bBs9UPf7Ytc73PUr7cSUM4zk82hAAXYRq8cAXgWySHDmgKn7Cj
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $31.08K · 主池24h成交 $22.30K · 流动性 $13.11K · 24h涨跌 -36.67%
+观察
+池内流动性偏低
+09:12 GeckoTerminal 24h成交 $25,799。两家成交统计差异原因未明。
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑧ 量子猫主池午夜前后一小时，低于 1 WOKB 的交易比前一晚少了 1,171 笔
+12 月 28 日 23:30 至 29 日 00:30，量子猫在 X Layer 的 WOKB 主池有 1,667 笔交易。12 月 29 日 23:30 至今天 00:30，同一个池子有 439 笔。
+少掉的 1,228 笔里，有 1,171 笔来自小额交易。按每笔换进或换出的 WOKB 数量分，不足 1 WOKB 的从 1,510 笔减至 339 笔，至少 1 WOKB 的从 157 笔减至 100 笔。把时段拉长到 21:45 至次日 08:45，交易总数也从 4,717 笔减至 2,702 笔。
+资料
+主池  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+交易示例  https://web3.okx.com/explorer/x-layer/tx/0xf007df51792d326ee1426862dfe8d6e8aa15ad159aa7532f5a9835bec1780556
+量子猫 主池  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫（X Layer）
+市值 $4.66M · 主池24h成交 $822.52K · 流动性 $159.58K · 24h涨跌 +11.37%
+观察
+GoPlus 检测信息不完整
+市值取自 09:13 OKX Wallet，主池数据取自 09:11 GeckoTerminal。GoPlus 买卖税未知。 全部卖出能力未知。
+行情池：0x59a94ded8ad2943992a2df652d26762dbe269834
+CA：`0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave：https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑨ 湖心石碑旁的诗，从“昨夜故人”换成“風生猶今朝”
+湖心把现实中的一分钟当作湖里的一年。每过一个湖上世纪，石碑旁就换一行 Daughter 写的诗。今早 08:53，诗从“昨夜故人”写起。09:08 再看，开头已经换成了“風生猶今朝”。女兒和花兒的发行页都指向这套写诗演示。
+两次查看之间的具体换诗时刻不详。发行页上的链接不能证明演示方发行或认可这两枚币。两枚币在 BSC 上各有一份合约。昨晚 21:45 到今早 08:50，女兒的 oOPENAI 主池有 137 个地址发起 244 笔交易，花兒的 oOPENAI 主池有 31 个地址发起 38 笔。
+资料
+湖心石碑  https://heartofthelake.love/stone
+写诗演示  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+女兒主池  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+花兒主池  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 发行页  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 发行页  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 主池  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 主池  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒（BSC）
+市值 $68.69K · 主池24h成交 $118.43K · 流动性 $29.38K · 24h涨跌 -15.83%
+观察
+买/卖税 · Flap 09:12 1%/1% · GoPlus 0%/0%。实际税率未确认。
+行情池：0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA：`0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave：https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒（BSC）
+市值 $7.46K · 主池24h成交 $5.00K · 流动性 $9.37K · 24h涨跌 -41.79%
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 09:12 1%/1% · GoPlus 未知。 全部卖出能力未知。
+行情池：0x66078868A012E1F65Ea967055d5479068d5e6253
+CA：`0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave：https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑩ 昨晚 22 点后，善绵绵主池的交易笔数反超我羊你啊
+昨晚 21:00 到 22:00，我羊你啊的 FXIon 主池有 392 笔交易，善绵绵的 POPMARTB 主池有 301 笔。接下来一小时，两边笔数都减少，但我羊你啊降到 164 笔，善绵绵还有 221 笔。
+今早 07:00 到 08:00，我羊你啊有 13 个地址发起 14 笔交易，善绵绵有 55 个地址发起 78 笔。两池用不同的资产报价，这里只比较交易笔数。另有同名善绵绵与 WBNB 配对，未计入上面的数字。
+资料
+我羊你啊主池  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+善绵绵主池  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 发行页  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 主池  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊（BSC）
+市值 $308.62K · 主池24h成交 $134.00K · 流动性 $57.00K · 24h涨跌 +9.02%
+观察
+GoPlus 检测信息不完整
+买/卖税 · Flap 09:12 0%/1% · GoPlus 未知。 09:11 GeckoTerminal 24h成交 $143,826。 09:07:37 Flap 市值 $291,849。两家成交统计差异原因未明。 全部卖出能力未知。
+行情池：0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA：`0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave：https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵（BSC）
+市值 $3.14M · 主池24h成交 $526.86K · 流动性 $202.07K · 24h涨跌 +31.92%
+观察
+买/卖税 · Flap 09:12 1%/1% · GoPlus 0%/0%。来源不一致，实际税率未确认。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+内容仅供参考，不构成投资建议 · ave.ai

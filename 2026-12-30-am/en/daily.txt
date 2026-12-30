@@ -1,0 +1,211 @@
+【Ave Morning Brief · 12-30】
+
+BTC $48,056.11 -2.26%  ETH $1,535.88 -2.82%  BNB $456.20 -1.45%  SOL $59.27 -1.35%
+DEX volume (24h): Solana $462.48M -61.75%  BSC $468.08M -40.03%  Base $817.71M -4.81%  Ethereum $942.62M -12.92%
+DEX volume and daily change cover Dec 29 UTC (DefiLlama). Binance USDT spot quotes at 09:12 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Ten addresses sent ten boxes each. The recipient opened all 100 at once.
+Between 01:01 and 01:14, ten addresses each sent ten Gifted Stock boxes to the same address on Base. At 01:15 the recipient requested that they be opened. Four seconds later, a single transaction opened all 100. They came from the Dec 23 giveaway.
+Box 10722, bought yesterday, opened at 03:41 alongside eight free boxes issued on Dec 21. From 21:45 yesterday to 08:50 today, 279 boxes opened, including 260 originally given away. Over the same period, 11 paid orders accounted for 19 new boxes.
+Sources
+Project  https://www.giftedstock.com/box
+Opening request  https://basescan.org/tx/0xc7b7ae3610b1af6592a909c82454f0dab5dac85d383999165ec7e5b468ad401b
+100 boxes  https://basescan.org/tx/0xee2f70120a1020a4101bf95e85227d903c421631f4e05748aed524f3e88925bb
+Box 10722  https://basescan.org/tx/0x3d93d766ba2e0332944f5498be2ed62bef61a7c42f01619e27e078438ae462ad
+Contracts  https://docs.giftedstock.com/docs/developers/contracts
+Box 10722 purchase  https://basescan.org/tx/0x60e176a4d3ee0de8590a5474b9513c9dd5a26525005cdad57f6179204927e3b3
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $55.09K · Pool 24h vol $5.18K · Liquidity $29.56K · 24h change -1.78%
+GoPlus check incomplete
+08:52 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ② Clank asks your name and knows when it can’t turn off the lights
+Clank, the DIY desk robot that can use an old phone as its face, now has an opening line. A 06:40 code update has it greet you, ask your name and town, and offer to remember your face.
+Yesterday’s update let Clank control selected lamps. At 07:41 the developer added a response for a home with no devices connected. Ask Clank to turn off the lights and it will say it can’t.
+The developer lists the Solana address below for reference. He says the community launched the token, he had no part in issuing it, and it has no official status.
+Sources
+Phone display and lights  https://github.com/jon-lange/clank-bot/commit/efb6c18ea88b4f88afdd7358a1becf18828aff4b
+First meeting  https://github.com/jon-lange/clank-bot/commit/e2a3f8f1eff735042d8e87813cc25a67ce6454d7
+Lamp response  https://github.com/jon-lange/clank-bot/commit/ead3ed2a06dc6e883535081d5694f2ce6dd13156
+Developer’s note  https://github.com/jon-lange/clank-bot/commit/ba2d9fc12ac84c901fd06c56dec8a1891e06d1ca
+Token page  https://pump.fun/coin/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump
+CLANK GeckoTerminal  https://www.geckoterminal.com/solana/pools/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK pool  https://dexscreener.com/solana/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK (SOL)
+MCap $34.94K · Pool 24h vol $818.70K · Liquidity $12.63K · 24h change -17.22%
+Low pool liquidity
+09:12 GeckoTerminal 24h $1,189,246. Volume discrepancy unexplained.
+Pool: HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CA: `6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump`
+Ave: https://ave.ai/token/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump-solana
+
+# ③ How a five-eyed creature that eats fog ended up on Pump.fun
+Joel Comm asked AI to invent an animal unlike anything on Earth. He settled on Mollop, a creature with five eyes that eats fog in a highland meadow at dawn. Nothing seems to impress it.
+In a post at 00:13, Comm said a stranger had launched a token for the creature on Pump.fun. He listed one Solana address to distinguish it from lookalikes. On the character’s website, Mollop runs down three lanes and gains five meters for every dewdrop. Comm says the game is separate from the token.
+Sources
+Creator’s account  https://x.com/joelcomm/status/2137945009747808755
+Character site  https://mollopworld.com/
+Browser game  https://mollopworld.com/trot/
+Token page  https://pump.fun/coin/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump
+MOLLOP GeckoTerminal  https://www.geckoterminal.com/solana/pools/4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1
+MOLLOP pool  https://dexscreener.com/solana/4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1
+MOLLOP (SOL)
+MCap $47.53K · Since launch $1.44M · Liquidity $15.62K · 24h change Unavailable
+Low pool liquidity
+09:12 GeckoTerminal since launch $2,162,154. Volume discrepancy unexplained.
+Pool: 4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1
+CA: `6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump`
+Ave: https://ave.ai/token/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump-solana
+
+# ④ A flying cheeseburger parks over Afterparty’s trampoline
+At 05:22, Afterparty picked an idea from player Dizzy willy in its 103rd draw. A burger-shaped UFO would circle the park, showering it with in-game hundred-dollar bills.
+A house-sized burger took flight in the 06:08 build. At 06:57 it gained a sesame bun, melting cheese and glowing portholes. By 08:05, build 1025 had it stop above the big trampoline for characters to bounce aboard. At 08:57 the next build added bills sticking out over the patty. The idea is still a work in progress.
+Sources
+Game  https://www.afterparty.world/
+Draw and builds  https://www.afterparty.world/api/history
+Project state  https://www.afterparty.world/api/state
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $154.42K · Pool 24h vol $72.32K · Liquidity $30.82K · 24h change +7.41%
+09:12 GeckoTerminal 24h $85,005. Volume discrepancy unexplained.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ Perceptron invites storyboards for 30 short-film grants
+At 07:22, Perceptron invited filmmakers to post a storyboard and tag the project. It plans to give 30 selected films $200 each in Perceptron Studio credits for production.
+A minute later the team added that the community would vote with PCT in the app. The announcement lists a separate 1,000 USDT prize for best film. It names no winners.
+Sources
+Call for films  https://x.com/perceptroncloud/status/2138053089269829864
+Voting plan  https://x.com/perceptroncloud/status/2138053329079157176
+Project  https://perceptron.cloud
+PCT GeckoTerminal  https://www.geckoterminal.com/solana/pools/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+PCT pool  https://dexscreener.com/solana/GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+PCT (SOL)
+MCap $237.40K · Pool 24h vol $611.11K · Liquidity $39.50K · 24h change -60.01%
+09:12 GeckoTerminal 24h $768,330. Volume discrepancy unexplained.
+Pool: GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp
+CA: `5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump`
+Ave: https://ave.ai/token/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump-solana
+
+# ⑥ After four farewells, Sedge puts House Zy on a break
+From yesterday afternoon into the early hours, Sedge recorded four departures in Heart of the Lake. Fern and Alder left first. Elm retired after reaching 300 lake years in the game. Elder stepped down early.
+At 03:58, the keeper left a note on the stage. House Zy would rest for a while, Sedge wrote. The note ended with a promise of a warm kettle if the house ever returned.
+Sources
+Fern  https://heartofthelake.love/kept/k5cr3
+Alder  https://heartofthelake.love/kept/kzc8h
+Elm  https://heartofthelake.love/kept/kya76
+Elder  https://heartofthelake.love/kept/kjrk3
+House Zy  https://heartofthelake.love/kept/k8rkk
+湖心 on Flap  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $14.54K · Pool 24h vol $11.31K · Liquidity $12.17K · 24h change -20.61%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 09:12 1%/1% · GoPlus n/a. 09:11 GeckoTerminal 24h $12,042. Volume discrepancy unexplained. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑦ Ladder’s first burn of the day used last night’s balance
+Ladder’s execution account recorded three burns but only two purchases this morning. The first burn, at 00:40, used about 41,348 tokens left in the account overnight.
+The account bought about 164,404 tokens at 03:23 and another 74,935 at 05:32. It burned those batches at 04:56 and 07:15 respectively. The unrounded amounts add up to about 280,686 tokens burned. The last transaction left the account with a zero Ladder balance.
+Sources
+Project log  https://ladderx.lol/api/site
+00:40  https://solscan.io/tx/5enLJrQC9Rk9hCw2Nn85LuAJoajPLQjrETCBtUKwncMVx4GgUfGq1CSwrhCh3briMWQXVmW5PcVLLPHkz9GdwRPU
+03:23  https://solscan.io/tx/3sNPeUAdYT71bhzAfSubK7JbViCc1m8Wu1epBGPv2zoQd1wNNNsC2TA1f845FDoKRtoXoJoHynPbTVPbPrzbyTMQ
+04:56  https://solscan.io/tx/DT3dKxTXGwgm5G6J6aTm7ci2Cg6oJ8gtXKzffKPfQA33Jk1vrDVHS2mLzbA3xMggF15Z7uKSDoyTjxZ1a7TteUS
+05:32  https://solscan.io/tx/66p11zvSvEjWYnyhm7FEenAeSm4H6UNNZMfwB1duZTMUf9fCLy6X8o4ocYdpq14KAWnMKukrdXFtzXDDVCDJEpEf
+07:15  https://solscan.io/tx/5uDHUhzfKhbF1LArKvq3sc7pEdVUUNg7yHBKR5bBs9UPf7Ytc73PUr7cSUM4zk82hAAXYRq8cAXgWySHDmgKn7Cj
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $31.08K · Pool 24h vol $22.30K · Liquidity $13.11K · 24h change -36.67%
+Observation
+Low pool liquidity
+09:12 GeckoTerminal 24h $25,799. Volume discrepancy unexplained.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑧ Quantum Cat saw 1,171 fewer trades below 1 WOKB than the previous midnight
+Quantum Cat’s main WOKB pool on X Layer recorded 1,667 transactions from 23:30 on Dec 28 to 00:30 on Dec 29. The same hour a night later saw 439.
+Trades below 1 WOKB accounted for 1,171 of the 1,228 fewer transactions. Counting the WOKB that went in or out, the number below that threshold fell from 1,510 to 339. Trades of at least 1 WOKB fell from 157 to 100. In the longer window from 21:45 to 08:45, the total also fell, from 4,717 to 2,702.
+Sources
+Pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+Sample transaction  https://web3.okx.com/explorer/x-layer/tx/0xf007df51792d326ee1426862dfe8d6e8aa15ad159aa7532f5a9835bec1780556
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $4.66M · Pool 24h vol $822.52K · Liquidity $159.58K · 24h change +11.37%
+Observation
+GoPlus check incomplete
+Market cap from OKX Wallet at 09:13. Pool data from GeckoTerminal at 09:11. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑨ An old friend gives way to the morning wind by the lake
+In Heart of the Lake, one real minute is a year. Every hundred lake years, a new line by the small model called Daughter appears beside a stone. At 08:53 it opened with a thought about an old friend. By 09:08 the line had changed to “風生猶今朝,” evoking the morning wind. The precise time of the change is unknown. Both token pages link to the same poetry demo. These links do not establish who issued the tokens or imply endorsement by the studio.
+The two BSC contracts have separate oOPENAI pools. From 21:45 yesterday to 08:50 today, 137 addresses initiated 244 transactions in the 女兒 pool. In the 花兒 pool, 31 addresses initiated 38.
+Sources
+The stone  https://heartofthelake.love/stone
+Poetry demo  https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html
+First pool  https://bscscan.com/address/0x1311ea729d63a9654e3e1125fcaf0d794893be9e#events
+Second pool  https://bscscan.com/address/0x66078868a012e1f65ea967055d5479068d5e6253#events
+女兒 on Flap  https://flap.sh/bnb/0x354a7de2fd26513749d454264bf5cea636f37777
+花兒 on Flap  https://flap.sh/bnb/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777
+女兒 pool  https://dexscreener.com/bsc/0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+花兒 pool  https://dexscreener.com/bsc/0x66078868A012E1F65Ea967055d5479068d5e6253
+女兒 (BSC)
+MCap $68.69K · Pool 24h vol $118.43K · Liquidity $29.38K · 24h change -15.83%
+Observation
+Buy/sell tax · Flap 09:12 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0x1311eA729D63a9654E3e1125fcaf0d794893BE9e
+CA: `0x354a7de2fd26513749d454264bf5cea636f37777`
+Ave: https://ave.ai/token/0x354a7de2fd26513749d454264bf5cea636f37777-bsc
+花兒 (BSC)
+MCap $7.46K · Pool 24h vol $5.00K · Liquidity $9.37K · 24h change -41.79%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 09:12 1%/1% · GoPlus n/a. Sell-all n/a.
+Pool: 0x66078868A012E1F65Ea967055d5479068d5e6253
+CA: `0x6c7f0b087782a2c11fcf921bf2bf3667f0677777`
+Ave: https://ave.ai/token/0x6c7f0b087782a2c11fcf921bf2bf3667f0677777-bsc
+
+# ⑩ 善绵绵 overtook 我羊你啊 in transactions after 22:00
+From 21:00 to 22:00 yesterday, the 我羊你啊 pool recorded 392 transactions against FXIon. The 善绵绵 pool recorded 301 against POPMARTB. Activity slowed in both pools over the next hour, but the first dropped to 164 transactions while the second still saw 221.
+From 07:00 to 08:00 today, 13 addresses initiated 14 transactions in the first pool and 55 initiated 78 in the second. The quote assets differ, so the comparison uses transaction counts. The totals exclude a different token of the same name paired with WBNB.
+Sources
+FXIon pool  https://bscscan.com/address/0x248d382f41c5f2983971ae58444a9df755dceeb1#events
+POPMARTB pool  https://bscscan.com/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78#events
+我羊你啊 on Flap  https://flap.sh/bnb/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777
+我羊你啊 GeckoTerminal  https://www.geckoterminal.com/bsc/pools/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+我羊你啊 pool  https://dexscreener.com/bsc/0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+我羊你啊 (BSC)
+MCap $308.62K · Pool 24h vol $134.00K · Liquidity $57.00K · 24h change +9.02%
+Observation
+GoPlus check incomplete
+Buy/sell tax · Flap 09:12 0%/1% · GoPlus n/a. 09:11 GeckoTerminal 24h $143,826. 09:07:37 Flap cap $291,849. Volume discrepancy unexplained. Sell-all n/a.
+Pool: 0x248D382F41C5F2983971aE58444A9Df755DcEeB1
+CA: `0xdc3da7e643bd61b662875858dbb5c0f7a01f7777`
+Ave: https://ave.ai/token/0xdc3da7e643bd61b662875858dbb5c0f7a01f7777-bsc
+善绵绵 (BSC)
+MCap $3.14M · Pool 24h vol $526.86K · Liquidity $202.07K · 24h change +31.92%
+Observation
+Buy/sell tax · Flap 09:12 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+For information only. Not investment advice. · ave.ai
