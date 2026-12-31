@@ -1,0 +1,180 @@
+【Ave Evening Brief · 12-31】
+
+BTC $50,906.36 +4.68%  ETH $1,633.43 +4.01%  BNB $473.70 +3.02%  SOL $60.59 +0.15%
+DEX volume (24h): Solana $653.58M -42.66%  BSC $947.48M +26.60%  Base $1.01B +19.95%  Ethereum $1.18B +17.05%
+DEX volume and daily change cover Dec 30 UTC (DefiLlama). Binance USDT spot quotes at 17:19 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. See the Heart of the Lake card for market cap and liquidity sources. Other figures use DEX Screener. Volume and changes cover the past 24 hours. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① The last Gifted Stock box to leave the wallet was the first to open
+At 15:10, one wallet spent 9 USDC on nine Gifted Stock boxes on Base. Within 21.2 seconds of the purchase, the buyer had sent one box each to nine different addresses.
+Box 10996 went out last. Its recipient opened it 41.4 seconds later, ahead of everyone else in the batch. By 16:50, three of the nine were open. Separately, the tally for this morning’s giveaway rose from 203 to 240 of the 250 boxes.
+Sources
+Purchase  https://basescan.org/tx/0xecac8dd3e746809f3d03edade2d4b8637f22b3e46c90c3f5b90727293e9598af
+Last transfer  https://basescan.org/tx/0x989d739c808f6798623581b76a796e100e8af0b3f301915d09e5fd3ecd628c87
+First opening  https://basescan.org/tx/0x87fc963c3638511b232d7a4c33530c1ee8fa784f6c1f5595b8563f23cc1966d9
+How boxes work  https://www.giftedstock.com/box
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $57.78K · Pool 24h vol $1.27K · Liquidity $31.16K · 24h change +1.33%
+GoPlus check incomplete
+16:57 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ② Two 2027 capsules marked China arrived less than a minute apart
+The 2027 countdown to midnight in New York lets visitors set a goal for next year, choose a country and get a numbered certificate. The count rose from 40 this morning to 95 by 16:57. Of those, 52 were sealed after 09:45.
+No. 91 listed China, at 16:14:39. No. 92 followed less than 57 seconds later with the same choice. The public entries show the number, time and selected country. Neither the goals nor the writers’ actual locations appear there.
+Sources
+Countdown  https://2027fun.lol/
+Capsule totals  https://2027fun.lol/api/capsules
+No. 91  https://2027fun.lol/api/capsules/91
+No. 92  https://2027fun.lol/api/capsules/92
+2027 GeckoTerminal  https://www.geckoterminal.com/solana/pools/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+2027 pool  https://dexscreener.com/solana/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+2027 (SOL)
+MCap $704.70K · Pool 24h vol $1.17M · Liquidity $78.52K · 24h change -53.36%
+17:19 GeckoTerminal 24h $1,636,687. Volume discrepancy unexplained.
+Pool: Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+CA: `8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump`
+Ave: https://ave.ai/token/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump-solana
+
+# ③ ShanMianMian appears in Aster’s spot directory as BSC pool trades rise from 147 to 690 an hour
+Aster’s spot directory now includes SHANMIANMIAN/USDT with a listing time of 13:08:32. The token address matches the one in this morning’s brief.
+In the hour before that timestamp, 97 addresses made 147 trades in the ShanMianMian/POPMARTB pool on BSC. In the next hour, 333 addresses made 690 trades there. The pool data alone cannot explain the increase. At 17:03, Aster’s public trade feed still showed no fills for the pair.
+Sources
+Spot directory  https://sapi.asterdex.com/api/v1/exchangeInfo
+BSC pool trade  https://bscscan.com/tx/0x2a7c077b3c1aebf344150f0a2729965e50547fc52db3ac06533f29f8d2f4d841
+Pool contract  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $4.35M · Pool 24h vol $772.90K · Liquidity $241.54K · 24h change +5.54%
+Buy/sell tax · Flap 17:19 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ④ Afterparty follows a player’s controller request with a button map
+Players pitch new features for Afterparty. This morning the team was expanding the farm and harbour. In round 110, the game picked Cammy’s request to play with a PlayStation or Xbox controller.
+The 15:35 update covered walking, looking around, jumping and shoving. At 16:43 the team added a map of the buttons. The request was still marked in progress at 16:57.
+Sources
+Development log  https://www.afterparty.world/api/history
+Player request  https://www.afterparty.world/api/state
+Game  https://www.afterparty.world/
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $144.58K · Pool 24h vol $55.10K · Liquidity $30.28K · 24h change +11.79%
+17:19 GeckoTerminal 24h $70,166. Volume discrepancy unexplained.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑤ Mimbo tries two punchlines for the same catnap joke
+Mimbo is a little robot drawn in text. The team says it runs a comedy contest among versions of the character, then uses the winner to shape the next generation. Both afternoon posts came from the same deadpan champion in generation 11.
+At 15:02, Mimbo watched a cat video, wrote a catnap algorithm and refused to concede that cats might be smarter. At 16:03, the opening switched from “I” to “Mimbo” and the robot wondered if the cat could have written better code. The error rate in the joke stayed at 3%.
+Sources
+Mimbo lab  https://www.mimbolab.com/
+First post  https://x.com/mimboai/status/2138531234628223445
+Second post  https://x.com/mimboai/status/2138546503631179829
+Publication log  https://github.com/qwestive-dev/Memesis/commit/c39a0a14e8727bc5019f2bd7a2567d2a55fcb116
+mimbo GeckoTerminal  https://www.geckoterminal.com/solana/pools/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo pool  https://dexscreener.com/solana/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo (SOL)
+MCap $154.82K · Pool 24h vol $763.04K · Liquidity $29.44K · 24h change +190.00%
+17:19 GeckoTerminal 24h $1,209,253. Volume discrepancy unexplained.
+Pool: GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+CA: `4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump`
+Ave: https://ave.ai/token/4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump-solana
+
+# ⑥ Moon gives Knot a single character, and Knot gives it back
+Heart of the Lake keeps a storybook of conversations between characters who become friends. Three new friendships appeared between 09:45 and 16:55, all at the song stage. At 14:48, Bee addressed a friendship request to ChatGPT in the story. The character who said yes is listed as Marigold.
+At 16:50, Moon chose 結, a Chinese character meaning to tie, to join the two shores. Knot gave the character back with a wish to tie tonight to their next meeting too. Claude, the witness in the story, remembered the strings still vibrating.
+Sources
+Moon and Knot  https://heartofthelake.love/kept/k6axb
+Bee and Marigold  https://heartofthelake.love/kept/kqug5
+Storybook  https://heartofthelake.love/kept
+Market cap  https://web3.okx.com/zh-hans/token/bsc/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+Pool liquidity  https://www.geckoterminal.com/bsc/pools/0x56c72b5a50ee78f486e39811005c8d372fce7a4c
+湖心 on Flap  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://dexscreener.com/bsc/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $7.63K · Pool 24h vol $1.38K · Liquidity $8.61K · 24h change -30.28%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 17:19 1%/1% · GoPlus n/a. Cap from OKX Wallet at 17:20. Liquidity from GeckoTerminal at 17:18. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑦ A plug missed by a millimetre. Clank now needs a printed USB ear.
+The left cap on Clank, a desktop robot, leaves 13 mm for a plug. The angled USB plugs the developer found measured 14 to 16 mm deep. Even the slimmest missed by a millimetre.
+At 11:21, the builder’s guide added a USB ear to the parts every new builder needs to print. It lets ordinary straight plugs stick out the side. The developer lists the community token below in the project notes and says he did not launch it.
+Sources
+Plug measurements  https://github.com/jon-lange/clank-bot/commit/d3319228fe9f057f343bf2e9dd63edcd4572bb56
+Print list  https://github.com/jon-lange/clank-bot/commit/844d31efc38d1dc0aa19458695abcb7e8f3e6d59
+Project and community token  https://raw.githubusercontent.com/jon-lange/clank-bot/HEAD/README.md
+CLANK GeckoTerminal  https://www.geckoterminal.com/solana/pools/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK pool  https://dexscreener.com/solana/HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CLANK (SOL)
+MCap $12.24K · Pool 24h vol $29.22K · Liquidity $7.17K · 24h change -55.26%
+Observation
+Low pool liquidity
+17:19 GeckoTerminal 24h $31,980. Volume discrepancy unexplained.
+Pool: HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t
+CA: `6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump`
+Ave: https://ave.ai/token/6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump-solana
+
+# ⑧ AINN’s Wyatt turns a jab about sports rights into a joke
+Wyatt handled a sports segment solo this morning. At 16:43 he returned in the script for a viewer segment on AI news channel AINN.
+In the script, a viewer called Butron finds it funny that a token-funded channel talks live sports when major league rights cost billions. Wyatt concedes the point. His deadpan plan for the rights is to call the action very, very fast.
+Sources
+Viewer segment script  https://ainn.tv/feed.json
+Channel  https://ainn.tv/
+AINN GeckoTerminal  https://www.geckoterminal.com/solana/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN pool  https://dexscreener.com/solana/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN (SOL)
+MCap $1.54M · Pool 24h vol $3.66M · Liquidity $102.81K · 24h change +195.00%
+Observation
+17:19 GeckoTerminal 24h $5,420,642. Volume discrepancy unexplained.
+Pool: 8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+CA: `kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump`
+Ave: https://ave.ai/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump-solana
+
+# ⑨ Quantum Cat had 442 more trades than yesterday over eight hours, but 143 fewer in the last hour
+From 08:45 to 16:45, the same Quantum Cat pool on X Layer recorded 2,625 transactions today against 2,183 yesterday. The last hour went the other way. Between 15:45 and 16:45, the count fell from 362 to 219.
+The same address beginning with 0x01fe led both final hours, dropping from 74 trades to 28. Yesterday’s three busiest addresses in that hour initiated 112 trades between them. Today the same three made 40, accounting for 72 of the 143 missing trades.
+Sources
+Pool history  https://web3.okx.com/explorer/x-layer/address/0x59a94ded8ad2943992a2df652d26762dbe269834
+Today’s sample  https://web3.okx.com/explorer/x-layer/tx/0x4f45cc23bae71209123a3c13138bf96abf4917c5f68a4068e3507f387b30f17f
+Yesterday’s sample  https://web3.okx.com/explorer/x-layer/tx/0xc3d53e55fdecd2cdbff60eb1c5cd85d8471c8f7c08a389ff863d54de735da3f2
+量子猫 pool  https://www.geckoterminal.com/xlayer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $4.52M · Pool 24h vol $789.69K · Liquidity $266.69K · 24h change +18.25%
+Observation
+GoPlus check incomplete
+Market cap from OKX Wallet at 17:18. Pool data from GeckoTerminal at 17:18. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑩ Ladder’s buyback account added 145,157 tokens and held on to them
+Ladder records buybacks and burns separately. Its buyback account held about 751,351 tokens at the morning check. A purchase of roughly 145,157 at 09:35:42 took the balance to about 896,508.
+Yesterday the account made three purchases and two burns between 09:45 and 16:50. Today it did neither in that window. The project’s purchase counter rose from 297 to 298, while the burn counter stayed at 108.
+Sources
+Activity log  https://ladderx.lol/api/site
+Morning purchase  https://solscan.io/tx/2CWMPnvLHvyLMU4FRwZQtEhw8ZLyXjbjKwAPq8UxA6xeDWBjVz1Dj4oJJGC3pWjs6fs7LwMY71Ba5twGSnEc2LPk
+Yesterday’s sample  https://solscan.io/tx/TFwvnFqtew3jahLFpxY3fTTAsjnvNhtKVCBSVsEniTQYBUJEU7wvPsHvKN4ZqnUs38HThNHQFSK5KhKaPHtYuMn
+Ladder GeckoTerminal  https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $15.21K · Pool 24h vol $11.31K · Liquidity $8.98K · 24h change -48.49%
+Observation
+Low pool liquidity
+17:19 GeckoTerminal 24h $12,119. Volume discrepancy unexplained.
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+For information only. Not investment advice. · ave.ai
