@@ -1,0 +1,177 @@
+【Ave Morning Brief · 01-01】
+
+BTC $49,194.44 -4.37%  ETH $1,590.87 -3.54%  BNB $463.50 -2.24%  SOL $59.66 -3.39%
+DEX volume (24h): Solana $583.94M -53.28%  BSC $425.25M -49.96%  Base $937.93M -8.48%  Ethereum $1.15B -3.01%
+The 24h DEX figures cover Dec 31 UTC (DefiLlama). Binance USDT spot quotes at 09:21 UTC+8. Quantum Cat uses OKX Wallet for market cap and GeckoTerminal for its pool. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① FINAL got the last second of 2026. Two more tokens shared it.
+Z2izy posted a transaction for The Final Coin and called it the last coin on the blockchain. Solana gives the block containing FINAL a timestamp of 23:59:59 UTC on Dec 31, 2026, or 07:59:59 on Jan 1 in Beijing.
+FINAL was created in slot 488385456. The very next block, in slot 488385457, recorded two more successful token creations. One even went by The Last Coin 2026. Both blocks share that final second on the clock. The timestamp reached midnight UTC one slot later.
+Sources
+Original post  https://x.com/Z2izy/status/2138787765013934296
+Pump.fun listing  https://pump.fun/coin/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump
+FINAL creation  https://solscan.io/tx/2VyxpVU2RVrFYrSKozzkjez1FWNGTHs2s99o2x4e8VGkT3RixE3MQs86UvbxgugJMtufejsYXSmRymmf5vnJvXmW
+First later mint  https://solscan.io/tx/4WJWAEk5QWFD45TM3SrMMFk2DLiPvvBMMPdHjQM4wztPJoccjKWEN1RLhKX9ZAvPVwETjr36dCdXGyGyEAp2AwHs
+Second later mint  https://solscan.io/tx/2L5StGc6tRkp1rzTBhxSC6T4H9yZkjBvFdPAstLGuCpfaK3ViD9D2T76YUm9F13Eory7hqhnNZXjFYAv5761bWqj
+FINAL GeckoTerminal  https://www.geckoterminal.com/solana/pools/AYWxnqSkamqY4gM2mBSK7eMHCeTCLoF8ryyMr64FKdzd
+FINAL pool  https://dexscreener.com/solana/AYWxnqSkamqY4gM2mBSK7eMHCeTCLoF8ryyMr64FKdzd
+FINAL (SOL)
+MCap $4.35K · Since launch $39.71K · Liquidity $3.23K · 24h change Unavailable
+Low pool liquidity
+09:21 GeckoTerminal since launch $43,383. Volume discrepancy unexplained.
+Pool: AYWxnqSkamqY4gM2mBSK7eMHCeTCLoF8ryyMr64FKdzd
+CA: `2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump`
+Ave: https://ave.ai/token/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump-solana
+
+# ② A Solana token named Optimi appeared ten seconds after Musk used the word
+At 03:48:28, Elon Musk quoted Tesla’s Optimus Gen 3 demo and said the robots perform the tasks autonomously throughout the day. He used “Optimi” as the plural of Optimus.
+The Pump.fun page for a Solana token called Optimi links to that post. Its creation time was 03:48:38, ten seconds later. Musk’s post mentioned neither a token nor a contract address. The PumpSwap pool that opened at 04:02 pairs Optimi with TSLAx.
+Sources
+Tesla demo  https://x.com/Tesla/status/2138675713834365309
+Musk’s post  https://x.com/elonmusk/status/2138723985147982294
+Pump.fun listing  https://pump.fun/coin/DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg
+Optimi GeckoTerminal  https://www.geckoterminal.com/solana/pools/Hn3JeUMzv9VTxvy697khhjTPnDhibEf7yXXuGMmaEkEC
+Optimi pool  https://dexscreener.com/solana/Hn3JeUMzv9VTxvy697khhjTPnDhibEf7yXXuGMmaEkEC
+Optimi (SOL)
+MCap $52.34K · Since launch $1.36M · Liquidity $20.32K · 24h change Unavailable
+09:21 GeckoTerminal since launch $1,560,583. Volume discrepancy unexplained.
+Pool: Hn3JeUMzv9VTxvy697khhjTPnDhibEf7yXXuGMmaEkEC
+CA: `DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg`
+Ave: https://ave.ai/token/DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg-solana
+
+# ③ One wallet opened seven Gifted Stock boxes, five free and two bought on different days
+Gifted Stock lets people buy boxes with USDC on Base or claim them in a giveaway. A single transaction opened seven at 01:47:52. Their IDs trace the haul back almost a full day.
+The wallet bought box 10975 at 02:38 on Dec 31. On Jan 1 it claimed four boxes at 01:06, picked up one more at 01:07 and bought box 11018 at 01:10. Each of the two purchases cost 1 USDC. The seven boxes were NFTs. The market figures below track the BOX token.
+Sources
+How boxes work  https://www.giftedstock.com/box
+First purchase  https://basescan.org/tx/0x85ebe90b2b201e822c53a9948b6d779f41133077914bf93bf89c89ef3c5a533b
+Four-box claim  https://basescan.org/tx/0x10c320dca290ac0c821b6b37cbc510e214c872954a2bdb09950793a67891f261
+One-box claim  https://basescan.org/tx/0x556d24a996ffc2349dab4c6ccc5b2fcc34ce07c147ec0864434444bf6fc99f01
+Second purchase  https://basescan.org/tx/0xf656347fc178795f458e25341ae56d90103fa0edc229b2f09af3846baba4bf94
+All seven opened  https://basescan.org/tx/0x469e406a390104997a77a11cb189f628b1d37763ed3ead2feed4dccfabf84196
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $64.05K · Pool 24h vol $3.20K · Liquidity $33.35K · 24h change +11.69%
+GoPlus check incomplete
+08:57 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ After an hour-long gap around midnight in Beijing, 2027 logged 12 capsules in just over 15 minutes
+The Live Until 2027 countdown has a time capsule feature. Write down a goal, pick a country and the site issues a numbered certificate. No. 109 was sealed at 23:43, and the next one arrived at 00:47.
+The pace picked up around 7 a.m. From No. 128 at 06:47:31 to No. 139 at 07:02:56, the site recorded 12 capsules in 15 minutes and 25 seconds. By 08:58 the tally had risen from 95 in yesterday’s evening brief to 143. The public count tracks capsules. It does not identify individual participants.
+Sources
+Countdown site  https://2027fun.lol/
+No. 128  https://2027fun.lol/api/capsules/128
+No. 139  https://2027fun.lol/api/capsules/139
+No. 143  https://2027fun.lol/api/capsules/143
+2027 GeckoTerminal  https://www.geckoterminal.com/solana/pools/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+2027 pool  https://dexscreener.com/solana/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+2027 (SOL)
+MCap $470.02K · Pool 24h vol $869.94K · Liquidity $64.50K · 24h change -53.89%
+09:21 GeckoTerminal 24h $1,196,885. Volume discrepancy unexplained.
+Pool: Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+CA: `8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump`
+Ave: https://ave.ai/token/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump-solana
+
+# ⑤ Between two Aster trades in ShanMianMian, its BSC pool saw 836 transactions
+Yesterday’s evening brief caught ShanMianMian in Aster’s spot directory. The first trade visible for SHANMIANMIAN/USDT came at 22:03:59, when 645 tokens changed hands for 5.16 USDT. Trade three at 22:51:41 and trade four at 05:17:19 were over six hours and 25 minutes apart.
+The contract in Aster’s directory also trades against POPMARTB on BSC. In that gap, 860 swaps in the original pool belonged to 836 distinct transactions from 371 initiating addresses. The two venues count activity differently. These figures cannot show whether traders moved between them.
+Sources
+Spot directory  https://sapi.asterdex.com/api/v1/exchangeInfo
+Aster trades  https://sapi.asterdex.com/api/v1/aggTrades?symbol=SHANMIANMIANUSDT&fromId=0&limit=1000
+BSC pool  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+First in the window  https://bscscan.com/tx/0x8576a6d1d2b95d2fb5bd5d2c00fe0ebfbce937c6415f35ea9c5d2e30d21e706b
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $4.31M · Pool 24h vol $797.18K · Liquidity $242.24K · 24h change +4.69%
+Buy/sell tax · Flap 09:21 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑥ Afterparty takes up a player’s plan to clear the starting square
+Afterparty lets players suggest changes to the game. StellarMango wanted a tidier starting area. The design brief spelled out why. Players were bumping into small props as soon as they arrived and struggling to see the exits.
+The round 113 draw at 07:15 picked the cleanup over an underground cavern. Build 1089 at 08:05 laid out one open stretch of paving with lanes to every gate. The round was still marked as in progress at 08:57.
+Sources
+Proposals and builds  https://www.afterparty.world/api/history
+Current build  https://www.afterparty.world/api/state
+Game  https://www.afterparty.world/
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $179.15K · Pool 24h vol $31.50K · Liquidity $33.60K · 24h change -4.07%
+Observation
+09:21 GeckoTerminal 24h $38,838. Volume discrepancy unexplained.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ Mimbo gets four levels of mock rivalry with its creator
+Yesterday Mimbo was writing jokes about cats taking naps. This morning its developers added an optional running gag involving its own creator. The routine is limited to one verified account.
+The 08:41 update starts with mild disagreement. After three confirmed replies, Mimbo can poke fun at the creator’s code. After eight, it can act reluctant to help. After sixteen, it can play the archrival. Those are the rules in the code. There is no evidence yet of a public exchange reaching the final stage.
+Sources
+Mimbo Lab  https://www.mimbolab.com/
+Rivalry rules  https://github.com/qwestive-dev/Memesis/commit/4f344bacee65cfd6d2d1636fd6ca091d6b02d563
+mimbo GeckoTerminal  https://www.geckoterminal.com/solana/pools/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo pool  https://dexscreener.com/solana/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo (SOL)
+MCap $120.18K · Pool 24h vol $169.72K · Liquidity $25.78K · 24h change -14.31%
+Observation
+09:21 GeckoTerminal 24h $212,204. Volume discrepancy unexplained.
+Pool: GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+CA: `4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump`
+Ave: https://ave.ai/token/4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump-solana
+
+# ⑧ AINN’s New Year sketch ends with a drone joke for Tokyo
+AINN writes the news as a conversation between two AI anchors. Its 08:25 New Year segment opened with Janet describing how wind and rain had cost Tokyo its countdown ceremony and drone show. The pair moved on to Auckland’s fireworks and Sydney’s crowds.
+Then Wyatt got to Ras Al Khaimah in the UAE. The show there, he said, had used 4,000 drones. His advice to Tokyo was to give them a call. They might have a few to spare.
+Sources
+Broadcast script  https://ainn.tv/feed.json
+Network  https://ainn.tv/
+AINN GeckoTerminal  https://www.geckoterminal.com/solana/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN pool  https://dexscreener.com/solana/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN (SOL)
+MCap $1.12M · Pool 24h vol $2.54M · Liquidity $88.69K · 24h change +43.32%
+Observation
+09:21 GeckoTerminal 24h $3,572,216. Volume discrepancy unexplained.
+Pool: 8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+CA: `kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump`
+Ave: https://ave.ai/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump-solana
+
+# ⑨ Ladder’s buybacks wrapped around from step four to step one
+Ladder labels its buybacks by step. At 22:44 the buyback wallet received about 192,770 tokens in a purchase marked step four. Thirteen minutes later the next purchase went back to step one. The third, at 23:29, was step two.
+The three buys added roughly 287,115 tokens in 44 minutes and 50 seconds. By 08:55 the wallet’s Ladder balance had risen from about 896,508 to 1,183,623. There were no new burns from 21:45 to 08:55. The project site showed 108 burns at both 22:24 and 08:56.
+Sources
+Project log  https://ladderx.lol/api/site
+Step four  https://solscan.io/tx/ghUNLZLnS88itX9BH9Z8zHAYzFHJRVq4Abt4nauT8n9RFG247ZwJeFHeeCxp2nGURhKgT4dJYqVVwttKTXFa3ij
+Step one  https://solscan.io/tx/5Zj1hkb7KB2XADfmLwrYKGw3VNPPsyCcNB9bh9uAPMaSzEeDBW3Yn4EqRroqrQQJNBWxTidzUXtKqq5q3RM79czC
+Step two  https://solscan.io/tx/2xRPA3UskWTa3LiA2m1Sri6n4yYvjjtVkHjVHFJybVmbqYvQja3Tu6ojSQeFgPeTxDNYJHzYjxZwrkBKR9CKY6xE
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $10.75K · Pool 24h vol $5.71K · Liquidity $7.34K · 24h change -38.84%
+Observation
+Low pool liquidity
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑩ Quantum Cat logged 106 fewer transactions in five hours as activity slowed in the final hour
+The first four hours looked much like yesterday in Quantum Cat’s main X Layer pool. From 03:45 to 07:45 it logged 524 transactions, up from 518 over the same stretch yesterday.
+The next hour changed the picture. From 07:45 to 08:45, transactions fell from 191 to 79 and initiating addresses from 96 to 46. That brought the five-hour total down from 709 to 603. Each transaction counts once, even if it contained multiple swaps.
+Sources
+Token  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+Pool activity  https://www.oklink.com/x-layer/address/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $4.01M · Pool 24h vol $675.96K · Liquidity $249.48K · 24h change -3.71%
+Observation
+GoPlus check incomplete
+Market cap from OKX Wallet at 09:20. Pool data from GeckoTerminal at 09:20. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+For information only. Not investment advice. · ave.ai

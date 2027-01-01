@@ -1,0 +1,177 @@
+【Ave 早报 · 01-01】
+
+BTC $49,194.44 -4.37%  ETH $1,590.87 -3.54%  BNB $463.50 -2.24%  SOL $59.66 -3.39%
+链上温度（24h DEX 成交）：Solana $583.94M -53.28%  BSC $425.25M -49.96%  Base $937.93M -8.48%  Ethereum $1.15B -3.01%
+上行 24h 指 12 月 31 日 UTC 全日，数据来自 DefiLlama。北京时间 09:21 复采币安 USDT 现货。量子猫按卡片所示时间取 OKX Wallet 市值与 GeckoTerminal 主池数据，其余取同期 DEX Screener。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① FINAL 赶上了 2026 最后一秒，下一块又出了两枚币
+Z2izy 贴出 The Final Coin 的创建记录，称它是链上最后一枚币。按 Solana 的区块时间看，FINAL 的确赶上了 2026 年 12 月 31 日 UTC 23:59:59，也就是北京时间元旦 07:59:59。
+FINAL 的创建交易在 Solana 的时隙 488385456。紧接着的时隙 488385457 又有两笔代币创建交易成功，其中一枚也叫得很干脆，The Last Coin 2026。两个区块显示的是同一秒。到了再下一块，时间才跳到 UTC 零点。
+资料
+发帖人原话  https://x.com/Z2izy/status/2138787765013934296
+发行页  https://pump.fun/coin/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump
+FINAL 创建  https://solscan.io/tx/2VyxpVU2RVrFYrSKozzkjez1FWNGTHs2s99o2x4e8VGkT3RixE3MQs86UvbxgugJMtufejsYXSmRymmf5vnJvXmW
+下一块第一笔创建  https://solscan.io/tx/4WJWAEk5QWFD45TM3SrMMFk2DLiPvvBMMPdHjQM4wztPJoccjKWEN1RLhKX9ZAvPVwETjr36dCdXGyGyEAp2AwHs
+下一块第二笔创建  https://solscan.io/tx/2L5StGc6tRkp1rzTBhxSC6T4H9yZkjBvFdPAstLGuCpfaK3ViD9D2T76YUm9F13Eory7hqhnNZXjFYAv5761bWqj
+FINAL GeckoTerminal  https://www.geckoterminal.com/solana/pools/AYWxnqSkamqY4gM2mBSK7eMHCeTCLoF8ryyMr64FKdzd
+FINAL 主池  https://dexscreener.com/solana/AYWxnqSkamqY4gM2mBSK7eMHCeTCLoF8ryyMr64FKdzd
+FINAL（SOL）
+市值 $4.35K · 主池成立以来 $39.71K · 流动性 $3.23K · 24h涨跌 暂缺
+池内流动性偏低
+09:21 GeckoTerminal 开池以来成交 $43,383。两家成交统计差异原因未明。
+行情池：AYWxnqSkamqY4gM2mBSK7eMHCeTCLoF8ryyMr64FKdzd
+CA：`2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump`
+Ave：https://ave.ai/token/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump-solana
+
+# ② 马斯克用 Optimi 称呼一群机器人，十秒后 Solana 上出现同名币
+凌晨 03:48:28，马斯克转引特斯拉的 Optimus 三代演示，说这些机器人整天都在自主完成片中的任务。他把多台 Optimus 叫作 Optimi。
+Solana 上的 Optimi 发行页把那条帖放在了社交链接栏。页面记录的创建时间是 03:48:38，比帖子晚了 10 秒。原帖没有合约地址，也没有提发行代币。04:02 建立的 PumpSwap 池里，Optimi 配对的是 TSLAx。
+资料
+机器人演示  https://x.com/Tesla/status/2138675713834365309
+马斯克原帖  https://x.com/elonmusk/status/2138723985147982294
+发行页  https://pump.fun/coin/DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg
+Optimi GeckoTerminal  https://www.geckoterminal.com/solana/pools/Hn3JeUMzv9VTxvy697khhjTPnDhibEf7yXXuGMmaEkEC
+Optimi 主池  https://dexscreener.com/solana/Hn3JeUMzv9VTxvy697khhjTPnDhibEf7yXXuGMmaEkEC
+Optimi（SOL）
+市值 $52.34K · 主池成立以来 $1.36M · 流动性 $20.32K · 24h涨跌 暂缺
+09:21 GeckoTerminal 开池以来成交 $1,560,583。两家成交统计差异原因未明。
+行情池：Hn3JeUMzv9VTxvy697khhjTPnDhibEf7yXXuGMmaEkEC
+CA：`DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg`
+Ave：https://ave.ai/token/DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg-solana
+
+# ③ 一个地址一次拆开七个 Gifted Stock 礼盒，五个靠领，两个分两天买
+在 Base 上，Gifted Stock 的礼盒既能用 USDC 买，也能参加活动领。凌晨 01:47:52，一笔交易拆开了 7 盒。最早买下的那盒，在这个地址里放了将近一天。
+10975 号在 12 月 31 日 02:38 买下。到元旦凌晨，同一个地址在 01:06 领了 4 盒，01:07 又领了 1 盒，01:10 再买下 11018 号。两只付费盒各花了 1 USDC。 这七个礼盒是 NFT，下方币卡展示的是 BOX 代币行情。
+资料
+礼盒规则  https://www.giftedstock.com/box
+首次购买  https://basescan.org/tx/0x85ebe90b2b201e822c53a9948b6d779f41133077914bf93bf89c89ef3c5a533b
+领四盒  https://basescan.org/tx/0x10c320dca290ac0c821b6b37cbc510e214c872954a2bdb09950793a67891f261
+再领一盒  https://basescan.org/tx/0x556d24a996ffc2349dab4c6ccc5b2fcc34ce07c147ec0864434444bf6fc99f01
+第二次购买  https://basescan.org/tx/0xf656347fc178795f458e25341ae56d90103fa0edc229b2f09af3846baba4bf94
+七盒同开  https://basescan.org/tx/0x469e406a390104997a77a11cb189f628b1d37763ed3ead2feed4dccfabf84196
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $64.05K · 主池24h成交 $3.20K · 流动性 $33.35K · 24h涨跌 +11.69%
+GoPlus 检测信息不完整
+08:57 GoPlus 买/卖税 0%/0%。 全部卖出能力未知。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ④ 2027 时间胶囊在北京零点前后隔了一个多小时，早上 15 分多钟连封 12 份
+Live Until 2027 的跨年倒计时旁边有个时间胶囊。写好目标，自选国家，就能拿到一张编号证书。昨晚 23:43 封存第 109 份后，下一份等到今天 00:47 才出现。
+接近早上七点，节奏快了起来。从 06:47:31 的第 128 号到 07:02:56 的第 139 号，15 分 25 秒里连出了 12 份。到 08:58，编号已经从晚报的 95 排到 143。这些编号只能用来数胶囊，无法确定有多少人参与。
+资料
+倒计时网站  https://2027fun.lol/
+第 128 号  https://2027fun.lol/api/capsules/128
+第 139 号  https://2027fun.lol/api/capsules/139
+第 143 号  https://2027fun.lol/api/capsules/143
+2027 GeckoTerminal  https://www.geckoterminal.com/solana/pools/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+2027 主池  https://dexscreener.com/solana/Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+2027（SOL）
+市值 $470.02K · 主池24h成交 $869.94K · 流动性 $64.50K · 24h涨跌 -53.89%
+09:21 GeckoTerminal 24h成交 $1,196,885。两家成交统计差异原因未明。
+行情池：Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN
+CA：`8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump`
+Ave：https://ave.ai/token/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump-solana
+
+# ⑤ 善绵绵在 Aster 两笔成交相隔六个多小时，BSC 原池同期有 836 笔交易
+昨晚发稿时，Aster 现货清单已列出善绵绵，当时还查不到成交。22:03:59，SHANMIANMIAN/USDT 出现第一笔可查成交，645 枚换了 5.16 USDT。第三笔在 22:51:41，第四笔在今天 05:17:19，间隔 6 小时 25 分多钟。
+用 Aster 列出的合约地址回查 BSC 上的善绵绵 / POPMARTB 原池。这段时间有 860 条兑换记录，按交易哈希去重后是 836 笔，来自 371 个发起地址。两个市场的计数方式不同，不能据此判断交易者换了场地。
+资料
+现货清单  https://sapi.asterdex.com/api/v1/exchangeInfo
+Aster 成交  https://sapi.asterdex.com/api/v1/aggTrades?symbol=SHANMIANMIANUSDT&fromId=0&limit=1000
+链上原池  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+窗口首笔  https://bscscan.com/tx/0x8576a6d1d2b95d2fb5bd5d2c00fe0ebfbce937c6415f35ea9c5d2e30d21e706b
+善绵绵 发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵（BSC）
+市值 $4.31M · 主池24h成交 $797.18K · 流动性 $242.24K · 24h涨跌 +4.69%
+买/卖税 · Flap 09:21 1%/1% · GoPlus 0%/0%。来源不一致，实际税率未确认。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑥ Afterparty 选中清理广场的提案，第 1089 版给每扇门留出通道
+Afterparty 让玩家提议下一步怎么改游戏。StellarMango 想把起点收拾得清爽些。开发记录里写得更直白，玩家一进广场就容易撞上小摆件，想跑出去还得先找路。
+07:15 的第 113 轮选中了这条建议，另一条候选是挖一座地下洞穴。08:05 的第 1089 版把广场铺成一整片，给每扇门留出通道。08:57 回看时，这一轮仍在施工中。
+资料
+玩家提案与版本  https://www.afterparty.world/api/history
+开发状态  https://www.afterparty.world/api/state
+项目首页  https://www.afterparty.world/
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $179.15K · 主池24h成交 $31.50K · 流动性 $33.60K · 24h涨跌 -4.07%
+观察
+09:21 GeckoTerminal 24h成交 $38,838。两家成交统计差异原因未明。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑦ 开发者给 Mimbo 加了一段可选的对手戏，跟创作者斗嘴分四档
+昨天还在写猫午睡笑话的 Mimbo，今早多了一段可以选择开启的对手戏。这回跟它斗嘴的是自己的创作者。新规则只认指定并核验过的账号。
+08:41 的代码给这段虚构关系设了四档。开头只是轻轻反驳。启用后，确认发出的回复满 3 条可以打趣对方写的代码，满 8 条要装作不情愿地帮忙，满 16 条才演起宿敌。代码写好了，公开对话有没有演到最后一档还不清楚。
+资料
+项目主页  https://www.mimbolab.com/
+创作者对手戏  https://github.com/qwestive-dev/Memesis/commit/4f344bacee65cfd6d2d1636fd6ca091d6b02d563
+mimbo GeckoTerminal  https://www.geckoterminal.com/solana/pools/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo 主池  https://dexscreener.com/solana/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo（SOL）
+市值 $120.18K · 主池24h成交 $169.72K · 流动性 $25.78K · 24h涨跌 -14.31%
+观察
+09:21 GeckoTerminal 24h成交 $212,204。两家成交统计差异原因未明。
+行情池：GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+CA：`4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump`
+Ave：https://ave.ai/token/4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump-solana
+
+# ⑧ AINN 跨年节目从东京讲到阿联酋，最后开起了借无人机的玩笑
+AINN 把新闻写成两位 AI 主播的对话。08:25 的跨年节目开场，Janet 提到东京因为风雨取消了倒计时仪式和无人机表演。两人接着聊到奥克兰的烟花和悉尼港的人群。
+讲到阿联酋哈伊马角的表演时，Wyatt 念出一个数字，4,000 架无人机。他随即隔空给东京支招，打个电话过去问问，没准人家还有备用的。这个包袱绕了一圈，落回了开场。
+资料
+节目单与台本  https://ainn.tv/feed.json
+节目主页  https://ainn.tv/
+AINN GeckoTerminal  https://www.geckoterminal.com/solana/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN 主池  https://dexscreener.com/solana/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+AINN（SOL）
+市值 $1.12M · 主池24h成交 $2.54M · 流动性 $88.69K · 24h涨跌 +43.32%
+观察
+09:21 GeckoTerminal 24h成交 $3,572,216。两家成交统计差异原因未明。
+行情池：8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8
+CA：`kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump`
+Ave：https://ave.ai/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump-solana
+
+# ⑨ Ladder 昨夜回购三次，第四档之后又从第一档买起
+Ladder 给每笔回购标上档位。昨晚 22:44，回购地址收到约 19.28 万枚，项目记录把这笔标作第四档。13 分钟后，下一笔又回到第一档。23:29 的第三笔接着走到第二档。
+从头一笔到最后一笔只隔了 44 分 50 秒，合计买入约 28.71 万枚。到 08:55，回购地址的 Ladder 余额从约 89.65 万枚增至 118.36 万枚。从昨晚 21:45 到今早 08:55，未见新增销毁。项目页昨晚 22:24 和今早 08:56 显示的累计销毁次数都是 108 次。
+资料
+回购档位  https://ladderx.lol/api/site
+第四档  https://solscan.io/tx/ghUNLZLnS88itX9BH9Z8zHAYzFHJRVq4Abt4nauT8n9RFG247ZwJeFHeeCxp2nGURhKgT4dJYqVVwttKTXFa3ij
+第一档  https://solscan.io/tx/5Zj1hkb7KB2XADfmLwrYKGw3VNPPsyCcNB9bh9uAPMaSzEeDBW3Yn4EqRroqrQQJNBWxTidzUXtKqq5q3RM79czC
+第二档  https://solscan.io/tx/2xRPA3UskWTa3LiA2m1Sri6n4yYvjjtVkHjVHFJybVmbqYvQja3Tu6ojSQeFgPeTxDNYJHzYjxZwrkBKR9CKY6xE
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $10.75K · 主池24h成交 $5.71K · 流动性 $7.34K · 24h涨跌 -38.84%
+观察
+池内流动性偏低
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+# ⑩ 量子猫早上五小时少了 106 笔交易，降幅集中在最后一小时
+X Layer 上，量子猫主池从 03:45 到 07:45 有 524 笔交易，比昨天同一时段多 6 笔。
+变化在 07:45 至 08:45。交易从昨天的 191 笔降到 79 笔，发起地址从 96 个降到 46 个。合起来看，这五小时交易从 709 笔降到 603 笔。同一笔交易里的多次兑换只计一次。
+资料
+量子猫合约  https://web3.okx.com/zh-hans/token/x-layer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb
+池上记录  https://www.oklink.com/x-layer/address/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 主池  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫（X Layer）
+市值 $4.01M · 主池24h成交 $675.96K · 流动性 $249.48K · 24h涨跌 -3.71%
+观察
+GoPlus 检测信息不完整
+市值取自 09:20 OKX Wallet，主池数据取自 09:20 GeckoTerminal。GoPlus 买卖税未知。 全部卖出能力未知。
+行情池：0x59a94ded8ad2943992a2df652d26762dbe269834
+CA：`0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave：https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+内容仅供参考，不构成投资建议 · ave.ai
