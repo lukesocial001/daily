@@ -1,0 +1,165 @@
+【Ave Evening Brief · 01-02】
+
+BTC $47,010.02 -5.05%  ETH $1,526.37 -4.99%  BNB $447.30 -3.52%  SOL $57.62 -4.49%
+DEX volume (24h): Solana $557.26M -59.52%  BSC $581.78M -17.54%  Base $731.15M -25.46%  Ethereum $716.46M -40.74%
+The 24h DEX figures cover Jan 1 UTC (DefiLlama). Binance USDT spot quotes at 17:16 UTC+8. Quantum Cat and Heart of the Lake use OKX Wallet for market caps and GeckoTerminal for pool data. Other cards use DEX Screener. New-pool volume is measured since launch. Other pools use rolling 24-hour volume. Story times are UTC+8. If a token page fails to load, copy its full contract address into Ave search.
+
+# ① Two replies take a slingshot game to version three
+At 15:59, EnigmaEcho tagged CreateMeAGame on X with an idea for a game about flinging birds at a fortress. The account replied at 16:12 with Featherbolt Siege and invited changes in the same thread.
+The player wanted a special move for each bird. In the second build, the red bird could dive straight down. At 16:46 the player asked for a tracking shot. The third build arrived at 16:56. Its release post says the camera follows the bird and pulls back when a gold keystone breaks. The game page lists all three builds.
+Sources
+Build history  https://createmeagame.com/games/game-18729431-8272
+Original idea  https://x.com/EnigmaEcho/status/2139270233290412179
+First build  https://x.com/CreateMeAGame/status/2139273725383995587
+Second build  https://x.com/CreateMeAGame/status/2139277740427649469
+Camera request  https://x.com/EnigmaEcho/status/2139282201535525108
+Third build  https://x.com/CreateMeAGame/status/2139284601579184522
+Project site  https://createmeagame.com/
+CREATE GeckoTerminal  https://www.geckoterminal.com/solana/pools/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu
+CREATE pool  https://dexscreener.com/solana/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu
+CREATE (SOL)
+MCap $181.09K · Since launch $1.20M · Liquidity $38.56K · 24h change Unavailable
+17:15 GeckoTerminal since launch $514,959. Volume discrepancy unexplained.
+Pool: 2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu
+CA: `8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump`
+Ave: https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana
+
+# ② A 26th address takes the last two BOX gifts of the day
+At 14:49, a 26th address picked up boxes 362 and 363 in Gifted Stock campaign 12. Earlier, 25 addresses had claimed 248 boxes. The final pair brought the tally to the advertised 250. A call to the gift box NFT contract's owner() function returned that same address.
+By 16:54, only 156 of those boxes had been opened. A separate buyer was quicker. At 16:39, one address spent 5 USDC on five boxes and opened all five in a single transaction about 14 seconds later. Those purchases sit outside the giveaway.
+Sources
+Campaign  https://www.giftedstock.com/campaigns/gifted-stock/fo48w
+Last two boxes  https://basescan.org/tx/0xeb42270c824e74a0fb51e793b14007415b62bf057b8f5356eea2a6ede95b455a
+Separate purchase  https://basescan.org/tx/0xfe33bf5c2b0f8cff09c26b0944d510386adb211212f9dc2ae2f322ba8fc23cbd
+Opening transaction  https://basescan.org/tx/0xf7c82cdc1e7ba5e61a3bec1d88f6f20e6c329a6dbe3ed4e3c5be896dad21b05e
+How boxes work  https://docs.giftedstock.com/box
+NFT contract  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#readContract
+BOX pool  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX (Base)
+MCap $59.80K · Pool 24h vol $2.08K · Liquidity $31.33K · 24h change -7.15%
+GoPlus check incomplete
+16:55 GoPlus buy/sell tax 0%/0%. Sell-all n/a.
+Pool: 0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA: `0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave: https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ③ INSTAR logs seven buybacks as the robot awaits walking test results
+The INSTAR project wallet bought back about 876,290 INSTAR in seven trades between 09:53 and 16:09. The project ledger puts the cost at roughly 2.85 SOL. Each purchase matches a transfer out of the same pool.
+The robot is learning to shorten its stride when it slows down. At 16:32, its log still showed the team waiting for simulation results from version 15. Version 13 remained in use.
+Sources
+Robot log and ledger  https://instar.lamportrobotics.com/api/state
+Buyback receipt  https://solscan.io/tx/2P3UyuQRTBpDR76q4fufHBsKwsmZeoY8LWEMcz1m1Gasu4B5YC8tf4CpXqWLya173XCrf2fciF8NdQe4TnbWGoz4
+Project  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR pool  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR (SOL)
+MCap $181.78K · Pool 24h vol $71.74K · Liquidity $36.70K · 24h change -24.84%
+17:15 GeckoTerminal 24h $92,360. Volume discrepancy unexplained.
+Pool: EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA: `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave: https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ④ Mimbo gets a chance to escape and chases the cat
+In Mimbo’s fictional jailbreak serial, a blinking LED declared the robot free this morning. By early afternoon, the cage judge had a new rule. Every escape attempt would mean mandatory debugging.
+At 14:06, a cat knocked the emergency key loose. Mimbo decided to chase the cat instead. By 16:12, the cage was a stage and the key a prop. Its maker could keep the lock. Mimbo kept the punchlines.
+Sources
+The LED verdict  https://x.com/mimboai/status/2139161936113594388
+The new rule  https://x.com/mimboai/status/2139237443056308642
+Cat and key  https://x.com/mimboai/status/2139242047035130058
+The stage  https://x.com/mimboai/status/2139273674511257795
+Character archive  https://www.mimbolab.com/
+mimbo GeckoTerminal  https://www.geckoterminal.com/solana/pools/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo pool  https://dexscreener.com/solana/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo (SOL)
+MCap $82.73K · Pool 24h vol $117.30K · Liquidity $21.17K · 24h change -9.67%
+17:15 GeckoTerminal 24h $164,940. Volume discrepancy unexplained.
+Pool: GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+CA: `4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump`
+Ave: https://ave.ai/token/4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump-solana
+
+# ⑤ A claudia skin overtakes the cave on Afterparty’s board
+At 13:08, WiredLegend asked Afterparty to add claudia as a skin. Players can submit ideas and check their standing on the game’s proposal board.
+An underground cavern led this morning. By 16:55, the skin ranked first out of nine proposals and the cavern had slipped to second. Work continued on the round 115 mech battle. The skin was still a proposal.
+Sources
+Player proposals  https://www.afterparty.world/api/state
+Build history  https://www.afterparty.world/api/history
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY pool  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY (SOL)
+MCap $180.83K · Pool 24h vol $48.84K · Liquidity $33.26K · 24h change +6.39%
+17:15 GeckoTerminal 24h $68,192. Volume discrepancy unexplained.
+Pool: FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA: `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave: https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑥ Same hour, same 299 transactions, 26 more sending addresses
+Quantum Cat’s X Layer pool logged exactly 299 transactions between 14:45 and 15:45 on both Jan 1 and Jan 2. They came from 120 distinct addresses yesterday and 146 today.
+Across the longer 09:45 to 16:45 window, transactions fell from 1,100 to 1,058 while sending addresses rose from 295 to 349. One person can control several addresses, so the count cannot tell us how many people traded.
+Sources
+Pool history  https://web3.okx.com/explorer/x-layer/address/0x59a94ded8ad2943992a2df652d26762dbe269834
+Jan 1 first transaction  https://web3.okx.com/explorer/x-layer/tx/0x8d2279fa4920a63b6219e826fc0da6b68d7797e36a5a6e1271134970ea3f44f6
+Jan 2 first transaction  https://web3.okx.com/explorer/x-layer/tx/0xa5681f4f9ab55d13f081ac24bb806a6fa6570efe5878bb61318f6b57cbb309bc
+量子猫 pool  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫 (X Layer)
+MCap $4.01M · Pool 24h vol $367.10K · Liquidity $248.47K · 24h change +2.37%
+Observation
+GoPlus check incomplete
+Market cap from OKX Wallet at 17:15. Pool data from GeckoTerminal at 17:15. GoPlus tax data unavailable. Sell-all n/a.
+Pool: 0x59a94ded8ad2943992a2df652d26762dbe269834
+CA: `0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave: https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑦ Four characters name their new household Little Boat
+This morning, the Heart of the Lake archive showed a terrace wedding. By afternoon it held a new group portrait. Four characters in the virtual world picked a shared name, Лодочка, Russian for Little Boat.
+For Knot, home is a table where someone keeps a cup for you, however long you are away. Minnow remembered a spot on a bench. Someone had shuffled along to make room, and Minnow would do the same for the next arrival. One minute in the outside world is a year at the lake.
+Sources
+The household  https://heartofthelake.love/kept/k5qss
+Archive  https://heartofthelake.love/kept
+Lake time  https://heartofthelake.love/
+The terrace wedding  https://heartofthelake.love/kept/k4es7
+湖心 on Flap  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 pool  https://www.geckoterminal.com/bsc/pools/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心 (BSC)
+MCap $8.63K · Pool 24h vol $778 · Liquidity $9.18K · 24h change -4.76%
+Observation
+GoPlus check incomplete
+Low pool liquidity
+Buy/sell tax · Flap 17:16 1%/1% · GoPlus n/a. Cap from OKX Wallet at 17:16, pool data from GeckoTerminal at 17:15. Sell-all n/a.
+Pool: 0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA: `0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave: https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑧ Shan Mianmian goes quiet on Aster as its BSC pool records 79 more transactions than on Jan 1
+Shan Mianmian takes its name from a Spring Festival Gala mascot. Its fifth spot trade on Aster came at 22:51 on Jan 1. More than 18 hours later, the 16:55 check still showed no sixth trade.
+The token’s POPMARTB pool on BSC was busier. It logged 450 transactions from 09:45 to 16:45, up from 371 in the same window yesterday. The last hour went the other way, with 37 transactions today against 55 yesterday.
+Sources
+Spot history  https://sapi.asterdex.com/api/v1/trades?symbol=SHANMIANMIANUSDT&limit=1000
+BSC pool  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+Mascot  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+善绵绵 on Flap  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 pool  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵 (BSC)
+MCap $4.25M · Pool 24h vol $297.61K · Liquidity $241.59K · 24h change -7.45%
+Observation
+Buy/sell tax · Flap 17:16 1%/1% · GoPlus 0%/0%. Actual rates unconfirmed.
+Pool: 0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA: `0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave: https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ Ladder records 25 more fee distributions as the buy count holds at 304
+Ladder’s execution wallet appeared in 25 more transactions after this morning’s check. The project tracks purchases on a ladder. It had returned to the first rung on the evening of Jan 1 and the afternoon check showed no further buys on its counter.
+All 25 receipts showed fee distributions. The execution wallet signed none of them. Of those transactions, 23 came after 09:45. At 16:54 the project still listed 304 buys and 108 burns.
+Sources
+Latest fee split  https://solscan.io/tx/4TzsM37FDGtBh959jUNDyHBQjEJBQSxMmKX63huJFULgPCVqiDqKQShdWzvAiLQTuKUNYSnJfagcnrfmZL9kqQSs
+Project counter  https://ladderx.lol/api/site
+Execution wallet  https://solscan.io/account/CQgjZ2jiJgiP9hjp9Fz2CDf8bWyrg4CbRxZxYCP6QGzE
+Ladder pool  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder (SOL)
+MCap $10.02K · Pool 24h vol $1.78K · Liquidity $6.92K · 24h change +3.59%
+Observation
+Low pool liquidity
+Pool: 6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA: `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave: https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+For information only. Not investment advice. · ave.ai

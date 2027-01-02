@@ -1,0 +1,165 @@
+【Ave 晚报 · 01-02】
+
+BTC $47,010.02 -5.05%  ETH $1,526.37 -4.99%  BNB $447.30 -3.52%  SOL $57.62 -4.49%
+链上温度（24h DEX 成交）：Solana $557.26M -59.52%  BSC $581.78M -17.54%  Base $731.15M -25.46%  Ethereum $716.46M -40.74%
+上行 24h 指 1 月 1 日 UTC 全日，数据来自 DefiLlama。北京时间 17:16 复采币安 USDT 现货。量子猫和湖心按卡片所示时间取 OKX Wallet 市值与 GeckoTerminal 主池数据，其余取同期 DEX Screener。新池成交从开池起算，其余用滚动 24 小时。文中时间为北京时间。如币种详情页未加载，请复制完整合约地址到 Ave 搜索。
+
+# ① 玩家回了两次帖，弹弓小游戏就改到了第三版
+15:59，玩家 EnigmaEcho 在 X 上给 CreateMeAGame 留了一道题，用弹弓把小鸟射向堡垒。16:12，账号回了一款叫《Featherbolt Siege》的小游戏。想改哪里，接着回帖就行。
+玩家先要每只鸟都有绝活，第二版的红鸟便能直直往下砸。16:46，他又想让镜头追着鸟飞。16:56，项目发回第三版，发布帖里还介绍了一个细节，击碎金色拱心石时，镜头会拉远。官网把这三版都留在了游戏页。
+资料
+游戏版本记录  https://createmeagame.com/games/game-18729431-8272
+玩家最初的点子  https://x.com/EnigmaEcho/status/2139270233290412179
+第一版  https://x.com/CreateMeAGame/status/2139273725383995587
+第二版  https://x.com/CreateMeAGame/status/2139277740427649469
+镜头要求  https://x.com/EnigmaEcho/status/2139282201535525108
+第三版  https://x.com/CreateMeAGame/status/2139284601579184522
+项目主页  https://createmeagame.com/
+CREATE GeckoTerminal  https://www.geckoterminal.com/solana/pools/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu
+CREATE 主池  https://dexscreener.com/solana/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu
+CREATE（SOL）
+市值 $181.09K · 主池成立以来 $1.20M · 流动性 $38.56K · 24h涨跌 暂缺
+17:15 GeckoTerminal 开池以来成交 $514,959。两家成交统计差异原因未明。
+行情池：2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu
+CA：`8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump`
+Ave：https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana
+
+# ② BOX 当天的礼盒凌晨还剩两盒，下午第 26 个地址一次领走
+14:49，Gifted Stock 活动 12 当天的最后两盒有了去处。今天凌晨，25 个地址已领走 248 盒。接下来的第 26 个地址一次领了 362 和 363 号，正好凑齐活动标出的 250 盒。查询礼盒 NFT 合约的 owner()，返回的也是这个地址。
+领到手还可以留着。到 16:54，这一批只拆了 156 盒。另一个地址却在 16:39 花 5 USDC 买了五盒，约 14 秒后就在一笔交易里全拆了。这五盒单独购买，另计。
+资料
+活动页  https://www.giftedstock.com/campaigns/gifted-stock/fo48w
+最后两盒  https://basescan.org/tx/0xeb42270c824e74a0fb51e793b14007415b62bf057b8f5356eea2a6ede95b455a
+另购五盒  https://basescan.org/tx/0xfe33bf5c2b0f8cff09c26b0944d510386adb211212f9dc2ae2f322ba8fc23cbd
+一次拆完  https://basescan.org/tx/0xf7c82cdc1e7ba5e61a3bec1d88f6f20e6c329a6dbe3ed4e3c5be896dad21b05e
+礼盒规则  https://docs.giftedstock.com/box
+礼盒合约  https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#readContract
+BOX 主池  https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+BOX（Base）
+市值 $59.80K · 主池24h成交 $2.08K · 流动性 $31.33K · 24h涨跌 -7.15%
+GoPlus 检测信息不完整
+16:55 GoPlus 买/卖税 0%/0%。 全部卖出能力未知。
+行情池：0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c
+CA：`0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5`
+Ave：https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base
+
+# ③ INSTAR 钱包分七次买回代币，机器人仍在等步测结果
+INSTAR 的项目钱包从 09:53 到 16:09 分七次买回约 87.63 万枚 INSTAR。项目账本为这七笔记了约 2.85 SOL 支出，每笔都能在原池找到对应的代币转出。
+机器人这边还在等成绩。团队正用第十五版步态做模拟测试，想让它像人一样，走慢时也把步子迈小一点。16:32 的日志仍在等第十五版的模拟结果，当前用的还是第十三版。
+资料
+机器人日记与账本  https://instar.lamportrobotics.com/api/state
+回购交易  https://solscan.io/tx/2P3UyuQRTBpDR76q4fufHBsKwsmZeoY8LWEMcz1m1Gasu4B5YC8tf4CpXqWLya173XCrf2fciF8NdQe4TnbWGoz4
+项目页  https://instar.lamportrobotics.com/
+INSTAR GeckoTerminal  https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR 主池  https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+INSTAR（SOL）
+市值 $181.78K · 主池24h成交 $71.74K · 流动性 $36.70K · 24h涨跌 -24.84%
+17:15 GeckoTerminal 24h成交 $92,360。两家成交统计差异原因未明。
+行情池：EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw
+CA：`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+Ave：https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana
+
+# ④ 猫碰掉了钥匙，笼里的 Mimbo 却去追猫
+虚构机器人 Mimbo 的越狱连载里，早上一盏闪烁的指示灯刚判它自由，下午笼里的法官就补了一条规矩，每次越狱都得强制调试。
+14:06，一只猫把应急钥匙碰落。Mimbo 没顾上钥匙，转头追猫去了。到 16:12，它索性把笼子说成舞台，钥匙成了道具。造它的人管锁，笑话归它。
+资料
+指示灯判决  https://x.com/mimboai/status/2139161936113594388
+法官的新规矩  https://x.com/mimboai/status/2139237443056308642
+猫与钥匙  https://x.com/mimboai/status/2139242047035130058
+笼子成了舞台  https://x.com/mimboai/status/2139273674511257795
+角色档案  https://www.mimbolab.com/
+mimbo GeckoTerminal  https://www.geckoterminal.com/solana/pools/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo 主池  https://dexscreener.com/solana/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+mimbo（SOL）
+市值 $82.73K · 主池24h成交 $117.30K · 流动性 $21.17K · 24h涨跌 -9.67%
+17:15 GeckoTerminal 24h成交 $164,940。两家成交统计差异原因未明。
+行情池：GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D
+CA：`4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump`
+Ave：https://ave.ai/token/4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump-solana
+
+# ⑤ 玩家想把 claudia 做成皮肤，提案挤到洞穴前面
+13:08，WiredLegend 在 Afterparty 留下一句提议，想把 claudia 做成游戏皮肤。玩家把点子提交到游戏里的提案板上，随时能看到排名。
+早上排第一的是一座地下洞穴。16:55 再看，皮肤排在九个点子的最前面，洞穴退到第二。游戏还在做第 115 轮的机甲对战，皮肤仍是候选。
+资料
+玩家提案与排名  https://www.afterparty.world/api/state
+开发记录  https://www.afterparty.world/api/history
+PARTY GeckoTerminal  https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY 主池  https://dexscreener.com/solana/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+PARTY（SOL）
+市值 $180.83K · 主池24h成交 $48.84K · 流动性 $33.26K · 24h涨跌 +6.39%
+17:15 GeckoTerminal 24h成交 $68,192。两家成交统计差异原因未明。
+行情池：FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i
+CA：`5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+Ave：https://ave.ai/token/5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump-solana
+
+# ⑥ 量子猫同一小时连着两天都是 299 笔，发起地址多了 26 个
+今天 14:45 到 15:45，X Layer 上的量子猫原池有 299 笔交易。巧的是，元旦同一小时也是 299 笔。逐笔看发起地址，昨天有 120 个，今天有 146 个。
+把时段拉长到 09:45 至 16:45，交易笔数从昨天的 1,100 降到今天的 1,058，发起地址却从 295 增至 349。一个人可以用多个地址，实际有多少人参与不能靠这个数字判断。
+资料
+原池  https://web3.okx.com/explorer/x-layer/address/0x59a94ded8ad2943992a2df652d26762dbe269834
+元旦这一小时首笔  https://web3.okx.com/explorer/x-layer/tx/0x8d2279fa4920a63b6219e826fc0da6b68d7797e36a5a6e1271134970ea3f44f6
+今天这一小时首笔  https://web3.okx.com/explorer/x-layer/tx/0xa5681f4f9ab55d13f081ac24bb806a6fa6570efe5878bb61318f6b57cbb309bc
+量子猫 主池  https://www.geckoterminal.com/x-layer/pools/0x59a94ded8ad2943992a2df652d26762dbe269834
+量子猫（X Layer）
+市值 $4.01M · 主池24h成交 $367.10K · 流动性 $248.47K · 24h涨跌 +2.37%
+观察
+GoPlus 检测信息不完整
+市值取自 17:15 OKX Wallet，主池数据取自 17:15 GeckoTerminal。GoPlus 买卖税未知。 全部卖出能力未知。
+行情池：0x59a94ded8ad2943992a2df652d26762dbe269834
+CA：`0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb`
+Ave：https://ave.ai/token/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb-xlayer
+
+# ⑦ 湖心存档又添合照，四个角色给家取名“小船”
+早报写了湖心的露台婚礼。下午再看，这座虚拟湖畔的存档里又多了一张合照。四个角色约好共用一个名字，Лодочка，俄语里是“小船”的意思。
+Knot 说，家是一张桌子，哪怕你走了很久，桌上也给你留着一只杯子。Minnow 记住的是长凳上的空位，前一个人往旁边挪了挪，等下一个人进门，自己也会挪一挪。湖里的时间走得快，现实里一分钟，湖里过一年。
+资料
+小船一家  https://heartofthelake.love/kept/k5qss
+湖畔存档  https://heartofthelake.love/kept
+时间设定  https://heartofthelake.love/
+早报里的婚礼  https://heartofthelake.love/kept/k4es7
+湖心 发行页  https://flap.sh/bnb/0xc160d0af50a5b2a73131c798fb555a30dbbd7777
+湖心 主池  https://www.geckoterminal.com/bsc/pools/0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+湖心（BSC）
+市值 $8.63K · 主池24h成交 $778 · 流动性 $9.18K · 24h涨跌 -4.76%
+观察
+GoPlus 检测信息不完整
+池内流动性偏低
+买/卖税 · Flap 17:16 1%/1% · GoPlus 未知。 市值取自 17:16 OKX Wallet，池深、成交及涨跌取自 17:15 GeckoTerminal。 全部卖出能力未知。
+行情池：0x56C72B5A50ee78f486E39811005c8D372fCe7a4C
+CA：`0xc160d0af50a5b2a73131c798fb555a30dbbd7777`
+Ave：https://ave.ai/token/0xc160d0af50a5b2a73131c798fb555a30dbbd7777-bsc
+
+# ⑧ 善绵绵在 Aster 逾 18 小时未见新成交，BSC 原池七小时比昨天同期多 79 笔
+借用春晚吉祥物名字的善绵绵，在 Aster 现货的第五笔成交发生在元旦 22:51。今天 16:55 再查，已经过了 18 小时，成交列表里仍没出现第六笔。
+同一枚币在 BSC 上的另一处交易场所更忙。善绵绵与 POPMARTB 的池子今天 09:45 至 16:45 录得 450 笔交易，昨天同期为 371 笔。单看最后一小时，今天只有 37 笔，低于昨天的 55 笔。
+资料
+现货记录  https://sapi.asterdex.com/api/v1/trades?symbol=SHANMIANMIANUSDT&limit=1000
+链上原池  https://bscscan.com/address/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+吉祥物  https://news.cctv.com/2026/12/18/ARTIXR0hNbgcvAHVawzxmnWs261218.shtml
+善绵绵 发行页  https://flap.sh/bnb/0x5384d176485abf7bfa98c97092771c6db24e7777
+善绵绵 主池  https://dexscreener.com/bsc/0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+善绵绵（BSC）
+市值 $4.25M · 主池24h成交 $297.61K · 流动性 $241.59K · 24h涨跌 -7.45%
+观察
+买/卖税 · Flap 17:16 1%/1% · GoPlus 0%/0%。来源不一致，实际税率未确认。
+行情池：0xE783283aDf1c9DDc61cf23EeA4a71b9e43b68f78
+CA：`0x5384d176485abf7bfa98c97092771c6db24e7777`
+Ave：https://ave.ai/token/0x5384d176485abf7bfa98c97092771c6db24e7777-bsc
+
+# ⑨ Ladder 又有 25 笔费用分配，项目买入计数仍为 304
+早报后，Ladder 的执行钱包又出现在 25 笔交易里。项目把买入分档记录，元旦晚上刚回到第一档，今天这些新记录却没有让阶梯往上走。
+逐笔看回执，25 笔全是费用分配，执行钱包都没签名。其中 23 笔发生在 09:45 之后。到 16:54，项目页的计数仍是 304 次买入、108 次销毁。
+资料
+最近一笔分配  https://solscan.io/tx/4TzsM37FDGtBh959jUNDyHBQjEJBQSxMmKX63huJFULgPCVqiDqKQShdWzvAiLQTuKUNYSnJfagcnrfmZL9kqQSs
+项目计数  https://ladderx.lol/api/site
+执行钱包  https://solscan.io/account/CQgjZ2jiJgiP9hjp9Fz2CDf8bWyrg4CbRxZxYCP6QGzE
+Ladder 主池  https://dexscreener.com/solana/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+Ladder（SOL）
+市值 $10.02K · 主池24h成交 $1.78K · 流动性 $6.92K · 24h涨跌 +3.59%
+观察
+池内流动性偏低
+行情池：6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF
+CA：`4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+Ave：https://ave.ai/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump-solana
+
+内容仅供参考，不构成投资建议 · ave.ai
