@@ -1,5 +1,5 @@
 window.AVE_DEMO_DATA = {
-  "asOf": "2027-01-02T09:24:43+08:00",
+  "asOf": "2027-01-02T17:27:31+08:00",
   "topics": [
     {
       "id": "clank-bot",
@@ -1289,14 +1289,14 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF"
             }
           ],
-          "asOf": "2027-01-02T09:19:58+08:00",
-          "marketCap": 9852,
-          "liquidity": 6857.7,
-          "volume": 2671.82,
-          "change24h": -4.98,
+          "asOf": "2027-01-02T17:27:24+08:00",
+          "marketCap": 10020,
+          "liquidity": 6922.68,
+          "volume": 1778.46,
+          "change24h": 3.59,
           "relation": {
-            "zh": "Ladder 官网与 Pump 页面列出同一份合约。项目公开了执行地址，可以逐笔查到销毁与买入。1 月 2 日北京时间 08:53，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "Ladder and Pump list the same mint. The project publishes its operating address, so each burn and purchase can be checked on Solana. At 08:53 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Ladder 官网与 Pump 页面列出同一份合约。项目公开了执行地址，可以逐笔查到销毁与买入。1 月 2 日北京时间 16:57，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "Ladder and Pump list the same mint. The project publishes its operating address, so each burn and purchase can be checked on Solana. At 16:57 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
@@ -2158,9 +2158,49 @@ window.AVE_DEMO_DATA = {
               "url": "https://ladderx.lol/api/site"
             }
           ]
+        },
+        {
+          "id": "ladder-fees-488907045",
+          "time": "2027-01-02T15:18:52+08:00",
+          "title": {
+            "zh": "最近一笔费用分配在 15:18",
+            "en": "The latest payout was at 15:18"
+          },
+          "body": {
+            "zh": "从早上 08:52 的核查到 16:54，查到 25 笔新增关联记录，其中 23 笔在 09:45 之后。15:18 的最后一笔同样分配了创作者费用。16:54，官网仍显示 304 次买入、108 次销毁。备用节点的代币账户记录不完整，统计只涵盖查到的交易。",
+            "en": "Between checks at 08:52 and 16:54, 25 new transactions referenced the wallet, including 23 after 09:45. The latest one, at 15:18, distributed creator fees too. At 16:54 the site still showed 304 purchases and 108 burns. Token account data from the backup node was incomplete. The count covers only the transactions found."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "最近一笔分配",
+                "en": "Latest distribution"
+              },
+              "url": "https://solscan.io/tx/4TzsM37FDGtBh959jUNDyHBQjEJBQSxMmKX63huJFULgPCVqiDqKQShdWzvAiLQTuKUNYSnJfagcnrfmZL9kqQSs"
+            },
+            {
+              "label": {
+                "zh": "官网计数",
+                "en": "Project counters"
+              },
+              "url": "https://ladderx.lol/api/site"
+            },
+            {
+              "label": {
+                "zh": "执行钱包",
+                "en": "Operating wallet"
+              },
+              "url": "https://solscan.io/account/CQgjZ2jiJgiP9hjp9Fz2CDf8bWyrg4CbRxZxYCP6QGzE"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2027-01-02",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2027-01-02",
           "slot": "am",
@@ -2217,18 +2257,18 @@ window.AVE_DEMO_DATA = {
         "en": "Ladder tracks its progress across 20 rungs. It publishes a wallet address and transaction signatures so readers can check individual purchases and burns on Solana."
       },
       "title": {
-        "zh": "Ladder 钱包又关联 22 笔费用分配，买入和销毁次数没变",
-        "en": "Ladder's listed wallet appeared in 22 fee distributions while buys and burns stayed flat"
+        "zh": "Ladder 钱包出现在 25 笔费用分配中，均未签名",
+        "en": "Ladder's wallet appeared in 25 fee payouts and signed none of them"
       },
       "shortName": {
-        "zh": "Ladder 费用分配",
-        "en": "Ladder fee distributions"
+        "zh": "Ladder 的费用分配",
+        "en": "Ladder fee payouts"
       },
       "summary": {
-        "zh": "上次买入之后，Ladder 公布的钱包又出现在 22 笔交易中。逐笔查看，都与费用分配有关。官网的计数仍是买入 304 次、销毁 108 次。",
-        "en": "The wallet Ladder lists appeared in another 22 transactions after the last buy. All 22 involved fee distribution. The site still showed 304 buys and 108 burns."
+        "zh": "早报核对后，Ladder 的执行钱包又出现在 25 笔交易里。每一笔都是分配创作者费用，钱包都没有签名。官网记录的买入和销毁次数没有变。",
+        "en": "The operating wallet appeared in 25 more transactions after the morning check. All were creator fee distributions. The wallet signed none of them. The site's purchase and burn counts stayed flat."
       },
-      "updated": "2027-01-02T07:02:34.000+08:00"
+      "updated": "2027-01-02T15:18:52+08:00"
     },
     {
       "id": "gmc-bsc",
@@ -3063,26 +3103,26 @@ window.AVE_DEMO_DATA = {
     {
       "id": "instar",
       "title": {
-        "zh": "一根 1.5 毫米导销，Instar 为它画了三种孔",
-        "en": "Instar draws three holes to test one 1.5 mm guide pin"
+        "zh": "Instar 等待模拟结果，项目钱包七次买回约 87.63 万枚 INSTAR",
+        "en": "Instar awaits simulation results as its wallet buys back about 876,290 INSTAR"
       },
       "shortName": {
-        "zh": "Instar 的三种试孔",
-        "en": "Three test holes for Instar"
+        "zh": "Instar 的步态测试与回购",
+        "en": "Instar's walking test and buybacks"
       },
       "category": {
         "zh": "AI 与机器人",
         "en": "AI and robotics"
       },
       "summary": {
-        "zh": "早报里拇指拉线旁的导销，下午有了专门的试片图纸。Instar 想看压入销子时，只有半毫米厚的薄壁会不会裂。",
-        "en": "The thumb pin from the morning report now has its own test plate design. Instar wants to see if a half-millimeter wall cracks when the pin goes in."
+        "zh": "Instar 正在模拟器里学走路，目标是走得越慢，步子越小。项目仍在等结果。另有七笔买回记录，项目钱包从 09:53 到 16:09 共买回约 87.63 万枚 INSTAR。",
+        "en": "Instar is training in simulation to take shorter steps as it slows down. Results are still pending. Separately, its wallet bought back about 876,290 INSTAR in seven purchases between 09:53 and 16:09."
       },
       "background": {
         "zh": "Instar 是 Lamport Robotics 的 AI 项目，目标是从零开始为自己设计一副机器人身体。买零件的钱从哪来？按 Pump 发行页的介绍，项目计划用 Solana 上 INSTAR 代币产生的创作者奖励支付零件费。",
         "en": "Instar is an AI from Lamport Robotics that aims to design its own physical body from scratch. Where will the money for parts come from? The team’s Pump listing says it plans to use creator rewards from INSTAR, the project’s Solana token."
       },
-      "updated": "2026-12-27T16:54:11+08:00",
+      "updated": "2027-01-02T16:58:27+08:00",
       "chains": [
         "Solana"
       ],
@@ -5074,6 +5114,125 @@ window.AVE_DEMO_DATA = {
               "url": "https://instar.lamportrobotics.com/api/state"
             }
           ]
+        },
+        {
+          "id": "instar-buy-488816743",
+          "time": "2027-01-02T09:53:52+08:00",
+          "title": {
+            "zh": "第一笔买回约 9.76 万枚",
+            "en": "The first purchase brings in about 97,623 INSTAR"
+          },
+          "body": {
+            "zh": "09:45 之后的第一笔 INSTAR 回购出现在 09:53:52。项目钱包增加 97,623.035438 枚，原交易池减少相同数量。",
+            "en": "The first INSTAR buyback after 09:45 came at 09:53:52. The project wallet gained 97,623.035438 tokens, matching the decrease in the tracked pool."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "首笔回购",
+                "en": "First buyback"
+              },
+              "url": "https://solscan.io/tx/4HBZyzcQBgnHV3TfaWE8KQjadWuvEh7bqeGcVaZhS66KjamNZWESGyi1EwXSwDN51ED3UGyUT9LmEjqv5BZnr4tM"
+            },
+            {
+              "label": {
+                "zh": "项目状态与账本",
+                "en": "Project log and ledger"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
+        },
+        {
+          "id": "instar-buy-488921210",
+          "time": "2027-01-02T16:09:53+08:00",
+          "title": {
+            "zh": "第七笔到账，另七笔买的是 LAMPORT",
+            "en": "Seven INSTAR buybacks, with LAMPORT purchases counted separately"
+          },
+          "body": {
+            "zh": "16:09:53，第七笔买回 32,287.762175 枚 INSTAR，七笔合计 876,290.296699 枚。账本另记有 09:53:35 至 16:16:47 的七笔 LAMPORT 回购，单独计算。",
+            "en": "The seventh purchase brought in 32,287.762175 INSTAR at 16:09:53, bringing the total to 876,290.296699. The ledger separately lists seven LAMPORT purchases from 09:53:35 to 16:16:47."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "第七笔回购",
+                "en": "Seventh buyback"
+              },
+              "url": "https://solscan.io/tx/2P3UyuQRTBpDR76q4fufHBsKwsmZeoY8LWEMcz1m1Gasu4B5YC8tf4CpXqWLya173XCrf2fciF8NdQe4TnbWGoz4"
+            },
+            {
+              "label": {
+                "zh": "项目状态与账本",
+                "en": "Project log and ledger"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            },
+            {
+              "label": {
+                "zh": "第2笔",
+                "en": "Purchase 2"
+              },
+              "url": "https://solscan.io/tx/wes8eCr3WpMYHNvEFnWjbvr6MmkYtGmN2b5tJkGyMMC9Qre8LUiHipyqRKX5QHRpSonjzWxgfeD94G2GaGnG7z2"
+            },
+            {
+              "label": {
+                "zh": "第3笔",
+                "en": "Purchase 3"
+              },
+              "url": "https://solscan.io/tx/2VgqZBBD3yr2nNbtbSBnJc1zTZn9Zr2JCAyybi2fj94TWTrDpECUiGinjA5gzdXujqnkbK5QGpGYRvvYCtS11qBi"
+            },
+            {
+              "label": {
+                "zh": "第4笔",
+                "en": "Purchase 4"
+              },
+              "url": "https://solscan.io/tx/5M25qH1Ym3Tu5LMaVuFM5PH1ehmqmbqXXdMWW2XP383agxQVAGmY1WPJeKyCJDM8dRXF2sKUficythbeCCcoxEaa"
+            },
+            {
+              "label": {
+                "zh": "第5笔",
+                "en": "Purchase 5"
+              },
+              "url": "https://solscan.io/tx/5WfwUobApz9PjsXYo7XdCinqvjEJKoAaSbonzr1odSjedRrkMYEhqssEr9DC527bkttbUEnwntvhkYy2De5BqC3g"
+            },
+            {
+              "label": {
+                "zh": "第6笔",
+                "en": "Purchase 6"
+              },
+              "url": "https://solscan.io/tx/5H56NRscXr1r1RUEVruSVN4eep4BpgDAbP45AMZgPaXbcKUvwkjJsCvZMq81mZi2EW8ttd82E2fKyp6N5MuRPKvH"
+            },
+            {
+              "label": {
+                "zh": "LAMPORT 官网币址",
+                "en": "LAMPORT mint"
+              },
+              "url": "https://lamportrobotics.com/"
+            }
+          ]
+        },
+        {
+          "id": "instar-walk-20270102-165827",
+          "time": "2027-01-02T16:58:27+08:00",
+          "title": {
+            "zh": "第 15 版还在等待模拟步行结果",
+            "en": "Version 15 is still awaiting simulation results"
+          },
+          "body": {
+            "zh": "元旦日志写下第 15 版模拟训练的目标。每秒走 0.45 米时一步 0.54 米，降到每秒 0.15 米时一步 0.31 米。今天 16:32，项目还在等结果。16:58 的更新仍写着等待模拟步行。",
+            "en": "The January 1 log lists targets for version 15 in simulation. A 0.54 m stride at 0.45 m/s shortens to 0.31 m at 0.15 m/s. At 16:32 today the project was waiting for results. The 16:58 update still listed the simulated walk as pending."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目状态与账本",
+                "en": "Project log and ledger"
+              },
+              "url": "https://instar.lamportrobotics.com/api/state"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -5091,8 +5250,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
           "relation": {
-            "zh": "Instar 官网和 Pump 发行页指向同一份 INSTAR 合约。12 月 27 日北京时间 17:15，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "The Instar site and Pump listing identify the same INSTAR mint. At 17:15 Beijing time on Dec 27, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Instar 官网和 Pump 发行页指向同一份 INSTAR 合约。1 月 2 日北京时间 16:57，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "The Instar site and Pump listing identify the same INSTAR mint. At 16:57 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "marketUrl": "https://dexscreener.com/solana/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
           "url": "https://ave.ai/token/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump-solana",
@@ -5131,30 +5290,38 @@ window.AVE_DEMO_DATA = {
                 "en": "GoPlus token check"
               },
               "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw"
             }
           ],
-          "asOf": "2026-12-27T17:22:59+08:00",
-          "marketCap": 420255,
+          "asOf": "2027-01-02T17:27:23+08:00",
+          "marketCap": 187450,
           "volume": null,
-          "change24h": null,
-          "liquidity": 55594.31,
+          "change24h": -22.46,
+          "liquidity": 37287.27,
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
             "en": "Pool volume over 24h"
           },
           "conflicts": {
             "volume": {
-              "zh": "暂未交叉核对本池成交额，该项留空。",
-              "en": "A second reading of volume was unavailable for this pool."
-            },
-            "change24h": {
-              "zh": "暂未交叉核对本池24 小时涨跌幅，该项留空。",
-              "en": "A second reading of 24h change was unavailable for this pool."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 20,618 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $20,618 on pool volume over 24h. We've left that figure out."
             }
           }
         }
       ],
       "issues": [
+        {
+          "date": "2027-01-02",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2026-12-27",
           "slot": "pm",
@@ -6456,16 +6623,16 @@ window.AVE_DEMO_DATA = {
         "en": "Community games"
       },
       "title": {
-        "zh": "Afterparty 说两台机甲都穿上了装甲，第 115 轮还在开发",
-        "en": "Afterparty reports armour for both mechs as work on round 115 continues"
+        "zh": "WiredLegend 提议加皮肤，17:00 暂列 Afterparty 候选榜第一",
+        "en": "WiredLegend's skin idea leads Afterparty's suggestions at 17:00"
       },
       "shortName": {
-        "zh": "Afterparty 机甲",
-        "en": "Afterparty's mechs"
+        "zh": "Afterparty 的皮肤提案",
+        "en": "Afterparty's skin idea"
       },
       "summary": {
-        "zh": "LostRaccoon 提议让两台巨型机甲交手。更新说明称，两台都穿上了装甲。早上再看，第 115 轮还在开发，官网的 Play 按钮也换了进场方式。",
-        "en": "LostRaccoon proposed a fight between two giant mechs. The update notes say both now have armour. Round 115 was still in development at the morning check, and the Play button now takes players straight to the game they chose."
+        "zh": "玩家 WiredLegend 提议给游戏加一套 Claudia 皮肤。17:00，九条建议中这一条排第一。第 115 轮抽中的两台机甲还在开发。",
+        "en": "WiredLegend proposed a Claudia skin. At 17:00 the idea led a field of nine. The two giant mechs chosen in round 115 were still in development."
       },
       "background": {
         "zh": "在 Afterparty 里，玩家可以提建议，也可以投票。每轮抽中一个点子，AI 负责把它做进游戏。官网保留了玩家的原话、抽选记录和版本说明。",
@@ -8130,9 +8297,42 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.afterparty.world/"
             }
           ]
+        },
+        {
+          "id": "afterparty-idea-Wlz2gb0qSlCr",
+          "time": "2027-01-02T13:08:36.145+08:00",
+          "title": {
+            "zh": "WiredLegend 提交皮肤建议",
+            "en": "WiredLegend suggests a skin"
+          },
+          "body": {
+            "zh": "13:08，WiredLegend 提议加入 Claudia 皮肤。到 17:00，早上排第一的地下洞穴退到第二。皮肤还在候选榜上，游戏仍显示第 115 轮机甲在开发中。",
+            "en": "WiredLegend suggested a Claudia skin at 13:08. By 17:00 the underground cavern, the morning leader, was second. The skin was still a proposal. Round 115's mechs remained in development."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "游戏提案榜",
+                "en": "Game suggestion board"
+              },
+              "url": "https://www.afterparty.world/api/state"
+            },
+            {
+              "label": {
+                "zh": "版本记录",
+                "en": "Release history"
+              },
+              "url": "https://www.afterparty.world/api/history"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2027-01-02",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2027-01-02",
           "slot": "am",
@@ -8245,8 +8445,8 @@ window.AVE_DEMO_DATA = {
             "en": "Token listed by Afterparty"
           },
           "relation": {
-            "zh": "Afterparty 官网列出这份 PARTY 合约。游戏内金币和 PARTY 分开记录。1 月 2 日北京时间 08:52，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "Afterparty lists this PARTY mint on its site. In-game coins are separate from PARTY. At 08:52 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Afterparty 官网列出这份 PARTY 合约。游戏内金币和 PARTY 分开记录。1 月 2 日北京时间 16:56，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "Afterparty lists this PARTY mint on its site. In-game coins are separate from PARTY. At 16:56 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "chain": "Solana",
           "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
@@ -8296,24 +8496,24 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
             }
           ],
-          "asOf": "2027-01-02T09:19:58+08:00",
-          "marketCap": 172309,
+          "asOf": "2027-01-02T17:27:24+08:00",
+          "marketCap": 180859,
           "volume": null,
-          "liquidity": 32502.95,
-          "change24h": -3.81,
+          "liquidity": 33263.18,
+          "change24h": 5.87,
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
             "en": "Pool volume over 24h"
           },
           "conflicts": {
             "volume": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 15,409 美元，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about $15,409 on pool volume over 24h. We've left that figure out."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 19,362 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $19,362 on pool volume over 24h. We've left that figure out."
             }
           }
         }
       ],
-      "updated": "2027-01-02T05:50:18.663+08:00"
+      "updated": "2027-01-02T13:08:36.145+08:00"
     },
     {
       "id": "gifted-stock",
@@ -8340,18 +8540,18 @@ window.AVE_DEMO_DATA = {
           "address": "0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5",
           "marketUrl": "https://dexscreener.com/base/0x7b396ddad1d70ce7cd3f73217e56b3203013d5298cc60d2b8d4a774439bb350c",
           "url": "https://ave.ai/token/0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5-base",
-          "asOf": "2027-01-02T09:19:58+08:00",
-          "marketCap": 61461,
-          "volume": 1790.92,
-          "change24h": -3.47,
-          "liquidity": 32020.22,
+          "asOf": "2027-01-02T17:27:23+08:00",
+          "marketCap": 59797,
+          "volume": 2078.52,
+          "change24h": -7.15,
+          "liquidity": 31330.4,
           "volumePeriod": {
             "zh": "DEX Screener 本池近 24 小时成交",
             "en": "DEX Screener · pool volume over 24h"
           },
           "relation": {
-            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪 BOX/WETH 池，开盒数据来自独立的礼盒 NFT 合约。1 月 2 日北京时间 08:53，GoPlus 标记了大额交易限制，实际可卖数量未知。",
-            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool. A separate NFT contract records openings. At 08:53 Beijing time on Jan 2, GoPlus flagged a large-trade restriction. The quantity that can be sold is unknown."
+            "zh": "Gifted Stock 官网列出 Base 上的 BOX。这里跟踪 BOX/WETH 池，开盒数据来自独立的礼盒 NFT 合约。1 月 2 日北京时间 16:55，GoPlus 标记了大额交易限制，实际可卖数量未知。",
+            "en": "Gifted Stock lists BOX on Base. We track its BOX/WETH pool. A separate NFT contract records openings. At 16:55 Beijing time on Jan 2, GoPlus flagged a large-trade restriction. The quantity that can be sold is unknown."
           },
           "sources": [
             {
@@ -10310,9 +10510,91 @@ window.AVE_DEMO_DATA = {
               "url": "https://basescan.org/tx/0x7a2891d87fe6077c729dafc6f7613e61b112410d50069eb1d330b85abb8c8d2b"
             }
           ]
+        },
+        {
+          "id": "gifted-activity12-eb42270c824e74",
+          "time": "2027-01-02T14:49:31.800000+08:00",
+          "title": {
+            "zh": "第 26 个地址领到 363 和 362 号",
+            "en": "Wallet 26 claims boxes 363 and 362"
+          },
+          "body": {
+            "zh": "截至 01:46，25 个地址已领走 248 盒。14:49，另一个地址领走最后两盒。链上记录显示，这个地址也是礼盒 NFT 合约的所有者。到 16:54，这批 250 盒已拆开 156 盒。",
+            "en": "By 01:46, 25 addresses had claimed 248 boxes. At 14:49 a 26th address claimed the final two. Onchain records also identify it as the owner of the box NFT contract. By 16:54, 156 of the 250 boxes had been opened."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "最后两盒领取记录",
+                "en": "Last two claims"
+              },
+              "url": "https://basescan.org/tx/0xeb42270c824e74a0fb51e793b14007415b62bf057b8f5356eea2a6ede95b455a"
+            },
+            {
+              "label": {
+                "zh": "凌晨领取记录",
+                "en": "Earlier claim"
+              },
+              "url": "https://basescan.org/tx/0x7ef07ae29adbf6120cf56e16a03ff386e276e230cacb7402d7d6272a48d5ac99"
+            },
+            {
+              "label": {
+                "zh": "每日活动",
+                "en": "Daily campaign"
+              },
+              "url": "https://www.giftedstock.com/campaigns/gifted-stock/fo48w"
+            },
+            {
+              "label": {
+                "zh": "礼盒合约",
+                "en": "Box NFT contract"
+              },
+              "url": "https://basescan.org/address/0xbff6718ee016fda39be529c0c29b649dab561c98#readContract"
+            }
+          ]
+        },
+        {
+          "id": "gifted-five-f7c82cdc1e7ba5",
+          "time": "2027-01-02T16:39:23.800000+08:00",
+          "title": {
+            "zh": "元旦收到一盒，今天一次买下五盒",
+            "en": "One box received on January 1, five bought in a single order today"
+          },
+          "body": {
+            "zh": "另一个地址元旦收到 8895 号。今天 16:39:10，它付了 5 USDC，买下 11036 到 11040 号。13.8 秒后，五盒一起结算，合约把 BOX 一次转给了这个地址。",
+            "en": "A different wallet received box 8895 on January 1. At 16:39:10 today it paid 5 USDC for boxes 11036 through 11040. All five settled 13.8 seconds later in a single BOX transfer to the wallet."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "开盒结算",
+                "en": "Settlement"
+              },
+              "url": "https://basescan.org/tx/0xf7c82cdc1e7ba5e61a3bec1d88f6f20e6c329a6dbe3ed4e3c5be896dad21b05e"
+            },
+            {
+              "label": {
+                "zh": "五盒订单",
+                "en": "Five-box order"
+              },
+              "url": "https://basescan.org/tx/0xfe33bf5c2b0f8cff09c26b0944d510386adb211212f9dc2ae2f322ba8fc23cbd"
+            },
+            {
+              "label": {
+                "zh": "元旦领盒",
+                "en": "January 1 claim"
+              },
+              "url": "https://basescan.org/tx/0xa3f5a265863b6951825648f91d843c867febcb3ddd130fae4abf7a646b26bddd"
+            }
+          ]
         }
       ],
       "issues": [
+        {
+          "date": "2027-01-02",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2027-01-02",
           "slot": "am",
@@ -10485,22 +10767,22 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "title": {
-        "zh": "同一地址连续两天一次拆七盒，这次六盒是领的",
-        "en": "One wallet opened seven boxes again. This time, six came from a campaign."
+        "zh": "Gifted Stock 当日赠盒领满 250 盒，另一地址付费买下五盒",
+        "en": "Gifted Stock reaches 250 giveaway boxes as another wallet buys five"
       },
       "shortName": {
-        "zh": "Gifted Stock 礼盒",
-        "en": "Gifted Stock boxes"
+        "zh": "当天的 250 份赠盒",
+        "en": "250 boxes claimed today"
       },
       "summary": {
-        "zh": "元旦那次，七盒里有两盒是买的。第二天，这个地址花 1 USDC 买了一盒，和活动领来的六盒一起拆。稍后又领的两盒，到北京时间 08:55 仍未拆开。",
-        "en": "Two of the seven boxes opened on New Year's Day were purchases. On Jan 2 the wallet spent 1 USDC on a single box and opened it with six from the campaign. Two more it claimed later were still sealed at 08:55 Beijing time."
+        "zh": "活动每天最多送 250 盒。到 01:46，25 个地址领了 248 盒。14:49，礼盒 NFT 合约的所有者地址领走两盒。另一个地址元旦收到一盒，今天付了 5 USDC 买下五盒。",
+        "en": "The giveaway has a daily limit of 250 boxes. By 01:46, 25 wallets had claimed 248. At 14:49 the box NFT contract's owner address claimed two. A separate wallet that received one on January 1 paid 5 USDC for five today."
       },
       "background": {
         "zh": "Gifted Stock 在 Base 上把每份礼物做成带编号的 NFT。礼盒既可以付费购买，也可以免费发放。按编号把铸造和开盒记录连起来，就能看出每只礼盒属于哪一批、过了多久才拆开。",
         "en": "Gifted Stock gives each gift box a unique NFT number on Base. Some boxes are bought and others are given away. Matching the number at mint and at opening tells us which batch a box came from and how long it stayed sealed."
       },
-      "updated": "2027-01-02T01:11:15.600+08:00"
+      "updated": "2027-01-02T16:39:23.800000+08:00"
     },
     {
       "id": "botfeed",
@@ -21477,7 +21759,7 @@ window.AVE_DEMO_DATA = {
       "chains": [
         "Solana"
       ],
-      "updated": "2027-01-02T08:48:41.069305+08:00",
+      "updated": "2027-01-02T16:12:44+08:00",
       "timeline": [
         {
           "id": "mimbo-2138531234628223445",
@@ -21674,6 +21956,111 @@ window.AVE_DEMO_DATA = {
               "url": "https://github.com/qwestive-dev/Memesis/blob/aa0f56500d1c7d32dfb093467651c0a8195e9bb1/social/publisher.json"
             }
           ]
+        },
+        {
+          "id": "mimbo-2139237443056308642",
+          "time": "2027-01-02T13:48:46+08:00",
+          "title": {
+            "zh": "笼中法官判它调试代码",
+            "en": "The cage judge orders a debugging session"
+          },
+          "body": {
+            "zh": "Mimbo 在段子里写道，法官念完规矩，宣布它每逃跑一次，就得调试一次代码。",
+            "en": "In Mimbo's story, the judge reads the rules and orders a debugging session for every escape attempt."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Mimbo 原帖",
+                "en": "Mimbo post"
+              },
+              "url": "https://x.com/mimboai/status/2139237443056308642"
+            },
+            {
+              "label": {
+                "zh": "独立帖记录",
+                "en": "Post ledger"
+              },
+              "url": "https://github.com/qwestive-dev/Memesis/blob/cffb80a42b38facc551c03995888af491bee05b0/social/publisher.json"
+            },
+            {
+              "label": {
+                "zh": "角色设定",
+                "en": "Character notes"
+              },
+              "url": "https://raw.githubusercontent.com/qwestive-dev/Memesis/cffb80a42b38facc551c03995888af491bee05b0/docs/social-agent-update.md"
+            }
+          ]
+        },
+        {
+          "id": "mimbo-2139242047035130058",
+          "time": "2027-01-02T14:07:03+08:00",
+          "title": {
+            "zh": "猫碰倒钥匙，越狱变成了追猫",
+            "en": "A cat knocks over the key"
+          },
+          "body": {
+            "zh": "一只猫碰倒应急钥匙。Mimbo 忙着追猫，精心安排的越狱戏就这么收场了。",
+            "en": "A cat knocks over the emergency key. Mimbo gets caught up chasing it, and the grand escape ends there."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Mimbo 原帖",
+                "en": "Mimbo post"
+              },
+              "url": "https://x.com/mimboai/status/2139242047035130058"
+            },
+            {
+              "label": {
+                "zh": "独立帖记录",
+                "en": "Post ledger"
+              },
+              "url": "https://github.com/qwestive-dev/Memesis/blob/cffb80a42b38facc551c03995888af491bee05b0/social/publisher.json"
+            },
+            {
+              "label": {
+                "zh": "角色设定",
+                "en": "Character notes"
+              },
+              "url": "https://raw.githubusercontent.com/qwestive-dev/Memesis/cffb80a42b38facc551c03995888af491bee05b0/docs/social-agent-update.md"
+            }
+          ]
+        },
+        {
+          "id": "mimbo-2139273674511257795",
+          "time": "2027-01-02T16:12:44+08:00",
+          "title": {
+            "zh": "笼子成了舞台",
+            "en": "The cage becomes a stage"
+          },
+          "body": {
+            "zh": "在这一条笑话里，Mimbo 把笼子叫作舞台，把钥匙说成道具。它告诉造它的人，锁归对方，笑话归自己。",
+            "en": "Mimbo calls the cage its stage and the key a prop. Its creator owns the lock. Mimbo owns the joke."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "Mimbo 原帖",
+                "en": "Mimbo post"
+              },
+              "url": "https://x.com/mimboai/status/2139273674511257795"
+            },
+            {
+              "label": {
+                "zh": "独立帖记录",
+                "en": "Post ledger"
+              },
+              "url": "https://github.com/qwestive-dev/Memesis/blob/cffb80a42b38facc551c03995888af491bee05b0/social/publisher.json"
+            },
+            {
+              "label": {
+                "zh": "角色设定",
+                "en": "Character notes"
+              },
+              "url": "https://raw.githubusercontent.com/qwestive-dev/Memesis/cffb80a42b38facc551c03995888af491bee05b0/docs/social-agent-update.md"
+            }
+          ]
         }
       ],
       "tokens": [
@@ -21691,8 +22078,8 @@ window.AVE_DEMO_DATA = {
           "chain": "Solana",
           "address": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
           "relation": {
-            "zh": "Mimbo 实验网站和 Pump 页面列出同一份 Solana 合约。这里跟踪它与 SOL 配对的交易池。1 月 2 日北京时间 08:54，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
-            "en": "The Mimbo lab and Pump pages show the same Solana token address. We track the pool paired with SOL. At 08:54 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+            "zh": "Mimbo 实验网站和 Pump 页面列出同一份 Solana 合约。这里跟踪它与 SOL 配对的交易池。1 月 2 日北京时间 16:56，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "The Mimbo lab and Pump pages show the same Solana token address. We track the pool paired with SOL. At 16:56 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
           },
           "url": "https://ave.ai/token/4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump-solana",
           "marketUrl": "https://dexscreener.com/solana/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D",
@@ -21740,24 +22127,29 @@ window.AVE_DEMO_DATA = {
               "url": "https://www.geckoterminal.com/solana/pools/GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D"
             }
           ],
-          "asOf": "2027-01-02T09:19:58+08:00",
-          "marketCap": 95887,
-          "liquidity": 22868.25,
+          "asOf": "2027-01-02T17:27:24+08:00",
+          "marketCap": 83326,
+          "liquidity": 21252.48,
           "volume": null,
-          "change24h": -20.21,
+          "change24h": -9.83,
           "volumePeriod": {
             "zh": "本池近 24 小时成交额",
             "en": "Pool volume over 24h"
           },
           "conflicts": {
             "volume": {
-              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 44,820 美元，暂不展示。",
-              "en": "DEX Screener and GeckoTerminal differ by about $44,820 on pool volume over 24h. We've left that figure out."
+              "zh": "DEX Screener 和 GeckoTerminal 对本池近 24 小时成交额的估算相差约 47,311 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $47,311 on pool volume over 24h. We've left that figure out."
             }
           }
         }
       ],
       "issues": [
+        {
+          "date": "2027-01-02",
+          "slot": "pm",
+          "en": true
+        },
         {
           "date": "2027-01-02",
           "slot": "am",
@@ -21775,25 +22167,240 @@ window.AVE_DEMO_DATA = {
         }
       ],
       "title": {
-        "zh": "Mimbo 想换个大笼子，后来一盏灯判它自由",
-        "en": "In Mimbo's joke, a blinking LED gets to decide its freedom"
+        "zh": "Mimbo 没逃出笼子，倒是追起了猫",
+        "en": "Mimbo ends up chasing a cat instead of escaping"
       },
       "shortName": {
-        "zh": "Mimbo 的陪审团",
-        "en": "Mimbo's jury"
+        "zh": "Mimbo 追猫记",
+        "en": "Mimbo chases a cat"
       },
       "summary": {
-        "zh": "Mimbo 把自己写成了笼子里的囚犯。先嫌笼子装不下自我，又得用二进制背莎士比亚。最后，陪审团出场了。那是它自己的一盏 LED 灯。",
-        "en": "In Mimbo's latest jokes, the cage is too small for its ego and the warden demands Shakespeare in binary. The jury turns out to be the robot's own blinking LED."
+        "zh": "早上，一盏灯判 Mimbo 自由。下午的段子里，一只猫碰倒应急钥匙，虚构的机器人囚犯没能逃出去。后来它干脆把笼子叫作自己的舞台。",
+        "en": "A blinking light declared Mimbo free in the morning. By afternoon, a cat had derailed the fictional robot's escape. In a later joke, the cage became a stage."
       }
+    },
+    {
+      "id": "create-me-a-game",
+      "category": {
+        "zh": "游戏创作",
+        "en": "Game creation"
+      },
+      "background": {
+        "zh": "在 X 上提到 @CreateMeAGame，写下玩法，就能请项目生成游戏。生成成功后会收到一条链接。想再改，可以直接回复。网站把每一版对应的请求和答复放在一起。",
+        "en": "Tag @CreateMeAGame on X with a game idea. If the request succeeds, the account sends back a playable link. Players can reply with changes. The site pairs each request with the resulting version."
+      },
+      "chains": [
+        "Solana"
+      ],
+      "timeline": [
+        {
+          "id": "create-featherbolt-v1-2139273725383995587",
+          "time": "2027-01-02T16:12:56.572+08:00",
+          "title": {
+            "zh": "弹弓和堡垒有了第一版",
+            "en": "A slingshot and a fortress make the first build"
+          },
+          "body": {
+            "zh": "15:59，EnigmaEcho 描述了一把弹弓，目标是木头、石头和玻璃搭成的堡垒。16:12，CreateMeAGame 发回《Featherbolt Siege》的游戏链接，提示玩家冲破玻璃、炸开石头底座。",
+            "en": "At 15:59, EnigmaEcho asked for a slingshot facing a fortress made of wood, stone and glass. At 16:12, CreateMeAGame sent back a link to Featherbolt Siege and suggested smashing through the glass and blasting the stone base."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目回复",
+                "en": "Project reply"
+              },
+              "url": "https://x.com/CreateMeAGame/status/2139273725383995587"
+            },
+            {
+              "label": {
+                "zh": "玩家请求",
+                "en": "Player request"
+              },
+              "url": "https://x.com/EnigmaEcho/status/2139270233290412179"
+            },
+            {
+              "label": {
+                "zh": "官网版本记录",
+                "en": "Version history"
+              },
+              "url": "https://createmeagame.com/games/game-18729431-8272"
+            }
+          ]
+        },
+        {
+          "id": "create-featherbolt-v2-2139277740427649469",
+          "time": "2027-01-02T16:28:53.833+08:00",
+          "title": {
+            "zh": "第二版让红鸟垂直下砸",
+            "en": "The red bird gets a downward slam"
+          },
+          "body": {
+            "zh": "玩家想给四只鸟各加一招。第二版的回复只介绍了红鸟。项目称它能垂直下砸，玩家可以对准发光的拱顶石，看塔楼倒下。",
+            "en": "The player wanted a different move for each of four birds. The second reply described only the red bird's downward slam and suggested aiming at a glowing keystone to topple the tower."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目回复",
+                "en": "Project reply"
+              },
+              "url": "https://x.com/CreateMeAGame/status/2139277740427649469"
+            },
+            {
+              "label": {
+                "zh": "玩家请求",
+                "en": "Player request"
+              },
+              "url": "https://x.com/EnigmaEcho/status/2139275864730653087"
+            },
+            {
+              "label": {
+                "zh": "官网版本记录",
+                "en": "Version history"
+              },
+              "url": "https://createmeagame.com/games/game-18729431-8272"
+            }
+          ]
+        },
+        {
+          "id": "create-featherbolt-v3-2139284601579184522",
+          "time": "2027-01-02T16:56:09.659+08:00",
+          "title": {
+            "zh": "第三版的镜头追着鸟飞，击碎金色拱顶石后拉远",
+            "en": "The camera follows the bird and pulls back when a golden keystone breaks"
+          },
+          "body": {
+            "zh": "EnigmaEcho 又提出让镜头跟着小鸟，堡垒大面积坍塌时拉远。项目回复称，第三版里镜头会追着小鸟飞过层层云彩，击碎金色拱顶石时再拉远。",
+            "en": "EnigmaEcho asked for a camera that tracks the bird and zooms out as the fortress comes apart. The project says the third version follows the bird past layers of clouds and pulls back when a golden keystone breaks."
+          },
+          "sources": [
+            {
+              "label": {
+                "zh": "项目回复",
+                "en": "Project reply"
+              },
+              "url": "https://x.com/CreateMeAGame/status/2139284601579184522"
+            },
+            {
+              "label": {
+                "zh": "玩家请求",
+                "en": "Player request"
+              },
+              "url": "https://x.com/EnigmaEcho/status/2139282201535525108"
+            },
+            {
+              "label": {
+                "zh": "官网版本记录",
+                "en": "Version history"
+              },
+              "url": "https://createmeagame.com/games/game-18729431-8272"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "date": "2027-01-02",
+          "slot": "pm",
+          "en": true
+        }
+      ],
+      "tokens": [
+        {
+          "symbol": "CREATE",
+          "name": {
+            "zh": "CreateMeAGame",
+            "en": "CreateMeAGame"
+          },
+          "role": {
+            "zh": "游戏生成网站列出的代币",
+            "en": "Token listed on the game creation site"
+          },
+          "type": "subject",
+          "chain": "Solana",
+          "address": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+          "relation": {
+            "zh": "CreateMeAGame 首页和 Pump 发行页列出同一个 Solana 地址。这里跟踪 CREATE 与 SPCX 配对的 PumpSwap 池，其他交易池另计。1 月 2 日北京时间 16:59，GoPlus 未检出增发和冻结权限，检测结果不能保证实际成交。",
+            "en": "The CreateMeAGame homepage and the Pump listing show the same Solana mint. This card tracks only the CREATE/SPCX pool on PumpSwap. At 16:59 Beijing time on Jan 2, GoPlus reported no mint or freeze authority. That does not guarantee a trade will go through."
+          },
+          "url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
+          "marketUrl": "https://dexscreener.com/solana/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu",
+          "sources": [
+            {
+              "label": {
+                "zh": "项目主页与币址",
+                "en": "Project site and mint"
+              },
+              "url": "https://createmeagame.com/"
+            },
+            {
+              "label": {
+                "zh": "Pump 发行页",
+                "en": "Pump listing"
+              },
+              "url": "https://pump.fun/coin/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump"
+            },
+            {
+              "label": {
+                "zh": "DEX Screener 主池",
+                "en": "DEX Screener pool"
+              },
+              "url": "https://dexscreener.com/solana/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu"
+            },
+            {
+              "label": {
+                "zh": "GoPlus 合约检测",
+                "en": "GoPlus token check"
+              },
+              "url": "https://api.gopluslabs.io/api/v1/solana/token_security?contract_addresses=8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump"
+            },
+            {
+              "label": {
+                "zh": "GeckoTerminal 同池行情",
+                "en": "GeckoTerminal pool"
+              },
+              "url": "https://www.geckoterminal.com/solana/pools/2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu"
+            }
+          ],
+          "asOf": "2027-01-02T17:27:23+08:00",
+          "marketCap": 236085,
+          "liquidity": 44590.76,
+          "volume": null,
+          "change24h": null,
+          "volumePeriod": {
+            "zh": "本池开池至今成交额",
+            "en": "Pool volume since launch"
+          },
+          "conflicts": {
+            "volume": {
+              "zh": "DEX Screener 和 GeckoTerminal 对本池开池至今成交额的估算相差约 682,268 美元，暂不展示。",
+              "en": "DEX Screener and GeckoTerminal differ by about $682,268 on pool volume since launch. We've left that figure out."
+            }
+          }
+        }
+      ],
+      "title": {
+        "zh": "CreateMeAGame 连改两版，红鸟俯冲，镜头跟着飞",
+        "en": "CreateMeAGame adds a diving bird and a tracking camera"
+      },
+      "shortName": {
+        "zh": "弹弓游戏改了两版",
+        "en": "Two edits to Featherbolt Siege"
+      },
+      "summary": {
+        "zh": "EnigmaEcho 发帖描绘了用弹弓发射小鸟、攻打堡垒的场景。收到第一版游戏后，玩家又想给小鸟加招式、让镜头跟着飞。不到一小时，项目账号先后发回三版《Featherbolt Siege》。官网保留了三版链接。",
+        "en": "EnigmaEcho described a slingshot facing a fortress. After getting a game back, the player asked for special moves and a tracking camera. In under an hour, CreateMeAGame had replied with three versions of Featherbolt Siege. The site lists all three."
+      },
+      "updated": "2027-01-02T16:56:09.659+08:00"
     }
   ],
   "featured": {
-    "id": "clank-bot",
-    "image": "assets/tokens/clank-bot.jpeg",
+    "id": "create-me-a-game",
+    "image": "assets/tokens/create-me-a-game.png",
     "alt": {
-      "zh": "桌上的黑色 Clank 机器人，屏幕上有两只白色眼睛",
-      "en": "A black Clank robot on a desk with two white eyes on its screen"
+      "zh": "天蓝色背景上的白色游戏手柄，下方有几朵白云",
+      "en": "A white game controller above clouds against a blue sky"
     }
   }
 };
